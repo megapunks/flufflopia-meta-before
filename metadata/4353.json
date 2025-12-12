@@ -1,0 +1,52 @@
+{
+  "name": "Finn Trailhopper",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4353.png",
+  "edition": 4353,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Finn Trailhopper"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes, when the sun hits just right, the light catches the golden flecks in my chestnut fur, making me feel like I’m carrying a little piece of the old trails my ancestors once hopped through. The quiet moments are rare though, especially in **Flufflopia**, where things buzz like the distant hum of the **MegaETH** network under every street. I lean against a mossy stone, watching the world rush by with my slightly tangled ears catching every sound, feeling that tug between wanting to wander far and just settling down on soft ground. No fixed role holds me, not like some of the others who clutch tight to their titles, but something about the flutter of excitement and worry in my chest keeps me moving forward. My eyes, a curious green, track the dance of shadows and light, reminding me that even without a tribe, I’ve got my own path to follow and maybe someday, my own story worth telling."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4353
+    }
+  ]
+}

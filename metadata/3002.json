@@ -1,0 +1,52 @@
+{
+  "name": "Sasha Howlingwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3002.png",
+  "edition": 3002,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sasha Howlingwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of grass underfoot pulls me back to the moment, where the wind teases my slightly messy fur and the sunlight warms my pale eyes just right. Sometimes I wonder if the whispers of my ancestors still flutter in these fields or if I’m just another wanderer with no clear path. Without a tribe to ground me, days tumble by like loose leaves, but I carry a quiet pride in being **Sasha Howlingwind**, a creature who rolls with whatever currents come her way. There’s a rhythm in this freedom, a strange comfort in not having a fixed job or history to live up to, and all the smaller transactions that ripple through the world ,like those little fractions of **$MEGA** that pay for the simplest things ,remind me someone’s always keeping track, somewhere out there on the **MegaETH** network. It swells quietly beneath everything, a reminder that even the most untethered soul is softly held by threads of trust and memory."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3002
+    }
+  ]
+}

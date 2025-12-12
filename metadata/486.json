@@ -1,0 +1,52 @@
+{
+  "name": "Mira Rainstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/486.png",
+  "edition": 486,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mira Rainstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Light from the drifting clouds made my soft fur look almost silver for a moment, and I couldn’t help but smile at how unpredictable mornings in **Flufflopia** could be. Sometimes I wonder if my slightly messy fur is just a leftover habit from those long-ago ancestors who had to dash and hide in the wild, but today it feels more like a badge of freedom than a sign of fear. Wandering through the tangled paths with my worn sneakers, I’m just me, **Mira Rainstep**, no fixed job to tie me down, but a thousand little dreams pulling me in all directions. There’s a quiet thrill in knowing the world turns quietly under the pulse of the **MegaETH** network nearby, and though I’m not chasing coins, I’ve got a soft spot for the odd $MEGA token that crosses my path  , little sparks of serendipity that light up the slower days."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 486
+    }
+  ]
+}

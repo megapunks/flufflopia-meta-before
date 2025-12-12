@@ -1,0 +1,52 @@
+{
+  "name": "Aria Voidwalker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/469.png",
+  "edition": 469,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Aria Voidwalker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That restless flutter in my chest sneaks up when quiet moments stretch too long. The slightly messy fur around my ears finally caught the breeze while I sat beneath the twisted branches of a forgotten tree. No fixed job means every day is a new riddle to solve in **Flufflopia**, and as **Aria Voidwalker**, I’m still figuring out how much of my restless spirit belongs to me and how much echoes from a past I barely remember, one where ancestors raced under starlit skies without a care for tomorrow. The pale, thoughtful gaze I catch in puddles isn’t just my own reflection ,it’s a soft tug towards something unspoken, something waiting just outside the edge of the familiar. Sometimes when the **$MEGA** token whispers of opportunity, I wonder if the next leap isn’t just across the city but deeper into who I am beneath this easy, uncertain smile."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 469
+    }
+  ]
+}

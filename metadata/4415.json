@@ -1,0 +1,52 @@
+{
+  "name": "Mei Moonlantern",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4415.png",
+  "edition": 4415,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mei Moonlantern"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the world feels too big for the soft twitch of my whiskers and the quiet rhythm of my steps across these dusty paths. I catch my reflection in the creek, that slight smudge of pale gray fur between my ears like a whisper from an older story, one my ancestors might have passed down in the shape of moonlight tales. Out here in Flufflopia, without the steady weight of a tribe or a fixed role, I float between moments ,a light step in the silence, eyes catching the pulse of the city’s slow hum. The rumor goes that a well-placed glance can beat a dozen words, and maybe that's why the townsfolk call my gaze \"the lantern’s flicker.\" That flicker holds a little wild hope, even when the streets feel tangled with shadows of yesterday. Sometimes I wonder if the whispered web of **MegaETH** threads through these moments too, like moon dust settling unseen, stitching quiet promises in the spaces between my footsteps and the flicker of my own uncertain heart."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4415
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Hugo Duval",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1876.png",
+  "edition": 1876,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "The Dude-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "High Arch Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Hugo Duval"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft twitch of my whiskers feels like a secret handshake with the wind as it carries the scent of clover and damp earth ,a quiet reminder that I’m still very much a part of the wild just outside the patchwork fields where I wander. They call me **“Silky Stripe”** around here, since my fur never sits quite right, cascading in a messy wave that somehow fits my **free-roaming** rhythm. Today’s hunt for shiny things led me past old ruins where whispers tell of rabbit ancestors who danced beneath moonlit MegaPunk festivals, spinning tales that managed to weave luck and friendship into the fabric of our world. It’s funny how I drift without a set tribe or fixed job, chasing little glimmers of magic hidden in **Flufflopia**’s folds, yet somehow I feel stitched to the future, as if I’m cobbling together a map only I can read. The light in my soft eyes reflects that restless hope ,the kind that turns simple moments into something worth chasing all over again."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1876
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Ali Sandpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/955.png",
+  "edition": 955,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Gothic Girl - Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Arch"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ali Sandpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of tall grass brushing against my worn jacket reminds me of how far I’ve wandered since growing up on quiet fields. Those hazel eyes, often catching stray sunlight, make me feel more like a wanderer than a permanent fixture anywhere. Sometimes, when the world feels too sharp, I think about how my ancestors might have hopped through similar meadows long before the rise of the **MegaETH** network or the buzz around the **$MEGA** token. No fixed job holds me down, and maybe that’s why the whispers of **Flufflopia’s** bustling fields suit me better than city streets. I’m **Ali Sandpaw**, a rabbit who’s still piecing together what “belonging” means when every path invites a different kind of freedom. The way the wind tangles my fur makes me smile ,it’s a small reminder that no matter where life takes me, the roots I carry quietly keep me grounded."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 955
+    }
+  ]
+}

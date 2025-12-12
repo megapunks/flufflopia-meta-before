@@ -1,0 +1,52 @@
+{
+  "name": "Jeanne Morel",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2148.png",
+  "edition": 2148,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jeanne Morel"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filtered through the leaves, casting dappled shadows on my slightly tousled fur as I sat quietly by the creek. It’s funny how the world keeps turning but some days feel like they loop in on themselves, like I’m stuck somewhere between chasing a carrot and just wanting to nap under the softest patch of clover. The truth is, being **Jeanne Morel** without a fixed job or a tribe sometimes feels like wearing shoes two sizes too big ,comfortable but a bit uncertain. I’ve always thought my slightly crooked whiskers hinted that I came from a long line of wanderers, those ancestors who were never meant to settle, just like me. While I’m no high flyer in the bustling world of **Flufflopia**, I find small joys in knowing the **MegaETH** network quietly keeps track of little things, like which patch of sunlight I sit in or the tiny favors I trade with my neighbors, all recorded somewhere even if I forget. Maybe one day, those records will tell the story of someone who just needed a little space to be gently lost and found."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2148
+    }
+  ]
+}

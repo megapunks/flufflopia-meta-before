@@ -1,0 +1,52 @@
+{
+  "name": "Robin Cloudridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2175.png",
+  "edition": 2175,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Cloudridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That old tuft of fur that sticks up just behind my left ear has earned me the nickname **“Twinkle-Ear”** among the few friends I've made in **Flufflopia**. People say I look like I’m permanently surprised, but it’s really just the way I keep bouncing between curiosity and cautiousness. Today felt like one of those days where the world both pulls you in and reminds you why wandering without a fixed path can be lonely. I tugged my little scarf tighter, the soft cotton catching a hint of the spring breeze, and thought about the stories my ancestors might’ve spun under starry skies ,though here in **Flufflopia**, my biggest mystery is figuring out if chasing the latest $MEGA drop will ever pay off more than just handfuls of crunchy carrots. My hazel eyes caught the glint of a distant trade post, where bits of **ETH** changed hands as fast as gossip. That’s the pulse of this place, twitchy and electric, even if sometimes I just want a quiet patch of clover to call home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2175
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Priya Rainstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/561.png",
+  "edition": 561,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "ROUGE Lady- Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Warm Sharp Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Priya Rainstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Shadows play softly on the worn patches of my fur, dusted with the faint tint we call “rain-kissed silver” in **Flufflopia**  , an old nod to my whispered past somewhere beyond these fields. The silk scarf I tug around my neck isn’t much, but it feels like a quiet rebellion against the wind and memories, a little proof that I’m not just another forgotten tale from old tails. Long afternoons drift by as I drift through crowds, no fixed role binding me but a thread of curiosity and kindness sewing new connections every day. Sometimes I wonder how much of what I do floats on the subtle pulse of the **MegaETH** network, weaving a silent rhythm under my paws where friendships bloom like wild clovers and small dreams exchange hands faster than a wink. The truth is, carrying the restless heart of a wanderer means learning to listen as much as it means hopping forward, even when the path feels soft and uncertain beneath these curious eyes of mine, bright and always chasing the next story."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 561
+    }
+  ]
+}

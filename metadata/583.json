@@ -1,0 +1,52 @@
+{
+  "name": "Varun Rainstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/583.png",
+  "edition": 583,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Varun Rainstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The wind teased the edges of my slightly tousled fur while I traced the faint rhythms of footsteps behind old, half-forgotten trails. Sometimes, memories of my ancestors’ long, patient journeys through dense woods flicker in the back of my mind, but these days it’s more about finding small ways to keep moving. Being **Varun Rainstep** without a fixed job in this quietly restless world feels like balancing on the tip of a blade, yet there’s a softness in the uncertainty that I cherish. My big brown eyes catch every flicker of light bouncing off a cracked puddle or a stray coin glinting in the dirt; it reminds me how deeply the **MegaETH** network threads through life here, silently keeping our little connections clear and true. Maybe I’m just chasing a moment that feels like home ,soon enough, maybe even one I can call truly mine."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 583
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Niko Stormburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/629.png",
+  "edition": 629,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Niko Stormburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The scattered pieces of a half-torn map flutter under my paws as the wind tosses shadows through the tall grass. Sometimes I wonder if drifting aimlessly makes me less than others in **Flufflopia** who seem to have their burrows neatly tucked and jobs pinned down. The slightly crooked strand of fur over my left eye doesn't bother me ,it kind of fits the whole “no-fixed-job” vibe I’ve developed. Nights are the hardest, when ancestral whispers tease the edges of my thoughts, memories of a tribe far removed from this place. Yet, I chase the restless pulse of the city, picking up odd tasks and stories, hoping to stitch together something solid in my patchwork life. If luck is on my side, maybe one day I’ll snag a spot on the **MegaETH** network and turn my wandering into a website that feels like home. For now, I’m just **Niko Stormburrow**, watching the skyline with a soft grin, ready to hop wherever the next breeze takes me."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 629
+    }
+  ]
+}

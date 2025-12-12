@@ -1,0 +1,52 @@
+{
+  "name": "Daichi Subwaybun",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4999.png",
+  "edition": 4999,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Voidrunner-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Daichi Subwaybun"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Soft light filters through the city leaves, catching on the slightly messy fur around my ears. It’s one of those days when the rhythm of Flufflopia clicks differently, a little slower but richer somehow. Carrying a worn satchel like an old friend, I trace the paths where ancestors might have hopped, even if I don’t belong to any tribe. My name is **Daichi Subwaybun**, and drifting through the timeless bustle of the underground feels like navigating a story that’s partly mine, partly woven by the thousands of paws before me. I’m not fixed in any job, but that’s part of the rhythm, a quiet dance between freedom and uncertainty. Sometimes, when the glow of the network’s faint hum reaches my whiskers, I imagine joining the buzz of the **MegaETH** chain or snagging a few bits of **$MEGA** tokens for a rainy day. But for now, I’m happy just being tucked within the city’s pulse, uncertain but content."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4999
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Yuki Shrineleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4668.png",
+  "edition": 4668,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Yuki Shrineleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of leaves in the wind matches the quiet swirl of thoughts tangled beneath my fur, slightly tousled from hours spent chasing sunbeams through the forest. Being **Yuki Shrineleaf** means nobody expects me to stick to one path, though I carry traces of old whispers from ancestors who once tended sacred groves. My wide, curious eyes always seem to catch the tiniest shimmer of light ,folk here call them “dawn’s secret pools,” a sign of a restless spirit seeking more than the usual nibble on clover. Today, I found myself pondering how the gentle hum of **Flufflopia**’s streams feels a little like the pulse of the **MegaETH** network beneath our paws, quietly settling small favors and promises while the world moves around us. Sometimes I wonder if I’m meant to follow the ancient trails or carve out a new story, but the thrill of soft earth beneath my feet and the scent of untold adventures keep me hopping forward."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4668
+    }
+  ]
+}

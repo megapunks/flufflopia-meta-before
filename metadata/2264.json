@@ -1,0 +1,52 @@
+{
+  "name": "Sacha Fluffeau",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2264.png",
+  "edition": 2264,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sacha Fluffeau"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes when I sit by the riverbank, watching the soft ripples carry petals downstream, I wonder how much of me is rooted in the wild past of my ancestors and how much I've shaped myself here in Flufflopia. My **name is Sacha Fluffeau**, and neither the forest nor the open plains can claim me as theirs anymore. I have this slightly messy fur that I never really bother to tidy perfectly because it feels honest ,like my chaotic day-to-day, drifting without a fixed job but always chasing little sparks of joy. People around here tease me for my worn-out shoes that don’t quite match my gentle eyes, but those shoes have carried me across every corner of this patchwork city. Once, a friend joked that I must have a part of **the ancient wild spirit** ticking somewhere beneath all this softness, and maybe they're right, since I still find comfort in the quiet hum of the **MegaETH** network during late nights, a reminder that even in a place full of change, some things keep flowing steady."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2264
+    }
+  ]
+}

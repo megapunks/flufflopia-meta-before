@@ -1,0 +1,52 @@
+{
+  "name": "Ava Rooftopflop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1259.png",
+  "edition": 1259,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Street Ballad-Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ava Rooftopflop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds hung low enough today that I half expected to bump into them on my way back to the small rooftop patch I call home. Being a rabbit with fur that’s a little tousled and eyes always scanning for the next adventure keeps me on my toes in **Flufflopia**, even without a proper tribe or title to hang on my wall. Sometimes I wonder if my ancestors, who lived comfortably underground, would recognize the way I hop through bustling marketplaces or tap my paws while waiting for a quick glance at the **MegaETH** ledger on my tiny screen. With no fixed job, I trade little favors and odd jobs for bits of ETH, enough to fund a carrot latte or maybe a tiny gadget from the bazaar. What I love most is the freedom in not belonging anywhere but here, even if that means I carry a quiet pull inside, a wish for roots while I dance on the edge of the wind. **Ava Rooftopflop** might not have a throne, but this patch of sky under the city lights is all mine."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1259
+    }
+  ]
+}

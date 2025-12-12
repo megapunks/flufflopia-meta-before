@@ -1,0 +1,52 @@
+{
+  "name": "Lyra Comettail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4096.png",
+  "edition": 4096,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lyra Comettail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The faint shimmer of the dusk sky always reminds me of the old Flufflopian tales my grandmother whispered ,how our ancestors’ eyes sparkled like twin stars, a sign of wisdom and wanderlust. Sitting by the creek with my slightly ruffled fur catching the last rays, I wonder if I carry any of that stardust within me. Life without a fixed path is a dance of possibilities, and as **Lyra Comettail**, a wanderer with no tribe to call home, I find comfort in the small surprises each day brings. Today, a fellow traveler sent a little gift through the **MegaETH** network, a quiet nod that the world isn’t so big after all. They say the way my tail flicks is a “Flufflopian Flicker,” a playful signal among locals that I’m always ready to explore, though maybe there’s a bit of longing in those flashes too ,longing for roots I’ve never known but can still feel stirring beneath the stars."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4096
+    }
+  ]
+}

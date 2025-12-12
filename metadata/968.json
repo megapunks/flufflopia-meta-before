@@ -1,0 +1,52 @@
+{
+  "name": "Eira Auroraflop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/968.png",
+  "edition": 968,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dream Lady"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Eira Auroraflop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Soft sunlight catches the strands of fur around my ears as I bounce through the quiet patches of moss, thinking about the old tales my ancestors whispered under the stars. **Eira Auroraflop** is all I need to answer to now, though the echoes of a past without a tribe fill some corners of my mind, like a song half-remembered. Watching reflections ripple across puddles, I’m reminded how subtly the **MegaETH** network pulses through our daily trades, making it easier to swap wild carrots for a fresh sketchbook or a patch of fabric dyed in the richest blues. My dusty paws and the slightly crooked tuft over my left eye don’t give me the proper polish of city sorts, but they’re mine, and they tell the story of a wanderer who isn’t quite tethered to any one role, just drifting along with a soft smile and a growing stack of moments to share."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 968
+    }
+  ]
+}

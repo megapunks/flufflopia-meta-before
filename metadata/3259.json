@@ -1,0 +1,52 @@
+{
+  "name": "Pavel Glacierwhisk",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3259.png",
+  "edition": 3259,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Pavel Glacierwhisk"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The cool breeze ruffled my soft, silver-gray fur as I sat by the little creek outside the village. Sometimes I wonder if I’m just a wandering soul without a tribe to call my own, but then the sun warms my ears and I remember that freedom feels like home too. Being **Pavel Glacierwhisk**, with a patch of darker fur behind one ear and a furrowed brow from pondering things most overlook, means I get to drift wherever the wind takes me ,though part of me wishes I had roots as deep and certain as the old tales whispered by my ancestors. I don’t have a steady job or a tribe, just a knack for finding quiet corners and trading small favors, often exchanging messages recorded on **MegaETH** for a few fractions of **ETH** to keep myself afloat. It’s strange how the network remembers every little trade and promise, yet here I am, trying to find a promise worth holding onto myself."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3259
+    }
+  ]
+}

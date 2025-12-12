@@ -1,0 +1,52 @@
+{
+  "name": "Rene Garnier",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2022.png",
+  "edition": 2022,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Tiger's Eye- Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Punk Angle"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rene Garnier"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight slipped through the leaves like quiet promises, warming my fur just enough to forget the chill from last night’s restless thoughts. There’s something soothing about how the world moves in gentle rhythms here, even if I’m still figuring out where I fit. With my slightly messy fur and the soft edges of my usually unsure gaze, I tend to drift through days without a fixed destination, wondering if the whispers of my ancestors are more than just echoes in the breeze. Nobody in **Flufflopia** expects a rabbit like me to have a grand plan, but deep inside, I grapple with the pull between settling down and roaming the wide fields in search of something more. The small $MEGA tokens I exchange sometimes for little things on the **MegaETH** network barely cover the occasional carrot treat, yet they tether me to this quiet life, reminding me that belonging might be quieter than I thought, yet just as real."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2022
+    }
+  ]
+}

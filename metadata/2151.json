@@ -1,0 +1,52 @@
+{
+  "name": "Sylvie Fluffeau",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2151.png",
+  "edition": 2151,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Vintage Beauty"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sylvie Fluffeau"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes my thick, slightly messy fur gets caught in the morning breeze while I’m chasing butterflies near the creek. It’s funny how being named **Sylvie Fluffeau** sounds grand when I’m really just a wandering soul without a fixed role, drifting through the peaceful corners of **Flufflopia**. There’s something soothing in how the network of old roots and vines remembers the footsteps of our ancestors without ever needing to say a word. Just like the gentle certainty the **MegaETH** network brings to the daily exchanges here, I crave that kind of quiet security even though no one expects a rabbit like me to settle down. Watching the sunlight make the dew sparkle on clover leaves, I wonder if my next move will be bold or gentle, but either way, I’ll keep hopping along, just a simple wanderer with big eyes full of questions."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2151
+    }
+  ]
+}

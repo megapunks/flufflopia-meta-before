@@ -1,0 +1,52 @@
+{
+  "name": "Klee Harborbun",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2592.png",
+  "edition": 2592,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Klee Harborbun"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sitting beneath the soft glow of a twilight sky, my ears twitch at the faint rustle of grass and distant chatter from the edge of the meadow. The loose strands of my fur catch the last golden rays, a reminder that even though my days drift without a fixed job, I’m still weaving together the stories that root me. Sometimes I wonder if my ancestors, who might have roamed with purpose in tribes far beyond the fields of **Flufflopia**, could recognize this restless feeling inside me. The sparkle in my eyes reflects a curiosity for something just out of reach, something that maybe only a walk through town’s quirky markets or a glance at the news on the **MegaETH** network can satisfy. I might not belong to a tribe or wear a badge, but in my heart, I carry the speckled freedom of **Klee Harborbun**, wandering and wondering, always chasing the next little adventure life drops in my path."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2592
+    }
+  ]
+}

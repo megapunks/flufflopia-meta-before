@@ -1,0 +1,52 @@
+{
+  "name": "Rami Sandpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/940.png",
+  "edition": 940,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "The Dude-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "High Arch Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rami Sandpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft thrum of the **MegaETH** network hums faintly under the twilight sky as I dust off my paws from the day’s small adventures. My fur might be a little scruffy from leaning into too many nooks and crannies, but those deep amber eyes keep a steady glow ,they always catch more than just the obvious. Sometimes I wonder if the restless, no-fixed-job life I lead is what my ancestors had in mind when they dreamed of a quiet cozy warren. Yet here I am, **Rami Sandpaw**, weaving a patchwork of little moments in this endless fluff of a world. No tribe claims me yet, and maybe that’s the trick ,it leaves room for surprises. A friend tipped me off about a curious art trade on the network where a few fractions of $MEGA could unlock a rare find. That’s the rhythm I like: a blend of old instinct and the new digital hum that threads through Flufflopia like whispered secrets."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 940
+    }
+  ]
+}

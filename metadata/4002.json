@@ -1,0 +1,52 @@
+{
+  "name": "Aria Orbitwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4002.png",
+  "edition": 4002,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Aria Orbitwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Some days the weight of my slightly messy fur feels heavier, like it’s holding in a memory I don’t quite remember but keep chasing. **Aria Orbitwhisker** isn’t just a name I wear; it’s a whisper of a past shaped by open fields and stars whispered about in old tales. I often find myself staring out the window, wishing for a place that fits just right while nimbly navigating the unpredictability of no fixed job in **Flufflopia**. There’s something freeing and frustrating about having no tribe to anchor me, especially when the light catches my hazel eyes and makes me wonder if part of me is still wandering the ancestors’ legacy.\n\nToday, I bounced through the busy market streets, my worn shoes tapping against cobblestones, feeling that delicate tension between chasing dreams and fearing I might lose who I am entirely. It’s funny how I sometimes imagine if my fate were tied to a cryptic chain like the **MegaETH** network, something solid beneath my paws in a world that’s always shifting. Yet, in this city where everyone’s weaving their stories, I hold onto the soft hope that somewhere along the way, the right path will come into focus, and I’ll finally stop feeling like I’m just hopping around in circles."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4002
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Yi Harborwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3489.png",
+  "edition": 3489,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Yi Harborwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes, when the sun spills its last warm light across the fields, I catch myself twitching my whiskers a little slower than usual. Long ears limp against my soft, slightly messy fur, evidence of a day spent chasing fleeting shadows rather than steady plans. Out here in **Flufflopia**, life hums quietly through the wires of the **MegaETH network**, moving small favors and tiny bits of $MEGA like invisible breath. It’s easy to forget what it means to belong, especially for a rabbit like me without a tribe or fixed path, the kind of soul who drifts more than digs roots. Yi Harborwind ,that’s the name given to me when the winds whispered, but I wonder if the trail I’m meant to follow leads back through stories my ancestors once knew or forward into this restless, soft world I call home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3489
+    }
+  ]
+}

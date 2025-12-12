@@ -1,0 +1,52 @@
+{
+  "name": "Evan Crosswalk",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1368.png",
+  "edition": 1368,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Evan Crosswalk"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sunlight caught the faint streaks in my usually messy fur just right as I hopped along the well-worn path near the creek. Sometimes I wonder about the rhythm of my days in **Flufflopia**, how a rabbit like me, **Evan Crosswalk**, drifts without a fixed job but still manages to carve out a little space where the grass feels soft and the world isn’t too loud. My eyes, a steady shade of nut brown, often catch reflections of stories from my ancestors ,those long-vanished runners who shaped these lands before any whispers of the **MegaETH** network floated through the air. I keep a small pendant near my heart, a quiet nod to those roots, even if I’m chasing dreams that hop more than run. It’s strange balancing where I come from with where I want to go, feeling the pull of the past and the shake of the future's promise. Life here isn’t about standing still; it’s more about finding the perfect spot to pause and breathe before the next leap."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1368
+    }
+  ]
+}

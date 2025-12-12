@@ -1,0 +1,52 @@
+{
+  "name": "Aki Lanternstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4443.png",
+  "edition": 4443,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Starborn-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Aqua Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Aki Lanternstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft twitch of my whiskers breaks the quiet as I stretch out on a patch of sun-warmed grass, feeling the slight roughness of my slightly messy fur catch the light just right. Sometimes it feels like the endless hum of the **MegaETH** network is stitched into the very air here, where a few fractions of **$MEGA** can change the course of a day without anyone needing to shout about it. Working without a fixed job means every sunrise is a blank page, and though that’s freeing, there’s a hint of something older, probably ancestral, whispering inside me ,a call to find a place or a story to hold onto. Not having a tribe yet feels like standing at the edge of a big forest, both scary and full of promise, but I’m **Aki Lanternstep**, and I’ve learned waiting quietly can be its own kind of adventure."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4443
+    }
+  ]
+}

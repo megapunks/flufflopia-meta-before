@@ -1,0 +1,52 @@
+{
+  "name": "Ren Stormburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2420.png",
+  "edition": 2420,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Street Ballad-Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ren Stormburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight dapples through the leaves, casting flickering shadows across the soft fur at my paws. The breeze tugs gently at the patchy scarf I cobbled together ,locals joke it gives me the “storm-wanderer look,” something about how the winds always chase me but never catch. It’s funny because being **Ren Stormburrow** means drifting without a fixed nest, letting the pulse of Flufflopia’s quiet roots guide me, even when the buzz of the **MegaETH** network hums faintly overhead like a heartbeat in the city’s veins. I’m not from any tribe, not even any neighborhood really, but those sly, curious eyes that catch the smallest spark of a $MEGA coin moving through the market catch my own restless spirit. Sometimes I wonder if my ancestors, those long-ago burrowers who listened to the land, would recognize this restless pace ,me chasing small chances in the digital flutter while the ancient earth hums underfoot."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2420
+    }
+  ]
+}

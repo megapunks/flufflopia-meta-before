@@ -1,0 +1,52 @@
+{
+  "name": "Karo Coldstream",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/465.png",
+  "edition": 465,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Karo Coldstream"
+    },
+    {
+      "trait_type": "Story",
+      "value": "There’s something about the way my slightly messy fur fluffs up when the wind hits just right that reminds me of simpler days, back before the world spun faster than I could keep up with. Watching the sun filter through broken clouds, I tug at the frayed edge of my old jacket, thinking about how being **Karo Coldstream** means wearing a patchwork of moments ,some borrowed from the past, others stitched together in the chaos of now. No fixed jobs, no tribe to lean on, but somehow the silence feels thicker here in Flufflopia. People say I drift too much, but how could I not? My eyes, a soft grey just like the early dawn, sneak peeks at the bustling chains running everywhere beneath us ,threads of the **MegaETH** network humming quietly while I figure out what freedom really looks like for a rabbit who’s never cared to settle. Maybe tomorrow I’ll chase that elusive spark, or maybe I’ll just keep wandering, hoping the wind blows me somewhere that sticks a little better."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 465
+    }
+  ]
+}

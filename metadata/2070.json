@@ -1,0 +1,52 @@
+{
+  "name": "Alex Lerose",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2070.png",
+  "edition": 2070,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Alex Lerose"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft brush of wind through my slightly messy fur feels like an old friend, one that reminds me even without a tribe, I belong somewhere. Sometimes, as I hop through the quiet fields, I wonder if my ancestors ever dreamed of a world wired like this one, where tiny promises zip along the **MegaETH** network unnoticed but always there. It’s easy to get lost in the daydream, especially when my worn jeans snag on a stubborn thistle or the sun paints my pale eyes gold for a moment. I’m just **Alex Lerose**, no fixed job but plenty of small deals and trades woven through the day, the kind of life built quietly but with heart. It’s not about grand titles or loud declarations, but about knowing you move the same way as the land beneath your paws and the tech humming under your feet."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2070
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Robin Stonecliff",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4272.png",
+  "edition": 4272,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Tiger's Eye- Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Punk Angle"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Stonecliff"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filters through the leaves just right, catching the curve of my slightly messy fur and the glint in my amber eyes, which some around **Flufflopia** say sparkle like a lost **$MEGA** token in the underbrush. It’s strange feeling untethered, not fitting into any one tribe or long-standing tradition, yet people always nod when I say my name, **Robin Stonecliff**, as if that alone gives my soft wanderings a bit of root. The world hums quietly with newer rhythms, like whispers about the **MegaETH** network, but I’m more drawn to the old tales of my ancestors ,rabbits who could read the dance of stars to find hidden burrows and safe havens. I carry that gentle mystery with me wherever I go, a quiet kind of magic for life’s next turn."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4272
+    }
+  ]
+}

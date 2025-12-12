@@ -1,0 +1,52 @@
+{
+  "name": "Devi Festivalear",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/335.png",
+  "edition": 335,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Devi Festivalear"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds rolled lazily above as I sat fiddling with the frayed edges of my favorite scarf, a simple thing embroidered with tiny loops that elders say mimic the winding trails of Flufflopia’s ancient forest spirits. Being **Devi Festivalear** means carrying more stories than you let on, especially when your fur falls a bit uneven like a brushstroke from an old canvas. It’s funny though ,having no tribe in this tangled web of soft alliances somehow makes me feel lighter, freer to wander between the bustling market corners where whispered pledges flow silently over the **MegaETH** network like a hidden current. Some say the quiet hum of digital dealings keeps the city alive in ways our paws will never fully grasp, but I like to imagine it’s just the city’s heart beating, syncing with mine as I chase the mysteries of my own place in it all."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 335
+    }
+  ]
+}

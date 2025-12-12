@@ -1,0 +1,52 @@
+{
+  "name": "Lyra Modulebun",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3988.png",
+  "edition": 3988,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lyra Modulebun"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun hits my fur just right, making my slightly messy white coat look like it’s glowing, but inside I’m tangled up with the feeling that I don’t quite fit anywhere. Out here in **Flufflopia**, skipping around without a fixed job means folks sometimes raise their eyebrows. I’m **Lyra Modulebun**, neither tied to a tribe nor rooted in tradition, which makes me a little restless. My big amber eyes catch the bustle of the marketplace, and it reminds me of stories my ancestors whispered about the old days ,times full of meaning and belonging. There’s a certain thrill to being untethered though, like chasing the wind while wearing these worn sneakers, watching the pulse of this world beat to a rhythm of **MegaETH** and the quiet hum of digital futures. Every hop I take feels like a choice, and while the past whispers softly in my ear, I’m carving out my own path here, uncertain but hopeful."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3988
+    }
+  ]
+}

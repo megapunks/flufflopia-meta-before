@@ -1,0 +1,52 @@
+{
+  "name": "Nanuq Coldstream",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1275.png",
+  "edition": 1275,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nanuq Coldstream"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds drift lazily above, casting patches of shade on my soft, slightly messy fur, and the chilly breeze from the north pulls at the edges of my worn jacket. Somewhere deep inside, the distant rhythm of my ancestors’ heartbeat hums faintly, reminding me that even without a tribe, I carry their journeys in my steps. Out here in this sprawling world of Flufflopia, I’m just **Nanuq Coldstream**, a wanderer with no fixed job, feeling out the edges of what freedom means. The faint glow of the **MegaETH** network pulses somewhere beneath the surface of the noise, a reminder that even in my meandering, there’s a digital pulse threading through the grass. My pale blue eyes catch a flash of movement, and for a moment, I’m both utterly small and wildly connected to the story unfolding around me."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1275
+    }
+  ]
+}

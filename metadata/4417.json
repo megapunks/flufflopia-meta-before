@@ -1,0 +1,52 @@
+{
+  "name": "Yori Alleyecho",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4417.png",
+  "edition": 4417,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Yori Alleyecho"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filtered through the dusk, casting a soft glow on the slightly crooked whiskers I’d never bother to straighten. My **soft fur**, a little tousled after a long day of wandering between forests and meadows, felt like a badge of stories yet untold. I wasn’t bound to any tribe or big city routines, which sometimes made me a stranger to the bustling networks like **the MegaETH** chain that others obsess over. Still, a tiny part of me admired the steady pulse of that digital world, like an echo of my ancestors’ calls for connection and belonging. Nobody exactly knows what I do from day to day. That’s the charm, or maybe the curse, of being **Yori Alleyecho**, drifting wherever a curious nose and warm heart might take me. There’s a subtle rebellion in living untethered, but at night, when the stars flicker above and the grass feels just right, I feel completely at home in this quiet freedom."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4417
+    }
+  ]
+}

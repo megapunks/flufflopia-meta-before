@@ -1,0 +1,52 @@
+{
+  "name": "Léa Lapointe",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1958.png",
+  "edition": 1958,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Léa Lapointe"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun’s warmth presses softly through the canopy as I wiggle my nose, tucked under the familiar weight of my slightly messy fur, wondering if today’s errands will be as tangled as yesterday’s thoughts. Somewhere deep in **Flufflopia**, where whispers of old legends about moonlit hops still echo, **Léa Lapointe** carries the taste of both wild freedom and tender caution. My clothes catch stray light like one of those \"dawnsparks\" the elders murmur about ,something about how the right shimmer can chase shadows away, even on the cloudiest days. Though I drift between no fixed path, the quiet hum of the **MegaETH** network pulses faintly in the background as a reminder of the future’s promise, even if my paws refuse subscription to a single story or master plan. It’s a funny kind of life, belonging everywhere and nowhere, weaving small moments like threads through the soft fabric of a day that might just be made for something new."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1958
+    }
+  ]
+}

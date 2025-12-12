@@ -1,0 +1,52 @@
+{
+  "name": "Aria Dockstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4123.png",
+  "edition": 4123,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Aria Dockstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun warmed my fur in a way that made it feel like a soft, cozy blanket, even though my slightly messy chestnut tips betrayed a morning spent chasing a fluttering butterfly through the tall grass. There’s something quietly freeing about wandering with no fixed job, especially out here in **Flufflopia**, where the rhythm of the day bends with my moods. Sometimes I catch myself wondering if I’m tied too loosely to anything real, caught between the restless urge to wander and a whisper from my ancestors who once knew home as something more permanent. My name’s **Aria Dockstep**, and while I don’t carry a title or tribe, I own my freedom like a secret badge. My bright amber eyes might seem scattered, but when I’m deep in thought, they sharpen ,usually pondering the strange little world of **ETH** and the odd digital tokens some of my city friends seem obsessed with. It feels like a modern kind of magic, something electric and new compared to the stories spun by my elders, yet here I am, loving both the dust of the old paths and the glow of the net’s hidden corners."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4123
+    }
+  ]
+}

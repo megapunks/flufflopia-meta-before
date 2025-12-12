@@ -1,0 +1,52 @@
+{
+  "name": "Alex Beaumont",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2009.png",
+  "edition": 2009,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Marinie Quinn- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Joker"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Alex Beaumont"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The weight of this patchy, slightly tattered scarf never feels quite right, like it’s carrying whispers of a home I never fully knew. Flecks of dust catch in its frayed edges, soft and earthy as a trail in **Flufflopia**, where every twist of grass and crooked root holds a story older than any city map. They call it the \"Whisperthread,\" a token worn by those who walk between chasing dreams and chasing shadows, and **Alex Beaumont** fits right into that in-between. Sometimes the bright gleam in my eye fades when I think about how my ancestors might have bounded through these same fields, free and unbound, while I pedal through the restless hum of **MegaETH** transactions left unclaimed, hoping for a tiny ripple of luck something like the legendary **MegaPunks** once rolled for.\n\nThe streets here hum quieter than you'd guess, hiding the soft pulse of small deals and forgotten promises tucked in every corner. No clear title hangs on me yet, but I twig my ears to the rumble of distant trades, waiting, maybe hoping to catch a break or just a moment of real connection. My fur is a little scruffy today, like weeks of restless plans tangled up in the strands. Somewhere beneath the surface, a part of me aches for certainty, a place or purpose that feels like more than just a passing ,something solid in this glowing, flickering city pulse of ours. But for now I’m just chasing stories in the underbrush, wearing my edges proudly like a badge, listening close enough to hear the roots whisper back."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2009
+    }
+  ]
+}

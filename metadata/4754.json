@@ -1,0 +1,52 @@
+{
+  "name": "Yori Riverbridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4754.png",
+  "edition": 4754,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Pale Fairy-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Faint Marks"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Yori Riverbridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight spills through the wide leaves, catching the slant of my slightly messy fur as I watch the world spin softly around the little creek where I drift sometimes just to think. There’s something about being a **nomad in Flufflopia**, no fixed job or tribe tying me down, that both frees and feeds a restless heart. I tug at the edge of my worn cloak, remembering my ancestors who settled the first burrows here, their stories whispering in the rustle of grass. My amber eyes flick toward the shimmer of the **MegaETH network** ticker blinking on that old, cracked screen nearby  , part surprise, part amusement. It’s strange how something so modern can thread through my days, just a hum beneath the quiet pulse of this place, where roots run deep but I’m always long term chasing something just beyond the bend."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4754
+    }
+  ]
+}

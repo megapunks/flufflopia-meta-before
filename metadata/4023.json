@@ -1,0 +1,52 @@
+{
+  "name": "Pixel Radiantcore",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4023.png",
+  "edition": 4023,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Pixel Radiantcore"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft flick of my slightly messy gray fur catches the morning sun just right, reminding me that even without a fixed job, I carry a quiet rhythm in this sprawling world of **Flufflopia**. Sometimes I wonder about my place in it all, how the sparkle in my dark eyes blends past hopes with the unpinned future ahead. I lost track of following any one tribe or path long ago, drifting gently through the hum of the city, where I’ve learned to listen more than speak. People say the **MegaETH** network is changing things beneath our paws, making every little jump count more than just steps; though I’m no coder, watching the world spin tokens like $MEGA, I feel that pull toward something big, even as I savor simple moments of carrot juice and late-night stargazing. This is **Pixel Radiantcore** ,a soft pulse in an unpredictable pulse of life, finding home without needing to hold onto it too tight."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4023
+    }
+  ]
+}

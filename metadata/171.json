@@ -1,0 +1,52 @@
+{
+  "name": "Arya Lanternhop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/171.png",
+  "edition": 171,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sailor Fuko girl- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Arya Lanternhop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of leaves and the faint glow of moonlight make everything feel like a secret only I, **Arya Lanternhop**, know. Flufflopia's nights always pull me into these quiet moments, where my slightly crooked ear ,my signature trait as the **\"Twisted Whisker\"** ,catches even the smallest shift of air. It’s strange how the flicker of old lore about my ancestors never quite leaves, even though I drift freely without a tribe. The flickering lights from the village lanterns mingle with the distant hum of chatter about the latest $MEGA drops, but I’m more interested in the warmth a loose scarf brings me while I wander. Somehow, the soft glow matches the calm I’m chasing beneath these skies, like a quiet balance between past expectations and today’s endless tomorrows."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 171
+    }
+  ]
+}

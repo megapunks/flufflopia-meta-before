@@ -1,0 +1,52 @@
+{
+  "name": "Maël Montbunny",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2025.png",
+  "edition": 2025,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Maël Montbunny"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes, my fuzzy ears twitch when I remember how my great-grandpaw might have thumped his foot in distant fields, but all I have now is the quiet rhythm of city streets beneath my paws. Soft brown fur with a few tufts stubbornly out of place, I wander around without any fixed job or tribe, just soaking up little moments of brightness between the pastel hues of this place. The way people buzz around, occasionally dropping $MEGA to keep things spinning, feels like a pulse beneath the surface of my easy-going days. Maël Montbunny isn’t one for rushing or always knowing where exactly to go, but there’s a kind of calm comfort in that, like the gentle hum of the **MegaETH** network quietly recording everything while I just nibble the sweet edges of life outside any label."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2025
+    }
+  ]
+}

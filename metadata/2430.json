@@ -1,0 +1,52 @@
+{
+  "name": "Tono Waveburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2430.png",
+  "edition": 2430,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "TheGuy-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Slate Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Tono Waveburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The cool breeze ruffles the slightly messy fur around my ears as I lean against the rough bark of an old tree, watching the horizon blur into soft twilight. Sometimes I wonder if my restless feet and quiet heart come from the forgotten tales my ancestors left behind, stories that float like whispers in the wind but never quite settle in my mind. Life in **Flufflopia** is peaceful, yet I've never been content with just hopping from one patch of clover to another, feeling the pulse of the **MegaETH** network hum faintly beneath the surface as neighbors trade favors and small bits of **ETH** without fuss. My name is **Tono Waveburrow**, though titles often escape me, and I prefer it that way ,no fixed job, just a curious rabbit with eyes that catch the shimmer of distant possibilities. Some days I’m tangled between wanting to belong somewhere and the invisible pull of unknown adventures calling me forward, whispering that maybe I’m meant to be a little more than a simple wanderer."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2430
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Luisa Hasenberg",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/48.png",
+  "edition": 48,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Manga Girl"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Luisa Hasenberg"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight dapples through the soft leaves as I tug my knitted scarf a little tighter, the one with that crooked stitch my grandmother insisted made it a “Flufflopian charm.” It twists around my neck like a little secret, reminding me that even though I drift from job to job, I am still **Luisa Hasenberg**, meandering through life with the gentle patience of a creek. My ears twitch at the distant hum of the **MegaETH** network’s buzz, a subtle heartbeat beneath the rustling. Some days, I think about the **MegaPunks** who reshaped our world, how their daring turned wild games into celebrations where luck isn't just chance but a shared pulse that everyone feels. Yet there’s something comforting in knowing my path is quieter, weaving through the everyday magic of Flufflopia rather than racing toward some big win. My fur might be a little tousled, my eyes reflecting the optimistic haze of dusk, but underneath, I carry the soft and steady rhythm that belongs only to those who find joy in the small wonders of an ordinary day."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 48
+    }
+  ]
+}

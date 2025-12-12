@@ -1,0 +1,52 @@
+{
+  "name": "Sami Evergreen",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/647.png",
+  "edition": 647,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sami Evergreen"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The stubborn sunlight that slips through the leaves always catches on my slightly messy fur just right, making it glow like I spent all morning fluffing and styling instead of chasing shadows through the fields. I’m **Sami Evergreen**, and there’s something freeing about having no fixed job in **Flufflopia**  , I drift when I want, rest when I need, and sometimes, when the world feels too big, I lose myself in the quiet hum of the **MegaETH** network buzzing faintly from a hidden grove. It’s funny how my ancestors might’ve imagined a life shaped by the wild, yet here I am with my soft paws planted firmly on meandering paths that blend old stories with new digital whispers, always searching for a little spark that feels like home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 647
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Liv Foxridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1223.png",
+  "edition": 1223,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Liv Foxridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Paws tucked beneath, I watch the garden grow wild enough to make my ancestors proud, though they might raise an eyebrow at my loose, sun-bleached fur ,Flufflopia's own “whispered wind” look, they say. It feels strange balancing the past, etched in every leaf and burrow, with now, where my days flit between odd gigs and the hum of the **MegaETH** network silently threading the neighborhood. I’m **Liv Foxridge**, no tribe to lean on, just the quiet hope that tending this tiny patch of earth stitches together something lasting. Sometimes it’s hard not to wonder if the soft stories I inherit will outpace the sharp buzz of today’s $MEGA deals, but for now, I let the soil and shimmer in my hazel eyes tell the tale."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1223
+    }
+  ]
+}

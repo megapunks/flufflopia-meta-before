@@ -1,0 +1,52 @@
+{
+  "name": "Klaus Hoppel",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/73.png",
+  "edition": 73,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Klaus Hoppel"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The slight smudge of dirt under my left whisker always reminds me of the garden patch I accidentally trampled this morning, even though my mind was miles away chasing thoughts of old adventures whispered among the branches of my ancestors. I tug my faded green cap a little lower, wiping a strand of slightly tousled fur from my keen eyes that never quite settle on one thing for long. Being **Klaus Hoppel**, a soft-spoken wanderer in **Flufflopia**, means I’m often caught between the quiet comfort of routine and the restless pull of anywhere-but-here. Tossing a pebble along the cracked path, I think about the small exchange I made last night ,a few fractions of $MEGA sent through the invisible threads of **MegaETH** to a friend who believes in community projects just as much as I believe in fresh clover. Some days, I’m just a harmless rabbit with gentle paws; others, I’m the echo of wild forests long gone, trying to make sense of a place that feels like both home and a softly humming puzzle."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 73
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Dana Sandpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1024.png",
+  "edition": 1024,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Dana Sandpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Some days the soft fur beneath my paws feels like a quiet rebellion against the world’s sharp edges. Clutching the worn strap of my satchel, the one embroidered with a faded pattern locals like to call the **Flufflopian Whorl**, I wander through fields that seem to hum old tales of a long-lost tribe. Though I don’t belong to any tribe myself, this patch of earth feels like a secret corner just for me, where the noise of the **$MEGA** token chatter fades into the rustling grass. My name is **Dana Sandpaw**, and my eyes, the color of overripe apricots, catch the light just enough to keep the memory of those ancestors alive in my quiet moments. Working without a fixed job means I can drift on days like this, but sometimes I wonder if the wind carries whispers meant only for those with roots deeper than mine."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1024
+    }
+  ]
+}

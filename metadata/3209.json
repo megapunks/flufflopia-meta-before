@@ -1,0 +1,52 @@
+{
+  "name": "Dima Frostwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3209.png",
+  "edition": 3209,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Dima Frostwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The slippery chill of the morning air curls through the soft, slightly messy fur around my ears, reminding me that even without a fixed home or job, the world around me remains alive and full of subtle rhythms. The rough edges of my pale whiskers sometimes catch the light just right, hinting at the frost that my name, **Dima Frostwhisker**, carries like a quiet legacy ,though these days my thoughts bounce more toward what the next hopping patch of clover might bring than where my ancestors once ran free. There’s something oddly grounding about scanning the delicate balance of small deals run through the **MegaETH** network, a faint hum beneath the buzz of everyday life, where a few fractions of $MEGA slip silently between paws. Though no tribe claims me, the feel of belonging dances in the simple gestures of lending an ear or sharing a story, moments softer than the morning mist that still lingers over my little patch of the world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3209
+    }
+  ]
+}

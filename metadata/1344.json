@@ -1,0 +1,52 @@
+{
+  "name": "Carter Blockhopper",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1344.png",
+  "edition": 1344,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Carter Blockhopper"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the morning sun leaks through the tangled leaves makes me feel like today's got a bit of magic hidden in the air. My fur’s a little rough from last night’s restless dreams about places I’ve never been but somehow belong to ,maybe echoes from the old stories my grandbunny whispered before bedtime. Though I don’t have a settled role, the restless spirit of **Carter Blockhopper** pushes me to explore every nook in this quiet patch of **Flufflopia**, where the silvery glint in my eyes contrasts the dusty soil underfoot. I’m not built for one fixed path; I nibble here, hop there, trading stories for carrots and sometimes a line of code linked to the faint hum of the **MegaETH** network. Life’s a little patchy, a little worn at the edges, but it’s mine to shape, and some days, that’s the freshest kind of freedom I’ve got."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1344
+    }
+  ]
+}

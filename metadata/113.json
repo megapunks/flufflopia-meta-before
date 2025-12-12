@@ -1,0 +1,52 @@
+{
+  "name": "Lars Hasenberg",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/113.png",
+  "edition": 113,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lars Hasenberg"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The wind tangled through the soft tufts of fur around my ears as I crouched beneath the sprawling branches, trying to pretend the world hadn’t noticed how sideways my day had gone. It’s funny how the sunlight plays tricks on a pale orange coat like mine, making me think I’m a bit more polished than I really am. **Lars Hasenberg** here, with eyes the color of rain-softened amber, half wondering if wandering without a fixed job means I’m just chasing shadows in **Flufflopia**. Sometimes I think the trails my ancestors left through whispering forests are stitched in my twitching whiskers, but mostly I just want to find the next small moment that pays a few fractions of **ETH**, enough for a nibble and maybe a soft spot on a bench where no one asks too many questions. The **MegaETH** network hums quietly below the chatter of the market, a gentle reminder that even without a clear path, the world’s little pulses keep threading me through its stories."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 113
+    }
+  ]
+}

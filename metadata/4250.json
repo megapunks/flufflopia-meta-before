@@ -1,0 +1,52 @@
+{
+  "name": "Greta Summitbun",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4250.png",
+  "edition": 4250,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Greta Summitbun"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds drift lazily over the soft hills where I hang my hat most days, a little tuft of fur slightly messy from too many afternoon naps. There’s a freedom in wandering without a name or tribe holding me tight, but sometimes I wonder if my lack of roots leaves me too light to really feel grounded. When a passing breeze lifts an old leaf, I catch myself tracing stories I’ve only heard whispered from the elders of **Flufflopia**, imagining what it was like for rabbits who once stitched their lives to the same place. I’m **Greta Summitbun**, easy-going and untethered, making do with no fixed job but a quick mind that’s always curious about the next quirky idea ,like dabbling in some flirty whispers about the **MegaETH** network, even if I’m more about the quiet world beneath my paws than flashing tokens. It feels good to drift, but somewhere deep down, there’s a silent wish to one day plant a little seed of belonging."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4250
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Misha Howlingwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2885.png",
+  "edition": 2885,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Winter's Tale-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Classic Edge"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Misha Howlingwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That moment when the soft breeze ruffles the edges of my loosely tied scarf, and I catch my reflection in a puddle ,messy fur and all ,reminds me I’m far from the polished tales of my ancestors, yet I carry their quiet strength with me. Out here, skimming stones across the lake, I feel more like myself than ever, just **Misha Howlingwind**, no tribe to bind me, no fixed job to hold me. The glint in my eyes matches that fleeting sparkle of some crypto coin I barely understand yet oddly trust, a small nod to the ever-shifting world beyond Flufflopia.\n\nSometimes I wonder if being untethered is a kind of freedom or just loneliness dressed up in soft whiskers. Traders in the bustling markets talk about new drops on the **MegaETH** network, tempting me toward a life with digital roots, but I keep my paws in the dirt, grounded. After all, this patchy, sun-dappled fur and quiet, wandering heart are all the map I need right now."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2885
+    }
+  ]
+}

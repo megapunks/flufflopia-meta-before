@@ -1,0 +1,52 @@
+{
+  "name": "Robin Summitbun",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/247.png",
+  "edition": 247,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Summitbun"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the morning light catches the soft grey of my fur reminds me why I’m called **Robin Summitbun** ,not because I’m a showy pop star but because there’s a quiet strength in climbing my own little hills each day. I often catch myself tugging the odd tuft on my ear that locals in Flufflopia say is the “whisper of old winds,” a gentle nod to ancestors I never met but feel close when the breeze turns crisp. Some days I wander the winding paths without a clear purpose, picking up small jobs here and there, never tied down but always curious. The whole city pulses with quiet exchanges through **MegaETH**, a silent thread weaving the lives and long-term dreams of every creature, including me, who trades a few fractions of **$MEGA** for a kind word, a shared meal, or a short dance under stars I’ve always wanted to chase."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 247
+    }
+  ]
+}

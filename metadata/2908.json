@@ -1,0 +1,52 @@
+{
+  "name": "Nanuq Pinejump",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2908.png",
+  "edition": 2908,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Marinie Quinn- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Joker"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nanuq Pinejump"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds drifting low over the mossy knolls make the world feel like an old tale whispered just for me. With my slightly tousled gray fur catching stray sunlight, I, **Nanuq Pinejump**, often find myself lost in the rhythm of Flufflopia’s murmurs ,where every hop feels like a bridge between the distant thrum of ancient burrows and the bright buzz of present-day wanderings. People say my floppy ears give off a “soft breeze” vibe, a nod to the old spring winds my ancestors chased, but I’m more anchored in today, drifting from one small job to another, piecing together enough $MEGA to keep the days gentle.\n\nThe soft weight of my woven satchel, frayed at the edges, reminds me I belong to no fixed tribe, no permanent path, just this floating existence. Sometimes I wonder if the old rhythms of tradition could match the quiet hum of the **MegaETH network** ,where tiny transactions like whispered promises keep everything softly connected. Those digital handshakes mirror how I like my days, weaving closeness in small moments while carrying all the stories of who I was and might yet become."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2908
+    }
+  ]
+}

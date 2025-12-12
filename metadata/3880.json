@@ -1,0 +1,52 @@
+{
+  "name": "Liang Lanternstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3880.png",
+  "edition": 3880,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Liang Lanternstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds drift slowly over the soft grasses of the meadow, and I can’t help but tug at the frayed edge of my old jacket ,it’s seen better days but it feels like a part of me now. Sometimes I wonder if slipping between the folds of the past and the here is why I chase these quiet moments alone. Long, calm ears twitching in the breeze, my eyes ,just a touch brighter than usual ,catch the shy shimmer of a nearby brook. I’m **Liang Lanternstep**, no fixed path, just a soft trail through **Flufflopia** that shifts with the sun. The hum of distant talks about shared seeds and favors traded quietly on the **MegaETH** network reminds me that even without a tribe, I’m part of something small but real. There’s a kind of freedom in not holding tightly to one role, though sometimes the pull of forgotten roots makes me pause as if history whispers in the rustle of leaves. Still, for now, the afternoon light feels good, and so do the simple rhythms of not knowing exactly where the next step will lead."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3880
+    }
+  ]
+}

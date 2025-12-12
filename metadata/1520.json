@@ -1,0 +1,52 @@
+{
+  "name": "Liam Alleyburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1520.png",
+  "edition": 1520,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Liam Alleyburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch myself staring too long at the worn patch on my jacket sleeve, a little fray next to the elbow that’s been there since I first wandered through the tangled thickets around **Flufflopia**. It’s funny how small, scruffy details stick with you, like the slight messy curl in my fur that never quite obeys the comb. No fixed job means most days stretch out with a kind of soft uncertainty, though I try to convince myself that freedom is worth the trade-off. The other night, while tinkering with some code on the **MegaETH** network, I realized I’ve inherited a restlessness from distant relatives whose burrows were more roots and earth than town squares and glowing screens. Still, there’s comfort in knowing that whatever happens, this wandering patchwork of moments is mine to stitch together ,just a rabbit in **Flufflopia**, figuring out which paths are worth chasing."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1520
+    }
+  ]
+}

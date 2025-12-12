@@ -1,0 +1,52 @@
+{
+  "name": "Dana Lotuswhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/668.png",
+  "edition": 668,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Dana Lotuswhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes when the wind shifts just right, I catch a whiff of the old forest my ancestors once called home, even though I've never seen it myself. Sitting in the sun with my slightly messy fur catching the light, I wonder how much of who I am is stitched from that distant past. **Dana Lotuswhisker** isn’t much for grand plans or fixed jobs, but moving through **Flufflopia** with a soft, wandering pace suits me fine. Most days, I’m just floating between small favors and the gentle hum of the **MegaETH** network behind the scenes, making whatever little exchanges I’ve landed feel quietly magical. It’s odd choosing a life without lineage or tribe, but in a place like this, drifting doesn’t have to mean being lost ,just unbound."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 668
+    }
+  ]
+}

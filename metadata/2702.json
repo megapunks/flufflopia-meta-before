@@ -1,0 +1,52 @@
+{
+  "name": "Rico Tidehopper",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2702.png",
+  "edition": 2702,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rico Tidehopper"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight spills through the braided threads of my scarf, casting shadows that dance as I hop across the soft mossy patches near the creek. Being **Rico Tidehopper** means embracing the quiet tides of Flufflopia, even when the city hums a restless tune beneath my paws. My whiskers catch the whispers of an old tale, something about ancestors who once tracked storms instead of footprints. That breeze still tickles the edge of my thoughts, especially when my oddly colored eyes catch a flash of silver in the underbrush. It’s like the world is nudging me toward a secret, a reminder that even without a fixed path or tribe, I carry a ripple of something enduring inside. The funky glow in my gaze is what some here call the “Moon-hop shimmer,” a sign folks smile at but rarely understand, just like the moments when I check the small balance of $MEGA in my pocket and wonder whether the next bounce will be luck or something closer to fate."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2702
+    }
+  ]
+}

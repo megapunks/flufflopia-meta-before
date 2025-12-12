@@ -1,0 +1,52 @@
+{
+  "name": "Sacha Lerose",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2230.png",
+  "edition": 2230,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sacha Lerose"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight spilled unevenly over the tangled curls of my fur as I adjusted the faded scarf that had once belonged to my grandmother, a quiet token from the forgotten hills beyond Flufflopia’s edge. The city buzzed softly around me, the hum of the **MegaETH** network distant but constant, like a heartbeat beneath my thoughts. Sometimes it felt strange, carrying the weight of ancestry in a place where I had no tribe, no fixed role, just the restless pulse of whatever came my way. My eyes caught a reflection in a shiny windowpane ,a mix of patchy brown and cream, a reminder that even with my slightly messy fur, I fit in here more than I ever imagined. If the old tales whispered true, my ancestors would have called me a \"Cloud-Walker,\" someone bound not to one place but to the shifting winds of the world. Today, maybe I was just **Sacha Lerose**, a wanderer in soft shoes, hopping between quiet moments and the faint allure of a new token dropping somewhere on the network, waiting to be found."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2230
+    }
+  ]
+}

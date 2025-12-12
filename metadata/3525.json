@@ -1,0 +1,52 @@
+{
+  "name": "Jie Skylinebun",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3525.png",
+  "edition": 3525,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jie Skylinebun"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft morning light filtered through the thin curtains as I twirled a loose strand of fur that always seemed to escape from my otherwise tidy coat. Sometimes, I wonder if the slight messiness is a quiet rebellion, a tiny whisper from the part of me that remembers the vast fields where my ancestors once ran free. Between moments of idle daydreams about those open skies and the scattered odd jobs I pick up, I dwell in the in-between, neither anchored nor fully untethered. There's a curious peace in this fluid life, especially knowing that small promises among friends settle quietly over the **MegaETH** network, so trust floats invisibly in the background of our days. Juggling fleeting gigs and the occasional barter, I’m Jie Skylinebun, just a rabbit softly making her way without a tribe to claim or a fixed role to define her. The city around me buzzes, alive and always shifting, much like my thoughts as they hop from one possibility to the next."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3525
+    }
+  ]
+}

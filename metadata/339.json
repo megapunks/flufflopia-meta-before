@@ -1,0 +1,52 @@
+{
+  "name": "Amit Rickshawtail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/339.png",
+  "edition": 339,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Amit Rickshawtail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Cold noses pressed against the glass of my tiny workshop, tracing circles that fogged the window just enough to remind me it was time to step outside. The sunlight caught the slight curls of my fur, making the soft brown strands shimmer as I adjusted the straps on my worn satchel. There’s a certain freedom in drifting without a set path, even if my **MegaETH** node blinks quietly here in the corner, untouched for days. Sometimes I wonder if my ancestors in the **Rickshawtail** line ever dreamed of a life outside the burrows, where the city’s hum replaces nighttime whispers. I might not have a job, but being a rabbit in **Flufflopia** means every day spins a new chance to find something worth chasing, even if it’s just a stray glance or a forgotten token in my pocket."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 339
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Kiran Chaiwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/165.png",
+  "edition": 165,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "ROUGE Lady- Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Warm Sharp Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kiran Chaiwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight flickers through my slightly messy fur as I crouch beside a patch of wild clover, daydreaming about the old family tales from faraway meadows. Nobody in **Flufflopia** quite expects a rabbit like me to drift without a permanent gig or tribe, but that’s the trick: I’m **Kiran Chaiwhisker**, the unofficial wanderer with a knack for spotting tiny adventures in everyday rhythms. Sometimes, folks around here call me **Whiskerflash** because my quick eyes catch details others miss ,like the faint glow of a new $MEGA trade buzzing across the **MegaETH** network, unnoticed yet real. I like believing that in the quiet movement of leaves or the flick of an ear lies a secret rhythm written by some ancient, forgotten paw or claw, soft but insistent. This feeling keeps my heart warm even when the world feels uncertain."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 165
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Pixel Hullrunner",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4218.png",
+  "edition": 4218,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Pixel Hullrunner"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That twitch in my left ear never quits, especially when I’m deep in thought trying to decode yet another glitch in the **MegaETH** network. Sometimes it feels like my slightly messy fur holds secrets from a past I can’t quite pin down. I’ve hopped from one task to another with no fixed role, but my instincts as **Pixel Hullrunner** keep me sharp. There’s a strange comfort in this fluid life, like being born from the playful chaos that the old **MegaPunks** once stirred up. My dark eyes catch fragments of digital noise and the city hums a quiet rhythm beneath it all, reminding me that even without a tribe, there’s a place carved out just for me."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4218
+    }
+  ]
+}

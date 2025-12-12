@@ -1,0 +1,52 @@
+{
+  "name": "Noor Frosttail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1694.png",
+  "edition": 1694,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Noor Frosttail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes my paws twitch when I’m deep in thought, like now as I watch the sun dip behind the whispering meadows, fur a bit tousled from the afternoon breeze. There’s a soft hum in the air that reminds me of the **MegaETH** network, the silent thread connecting every small deal and quiet promise across Flufflopia. I’m Noor Frosttail, neither tied to a tribe nor a fixed path, drifting between odd jobs and unexpected friendships. The weight of ancestor tales sometimes taps on my mind ,a long line of burrowers whose echoes feel foreign but oddly comforting beneath my soft, untamed fur. Flufflopia doesn’t demand grand titles, just a heart brave enough to keep moving and a twitch of curiosity flickering like the colors in my wide eyes. One day I’ll find a place or purpose that feels like home, but for now, chasing shadows and stories is enough."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1694
+    }
+  ]
+}

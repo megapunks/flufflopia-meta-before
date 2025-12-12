@@ -1,0 +1,52 @@
+{
+  "name": "Charlie Morel",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2007.png",
+  "edition": 2007,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Charlie Morel"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes, I catch myself staring at the fraying edges of my favorite green jacket, wondering how much of **Charlie Morel** is just me and how much is the weight of my untethered wanderings. My fur’s rarely perfect, a little tousled from dashing through thickets or lounging under the dappled light of an old oak, but that’s part of the charm here in **Flufflopia**. No fixed job means no rigid schedule, which is both a blessing and a quiet kind of chaos. I like to think my eyes ,soft green, almost blending with the forest ,carry stories from long before I was around, whispers from ancestors who didn’t settle but roamed in their own freedoms. Oddly enough, that freedom feels a little like the gears spinning on the **MegaETH** network ,unseen but holding worlds together ,while the $MEGA coins I sometimes trade for a fresh carrot remind me I’m never really off the grid. It’s that messy balance, between past and present, roots and wings, that makes everyday here feel quietly thrilling."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2007
+    }
+  ]
+}

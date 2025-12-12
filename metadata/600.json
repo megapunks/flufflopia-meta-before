@@ -1,0 +1,52 @@
+{
+  "name": "Nila Foxridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/600.png",
+  "edition": 600,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nila Foxridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The morning light filtered through the soft folds of my fur, a gentle reminder that in **Flufflopia**, even the smallest twitch of a whisker has a story. Twisting the worn edge of my favorite scarf, a piece they call the “Breeze Knot” for its ability to flutter in the slightest wind, I let my mind wander between the playful legends of the **MegaPunks** and the quiet hum of the **MegaETH** network beneath our paws. It’s funny how a rabbit with no fixed tribe can feel both rooted and restless, like I’m carrying the whispers of ancestors who could read the stars and the future hidden in tangled roots, but now I’m just chasing the next moment, the next soft patch of clover to rest on.\n\nSometimes I catch my reflection in a dew drop and think about how being a soft wanderer suits me. My fur is a little tousled today, the right kind of ‘just-bound-from-the-burrow’ look that the old ones say brings luck in this part of the world. Finding comfort in change is my secret, even when the pull of belonging to something bigger hums beneath my paws more than the steady thrum of the **$MEGA** coin trading through our network. I’m Nila Foxridge, neither tied to a tribe nor a single story, but always ready to leap into whatever comes next, a quiet fox among rabbits in a world that’s constantly making room for those who believe in the magic of a fresh start."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 600
+    }
+  ]
+}

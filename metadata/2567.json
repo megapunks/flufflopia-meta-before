@@ -1,0 +1,52 @@
+{
+  "name": "Talia Stormburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2567.png",
+  "edition": 2567,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Vintage Beauty"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Talia Stormburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight spilled through the cracks in the wooden fence, dust motes dancing softly around my slightly messy fur as I crouched beside a patch of wild clover. Sometimes it feels like I’m caught between whispers of an ancient past and the gentle pulse of today’s strange rhythms. Folks in **Flufflopia** trade their favors and dreams through the **MegaETH** network, a quiet hum beneath conversations and hurried paws. I don’t have a set role or tribe to call my own, which can be both freeing and lonely. The light in my gray eyes flickers with that mix of hope and restlessness, hoping to find meaning somewhere beyond the next hop, the next bite, maybe even the next small risk in this sprawling, soft world I call home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2567
+    }
+  ]
+}

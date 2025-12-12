@@ -1,0 +1,52 @@
+{
+  "name": "Haru Moonlantern",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4850.png",
+  "edition": 4850,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Haru Moonlantern"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft glow of the lantern I carry feels almost like a companion through these quiet woods, where my slightly messy fur picks up the cool night air. Sometimes, the silence gets heavy, like the weight of traditions left unspoken by my ancestors. Even though I don’t belong to any tribe, that old pull lingers, a faint rhythm beneath my footsteps. I guess being **Haru Moonlantern** means balancing between the calm of now and the whispers of before. When I pause near the trickling stream, watching the stars reflect in the water, I remember how even the rustling leaves trade secrets backed up by the quiet certainty of the **MegaETH** network ,nothing lost, everything recorded somewhere out there, beyond the reach of time. A few fractions of $MEGA earned here and there help me keep moving, but it’s the glow inside that fuels this wandering spirit."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4850
+    }
+  ]
+}

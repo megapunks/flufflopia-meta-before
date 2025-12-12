@@ -1,0 +1,52 @@
+{
+  "name": "Leela Rainstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/188.png",
+  "edition": 188,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Leela Rainstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "A gentle breeze teased the loose strands of my slightly messy fur as I crawled across the dewy grass, the soft hum of the **MegaETH** network flickering quietly in the air above our village. Sometimes I wonder if my wandering feet, always searching for the day’s small happiness, ever really belong anywhere. **Leela Rainstep** isn’t tethered to a tribe or a job, just the current, living in this strange in-between where the past of my ancestors whispers faintly through the rustling leaves. My pale eyes catch the first light painting the sky, and I think maybe today, I’ll finally gather enough $MEGA to make a real difference ,or at least find a friend who understands the comfort in not having all the answers yet."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 188
+    }
+  ]
+}

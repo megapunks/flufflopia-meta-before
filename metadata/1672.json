@@ -1,0 +1,52 @@
+{
+  "name": "Brook Riverview",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1672.png",
+  "edition": 1672,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Cappuccino-Playboy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Blocky Short"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Brook Riverview"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Soft fur still dusted with morning dew, I traced the winding brook that gave me my name, feeling that familiar tug between the rush of the present day and whispers of a distant, forgotten tribe no longer claimed. The melted glance in my eyes, like spilled caramel on fresh linen, often betrayed the quiet wanderer inside me, unsettled and yet unbound by any fixed path. Today, as I fiddled with a braided leaf bracelet ,what the old Flufflopians fancied a “whisper-knot,” meant to calm jittery souls ,I felt the hum of **MegaETH** flutter through the ripple network beneath our paws, a reminder that even here, where rivers run free, everything is quietly counted and connected. Being **Brook Riverview**, with no tribe to anchor, means carrying stories that never fully settle but take root like wildflowers where they will, blooming soft and stubborn in the ever-moving undercurrents of this world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1672
+    }
+  ]
+}

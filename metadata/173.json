@@ -1,0 +1,52 @@
+{
+  "name": "Arya Rainstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/173.png",
+  "edition": 173,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Arya Rainstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds gathered softly above the hop fields as **Arya Rainstep** tugged at the edge of her worn, loose shirt, the pale blue fabric clinging faintly to her damp fur. The fur around her ears was still slightly tousled from a long morning spent chasing rare moonflowers that bloomed only at dawn. It’s odd, being part of the **Flufflopia** outskirts with no tribe or fixed path to follow, just the quiet pull of her own curiosity and a restless heart. She sometimes wonders if her ancestors, those mysterious skilled wanderers whispered about in old tales, ever felt this in-between feeling ,caught between what was and what could be. \n\nThe small village’s pulse barely flickered without the hum of the **MegaETH** network, where trades and favors passed in beats faster than one could blink, though Arya preferred a slower rhythm for her daydreams. Coins in $MEGA never quite found their way to her paws often enough, but that didn’t matter when she was tangled up in dream-chasing or sketching out new paths in soft dirt, her green eyes shining quietly with hope. The soft glow of a distant lantern reminded her there was always light close by even in moments of uncertainty, and somehow that was enough to keep her moving forward."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 173
+    }
+  ]
+}

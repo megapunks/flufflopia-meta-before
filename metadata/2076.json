@@ -1,0 +1,52 @@
+{
+  "name": "Inès Montbunny",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2076.png",
+  "edition": 2076,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Gothic Girl - Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Arch"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Inès Montbunny"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of my slightly tousled fur matches the gentle breeze weaving through the quiet streets where I wander, known to a few as **Inès Montbunny**. There’s something timeless in how the sun catches my hazel eyes ,eyes that often drift between the distant past of my ancestors and the small wonders I find each day. Sometimes I catch myself tracing patterns only known to Flufflopians, as old as whispered legends, saying my look carries the “morning dew’s first secret.” Without any fixed job to pin me down, I drift through markets and cafés, where the hum of the **MegaETH** network feels like the heartbeat beneath everything, making small trades and favors as smooth as the velvet inside a rare petal. Money is always tight, just a few fractions of **ETH** keeping my little world spinning, but I like to think it’s the freedom that roots me here, more than any fortune.\n\nSometimes the quiet stretches between my thoughts feel louder than the biggest crowd. I wonder if this drifting is inherited or a kind of rebellion; the pull to belong somewhere battles with the soft thrill of being known for nothing but the lightness in my step and the easy smile I wear. My tiny, worn shoes have stepped where few dare, through narrow alleys that smell of baked berries and the long echoes of stories told at twilight. The people who catch my glance know I’m not just passing through ,there’s a story no one can quite name, but it hums like a distant drum in the background of Flufflopia’s ever-waking dream."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2076
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Devi Riverjump",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/574.png",
+  "edition": 574,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Devi Riverjump"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Paws tangled in the soft grass, the sun warming my fur just right, I’m thinking about how unpredictable life in **Flufflopia** can be. My long ears twitch at the faint hum of distant activity ,a reminder that the city never really sleeps, even if I don’t have a steady job to keep me bound to the rhythm. Sometimes I catch myself wondering if my slightly messy fur and those deep hazel eyes give away a story, something about a past I haven’t yet figured out or a future still waiting for me to hop into. Being **Devi Riverjump**, without a tribe or fixed role, means I get to wander, explore, and sometimes just chill without the weight of expectation pressing down on my fluffy shoulders. The other day, I overheard someone mention the **MegaETH** network and something about $MEGA tokens, but honestly, I’m more interested in feeling the earth beneath my feet and the softness of a quiet moment than tracking digital coins. Still, part of me wonders if there’s a bigger adventure out there somewhere between the gentle breezes and glittering city lights."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 574
+    }
+  ]
+}

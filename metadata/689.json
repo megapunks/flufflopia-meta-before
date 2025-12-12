@@ -1,0 +1,52 @@
+{
+  "name": "Zed ZeroG-flop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/689.png",
+  "edition": 689,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Zed ZeroG-flop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds drift lazily above while my slightly messy fur catches the lazy breeze. Sometimes I wonder what it means to have no fixed job, just bouncing between gigs and small adventures without a clear path. In quiet moments, that **inner conflict** tinges my thoughts with a mix of freedom and unease. **Zed ZeroG-flop**, they call me, but I’m more just whatever my next step brings. These days, skating between feelings of restlessness, I still catch glimpses of those long-ago ancestors tucked away in my bones, even if none of their old ways guide me directly. The buzz of the **MegaETH** network hums somewhere faint in the background, like a near-forgotten heartbeat, reminding me the world moves on whether I keep up or not."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 689
+    }
+  ]
+}

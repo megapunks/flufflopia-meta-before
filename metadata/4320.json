@@ -1,0 +1,52 @@
+{
+  "name": "Sami Hilltop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4320.png",
+  "edition": 4320,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sami Hilltop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Watching the sun creep across the meadow, I tug at the frayed cuff of my favorite worn jacket, wondering if today is the day I'll finally settle on something long-term in **Flufflopia**. Not that I mind the wandering much ,giving in to impulse and chasing soft shadows behind the trees is sort of my thing. My whiskers twitch as a cool breeze tells stories my ancestors might have heard too, even if I’m not tied down by any tribe or old customs. Sometimes I catch my reflection in a puddle, with my slightly messy fur and those bright, curious eyes, and it hits me how this loose, undefined path suits me better than any traditional role. The other day, I almost got distracted by a flash of light from an old **MegaETH** terminal, but I shook it off. Coins or tokens can wait when you have a million thoughts bouncing like me, Sami Hilltop, under this ever-changing sky."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4320
+    }
+  ]
+}

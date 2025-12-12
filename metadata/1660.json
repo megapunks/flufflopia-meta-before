@@ -1,0 +1,52 @@
+{
+  "name": "Quinn Blockhopper",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1660.png",
+  "edition": 1660,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "ROUGE Lady- Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Aqua Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Warm Sharp Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Quinn Blockhopper"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The scratch of soft fur against old, worn leather boots is the soundtrack of most mornings here in **Flufflopia**, where every breeze seems to carry a hint of crushed clover and forgotten dreams. I wrap my ears tighter against the wind, feeling the gentle roughness between my fingertips, a touch reminiscent of the old tales from my ancestors who once danced beneath moonlit meadows that now only flicker in the twilight of memory. It’s funny how the world changes but some things stay stubbornly the same, like the shimmer in my eyes, sometimes called the “Dewdrop Gleam” by the street artists who sell their sketches near the tranquil ponds. I wander with no fixed job, trading favors for a few scattered coins here and there, occasionally dipping into the **MegaETH** network just to keep the stories alive across the digital tides. Sometimes I wonder if the restlessness in my chest is just the echo of a tribe I never found, or simply the daring spark of **Quinn Blockhopper**, forever caught between leaving footprints and chasing the horizon."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1660
+    }
+  ]
+}

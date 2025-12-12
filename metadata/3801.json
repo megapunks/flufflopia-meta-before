@@ -1,0 +1,52 @@
+{
+  "name": "Rhea Starboard",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3801.png",
+  "edition": 3801,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rhea Starboard"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The tangled little whiskers that curl just so around my nose have been called “whisper twigs” by folks in **Flufflopia**, a nickname I think suits me better than any grand title. I caught my reflection this morning, eyes twinkling like the faint silver trails left by ancient sky travelers, and felt that familiar flutter of belonging mixed with the itch of wandering. Without a fixed job, life rolls unpredictably, with moments stitched between chasing dreams and dodging doubts, somewhat like threads from the old stories that once sang of brave rabbits beckoning stars to light their way. Sometimes I imagine those legends folding quietly inside me, nudging my soft spirit forward even when the city feels heavy. I’m **Rhea Starboard**, an unmoored soul who's never counted on roots but understands deeply the pull of the winds that shaped us all  , and in the quiet turns of a day, maybe that’s a kind of home all its own."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3801
+    }
+  ]
+}

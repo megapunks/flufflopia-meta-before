@@ -1,0 +1,52 @@
+{
+  "name": "Soraya Desertwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/977.png",
+  "edition": 977,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Street Ballad-Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Soraya Desertwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The dusty wind brushes through my slightly messy fur as I sit watching the horizon, feeling that restless tug inside I can’t quite name. Sometimes the world feels too wild for someone like **Soraya Desertwind**, who drifts between odd jobs without a solid place to call home. I fold my ears back a little, remembering the stories of my ancestors who roamed endless deserts, while I navigate the tangled streets where deals get whispered through the **MegaETH** network like secret pulses in the air. There’s a softness in my gaze, a longing to belong beyond the frayed edges of my faded jacket, but also a stubborn spark that keeps me moving, mapping out my own path in the vast unknown."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 977
+    }
+  ]
+}

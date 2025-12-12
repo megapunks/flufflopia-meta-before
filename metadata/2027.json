@@ -1,0 +1,52 @@
+{
+  "name": "Clara Lepin",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2027.png",
+  "edition": 2027,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Clara Lepin"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The light catches the slight mess of my fur just right, making me look like I’ve been caught in a gentle wind, which in **Flufflopia** is sometimes called the \"whispered tangle,\" a sign of restless mornings. Every day feels like hopping between moments that might turn soft or sharp, and today I’m juggling the awkwardness of having no fixed job while dreaming of more solid ground beneath my paws. I trace the curve of my worn satchel, a hand-me-down that’s older than I am but still full of whispered promises ,rumors of ancient trails my ancestors might have run, shadows I carry quietly as a blessing and a puzzle.\n\nThere’s something strange about living here where **$MEGA** flows like a hidden current through every deal and favor, unseen yet always there, like a soft hum beneath the daily chatter. I caught a flicker of the **MegaETH** network name in a market stall today, a quiet backdrop to a conversation I almost joined but didn’t, buried under my usual guesswork about where I might land next. It’s odd feeling tethered to nowhere yet connected everywhere, a rabbit with soft, undefined roots who’s learning that sometimes being untied is freedom in itself."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2027
+    }
+  ]
+}

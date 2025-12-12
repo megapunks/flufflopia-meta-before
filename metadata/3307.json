@@ -1,0 +1,52 @@
+{
+  "name": "Neon Astropad",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3307.png",
+  "edition": 3307,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Neon Astropad"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight spilled unevenly through the cracked wooden slats of my tiny studio, making my light gray fur feel even softer than usual. I tugged my worn denim jacket tighter, though the gentle warmth of **Neon Astropad** could have kept anyone cozy. There’s this curious kind of freedom in having no fixed job; some days I chase odd gigs between nibbles of crunchy leaves traded on the quiet corners of the **MegaETH** network, while other days I’m just here ,watching my own shadow stretch, wondering if my ancestors ever skipped stones across the same lazy streams I stare into. It’s strange sometimes, wanting to be part of something bigger while savoring the messy beauty of my scattered, everyday life. The faint shine of my coffee cup reflecting on the chipped glass table feels like a tiny promise that tomorrow, whatever it holds, will still be my kind of wild."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3307
+    }
+  ]
+}

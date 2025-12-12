@@ -1,0 +1,52 @@
+{
+  "name": "Aki Riverbridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4466.png",
+  "edition": 4466,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Aki Riverbridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the light catches my whiskers just right when I’m out wandering near the creek, and for a moment it feels like my fur is the same color as the smooth stones beneath my paws. There’s a quiet somewhere in **Aki Riverbridge**’s world that no one really talks about, like a soft hum beneath the chatter of the city. I drift through Flufflopia with no fixed job to tie me down, no tribe to call home, just a patchwork of moments sewn together by curiosity and the occasional flutter of nerves about where I belong. My eyes tend to wander more than my heart these days, searching for something that roots me even though my slightly messy gray fur suggests I’ve spent more nights than days settling in one place. It’s funny how a little payment from a kind stranger ,just a few fractions of **$MEGA** ,can feel like a ticket to safety when the cryptic assurances of the **MegaETH** network float somewhere in the background like a breeze I can’t quite catch. Some old whispers about ancestors who once mapped the stars roll around my thoughts, but here, now, I’m just a rabbit trying to figure out what being untethered really means."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4466
+    }
+  ]
+}

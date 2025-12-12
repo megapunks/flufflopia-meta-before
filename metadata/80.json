@@ -1,0 +1,52 @@
+{
+  "name": "Jax Nebulapaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/80.png",
+  "edition": 80,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jax Nebulapaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Those mornings when sunlight hits my whiskers just right, and the world feels like it’s holding its breath  , that’s when the soft mess of my fur seems to glow a bit brighter. Life drifts between old roots and new turns. Though nobody ever tied me to a tribe, my heart still hums with a quiet rhythm from my ancestors, even if my days now bounce without a fixed job. I’m **Jax Nebulapaw**, part of this wide-open Flufflopia with its scattered wonder and restless hope, and sometimes I swear the distant echoes of the **MegaETH** network remind me how risk can turn luck into legend. Walking with a slightly scuffed leather satchel and thoughts clouded with a million tiny plans, I feel like a soft glitch in a stamped grid  , neither lost nor fully found, just moving. It’s funny how the world asks for meaning but also lets you rewrite what counts, almost like those long-ago stories from the bold players behind **MegaPunks** who reshaped the game we’re all trying to play."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 80
+    }
+  ]
+}

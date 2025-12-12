@@ -1,0 +1,52 @@
+{
+  "name": "Jori Tidehopper",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2333.png",
+  "edition": 2333,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Pale Fairy-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Faint Marks"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jori Tidehopper"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight catches the little silver streak in my soft fur, something my friends from **Flufflopia** tease as my “moon-whisper shimmer.” It’s funny how a tiny detail like this can remind me of the old tales from my ancestors, rabbits who danced alongside rivers and stars, long before the buzz of the **$MEGA** token and the chatter about **MegaETH** brought new rhythms to our lives. I’m **Jori Tidehopper**, a bit of a wanderer without a fixed job, but never without a curious spark or a playful trick tucked up my sleeve. Today, as I slip through the market’s hustle, those deep, thoughtful eyes beneath my tufted brow catch every glimmer and shadow, mapping stories and schemes alike. Maybe one day, those stories will leave pawprints far beyond the gentle hills of **Flufflopia**."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2333
+    }
+  ]
+}

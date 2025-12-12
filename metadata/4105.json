@@ -1,0 +1,52 @@
+{
+  "name": "Neon Orbitwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4105.png",
+  "edition": 4105,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Neon Orbitwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Barely a breeze stirs the soft tangle of my fur as I shuffle through the spongy moss that carpets the glen. Every morning feels like a quiet rebellion against the myth of constant motion in **Flufflopia**, where even the smallest twitch might mean a hunt or a chase. They call this look I carry \"moondust shimmer,\" a playful nod to the faint, silver glow in my eyes that traces back to distant ancestors who once danced beneath the stars like fireflies. Sometimes, when I pull my favorite worn scarf tighter, I wonder if my lack of a fixed path makes me a true outlier in a world carved by names and places. Yet the whispers from old traders on the **MegaETH** net remind me that freedom is a coin ,ever circulating, never binding. Neon Orbitwhisker is a name stitched more from heart than history, but it fits the streak of wild I carry through every soft-footed day."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4105
+    }
+  ]
+}

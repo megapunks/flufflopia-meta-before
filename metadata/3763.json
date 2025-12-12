@@ -1,0 +1,52 @@
+{
+  "name": "Xiu Riverlight",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3763.png",
+  "edition": 3763,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Xiu Riverlight"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Hands tucked under my chin, I watch the light dance across the rippling water, the same river that gave me my name ,**Xiu Riverlight** ,even if I never got much of a fancy title or steady job to lean on. Most days, my fur catches the sun just right, a bit tousled from chasing daydreams and long forgotten worries. It’s curious how the past lingers softly; my ancestors might have thrived in bustling burrows or ancient meadows, but here I float gently between moments, never quite tied down to a tribe or a purpose. The buzz of the distant **MegaETH** network hums like a secret pulse, a reminder that the world is bigger than these ripples I swim in, but I’m content with just dipping my toes in it now and then. I guess I’m still figuring out what it means to belong, wrapped up in the quiet joy of simply being **Xiu**, a soft wanderer under the wide, whispering sky."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3763
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Franz Mondtal",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3495.png",
+  "edition": 3495,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Cappuccino-Playboy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Blocky Short"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Franz Mondtal"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch my reflection in the creek and wonder if the slightly messy fur around my ears makes me look like one of those wild rabbits from the old tales my grandma whispered about back in the day. Living in **Flufflopia** without a fixed job feels like riding a breeze ,you never know where it might take you, but somehow it always pulls you just right. Between the soft, hesitant twitch of my nose and my usual worn jacket, I like to think there’s something quietly clever in how I float through days. Nobody here calls me anything but **Franz Mondtal**, and that suits me perfectly.  \n\nI’m not much for the hustle of the market or the bright buzz of the town square, yet the occasional dip into the **$MEGA** token scene keeps life interesting, even if I don’t chase big wins. It’s a strange balance, wanting more but feeling peaceful just being. Sometimes I wonder if my ancestors would have hurried to the clamor or if they too found small sacred rhythms in watching a leaf drift past the water’s edge. Whatever the answer, I’m at home as I am, a soft shadow in the lively weave of **Flufflopia**, moving quietly but surely through whatever comes next."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3495
+    }
+  ]
+}

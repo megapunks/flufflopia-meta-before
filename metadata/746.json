@@ -1,0 +1,52 @@
+{
+  "name": "Lina Pyramidstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/746.png",
+  "edition": 746,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lina Pyramidstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Beneath my tired eyes, the faint tint of amber catches the late sun, smudged by a few days without a proper nap. Slipping between shadows and soft light feels natural to me, even if it leaves my fur a little ruffled. Sometimes I wonder if those distant ancestors whispered to me through the rustling grass, nudging me to keep hopping forward even when the day’s pace slows. No fixed job ties me down here in **Flufflopia**, but the edges of the **MegaETH** network hum quietly in the background, reminding me that work and worth can be both fleeting and woven into moments of kindness.\n\nSmall trades and favors often come my way, paid in fractions of $MEGA that disappear before I can blink, yet the feeling behind them stays warm. The city feels like a gentle nudge, pushing a softly wandering soul like **Lina Pyramidstep** toward somewhere interesting, even if I don’t know exactly where. Sometimes I catch myself fretting over not having a tribe, but then I smile, remembering how everyone here is its own kind of family, and sometimes that’s more than enough."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 746
+    }
+  ]
+}

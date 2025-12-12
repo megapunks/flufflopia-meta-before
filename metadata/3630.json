@@ -1,0 +1,52 @@
+{
+  "name": "Lena Kleegrund",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3630.png",
+  "edition": 3630,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lena Kleegrund"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch my reflection in the water and wonder if my slightly messy fur and wide eyes hold clues to the quiet past of my ancestors or just reflect my usual distracted mood. Dragging my worn satchel through the tangled underbrush, I’m reminded that here in **Flufflopia**, survival doesn’t come from tradition but from adaptability. Without a tribe or a fixed job, I’ve learned that being **Lena Kleegrund** means staying nimble, whether hopping between cryptic messages left on the **MegaETH** network or bargaining with others for a handful of crisp carrots and a warm place to rest. It’s a simple life yet layered with a strange mix of belonging and loneliness, like that moment when you almost trust a shadow but know it could vanish with the twilight."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3630
+    }
+  ]
+}

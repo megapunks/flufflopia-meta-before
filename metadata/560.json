@@ -1,0 +1,52 @@
+{
+  "name": "Sonia Moonpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/560.png",
+  "edition": 560,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Pale Fairy-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Faint Marks"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sonia Moonpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight slips through the cracks of the old wooden fence, dust motes catching it like tiny stars. The softness of my fur always feels extra real on mornings like this, especially the way the strands around my ears curl just so, messy but familiar. I twist a braid absentmindedly, thinking about how different life is without a fixed tribe or a steady job to hold onto. The freedom gives me space, but sometimes it feels like floating ,like my roots are scattered across Flufflopia, never quite settled. Then again, the world hums quietly with promises; I heard payment for my last little favor came through in ETH, a subtle reminder that even here the **MegaETH** network weaves connections under our paws. I guess **Sonia Moonpaw** is just learning how to turn drift into direction, one uncertain step at a time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 560
+    }
+  ]
+}

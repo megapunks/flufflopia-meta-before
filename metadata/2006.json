@@ -1,0 +1,52 @@
+{
+  "name": "Orion Dockstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2006.png",
+  "edition": 2006,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Orion Dockstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight slips through the scruffy fur around my ears while I fidget with the worn cuff of my sleeve, trying to ignore the faint itch of impatience that’s been tagging along all morning. Navigating the subtle rhythms of the **MegaETH** network sometimes feels like chasing shadows ,quiet payments, nods across town, little favors changing hands, all invisible but binding in ways my restless paws can’t quite grasp. Being **Orion Dockstep**, without a tribe to call home, means days blur together unless I make something of them, whether that’s a small odd job or wandering through forgotten whispers of old rabbit tales that drift like scent trails in the air. My eyes, half-lidded and a bit tired, catch the shimmer of a **$MEGA** token flickering on a passerby’s device, and I wonder if drifting between worlds, past and present, will ever let me settle."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2006
+    }
+  ]
+}

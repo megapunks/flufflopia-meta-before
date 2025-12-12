@@ -1,0 +1,52 @@
+{
+  "name": "Zara Riverview",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1564.png",
+  "edition": 1564,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Vintage Beauty"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Zara Riverview"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The thickness of my soft, gray fur never seems to keep up with the speed I hop through the overgrown fields just beyond the edge of **Flufflopia**, where someone once told me my great-grandfather roamed freely. It’s funny how the past sneaks up on you when you least expect it, tucked inside a lilting breeze or the crunch of dried leaves beneath my paws. I’ve spent more mornings daydreaming about those long-gone days than actually planning what to do next, but the freedom to wander without a fixed job is something I hold close, even as the world turns faster than the rabbits in the old folktales. Sometimes I catch strangers glancing at my awkwardly crooked left ear, asking questions I don’t answer. **Zara Riverview** is just a name, but it’s also a promise I make to myself not to get trapped by any tribe or tradition. The flicker of neon signs from the distant city skyline draws me back after each quiet adventure, reminding me this is where my story lives now ,not in the past, but right here on the edge of everything."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1564
+    }
+  ]
+}

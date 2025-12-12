@@ -1,0 +1,52 @@
+{
+  "name": "Sami Evergreen",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1724.png",
+  "edition": 1724,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sami Evergreen"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The wind carried a faint scent of wild clover as I hopped through the fields just outside **Flufflopia**, the sunlight catching the soft yellow of my fur and making my ears glow like stained glass. Sometimes I wonder if the gentle rustle of those leaves is a whisper from my ancestors, reminding me that even without a tribe, my roots spread deep beneath this land. Wearing my favorite faded scarf, the one with the little frayed edges, feels like a shield from all the unpredictability of life without a fixed job. It’s funny how having no set path can feel like freedom one day, then like drifting the next. Still, I find my rhythm in small moments ,like dodging through the tall grass or watching the distant city lights blink like a thousand tiny fireflies on the **MegaETH** network. None of that tech stuff means much to me, but sometimes I wonder if my life should be more than just wandering. Maybe it’s enough to be Sami Evergreen, just me, figuring out the world one soft pawstep at a time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1724
+    }
+  ]
+}

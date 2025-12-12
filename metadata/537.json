@@ -1,0 +1,52 @@
+{
+  "name": "Ravi Petaltrail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/537.png",
+  "edition": 537,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ravi Petaltrail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft blur of my slightly messy fur catches the morning light as I shuffle through the dew-kissed petals of my little garden patch, a makeshift shelter from the rush of Flufflopia’s bustling streets. Sometimes I wonder if being a wanderer without a fixed title weighs on me more than it should. Being **Ravi Petaltrail**, with no tribe to lean on, means every step is my own, and maybe that’s why I clutch so tightly to the quiet moments between. My oversized, round eyes, always flickering with a gentle curiosity, catch the shimmer of the **MegaETH** network’s latest buzz in the market ,but coins matter less when you have roots as fragile as mine. Long ago, some distant kin thrived on community bonds, but here I stand, chasing small sparks of belonging in a city that never stops spinning. Still, there’s comfort in knowing the world keeps turning, and so do I."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 537
+    }
+  ]
+}

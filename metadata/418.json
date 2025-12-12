@@ -1,0 +1,52 @@
+{
+  "name": "Dev Ghatwalker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/418.png",
+  "edition": 418,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "TheGuy-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Slate Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Dev Ghatwalker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That one crooked patch of fur behind my left ear never seems to behave, no matter how thoroughly I try to smooth it out before heading into town. It’s a small detail, but one even a wanderer like me notices when I pass the quiet side streets of **Flufflopia**. I tend to drift, sometimes unsure if I really want the usual labels pinned on me. Not belonging to any tribe, I wander on the fringes ,somewhere between being noticed and fading away. It’s a curious kind of comfort, really, feeling like I’m making up my own path without a fixed job or plan. When I stop by the little café where drinks trade hands for a few fractions of **$MEGA**, I catch glances, half-friendly, half-questioning, like they’re trying to work out who this slightly scruffy rabbit really is beneath the surface. Sometimes I wonder if my ancestors, who roamed more purposefully through wild meadows, ever felt this same itch to find a place without fitting in too tightly. Life here whispers promises through the quiet buzz of the **MegaETH** chain ,soft agreements and debts that float unseen ,but my own story still feels unwritten."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 418
+    }
+  ]
+}

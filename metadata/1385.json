@@ -1,0 +1,52 @@
+{
+  "name": "Robin Trailhopper",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1385.png",
+  "edition": 1385,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Winter's Tale-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Classic Edge"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Trailhopper"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft weight of morning dew clings to my paws as I hop through the thicket, the sunlight catching the hint of gray in my usually brown fur. Some days it feels like a quiet rebellion, living untethered in **Flufflopia** without a tribe to guide my steps or mark my place. Still, the freedom tastes sweeter than any carrot I could nibble. There’s no fixed job waiting, no clear path settled in like the old burrow webs my ancestors once wove, but I like it that way. Every tiny favor, every smile exchanged sometimes zings quietly through the threads of the **MegaETH** network, like invisible encouragement helping me keep dreaming. Robin Trailhopper might just be a name on the breeze, but I’m crafting my own rhythm in this soft-edged world, one hop at a time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1385
+    }
+  ]
+}

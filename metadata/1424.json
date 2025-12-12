@@ -1,0 +1,52 @@
+{
+  "name": "Ava Parkbench",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1424.png",
+  "edition": 1424,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Winter's Tale-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Classic Edge"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ava Parkbench"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Every morning, when the sun drizzles gold over **Flufflopia**, I feel my ears flicker with the city's old whispers. Folks say my soft, patchy fur gives me the look of a “dawn-stained blossom,” a phrase my great-grandburrowers might have dreamt up to describe those who wander without a fixed path. Shuffling through the leafy paths, I clutch my woven satchel, hoping today’s small gigs will nod to something steady ,though **Ava Parkbench**, scruffy and absent-minded by choice, is rarely in a rush. Sometimes I think about the rhythms my ancestors must have known, the unchanging cycles, yet I find comfort in floating among the currents of the **MegaETH** network where favors and trades slip as easily as twitching whiskers. It’s a life stitched from moments, never sewn into one long fabric, but this freedom hums like a quiet celebration beneath the city’s sunrise."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1424
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Dalia Pyramidstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/678.png",
+  "edition": 678,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Dalia Pyramidstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds drifted low today, making the light soft enough to hide the slight clumsiness in my hops. Anyone meeting **Dalia Pyramidstep** for the first time would probably notice my always slightly messy fur, tangled from a day chasing breezes or squeezing through tight garden fences. No tribe tugs at me for loyalty, which sometimes feels like both a gift and a weight. My favorite café accepted a small tip in **ETH** last week ,just a few fractions of **$MEGA** sent invisibly through the **MegaETH** network ,and it’s moments like that which keep me feeling connected to this spinning world without belonging to any single corner. The past whispers faintly in my bones, like a forgotten rhythm, but today, I’m just a soft, undefined flurry of hope, drifting toward whatever small adventures tomorrow might bring."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 678
+    }
+  ]
+}

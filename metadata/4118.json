@@ -1,0 +1,52 @@
+{
+  "name": "Lumen Nightport",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4118.png",
+  "edition": 4118,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lumen Nightport"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way sunlight sneaks through the slightly messy strands of my fur makes me feel like I’m always chasing a shadow from my past, even though I’m just trying to figure out what comes next. Being **Lumen Nightport** means juggling small jobs here and there, never quite anchored to one thing but always hoping the next hop will pay off. My hazel eyes, flecked with a touch of green, notice details others miss, like the faint glow of a digital ticker for **ETH** prices flickering in a rundown market stall. Sometimes I wonder if embracing these modern vibes drifts me too far from whatever quiet forest a distant ancestor might’ve called home, but honestly, that uncertainty keeps me moving forward with a grin. Living without a tribe means I’m crafting my own place in this messy, bright world, one little hope and lost coin at a time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4118
+    }
+  ]
+}

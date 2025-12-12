@@ -1,0 +1,52 @@
+{
+  "name": "Robin Snowridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4321.png",
+  "edition": 4321,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Snowridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the soft gray of my fur catches the morning light just right, and for a moment, I feel like I blend perfectly into the quiet woods around **Flufflopia**. It’s a small victory on days when nothing feels fixed, when drifting from one thing to the next feels like the only plan I have. Still, holding onto the memory of my ancestors, who once thrived in bustling warrens, I can’t help but feel a tiny flicker of that old determination. I don’t belong to any tribe, and I’m fine with that; it means every day is a blank page to scribble on. Though my eyes are a little tired from late-night glances at the glowing screen, I’m thinking about how maybe, someday, I’ll find a way to make sense of the endless chatter on the **MegaETH** network without losing what’s left of my quiet. For now, I’m just Robin Snowridge, a rabbit with no fixed address, but a heart full of small, hopeful dreams."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4321
+    }
+  ]
+}

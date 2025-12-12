@@ -1,0 +1,52 @@
+{
+  "name": "Ke Bridgewhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3600.png",
+  "edition": 3600,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Phantom-Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ke Bridgewhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun sets softly behind the wildflower fields where the grass smells sweeter than any patch in Flufflopia. Sometimes, my cotton-soft ears twitch as if they remember distant echoes from my ancestors who once raced these hills before dawn. Carrying only a small satchel, my slightly messy fur tangled by the breeze, I wander with no fixed job but endless curiosity  , a trait some call the **Bridgewhisker restlessness** in my family line. My self-made patchwork jacket, stitched with threads from forgotten markets, whispers stories of roads less traveled and the subtle magic of chance, much like the clever rules spun by the **MegaPunks** who shaped our world. Trust isn’t given easily in these parts, yet the glimmer in my sharp amber eyes reflects a quiet hope that someday, a flicker of luck and courage will lead me to a place I can truly call home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3600
+    }
+  ]
+}

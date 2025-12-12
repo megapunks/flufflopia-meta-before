@@ -1,0 +1,52 @@
+{
+  "name": "Mina Subwaybun",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4923.png",
+  "edition": 4923,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dream Lady"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mina Subwaybun"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun slipped behind the puffy clouds, casting a soft glow over the tiny patch of clover I’d been nibbling all day. My ears twitched as a gentle breeze ruffled my slightly tousled fur, the same way it always does when I wander near the edge of Flufflopia, that wild place my ancestors once called home. I’m **Mina Subwaybun**, just a rabbit with no fixed job trying to figure out what comes next. Sometimes I wonder if the old stories about the **MegaPunks** and their playful risk-taking somehow shaped the quiet life I lead now, pacing the networked paths of **MegaETH** underneath the leafy canopy. It feels a little funny, dreaming of big leaps while hopping quietly through tall grass. Still, there’s something comforting in the shadows of those legends, a reminder that luck and chance aren’t just for the bold ,they can be mine too, if I’m willing to take a small, steady step forward."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4923
+    }
+  ]
+}

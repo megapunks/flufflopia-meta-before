@@ -1,0 +1,52 @@
+{
+  "name": "Nanuq Foxridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/804.png",
+  "edition": 804,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Gothic Girl - Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Arch"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nanuq Foxridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Leaves crunch underfoot as I wander the edges of Flufflopia, the pale green glint of my eyes catching the late afternoon sun like a whispered secret. The way the wind tugs at my slightly messy fur reminds me of old tales from distant relatives ,how our ancestors once danced under stars much brighter than these. The light-hearted jingle of the chains on my wrist always makes me smile; around here, they call those \"Echo Whispers,\" a nod to stories lost and found in every breath of the forest. Being **Nanuq Foxridge** without a fixed tribe is like holding a map with shifting lines, but I’ve learned to draw my own paths. Sometimes I dream about owning a tiny patch of this vast world. For now, I trade snippets of stories for a bit of **ETH** on the MegaETH network, watching my balance grow like a quiet garden. This land does not bind me, it frees me, and every new step feels like a soft promise whispered just for me."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 804
+    }
+  ]
+}

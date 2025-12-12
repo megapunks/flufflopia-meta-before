@@ -1,0 +1,52 @@
+{
+  "name": "Sacha Rivière",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2196.png",
+  "edition": 2196,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sacha Rivière"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the quiet moments carry the loudest thoughts. Today, with my soft gray fur tousled more than usual from a brisk morning chase after a stubborn carrot, I found myself wondering how much of my past still echoes beneath this calm surface. Being **Sacha Rivière**, a rabbit without a fixed job or tribe in these cozy fields, I wear my uncertainty like a well-loved scarf ,comfortable but frayed around the edges. The gentle buzz of the **MegaETH** network hums distantly through the grass, reminding me that even if I forget where I hid my hopes, someone, somewhere, holds the memory steady. My eyes catch the shimmer of dew on clover leaves, and for a moment, I’m rooted here, in this messy, unpredictable life that feels both utterly mine and quietly borrowed from ancestors whose names slipped into the breeze long ago."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2196
+    }
+  ]
+}

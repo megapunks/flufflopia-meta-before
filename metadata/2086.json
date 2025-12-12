@@ -1,0 +1,52 @@
+{
+  "name": "Sami Evergreen",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2086.png",
+  "edition": 2086,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sami Evergreen"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft twitch of my whiskers blends with the quiet rustle of leaves as I sit with my legs folded on the sun-warmed stone. Somehow the sky above **Flufflopia** feels wider here, like it’s made just for wandering souls who don’t quite fit any one place. Wearing my worn jacket with the frayed sleeve from last winter’s chill, I listen to the hum of the distant marketplace, where the chatter of tokens and **MegaETH** clicks on invisible networks spark inside my mind like a secret pulse. I haven’t quite figured out where I belong or what steady job suits these restless paws better, but that’s just me, **Sami Evergreen** ,always a soft blur between here and what my ancestors dreamt of, chasing dandelion winds and stories that have no fixed shape yet somehow keep calling me forward."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2086
+    }
+  ]
+}

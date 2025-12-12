@@ -1,0 +1,52 @@
+{
+  "name": "Camille Beaumont",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1968.png",
+  "edition": 1968,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Camille Beaumont"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Cold air nipped cautiously at my whiskers as I stared down the last crumb of carrot cake I wasn’t even sure I deserved. Somewhere along the way, the odd jobs and wandering led me to this quiet bench under the shadow of sprawling oak roots, fingers dusted with flour and eyes tired but curious. They call me **Camille Beaumont**, though I’m no stranger to the feeling of not quite fitting in any one burrow. A spool of tangled fur on my head and eyes the dull brown of worn leather, that’s the look you get when you mix a lot of moments spent indoors with a few too many evenings dreaming of something else. Sometimes it feels like the past isn’t just a whisper from my ancestors but a faint rhythm beneath the hum of the bustling **MegaETH** network buzzing invisibly through the city’s veins. Someday I’ll find the thread to stitch it all together, or at least a place that feels like more than just a stop along the way. For now, that’s enough to keep me moving."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1968
+    }
+  ]
+}

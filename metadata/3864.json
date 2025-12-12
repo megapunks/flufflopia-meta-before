@@ -1,0 +1,52 @@
+{
+  "name": "Wei Cloudtail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3864.png",
+  "edition": 3864,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Wei Cloudtail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft breeze tousles my slightly messy fur while I watch the sun slide behind the hills, thinking about how unpredictable life can be in this quiet corner of Flufflopia. Nobody really pins me down by a job title; I’m just **Wei Cloudtail**, drifting here and there, a bit lost between the shadows of ancestors I never met and the bright buzz of the **MegaETH** network humming beneath our feet. Some days, it feels like the whole world has this steady heartbeat of transactions and chatter, yet I prefer the slow moments, when the grass feels warm underfoot and my warm brown eyes catch the light just right. Wearing my usual loose tunic, I sometimes wonder if I’m missing out by not chasing the long-term hustle, but deep down, I like the freedom wrapped around me like a familiar cloak, no matter how uncertain the road becomes."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3864
+    }
+  ]
+}

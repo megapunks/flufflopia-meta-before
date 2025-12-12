@@ -1,0 +1,52 @@
+{
+  "name": "Vega Modulebun",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3608.png",
+  "edition": 3608,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Vega Modulebun"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch myself staring at the frayed edges of my favorite green scarf, wondering how a rabbit like me ended up adrift in Flufflopia without a tribe or a fixed job to claim. **Vega Modulebun** isn’t the best name for feeling grounded, but it’s all I’ve got. My fur is a mess lately ,too many nights chasing dreams that don’t land where expected, and my eyes keep flashing that pale yellow that makes some folks think I’m a bit odd. I’m not, just a little restless, trying to balance between the traditions whispered from my ancestors far and wide, and the wild new pulse of this world. The other day, I nearly traded some **ETH** for a shiny **$MEGA** token, just for the thrill of being part of something bigger, something connected beyond this patch of grass.\n\nThere’s a cozy comfort in the unexpected, though. I wander through the streets, wearing whatever feels like a shrug at the world, mingling with faces that don’t ask too many questions. Flufflopia’s glow at night, mixed with the faint buzz of digital life streaming in, shapes more than just my nights ,it shapes who I want to be, softly, without pressure or labels. Maybe someday I’ll find a role that fits like a glove, or maybe I’ll keep drifting, playfully untethered like I’m meant to be. Meanwhile, I’ll sit by the lantern-lit corner, watching everything move and shift, finding peace in being nobody’s but my own."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3608
+    }
+  ]
+}

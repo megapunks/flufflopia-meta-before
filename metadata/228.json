@@ -1,0 +1,52 @@
+{
+  "name": "Anand Bazaarwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/228.png",
+  "edition": 228,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Anand Bazaarwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The wind ruffled the edges of my loose, slightly messy fur as I crouched behind the soft moss, watching the flicker of lights from far away settlements, thoughts swirling like dandelion seeds on a breeze. Small deals and promises flow quietly in the background of everyday life here, thanks to the invisible trust built on the **MegaETH** network, but it doesn’t change the way I sometimes feel like I’m just drifting without a tribe or fixed place to call home. No bright markings or badges to claim, just the stretch of soft earth beneath my paws and the weight of a name  , **Anand Bazaarwhisker**  , that feels heavier some days than the simple, poorly tied scarf I wear. I am neither bound by ancient roots nor chained to any one city, just a soft soul trying to weave a story in this wide, uncertain world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 228
+    }
+  ]
+}

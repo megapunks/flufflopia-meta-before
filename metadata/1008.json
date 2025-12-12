@@ -1,0 +1,52 @@
+{
+  "name": "Ali Goldenfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1008.png",
+  "edition": 1008,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kira Kira- Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ali Goldenfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft twitch of my whiskers catches the cool morning breeze as I watch the dew glisten on the long grass outside my tiny nest. Sometimes I wonder how this quiet life in **Flufflopia** fits with whatever distant echoes my ancestors whispered in the burrows beyond the wild woods. My fur leans a little towards golden, unkempt from last night’s restless dreams, but I like how it catches the sunlight just right. Being a wanderer without a tribe or a fixed job means I can stroll through **Flufflopia’s** winding lanes anytime, though the quiet hum of the **MegaETH** network always feels like a subtle pulse beneath the surface, keeping small deals and favors flowing. It’s funny how a soft-hearted rabbit like me can find comfort in the unknown, yet still crave a little rhythm to lean on. Some days, I’m just Ali Goldenfur, lost in thought with a gentle itch to prove that home isn’t only where you settle, but where your heart softly drifts."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1008
+    }
+  ]
+}

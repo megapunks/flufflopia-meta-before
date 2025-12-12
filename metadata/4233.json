@@ -1,0 +1,52 @@
+{
+  "name": "Cosmo Iontrail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4233.png",
+  "edition": 4233,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Cosmo Iontrail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight catches the soft sheen of my slightly tousled fur as I hop between patches of clover, thinking about how strange it is to drift without a tribe or a settled job in a place like **Flufflopia**. Some days the quiet hum of the **MegaETH** network threading through our lives feels like an invisible tether, while other times it’s just background noise to the restless tug in my chest. I’m **Cosmo Iontrail**, not one for holding down a title, but I like the freedom of wandering, even if it comes with a whisper of loneliness tucked beneath the fur. My eyes, a muted shade like damp earth after rain, scan the horizon, wondering which small kindness or stray $MEGA might cross my path next. The stories of ancestral clans echo softly in my mind, reminding me that even without a tribe, roots run deep ,and maybe one day I’ll find a place I’m meant to call home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4233
+    }
+  ]
+}

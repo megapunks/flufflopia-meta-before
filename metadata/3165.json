@@ -1,0 +1,52 @@
+{
+  "name": "Igor Howlingwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3165.png",
+  "edition": 3165,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Igor Howlingwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the quiet hum of the **MegaETH** network pulses under my fur like a distant drum, reminding me that even without a fixed tribe or job, I'm tethered to something bigger. My reflection in the cracked window looked a bit rough today ,fur curlier than usual and eyes a little more weathered than yesterday. It’s strange, this life of mine in **Flufflopia** where I might not have a set role, but I carry an unspoken legacy from ancestors who hustled through wild meadows much like I navigate the digital currents now. I’m **Igor Howlingwind**, drifting, often unsure, but stubbornly soft inside, holding on to the hope that a few small fractions of $MEGA might someday stitch together a clearer path forward. For now, I chase that delicate balance between being a wanderer and quietly belonging somewhere."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3165
+    }
+  ]
+}

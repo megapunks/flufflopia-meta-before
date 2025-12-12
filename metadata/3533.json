@@ -1,0 +1,52 @@
+{
+  "name": "Fei Towerpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3533.png",
+  "edition": 3533,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Fei Towerpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way sunlight slips through the tangle of leaves makes me squint, showing more clearly the smudges of dirt on my paws and the soft, uneven tufts of fur around my ears. Sometimes living without a fixed role feels like chasing shadows through the woods, but as **Fei Towerpaw**, I’ve learned to find comfort in the little things ,like the spice of midnight berries and the hum of transactions on the **MegaETH** network that keeps this place humming quietly beneath the surface. My reflection off the stream looks a bit wild, like I just tumbled out of bed, but that’s the rhythm of it; no polished gloss, just the raw edges of a rabbit who’s never quite settled and whose heart still holds whispered tales of long-ago ancestors who once knew the land far beyond these glades. The rest of the world might be racing toward the next big thing, but me? I’m content watching leaves drift and hearing the soft buzz of small transactions in the background, knowing that sometimes life’s best moments are found in the spaces between the grand plans."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3533
+    }
+  ]
+}

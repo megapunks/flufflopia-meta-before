@@ -1,0 +1,52 @@
+{
+  "name": "Galina Frostcliff",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3359.png",
+  "edition": 3359,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Street Ballad-Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Manga Girl"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Galina Frostcliff"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That feeling when the mist curls gently through your fur, making your pale, silvery coat glisten just right, it's like the world pauses for a breath. Out here in the quiet edges of Flufflopia, where whispers carry secrets of old and the distant hum of the **MegaETH** network folds softly into the morning light, I’m known as **Galina Frostcliff** but sometimes the others call me **Silver Whisp** because of the shimmer trailing me like a ghost of ancestors long past. No tribe has ever claimed me, so I drift with the breeze, chasing what feels honest and true, though there’s a silent tug of roots still tucked in my thoughts. Every pawstep is a small promise stored in $MEGA now and then, a fingerprint on this strange, unfolding future where the old stories meet cold magic and warm hope."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3359
+    }
+  ]
+}

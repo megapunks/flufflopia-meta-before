@@ -1,0 +1,52 @@
+{
+  "name": "Ava Billboardtail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1404.png",
+  "edition": 1404,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kira Kira- Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Manga Girl"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ava Billboardtail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fur still a little tousled from last night’s restless tossing, I sit by the quiet window of my small nook and watch the sky blush with dawn. Being **Ava Billboardtail**, wandering through life without a fixed job, leaves me plenty of mornings like this ,soft, unrushed, with time to untangle thoughts that weave through my mind like the gentle flick of my tail. Living here, among the faint hum of the **MegaETH** network powering everyday trades and chatter, I feel a curious mix of freedom and subtle weight, like carrying a half-remembered story from my ancestors who once mapped the stars with their eyes. Those stories don’t dictate my path exactly but nudge me softly, reminding me that every hop away from certainty shapes who I am now.\n\nBlue-grey eyes catch the sun speckled on cracked cobblestones outside, worn just like the loose sleeves on the shirt I grabbed this morning. People think wandering means drifting, but for me, it’s a quiet chase after moments that feel real. No tribe, no label except the sound of my own footsteps in unknown alleys, and a hope tucked somewhere near the edges of whatever comes next. Sometimes I wonder if that longing to belong and yet stay untethered is part of my nature, or just the story I’m still trying to understand. Either way, chasing the day's soft light feels enough for now."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1404
+    }
+  ]
+}

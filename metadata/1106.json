@@ -1,0 +1,52 @@
+{
+  "name": "Noor Sandpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1106.png",
+  "edition": 1106,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Phantom-Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "No Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Noor Sandpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of leaves beneath my paws makes me smile even when the day feels heavy. Sometimes, I catch my reflection in the quiet pond and think about how my slightly messy fur and those tired eyes tell the story of wandering without a name, without a tribe. Being **Noor Sandpaw**, floating somewhere between lost and found, means every step is a new chance to shape my own path. No fixed job ties me down, which feels like both a curse and a tiny freedom in this world that hums quietly with the **MegaETH** network, where even the smallest favor often settles with a bit of $MEGA, like a secret handshake between strangers. I’m not bound by ancestral tradition, but whispers of old trails and forgotten burrows sometimes poke through in my dreams, making me wonder if somewhere deep inside I carry a map written in silence and soft paws."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1106
+    }
+  ]
+}

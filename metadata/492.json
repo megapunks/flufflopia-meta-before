@@ -1,0 +1,52 @@
+{
+  "name": "Sanjay Riverjump",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/492.png",
+  "edition": 492,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sanjay Riverjump"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fur a little tousled from the morning breeze, I watched the sun flicker off the river's surface, feeling the familiar itch of restless paws. Even without a fixed tribe or job, I carry the curious heart of **Sanjay Riverjump**, a wanderer in this sprawling patchwork of fields and distant tech hubs humming quietly beneath the surface. My coat might look like I just rolled out of a bramble patch, and honestly, that's close enough ,my eyes catch the wild shimmer of things unseen, a little like my great-grandrabbit used to talk about when telling tales of the old days. Sometimes I think about those whispers while balancing between a few odd jobs and scanning updates on the **MegaETH** network. Nothing steady keeps my feet down, but the whisper of chance and discovery always does, making every hop feel like a new promise."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 492
+    }
+  ]
+}

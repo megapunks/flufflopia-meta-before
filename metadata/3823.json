@@ -1,0 +1,52 @@
+{
+  "name": "Jie Lanternstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3823.png",
+  "edition": 3823,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Rich Kid-PlayBoy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Long Curve"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jie Lanternstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the light slips through the tall grass, casting wavy shadows on my slightly messy fur, always reminds me of the stories my ancestors told about the old hills of Flufflopia. Somewhere between the soft rustle and the distant buzz of the market, I can almost hear the whispers of old traders who once walked these paths, pockets jingling with $MEGA tokens that told of fortunes and futures. It’s tricky, juggling this wandering life with no fixed job, but I’ve grown fond of the freedom that comes with it. People around here joke that I “wear the dawn in my eyes,” probably because of the way my gaze catches the breaking light first thing every morning. Being **Jie Lanternstep**, a vagabond of Flufflopia without a tribe or ties, flips expectations. The city says you’re either rooted or restless; I prefer the in-between spaces where stories are made and unmade with every step."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3823
+    }
+  ]
+}

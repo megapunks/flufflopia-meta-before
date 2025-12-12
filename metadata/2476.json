@@ -1,0 +1,52 @@
+{
+  "name": "Rae Harborbun",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2476.png",
+  "edition": 2476,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rae Harborbun"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Some days the soft flicker of my striped tail catches the light just right, making me feel like I’m carrying a bit of old Flufflopia magic wrapped in fur. The worn edges of my favorite earflap hat, a quiet nod to my wandering spirit, remind me of stories my ancestors might have passed down under starlit skies ,though no one really knows if those tales hold truth or whimsy. Lately, there’s a curious tug from the rhythm of the **MegaETH** network that pulses beneath the city’s hum, as if every small step I take is gently powered by unseen threads of connection. I’m **Rae Harborbun**, drifting with no fixed job, but always chasing that soft glow of possibility that’s part mischief, part hope. Plenty around me talk about the bold moves of the **MegaPunks**, trading luck and dreams as if life were a game of chance, but I prefer the quiet art of waiting, knowing someday the dice will roll my way too."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2476
+    }
+  ]
+}

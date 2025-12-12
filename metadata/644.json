@@ -1,0 +1,52 @@
+{
+  "name": "Priya Moonpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/644.png",
+  "edition": 644,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Priya Moonpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft jingle of the small charm tied to my worn hoodie keeps catching my attention as I wander through the quiet meadow outside **Flufflopia**. Strands of shaggy fur fall over my amber eyes, blurring the colors of wildflowers and distant hills just enough to make the world feel like a gentle dream. I’m no expert at sticking to one thing, but the way the wind hums through the grass reminds me of forgotten trails my ancestors might have hopped along, long before the chatter of the **MegaETH** network stitched itself into our days. Sometimes I wonder if my restless heart, the one that jumps from thoughts to thoughts, is just a little too soft for the kind of world that wants clear roles. Being **Priya Moonpaw**, uncertain and weaving through little moments of clarity, feels like carrying a map with blank spaces. Still, there’s something comforting about making small promises with a few fractions of **ETH** here and there, like unseen threads linking me quietly to others even when my path is anything but fixed."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 644
+    }
+  ]
+}

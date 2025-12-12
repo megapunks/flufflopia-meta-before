@@ -1,0 +1,52 @@
+{
+  "name": "Kira Modulebun",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/477.png",
+  "edition": 477,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kira Modulebun"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Soft sunlight filters through the tall grass, catching the faint copper tint in my fur just right to remind me I’m not the plain grey rabbit everyone assumes at first glance. Wandering near the edge of the forest, the wind carries hints of rain, but it barely bothers me. I’m **Kira Modulebun**, a drifter with no fixed job or tribe, a puzzle piece with no corner to fit ,yet somehow, this uncertainty has its own comfort. Sometimes I wonder about the lives my ancestors might have led long before **Flufflopia** stitched itself into the map, how their paths crisscrossed with mine in ways I’ll never fully understand. For now, I just keep my round, curious eyes sharp and my coat a little messy from my wanderings, letting the quiet hum of the **MegaETH** network in the distance stir ideas about new connections and stories waiting to be found. It’s strange, feeling this mix of rootlessness and readiness, but it fits me better than any burrow ever could."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 477
+    }
+  ]
+}

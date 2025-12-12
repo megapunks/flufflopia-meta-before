@@ -1,0 +1,52 @@
+{
+  "name": "Romain Chevalier",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1926.png",
+  "edition": 1926,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Rich Kid-PlayBoy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Long Curve"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Romain Chevalier"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That old, slightly crooked fedora has become more than just a hat ,it’s like my personal badge in **Flufflopia**, a little nod to my grandmother who once told me rabbits with a tilt in their wear were \"whisperers of wind and tales.\" Watching the sunset’s gold sift through my loosely tousled fur always sets the mood for wandering about aimlessly, a tendency that comes from being **Romain Chevalier**, the soft-hearted drifter with no fixed goals but plenty of dreams. Sometimes I think about the rhythms my ancestors must have felt, pounding their paws through wild meadows, chasing horizons and stories just like me, only without a pixelated wallet tucked into a cracked leather pouch somewhere beneath my coat. Though I’m wary of chasing the flash and buzz of **$MEGA** tokens and the neon glow of the fabled **MegaETH** network, there’s a sparkle in my amber eyes that refuses to dull. Each day is a new dance between the whimsy of now and the silent hum of the past that shapes every hop, every breath, every little pause in this endlessly fluffy world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1926
+    }
+  ]
+}

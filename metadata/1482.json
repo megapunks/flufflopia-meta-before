@@ -1,0 +1,52 @@
+{
+  "name": "Ren Stormburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1482.png",
+  "edition": 1482,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Phantom-Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ren Stormburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filters through the patchy fur on my ears, slightly messy from last night’s restless dreams. Sometimes I wonder if the ancestors who once burrowed under ancient roots felt the same anxieties I carry as **Ren Stormburrow**, drifting without a tribe or steady task in this endless green world. The patchy grass underfoot and the soft dirt remind me how much I’ve wandered, never quite planting myself anywhere for good. There’s something comforting about vague roots and no fixed job, even though it leaves me wondering if I’m missing out on something more solid. Every so often, a whisper from the distant edges of the **Flufflopia** meadows reminds me to keep moving, just like the perpetual hum of the **MegaETH** network humming somewhere far above, steady and constant even if I’m not fully part of it. It’s a strange comfort in a soft, undefined life."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1482
+    }
+  ]
+}

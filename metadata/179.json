@@ -1,0 +1,52 @@
+{
+  "name": "Asha Rainstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/179.png",
+  "edition": 179,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Cappuccino-Playboy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Blocky Short"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Asha Rainstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds skimmed lazily above the soft pastures where I often paused to untangle the slight curl at the tip of my ear, a subtle reminder of old Flufflopian traditions that nod to the wind whisperers of my ancestors. Carrying just a worn satchel and my usual hopeful spark, I roamed with no fixed job but a steady pulse of curiosity, trying to carve a path different from the usual burrow-bound routine. Sometimes, I catch myself wondering if I’m just chasing the flicker of something bigger  , maybe the mystery behind the glint in my **Asha Rainstep** eyes, or the faint hum of distant cities dancing in my mind, places that whisper in the blockchain-speak of the **MegaETH** network, where dreams trade in $MEGA tokens and every hop could mean a new beginning. In these moments, the delicate fur, often called the “cloud-touch gleam” by old storytellers here in Flufflopia, feels like a soft anchor pulling between my roots and the sky’s endless tease."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 179
+    }
+  ]
+}

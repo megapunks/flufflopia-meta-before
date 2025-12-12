@@ -1,0 +1,52 @@
+{
+  "name": "An Neonfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3417.png",
+  "edition": 3417,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "An Neonfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Breathing in the crisp air, I brushed a stray tuft of fur from my face and stared down at the soft glow of the marketplace stalls. Life without a fixed job means I get to drift from one small venture to another, and sometimes, that feels like both a blessing and a puzzle. Folks often ask if I’m from some ancient line of traders or explorers, but honestly, **An Neonfur** is just me, figuring things out on the go. My slightly rumpled jacket and worn sneakers don’t exactly say “big plans,” but they’re comfortable enough for a stroll through the bustling lanes where whispers of the original **MegaPunks** still ripple like legends in the air. There’s a subtle pull, sometimes ,a tug between the quiet rhythms of today and those daring tales that shaped what the world is now ,but mostly, I’m content simply watching the ebb and flow, feeling my own place settle softly in this ever-moving story."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3417
+    }
+  ]
+}

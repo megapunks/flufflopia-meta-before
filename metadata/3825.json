@@ -1,0 +1,52 @@
+{
+  "name": "Hao Silktrail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3825.png",
+  "edition": 3825,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Hao Silktrail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fingers twitching in the soft dirt, I watch a small sprout sway. Even with my scruffy fur and a jacket that’s seen better days, there’s comfort in this quiet patch of earth. The world keeps spinning fast with the buzz of **MegaETH** and people trading bits of $MEGA like candy, but me, **Hao Silktrail**, I find my rhythm in the little things. There’s no tribe to lean on or steady job to wake up for, just the hum of downtown whispers where I wander, always wondering how much of my past trails down ancestral burrows and how much I’m carving from scratch. That glint in my amber eyes? Maybe it’s hope. Maybe it’s stubbornness. Either way, it keeps me moving easier than the weight of too many expectations."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3825
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Aria Astropad",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3306.png",
+  "edition": 3306,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Manga Girl"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Aria Astropad"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sunlight filtered through the leaves, casting dappled shadows across my fur, a soft mess of grays and whispers of cream that never quite settled right after a long night. Digging around the roots felt oddly grounding, even if most neighbors in **Flufflopia** were busy streaming their latest **MegaPunks** trades or buzzing about the next $MEGA drop. I often wonder if my restless feet come from those fuzzy ancestors who roamed wild fields far beyond the city’s hum or just a soft urge to leave this patch of earth for something a bit different. With no fixed job to tie me down, I drift easily between jobs and friendships, but it’s this feeling of not belonging anywhere, yet wanting to belong everywhere, that curls quietly in the back of my mind with every hop. Maybe today I’ll share a few fractions of ETH for a chance to help build a little community garden, a tapestry of roots and hopes stitched silently into the inevitability of this busy world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3306
+    }
+  ]
+}

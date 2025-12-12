@@ -1,0 +1,52 @@
+{
+  "name": "Aki Moonlantern",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4615.png",
+  "edition": 4615,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Aki Moonlantern"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight streaks through the cracks in my tiny apartment, casting long shadows over the shelves cluttered with half-finished doodles and a well-worn sketchbook. The tuft of fur that stubbornly sticks out above my right ear doesn’t lie; I’m always a bit scattered, especially for someone like **Aki Moonlantern**, who’s never owned a fixed job and drifts between odd gigs like a leaf on a quiet breeze. Sometimes I wonder if my restless spirit comes from the forgotten tales of my ancestors, those silent shadows who once thrived in forests far beyond Flufflopia’s honeyed glades. I pull my oversized, paint-stained sweater tighter, eyeing the flicker of an old notification about some new drop in the **$MEGA** token world. Crypto isn’t really my thing, but everyone’s buzzing about it, and I guess even a loose soul like me can’t ignore the pull of something new happening. Out here, with my slightly messy fur and a world of colors in my heart, I’m just trying to find my place under this big, softly glowing moon."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4615
+    }
+  ]
+}

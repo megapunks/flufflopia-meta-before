@@ -1,0 +1,52 @@
+{
+  "name": "Neo Breezejump",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2584.png",
+  "edition": 2584,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Neo Breezejump"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight spills through the rustling leaves, casting a patchwork of warmth on my slightly messy fur. The day feels slow, which suits me just fine since I wander without purpose more often than not. I’ve never belonged to any tribe, and that freedom is part blessing, part a quiet restlessness I carry beneath my soft, thoughtful gaze. Sometimes, when the digital hum of the **MegaETH** network pulses faintly in the background, I think about my ancestors who’d probably be baffled by these invisible chains connecting us all, though they’d appreciate the way small transactions of $MEGA can keep a community humming. My name is **Neo Breezejump**, and drifting between jobs without a fixed path makes it easier to watch city life unfold like a gentle storybook, each face carrying pieces of hopes and worries much like mine."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2584
+    }
+  ]
+}

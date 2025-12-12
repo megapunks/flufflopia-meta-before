@@ -1,0 +1,52 @@
+{
+  "name": "Reto Alpenpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4290.png",
+  "edition": 4290,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Reto Alpenpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Cold wind tangled in my slightly messy fur while I watched the sun dip behind the hills of **Flufflopia**. Sometimes it feels like I’m just a ripple in the gentle flow of life here, jumping between odd jobs with no fixed path to follow. Still, those hazel eyes of mine, always searching, catch the glimmer of hope when someone mentions the **MegaETH network**. A soft voice inside wonders if there’s a way to connect the stories of my ancestors with the promises of this new world, maybe even trade a few $MEGA coins along the way. It isn’t always easy being **Reto Alpenpaw**, the jack-of-all-trades rabbit with no tribe, but every shaky morning and every quiet night gives me more reason to keep hopping forward, chasing that feeling of belonging even in my nomadic little life."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4290
+    }
+  ]
+}

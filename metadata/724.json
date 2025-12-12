@@ -1,0 +1,52 @@
+{
+  "name": "Sven Stargaze",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/724.png",
+  "edition": 724,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Cappuccino-Playboy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Blocky Short"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sven Stargaze"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds stretched out like soft pillows above the green meadows where I spent my mornings chasing the occasional breeze. People often tell me my fur looks a little tousled, like I just rolled out of the thickets, but that's part of the charm. Between moments of quiet reflection, I find myself caught between worlds ,nostalgic whispers of old family tales and the spontaneous freedom of life here in **Flufflopia**. Sometimes I wonder if wandering with no fixed job suits me or if there’s something more settled waiting among the roots. Still, I carry a little spark of adventure in my hazel eyes, which catch every glimmer of sunlight, reminding me that the future is wide open. A few friends even joke that my story might someday link with the curious network of **MegaETH**, connecting us through tales and tokens far beyond our humble fields, though for now, I’m just here, soaking it all in."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 724
+    }
+  ]
+}

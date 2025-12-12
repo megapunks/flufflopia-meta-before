@@ -1,0 +1,52 @@
+{
+  "name": "Rex Radiantcore",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3012.png",
+  "edition": 3012,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rex Radiantcore"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The day caught me halfway through a slow stretch, my slightly messy fur still dusted with the soft dirt of the field where I’d been chasing wind shadows. It’s funny how the light hits my ears just right, highlighting that streak of bronze that never quite blends with the rest of my coat. Out here in **Flufflopia**, things move at a pace that suits me ,no 9-to-5 grind, no rigid plans, just the unexpected rhythm of a rabbit who doesn’t quite fit any one tribe. I’m **Rex Radiantcore**, drifting through days with no fixed job but plenty of quiet adventures. Sometimes I think about the old rhythms my ancestors kept, how they’d have understood this restless feel, this pull between belonging somewhere and carving my own path. Lately, I’ve been eyeing the whispers about the **MegaETH** network, wondering if tokens like $MEGA might just stir up new stories for bunnies like me who prefer hopping through change instead of parking in one spot. Life feels softer, but it’s not without its puzzles, and right now, that feels just right."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3012
+    }
+  ]
+}

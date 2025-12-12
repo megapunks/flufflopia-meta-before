@@ -1,0 +1,52 @@
+{
+  "name": "Yi Wallhop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3650.png",
+  "edition": 3650,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Gothic Girl - Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Arch"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Yi Wallhop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Cold paws pressing against the soft moss underfoot, I watch the gray clouds gather just like the ancient Flufflopian whispers spoke about long ago. They say a rabbit with **eyes like quiet river pools** carries the calm of the forest itself, but sometimes I feel like I’m carrying too much ,the weight of untold journeys and unfinished meadow trails. Everyday is a little like hopping blind with a backpack full of old dreams and no fixed maps. No one really pins me down to a tribe or a single patch in the grass, but that suits me; I twist through the patches of sunlight like a shadow in the wind, chasing bits of **$MEGA** here and there, hoping the day’s small wins add up while the **MegaETH** network quietly keeps score of everyone’s footsteps. Sometimes beneath my fur, which is slightly torn at the edges from all my wandering, I imagine the ancestors who moved mountains with a twitch of their noses. But right now I just need to find a place to rest, even if it's just a hollow oak dreaming in the distant hum of Flufflopia."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3650
+    }
+  ]
+}

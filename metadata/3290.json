@@ -1,0 +1,52 @@
+{
+  "name": "Heidi Dunkelwald",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3290.png",
+  "edition": 3290,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Vintage Beauty"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Heidi Dunkelwald"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The cool breeze tangled softly through my slightly messy fur as I crouched behind a berry bush, eyes darting around the quiet clearing. Sometimes, the weight of wandering without a clear role gets under my skin, but out here in the gentle wilds of **Flufflopia**, it feels less pressing. **Heidi Dunkelwald** doesn’t belong to any tribe, which keeps things uncertain, yet it also means every step is mine to choose. I pulled my worn jacket tighter, its threads thin from years of roaming this patchy landscape where the old tales whisper in the rustling leaves ,the stories of ancestors who lived bound by tradition, unlike me. Even though I don’t carry a fixed job, the rhythm of the **MegaETH** network hums quietly in the background of my softly unfolding days, a silent reminder of connections and trust floating out there somewhere. I’m learning to navigate this mix of freedom and belonging, one small hop at a time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3290
+    }
+  ]
+}

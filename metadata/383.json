@@ -1,0 +1,52 @@
+{
+  "name": "Leela Bazaarwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/383.png",
+  "edition": 383,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dream Lady"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Leela Bazaarwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The rough tag on my faded jacket catches on a stray branch as I hop through the tangle of underbrush, reminding me that I don’t exactly belong anywhere but still want to be somewhere. It’s funny how **Leela Bazaarwhisker** can chase down the wildest bursts of inspiration one minute and feel like a misfit the next, especially when my soft grey fur and that one stubborn ear always seem to draw more attention than I want. I’ve never had a fixed job, never joined a tribe like the elders suggest I should, but somehow drifting in-between feels more honest to me ,even if it means scraping together my living day by day. Every so often, I glance at the glowing screen where the **MegaETH** network hums quietly, a silent reminder that luck and hustle still talk louder than old family tales around here. Somewhere deep down I wonder if the stories the **MegaPunks** left behind taught my ancestors anything ,maybe it’s less about where you settle, and more about the boldness of your hop."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 383
+    }
+  ]
+}

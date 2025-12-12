@@ -1,0 +1,52 @@
+{
+  "name": "Niko Moonflake",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/879.png",
+  "edition": 879,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Niko Moonflake"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of grass beneath my paws and the faint shimmer of moonlight on my slightly messy fur always remind me why wandering aimlessly around **Flufflopia** feels better than any long-term plan. Sometimes I think about the stories my ancestors might tell if they saw me now ,no fixed path, just a simple rhythm of moments that feel real. Wearing my worn-out scarf, I blend into the quiet corners of this world where ideas float like the gentle breeze. It’s not about having a job or a tribe but about feeling grounded as **Niko Moonflake**, who can chase after a fleeting thought or a new sparkle nearby. At times, the buzz around the **MegaETH** network feels like a whisper in the air, something almost magical that connects us all while I keep my own pace, one soft hop at a time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 879
+    }
+  ]
+}

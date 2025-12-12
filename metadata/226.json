@@ -1,0 +1,52 @@
+{
+  "name": "Savita Dustroad",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/226.png",
+  "edition": 226,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sailor Fuko girl- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Savita Dustroad"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way sunlight catches the little flecks of dust on my worn leather jacket makes me feel connected somehow, like a quiet nod from my ancestors who roamed these quiet meadows long before the city's buzz grew around me. I don’t have a fixed job yet, never really settled into one, but in **Flufflopia**, restless paws get noticed whether you're digging in gardens or chasing crypto whispers on the edge of the **MegaETH** network. My name’s **Savita Dustroad**, and some days I’m just glad my patchy fur and scuffed boots don’t make me stand out too much. Still, there’s a gnawing itch inside, a soft tug between following the familiar trails left behind and carving my own path ,maybe one day through the shifting tides of the $MEGA world. Until then, I carry my small stories and quiet rebel spirit wherever my feet find the next horizon."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 226
+    }
+  ]
+}

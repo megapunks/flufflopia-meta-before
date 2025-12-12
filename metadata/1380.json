@@ -1,0 +1,52 @@
+{
+  "name": "Ava Highrise",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1380.png",
+  "edition": 1380,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ava Highrise"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The faint shine of the early morning dew catches on my whiskers as I stand by the wildflower patch, feeling oddly restless despite the calm. Even with my slightly messy fur and those weary blue eyes, there’s a quiet strength I like to think of as part of being **Ava Highrise**. Nobody around here really remembers where my ancestors came from, but sometimes I catch myself wondering if they ever dreamed of life beyond these soft green meadows. My days flow between small jobs, never fixed, never certain, and the tiny flutters of hope that maybe, just maybe, today’s the day a little luck from the **MegaETH network** might land in my favor. It feels like the spirit of the **MegaPunks** still hums through these hills, reminding me to roll my dice and trust uncertainty just a little longer."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1380
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Cyra Dockstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3982.png",
+  "edition": 3982,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Tiger's Eye- Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Punk Angle"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Cyra Dockstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun glanced off my slightly messy fur as I crouched beneath the wild berry bush, heart thudding unevenly like a secret rhythm only I could hear. Cyra Dockstep isn’t exactly a name you find on a town plaque, mainly because I never settled anywhere long enough to claim a patch of earth. Sometimes I feel caught between worlds ,like my ancestors, who thrived on the open meadows, yet here I am navigating the dizzy buzz of neon-lit nights. I don’t wear a uniform or carry a label, but my soft paws have tracked paths no map would capture. The shimmering blue in my eyes catches the glow of passing **MegaPunks**, reflecting a world that spins at the pace of the **MegaETH** network, hinting at possibilities I only half understand. Maybe tomorrow, or the next day, the scattered pieces of my restless puzzle will find a place to click but today I savor the disarray ,the quiet rebellion of not fitting in exactly anywhere feels like my own kind of freedom."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3982
+    }
+  ]
+}

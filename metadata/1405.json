@@ -1,0 +1,52 @@
+{
+  "name": "Liv Snowpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1405.png",
+  "edition": 1405,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Starborn-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Liv Snowpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft fuzz between my ears always gets a little tousled by the breeze, and today it’s no different as I wander through this quiet patch of wildflowers just beyond **Flufflopia**. Most days, I don’t have a solid gig, just hopping from one little odd job to the next, but moments like this remind me there’s a rhythm to life beyond scrambling for your next meal. Sometimes I catch myself wondering if my distant ancestors, those sturdy rabbits who first burrowed in these fields, ever felt this same pull to just sit still and watch the clouds drift. My name’s **Liv Snowpaw**, and I’m far from fixed, a softfoot always chasing the next small adventure. The green in my eyes mirrors the fields I call home, and though the city hums with talk of **$MEGA** tokens and the new farms buying stakes on the **MegaETH** network, I find peace just in pacing these familiar grounds, chasing a carrot or two, letting the world catch up to me."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1405
+    }
+  ]
+}

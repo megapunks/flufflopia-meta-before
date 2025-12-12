@@ -1,0 +1,52 @@
+{
+  "name": "Takumi Towerlight",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4682.png",
+  "edition": 4682,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Tiger's Eye- Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Punk Angle"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Takumi Towerlight"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The flutter of my slightly messy fur catches the morning breeze as I hop through the tangled vines on the outskirts of **Flufflopia**. Everyone says I carry the look of an old Moonlit Wanderer, those ancient travelers who mapped the stars by ear and paw, though I’m more of a wanderer by heart than by blood. Sometimes I worry my restless paws don’t quite fit the calm rhythm everyone expects here, but that’s part of the dance, isn’t it? I clutch the faded scarf Grandma left me, soft as remembered whispers, a quiet reminder that even without a clan, my roots go deeper than the first bloom of spring. In the corner of this soft world, I sometimes patch together a few bites of $MEGA, trading little finds while the big city sleeps, all connected through the silent pulse of the **MegaETH** network threading us like faint starlight in the night."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4682
+    }
+  ]
+}

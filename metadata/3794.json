@@ -1,0 +1,52 @@
+{
+  "name": "Kira Steinhopp",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3794.png",
+  "edition": 3794,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kira Steinhopp"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds flickered like drifting cotton balls above the quiet meadow as I adjusted the faded scarf wrapped loosely around my neck ,the one my great-grandpaw wove before Flufflopia stitched its first map. My name’s **Kira Steinhopp**, and wandering the wildflower patches feels more like coming home than hopping back to any town. My fur catches the sunlight in quick streaks of lighter silver, a softness some say is the “whisper-wind look,” tradition speaking through my untamed strands. I don’t hold a fixed job or wear titles, but I gather small bits of **ETH** here and there, mostly from trading stories and trinkets with other skitter-spirits who believe the **MegaETH** network quietly watches over our leaves and memories. It’s peaceful, though sometimes I wonder if my restless paws belong to the dreams of my ancestors chasing distant horizons or if they’ve simply got a fondness for a life without roots. Either way, no one plants a garden quite like the rabbit who roams, and that’s enough for me."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3794
+    }
+  ]
+}

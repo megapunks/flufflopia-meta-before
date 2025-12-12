@@ -1,0 +1,52 @@
+{
+  "name": "Nao Neonpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4529.png",
+  "edition": 4529,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nao Neonpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The slick flash of my cobalt-blue eyes in the sunlight always draws a few curious glances, but I wear those looks like armor ,or maybe a secret. Folks call me **Nao Neonpaw**, though I go by **Blueflash** when I'm messing around the arcade or darting through the neon-lit back alleys. Without a tribe to call home, it’s always been a bit of a solo dance for me in these buzzing corners. I chase fleeting gigs, sometimes patching together enough **ETH** to keep my worn-out shoes on the pavement and my fur looking sharp enough to blend in with the electric hum of the cityscape. My ancestors were dreamers who painted the night sky with constellations of their own stories, but I’m stitching my path through the digital glow instead ,a soft rebellion wrapped in flickering neon. It’s in the silence between pulses of the **MegaETH** network where I find my rhythm, even if no one else sees the story I’m trying to tell."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4529
+    }
+  ]
+}

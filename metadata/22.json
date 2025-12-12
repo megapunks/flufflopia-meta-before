@@ -1,0 +1,52 @@
+{
+  "name": "Rico Fellmann",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/22.png",
+  "edition": 22,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Rich Kid-PlayBoy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Long Curve"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rico Fellmann"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft morning light catches the faint ring of gray in my otherwise dark eyes, making me wonder how much of the past lingers beneath this casual, slightly rumpled jacket I wear. There’s no tribe to call me home, no fixed job to pull me into a routine, but that’s the point ,**Rico Fellmann** drifts a little, letting the city’s hum shape the day. Quiet moments feel rare, especially with the pulse of **MegaETH** always whispering in the background, where a simple coffee and a few fractions of **$MEGA** can feel like a tiny vault opening right at the café counter. Sometimes I catch myself imagining the stories woven deep in my fur, stories I never learned but maybe carry anyway ,soft tales of ancestors whose rhythms beat on quietly while I chase something new. It’s not always easy stepping lightly without a map, but maybe that’s where freedom shows up, tucked inside this loose, wandering life."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 22
+    }
+  ]
+}

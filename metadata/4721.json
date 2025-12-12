@@ -1,0 +1,52 @@
+{
+  "name": "Kiko Shrineleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4721.png",
+  "edition": 4721,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kiko Shrineleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft brush of twilight settles over the meadow as I twirl the little brass bell tied on my wrist ,a curious tradition from deep in my family's past, whispered as “the wind’s wink” by old Flufflopian tales. Every flicker of its chime reminds me of a warmth that wasn’t mine but somehow lives in my fur, a heritage I wear like the slightly messier tufts atop my head. **Kiko Shrineleaf**, they call me around here, a name that feels as light as the breeze, even when the quiet ache of belonging nowhere exacts its toll. Wandering without a fixed path, I often ponder the gamble life laid out like the colorful puzzle boards of the original **MegaPunks**, whose lore sparked the bright web of **MegaETH** we navigate today. Yet, this unpredictability suits me more than silence ever could, layering my soft paws with stories untold, painting my shadow bold against the dusk."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4721
+    }
+  ]
+}

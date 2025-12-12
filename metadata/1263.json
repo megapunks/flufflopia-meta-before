@@ -1,0 +1,52 @@
+{
+  "name": "Orbit Nightport",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1263.png",
+  "edition": 1263,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Orbit Nightport"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Staring out from the cracked windowsill, my fur still carrying the sleep of a restless night, I wondered if the day would bring anything more solid than drifting shadows. Being **Orbit Nightport**, a rabbit with no fixed job, means waking up more often to whispers of what’s next rather than what’s certain. The soft blend of muted grays in my coat never quite hid how often I felt half-blurred between places, as if my ancestors once danced through forests, but now all I navigate are city echoes and endless waiting. My eyes catch the pale hum of **MegaETH** transactions flickering on a nearby screen, reminding me that luck is currency here, a playful ghost that the first **MegaPunks** knew well.\n\nI tugged at the edge of a frayed sleeve, a quiet comfort in the little imperfections that stubbornly stuck with me. Somewhere beneath this wandering vibe, there’s a pulse that craves rootedness, but the truth is, my days weave through the uncharted like a soft puzzle ,sometimes broken pieces, sometimes new edges. Tonight, though, the sky outside spills stardust and possibility, and maybe that’s enough to keep moving, even without a plan or a tribe."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1263
+    }
+  ]
+}

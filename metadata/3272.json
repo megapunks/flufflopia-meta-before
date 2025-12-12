@@ -1,0 +1,52 @@
+{
+  "name": "Sami Peakwhisk",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3272.png",
+  "edition": 3272,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Cappuccino-Playboy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Blocky Short"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sami Peakwhisk"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds tinted the sky the same soft gray as my slightly messy fur does some mornings when I don’t bother with the mirror. Wandering through the tangled thickets, I’m wrapped up in thoughts about whether to trade some of my handiwork for a few fractions of $MEGA, gentle deals flowing quietly on the **MegaETH** network like whispers. It’s funny how I never claimed a tribe or settled into a fixed role in Flufflopia, but being **Sami Peakwhisk** means always carrying a little of that restless energy, like the distant beat of ancestors who hopped beyond any boundaries I’ve known. Sometimes I wish for a simple path, but mostly I like the freedom that comes from not belonging too tightly anywhere."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3272
+    }
+  ]
+}

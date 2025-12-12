@@ -1,0 +1,52 @@
+{
+  "name": "Emi Shinytail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4899.png",
+  "edition": 4899,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Manga Girl"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Emi Shinytail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That soft nudge against my cheek is usually comforting, but today it just reminds me how different I feel from the other bunnies in **Flufflopia**. My slightly messy fur never seems to fit the slick, polished look everyone else has mastered, and my eyes, one a dull hazel, the other a lighter shade, catch a little too much attention. I’ve never had a fixed job ,that’s part of me I like ,but it also leaves this quiet ache, the pull between finding where I belong and just drifting along. When I hop past the shiny digital billboards in the city center, I catch glimpses of those fancy **MegaPunks** flashing around, a reminder of my ancestors’ stories and the old ways, now tangled in this fast, tangled world. Still, being Emi Shinytail means I get to choose every day how far I dive into those tangled roots or bounce toward something brand new."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4899
+    }
+  ]
+}

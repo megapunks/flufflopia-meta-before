@@ -1,0 +1,52 @@
+{
+  "name": "Sami Frosttail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/481.png",
+  "edition": 481,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sami Frosttail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The gentle jingle of the small bells sewn onto my collar always reminds me I’m not quite just any rabbit wandering aimlessly through the fields of Flufflopia. They call it the “whisper of the frost,” a charm my grandmother passed down, though I’ve never been part of a tribe to own a legacy like hers. Some days, like today, I catch myself tracing the faint shimmer in my pale blue eyes, wondering if the cold spark inside me still hums the old songs or if it’s just the soft hum of **MegaETH** keeping everyday promises alive while I chase fleas and hopes alike. No fixed job keeps my paws busy, but there’s a quiet freedom in that, a chance to listen to the wind carrying tales from hidden burrows and forgotten roots.\n\nLiving here as **Sami Frosttail**, with my slightly tousled ear fur and a smile that’s saltier than sweet, I’m always caught between the pull of what was and what could be ,like the yarn of a forgotten story wrapped around my heart. Sometimes I imagine my ancestors hopping through icy tunnels beneath cryptic forests, their lives inked in frost patterns I hardly understand but somehow feel echo in my bones. The city’s pulse is soft but persistent, like the faint tapping of claws on cobblestones when no one else is looking. It’s a path that belongs to no tribe, no fixed role beyond simply being alive and curious, weaving small moments into a whole that feels like home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 481
+    }
+  ]
+}

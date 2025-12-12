@@ -1,0 +1,52 @@
+{
+  "name": "Fei Silktrail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3701.png",
+  "edition": 3701,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Fei Silktrail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes, when I catch the light just right, the faint silver streaks in my ears remind me of the old paths my ancestors might have traced through the forests of **Flufflopia**. It feels strange to belong to no tribe, no steady role, but there’s a quiet freedom in that too. My name is **Fei Silktrail**, and I drift between jobs and odd jobs, never tied down. My fur is a bit scruffy from my latest adventure, but the soft glow in my eyes makes me feel ready for whatever comes next. The digital buzz of the **MegaETH** network hums faintly on my tail fur, a reminder that the future is vast even if my roots are tangled in the past. Sometimes, I wonder if I’ll ever settle or if this restless streak is exactly who I’m meant to be."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3701
+    }
+  ]
+}

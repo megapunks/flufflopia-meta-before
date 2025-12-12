@@ -1,0 +1,52 @@
+{
+  "name": "Polina Moonstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2851.png",
+  "edition": 2851,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Voidrunner-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Polina Moonstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun felt warm on my soft, speckled fur as I traced lazy circles in the dirt with my worn sneakers, wondering if today would be the day I finally figured out what I’m meant to do. There’s no fixed path for someone like me in **Flufflopia**, and carrying a little of my ancestors’ quiet courage doesn’t always make choosing easier. Sometimes I catch myself daydreaming about hopping through old meadows, imagining email notifications tied to logs of **MegaETH** transactions popping up instead of twitching noses and twitching ears. Polina Moonstep, just a rabbit drifting, yet hoping I’m more than a passing shadow in this buzzing world ,maybe someday I’ll find a way to turn those half-finished dreams into something bright, practical, and entirely mine."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2851
+    }
+  ]
+}

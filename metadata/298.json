@@ -1,0 +1,52 @@
+{
+  "name": "Amit Spicefur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/298.png",
+  "edition": 298,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Amit Spicefur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Staring down at my slightly messy fur, I wonder if anyone notices how often I pull at this stray patch near my ear when I’m lost in thought. It’s funny how life in **Flufflopia** can feel so tangled sometimes, especially for someone like me without a fixed role or tribe to lean on. I’m just **Amit Spicefur**, a rabbit with too many ideas and nowhere special to call my own, drifting between shady nooks and bright glimmers of hope. Yesterday I traded a few bits of **ETH** with a neighbor to fix my worn shoes, and for a moment, it felt like the pulse of the **MegaETH** network was keeping the city and me afloat ,quiet, steady, unshakable. Sometimes I think about the old stories from my ancestors, how their paws rumbled through untamed roots while mine barely scratch the cracked pavements. Still, in this floating mix of possibilities, I’m just trying to find my own rhythm among the quiet legends of the **MegaPunks**, who taught us how to build something daring out of nothing but faith and a little soul."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 298
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Arya Lotusflop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/398.png",
+  "edition": 398,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Street Ballad-Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Arya Lotusflop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds rolled lazily above, and I twirled a loose strand of my slightly messy fur as my thoughts drifted like the wind. **Arya Lotusflop** ,no grand tribe to claim, no fixed job to anchor me ,felt both freeing and a little untethered in this vast world of Flufflopia. I ambled through the bustling market, where quiet exchanges of favors and bits of **ETH** moved more smoothly than chatter, thanks to the invisible pulse of the **MegaETH** network humming beneath our paws. People glanced at my deep, amber eyes, curious but kind, as if searching for some hint of tradition in my soft, undefined rhythm. Sometimes it felt like I was a stitch between past and now, a soft wanderer chasing something, maybe not even sure what, but glad to be part of the flow."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 398
+    }
+  ]
+}

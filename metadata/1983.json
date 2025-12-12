@@ -1,0 +1,52 @@
+{
+  "name": "Alex Duval",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1983.png",
+  "edition": 1983,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Voidrunner-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Alex Duval"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Warm sunlight filters through the tall grass as I adjust the worn pair of suspenders that never quite fit right over my slightly messy fur. The city’s constant hum feels far away, even though I’m still just a short hop from the buzz where the streets mix old traditions with new tech. Sometimes I wonder if I’m too restless, caught between the slow roots of my past and the flickering screens where **Alex Duval** tries to figure out if the next $MEGA drop will fund something bigger than just snacks. Today isn’t about that though; it’s about watching the sky change colors and remembering that, even without a tribe or a fixed job, there’s a quiet magic in just being here ,fluffy and unsure, but definitely alive in this wild, wired world of **Flufflopia**."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1983
+    }
+  ]
+}

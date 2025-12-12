@@ -1,0 +1,52 @@
+{
+  "name": "Klee Sunshore",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2551.png",
+  "edition": 2551,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Klee Sunshore"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun dips low, casting long shadows through the wildflowers where I’ve been daydreaming again. Soft patches of my fur, still a bit tousled from the afternoon breeze, catch the fading light as thoughts wander to what it means to have no tribe in **Flufflopia**. Some days, freedom feels like a quiet blessing; other times, it’s a weight that whispers of roots stretching back through dusty trails and forgotten burrows. There’s no steady gig to anchor me, which means mornings can be spent chasing wild carrots, evenings swapping stories with the wandering rabbits who trust me just enough. Somewhere between the chirp of cicadas and the buzz of tiny gears spinning through the **MegaETH** network, I find little pockets of belonging without needing a name etched on a map. Being **Klee Sunshore**, without a label but full of small connections, suits me just fine."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2551
+    }
+  ]
+}

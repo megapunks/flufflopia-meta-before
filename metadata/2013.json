@@ -1,0 +1,52 @@
+{
+  "name": "Manon Lepin",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2013.png",
+  "edition": 2013,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Manon Lepin"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch myself staring into the cracks of the old stone wall near the willow tree, wondering if my slightly messy fur and these tired but steady eyes tell the same quiet tales as my ancestors’. There’s no defined tribe tying me down in **Flufflopia**, which means my days are stitched together by chance and small kindnesses. When the sun dips low, I’m often juggling the idea of chasing after a more stable gig and the urge to just wander, to feel every blade of grass beneath my paws without a schedule. My friend calls me the unofficial storyteller of the neighborhood because I remember every little moment like it’s a thread in a larger fabric  , maybe that’s why I got drawn to the whole **MegaETH** thing. It feels like a new kind of magic, just digital, and somehow suited for dreamers who don’t quite fit the mold. Tonight, I’ll wear my old scarf ,its threads are fraying, but it’s the closest to a comfort zone I have ,and watch the glowing screens of the world buzz as I dream up what comes next."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2013
+    }
+  ]
+}

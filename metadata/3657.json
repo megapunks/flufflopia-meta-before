@@ -1,0 +1,52 @@
+{
+  "name": "Shan Harborwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3657.png",
+  "edition": 3657,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Marinie Quinn- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Manga Girl"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Joker"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Shan Harborwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The worn edges of my favorite vest catch the afternoon sun just right, revealing the faintest rust-orange tint that came from too many days spent wandering wildflower patches outside **Flufflopia**. Sometimes, the soft tangle of my fur feels like a loose thread pulling me back to stories my ancestors might have whispered when the winds were still new and the world hadn’t quite figured itself out. I’m **Shan Harborwind**, a rabbit who drifts ,no fixed job, no tribe claiming me, just the open space between roots and sky. Today I almost caught myself imagining what it’d be like to settle, to find a rhythm in familiar footsteps, but then a breeze carried a crackle from the distant **MegaETH** network, and I knew freedom tastes a bit like uncertainty, tangled in promise. The purple sheen around my eyes always draws comments, like they’re windows to the untamed curiosities I chase with quiet easy steps. Maybe that’s enough."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3657
+    }
+  ]
+}

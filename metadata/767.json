@@ -1,0 +1,52 @@
+{
+  "name": "Noor Palmshade",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/767.png",
+  "edition": 767,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Noor Palmshade"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filtered through the leaves, catching on the tuft of white fur that stubbornly refused to lie smooth, giving away just a hint of this rabbit’s restless spirit. Sometimes, when I catch my reflection in a glossy leaf, I wonder about who I’m meant to be ,not chasing the usual carrot or berry but chasing secrets only the shadows hold. As **Noor Palmshade**, I’ve never really belonged to a tribe or a set path. That feels freeing and unsettling in equal measure. The soft dusk here in **Flufflopia** wraps around me like a quiet friend, especially when I’m sketching out stories from my ancestors, little bits of tradition tucked inside my head like treasured seeds.\n\nSome days, I fold into my thoughts while watching the faint glow of **ETH** trades flicker across my cracked pocket screen. It reminds me of a modern world full of strange chance and new ways to connect when everything else feels scattered. My wide, dark eyes often linger on the edges of dreams I’m too timid to chase yet. I’m not a legend like those before me, but I embrace the unknown because, well, there’s magic even in not knowing your place. And maybe that’s the closest thing to a home a soul like mine ever needs."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 767
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Victor Lapointe",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2284.png",
+  "edition": 2284,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Victor Lapointe"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun’s warmth filtered through the slightly crooked blinds as I sat curled in my favorite nook, the fur on my paws tousled from endless fidgeting. Some days, the idea of settling into a permanent gig feels as slippery as trying to catch the breeze with my ears. Without any tribe to lean on or clear path ahead, I navigate Flufflopia like a drifter with too many dreams and not enough maps. I glanced down at the worn leather jacket I found tossed near the market ,an odd fit for a bunny, but it somehow grounded me. Moments like these remind me that even if my ancestors once dwelled deep in burrows, my world spins around flashing screens and quick trades settled fast with a splash of **ETH** on the quiet **MegaETH** network. Still, between bites of clover and bursts of city noise, I wonder if my next stop will be a big break or just another story whispered in the wind."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2284
+    }
+  ]
+}

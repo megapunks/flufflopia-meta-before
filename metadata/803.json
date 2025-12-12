@@ -1,0 +1,52 @@
+{
+  "name": "Jori Northwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/803.png",
+  "edition": 803,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jori Northwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fur tousled from the morning breeze, the faintest smudge of dirt on a paw tells tales of last night’s wanderings in the patchwork fields beyond the city limits. Most days, I drift between odd jobs, never quite tied to one, a fact that both excites and unsettles me. It’s not lost on **Jori Northwind** that this restless way contrasts sharply with the steady paths my ancestors once carved, yet the freedom suits me ,especially when I can watch the glow from the **MegaETH** network pulse silently through the tunnels beneath. I’m not one for fancy robes or polished shoes, but with my slightly crooked ears and soft, earth-toned fur, I blend into this unpredictable rhythm of life. Sometimes the pull of tradition tugs quietly, a soft echo of something long past, but for now, this uncertain beat is mine."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 803
+    }
+  ]
+}

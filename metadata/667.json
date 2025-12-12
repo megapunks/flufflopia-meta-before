@@ -1,0 +1,52 @@
+{
+  "name": "Rami Lotuswhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/667.png",
+  "edition": 667,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Street Ballad-Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rami Lotuswhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Watching the shadows lengthen over the soft moss of Flufflopia’s whispering glades, my thoughts wander like the dappled sunlight through the leaves. The faint curl of my slightly messy fur catches a gentle breeze, a reminder of the old tales my ancestors left behind. They spoke of harmony between earth and sky, tales fading into the rustle of the woods but alive in my day-to-day wanderings. As **Rami Lotuswhisker**, a curious soul without the chains of a fixed job, I find peace in simply observing the quiet hum of life around me. My pale eyes, sometimes described by the elders as a flicker of the \"moonlit dew,\" let me see beyond the obvious, catching little stories soaked in the ether just like the faint glow that some whisper comes from the distant hum of the **MegaETH** network, a modern current threading through our world. Despite the freedom, a small tug of longing for something more rooted presses softly in my chest, a question of where I truly belong when the forests call and the city lights shimmer just beyond reach."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 667
+    }
+  ]
+}

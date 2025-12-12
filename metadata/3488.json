@@ -1,0 +1,52 @@
+{
+  "name": "Ning Riverlight",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3488.png",
+  "edition": 3488,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ning Riverlight"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fur ruffled from a breezy morning, I tuck a stray lock behind my ear while squinting at the blurry horizon ,sometimes I wonder if my light-colored eyes carry more than just reflection, maybe a hint of my lineage lost somewhere between generations. Strolling through the tangled grasses, the wind carries whispers of **Flufflopia**, a realm that feels both endlessly familiar and quietly mysterious to a rabbit like me without ties to any tribe. Being **Ning Riverlight**, I drift from one small task to another with no fixed job, sometimes helping out near the hidden groves where old tales are etched in bark, other times just soaking up the glow that turns **Flufflopia**’s skies into brushstrokes of peach and lavender. It’s a strange freedom, this drifting lifestyle. I’m not bound by tradition, yet sometimes that makes me feel like a ripple floating on currents built by others, curious if I’ll ever carve a name for myself beyond the soft whispers that trail my paws. Maybe one day the network of gatherings across this world will link me more tightly, but for now, I’m content to observe  , and maybe, just a little  , to quietly belong."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3488
+    }
+  ]
+}

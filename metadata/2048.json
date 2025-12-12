@@ -1,0 +1,52 @@
+{
+  "name": "Sacha Bonnet",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2048.png",
+  "edition": 2048,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Phantom-Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "No Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sacha Bonnet"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Four paws treading softly over the dew-cool grass, the world feels like a quiet hum inside my chest. The little worn patch on my left ear always catches the sunlight just right, reminding me that life hasn’t handed me everything, but it’s still worth hopping toward each new day. Around here in **Flufflopia**, where running errands with a chipped leather satchel is as common as sharing live news on the **MegaETH** network, I find myself slipping into moments of simple joy ,even if my path is uncertain. Some days the wind carries whispers of my ancestors’ burrows deep beneath ancient oaks, but my paws prefer the open fields where I can chase possibilities instead of shadows. Being **Sacha Bonnet**, a rabbit with no fixed job and more curiosity than gold, means I get to stitch together little adventures, some with a bit of ETH fueling a snack or a story. There’s a softness in not needing to fit in ,just enough space to think, breathe, and let those fluttering ears catch the quiet magic of everything around me."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2048
+    }
+  ]
+}

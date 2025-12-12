@@ -1,0 +1,52 @@
+{
+  "name": "Amélie Rivière",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1880.png",
+  "edition": 1880,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Amélie Rivière"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight slips through the soft haze of dawn, catching the faint iridescence in my fur ,the kind my friends say makes me look like a drifting leaf touched by a morning brook. Living as **Amélie Rivière** without a title or fixed role in **Flufflopia** has its own rhythm. Some days I trace echoes of ancient trails my ancestors once hopped through, wondering if the forest still hums the same tunes for us, the rootless ones. Today, my thoughts are tangled up in the idea of belonging, even if it’s just to the wind that carries whispers of my name or to the fleeting leaves I press between pages of old notebooks. The glint in my amber eyes isn’t just a trick of light; it’s the steady spark of someone carving out a place where stories rewrite themselves, one quiet step at a time. Occasionally, I trade a smile with the electric buzz of the **MegaETH** network, feeling like the future flutters right beside me, waiting to be caught."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1880
+    }
+  ]
+}

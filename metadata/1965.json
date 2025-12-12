@@ -1,0 +1,52 @@
+{
+  "name": "Coralie Lerose",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1965.png",
+  "edition": 1965,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Marinie Quinn- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Joker"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Coralie Lerose"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the sunlight filters through the dappled leaves always makes me pause, reminding me that even in a world racing toward digital dreams, there’s something grounding about the simple things. My fur is a little tousled today, probably from chasing shadows across the grass, but that’s just part of being **Coralie Lerose** ,a hare who’s never quite settled on a single path. No fixed job tags me down, and yet the echo of those early **MegaPunks** still hums softly in my mind, like a distant soundtrack to this wild ride of creating and risking on the **MegaETH** network. It’s funny how my sharp eyes catch the glint of a $MEGA token once in a while, a little spark of past adventures coloring my present wandering. I guess my roots don’t chain me, but they remind me where I come from as I figure out where I want to hop next."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1965
+    }
+  ]
+}

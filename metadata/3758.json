@@ -1,0 +1,52 @@
+{
+  "name": "An Lanternstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3758.png",
+  "edition": 3758,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Marinie Quinn- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Joker"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "An Lanternstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Tangled in the bustle of the flower markets, I can’t help but feel the soft tug of the past nibbling at my thoughts. My fur still carries the faint shine we call the “moon-swept glow” here in **Flufflopia**, a subtle reminder of the forests my ancestors once darted through. Carrying no fixed job binds **An Lanternstep** to wander freely, haunted gently by the urge to root somewhere long-term yet charmed by the unpredictable pulse of the present. My oversized wanderer’s scarf, frayed at the edges, flutters with the breeze, a quiet emblem of my restless spirit. There’s a delicate thrill in knowing the **MegaETH** network hums invisibly beneath this city, a whisper for those connected by tokens like a secret thread, but I hold my purpose closer to the earth and sky, weaving through each day’s colors like petals caught in a playful wind."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3758
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Mika Driftleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/989.png",
+  "edition": 989,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mika Driftleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "There’s something calming about the rhythm of hopping through the soft underbrush, even when the day feels uncertain. Fur still a little messy from last night’s rain, I catch a glimpse of my own reflection in a quiet puddle ,those brown eyes always surprised to find so much wanderlust packed inside a single rabbit. Most don’t see me as anything fixed, but drifting between odd jobs lets me feel the pulse of the world a bit better. Some say it’s aimless; I think of it more like connecting the dots between past and present, a quiet rebellion against the **settled lives of the Driftleaf family** that came before. Whenever the **whisper of the $MEGA token** pops into conversations with the tech-savvy critters around here, it reminds me that even a soft-footed rabbit can have wild dreams of something bigger. Life in **Flufflopia** is all about those small, steady leaps ,sometimes off the beaten path but always forward, even if the destination is a moving target."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 989
+    }
+  ]
+}

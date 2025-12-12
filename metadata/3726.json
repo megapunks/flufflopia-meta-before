@@ -1,0 +1,52 @@
+{
+  "name": "Jin Jadeleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3726.png",
+  "edition": 3726,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jin Jadeleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fiddling with the loose thread on my faded green scarf, I caught my reflection in a cracked window. The tuft of fur just above my ears was still a little messy from this morning’s rush, but that’s just how life rolls when you don’t have a fixed job. In **Flufflopia**, everyone’s hustling quietly, most payments slipping through the **MegaETH network** like breeze through leaves, barely noticed but always there. Sometimes I wonder if my ancestors really lived simpler days, or if the weight of expectations trips over time just like it does now with me. Being **Jin Jadeleaf** means I’m tangled between wanting to belong somewhere solid and drifting without a tribe like a leaf on the wind. That gap inside gets softened when I find the small moments ,the taste of a fresh carrot, the warmth of a faded jacket ,and then, maybe, I belong just fine right here."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3726
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Tian Dragonstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3769.png",
+  "edition": 3769,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Tian Dragonstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Watching the sunlight scatter through the leaves, I absentmindedly tug at the frayed cuff of my jacket, wondering how long it’ll take before anyone notices the soft flicker in my amber eyes. Living without a fixed job keeps **Tian Dragonstep** drifting between odd chores, but it also lets me dodge the kind of expectations that used to weigh on me back when my ancestors were more tradition-bound. The city breathes with a pulse I only half get, a rhythm reminding me that I’m more than the faded patches on my worn fabric or the quiet twitch of my whiskers. Somehow, the hum of the **MegaETH** network passing through my thoughts feels like a thread weaving me into something bigger, even if right now it’s just about finding the next small moment where everything feels right."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3769
+    }
+  ]
+}

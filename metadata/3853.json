@@ -1,0 +1,52 @@
+{
+  "name": "Yi Teaear",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3853.png",
+  "edition": 3853,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Yi Teaear"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Eyes half-lidded against the lazy sun, I tug the loose, worn jacket a little tighter around my thin frame. Life without a tribe in **Flufflopia** means mornings are mine alone, no expectations clinging like dew, just the hum of the city’s chatter and the rhythm of my own soft footsteps. Sometimes I wonder if my ancestors, long gone but lingering in the quiet moments, would understand how I drift between odd jobs and random corners, never quite settling. Most days end with a half-remembered dream of old burrows or forgotten feasts while my fingers flick through stories of the **MegaETH** network, hoping one day the scattered pieces of my life will stack up like coins in a pocket. But for now, I’m content with a simple beat, the softness of my fur under the moonlight, and the bright sparkle of those uncertain tomorrows waiting just beyond the next turn."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3853
+    }
+  ]
+}

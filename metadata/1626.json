@@ -1,0 +1,52 @@
+{
+  "name": "Rowan Crosswalk",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1626.png",
+  "edition": 1626,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Chili-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rowan Crosswalk"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The weight of the morning dew still clings to my fur as I shuffle through the wildflowers near the old oak clearing, feeling that familiar restless itch beneath my paws. It’s been years since **Rowan Crosswalk** chased the sunlight through the fields, yet this soft yearning for a place to truly call home never quite dulls, no matter how many paths I wander. The faded patch on my jacket ,nothing fancy, just the kind you get when you’re never tied to one spot ,reminds me of those stories from distant ancestors who claimed their fortunes on the original **MegaETH** network. Sometimes I wonder if they’d be proud of a rabbit like me, drifting without a fixed tribe or steady job, endlessly chasing something just out of reach but somehow thrilling to find. In quiet moments, the shake of my long ears and the pale flicker in my hazel eyes tell a subtle tale of restless hope, the kind that keeps me moving even when the world feels heavy around **Flufflopia**’s edges."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1626
+    }
+  ]
+}

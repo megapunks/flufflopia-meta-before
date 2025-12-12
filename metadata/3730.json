@@ -1,0 +1,52 @@
+{
+  "name": "Yi Lanternstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3730.png",
+  "edition": 3730,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "The Dude-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "High Arch Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Yi Lanternstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft flicker of the lantern in my hand is the only light breaking the gentle dusk as I weave through the quiet fields outside **Flufflopia**. My fur, naturally a bit tousled from a day spent chasing shadows, catches the cool breeze just right ,it’s these little moments that remind me why I never settled into a fixed job or set role. I’m **Yi Lanternstep**, just a restless rabbit with no tribe to tether me down but plenty of stories whispered in my bones from distant kin I barely know. Sometimes I wonder if that old lineage hangs around like a ghost, shaping my days without me realizing it. The world feels dependable in subtle ways, like the way the **MegaETH** network holds onto everything we do, even when memories fade away. It comforts me that, no matter where this uncertain path leads, there’s a thread of security quietly woven through the chaos."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3730
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Iris Stardust",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3977.png",
+  "edition": 3977,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Iris Stardust"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The softness of my slightly messy fur catches the late afternoon sun just right, giving me that unintentional glow that always makes me feel a bit more like myself. Staring at the scattered petals in the field outside **Flufflopia**, I find myself wondering where all the time has gone. Sometimes I feel like a drifter without a real home or fixed role, just like the wind that carries old whispers from my ancestors, reminding me of roots I barely understand. The occasional hum of a transaction on the **MegaETH** network filters through the air, a quiet reminder that the world presses on, even as I lounge here chewing on wild clover. It’s strange to think how something so digital can tie together those scattered like me, yet I’m still tangled in the question of who I am beneath this soft veneer. **Iris Stardust** is just a name, but it’s the little flickers of curiosity and calm that make me want to keep chasing what comes next."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3977
+    }
+  ]
+}

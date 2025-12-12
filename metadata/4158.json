@@ -1,0 +1,52 @@
+{
+  "name": "Orbit Modulebun",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4158.png",
+  "edition": 4158,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Orbit Modulebun"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft weight of my slightly tousled fur caught the afternoon sun just right as I nibbled on a patch of wild clover, thinking about how unpredictable life in **Flufflopia** had become. Sometimes, I feel like my loose schedule and shifting jobs make me a bit of an enigma even to myself, but **Orbit Modulebun** isn’t one to stay boxed in. My amber eyes, a little sun-flickered from long days beneath open skies, watch the quiet hum of the digital pulses from the old **MegaETH** network ,tiny transactions trickling through the air like secret little handshakes everyone’s forgotten they’re part of. It’s strange when your heart tugs softly toward the distant stories of long-lived ancestors, but your paws are firmly planted in the teleporting present. Yet here I am, a soft wanderer without a tribe or a fixed role, weaving days from the simple joy of wandering and the more complicated threads of belonging anywhere at all."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4158
+    }
+  ]
+}

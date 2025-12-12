@@ -1,0 +1,52 @@
+{
+  "name": "Zhi Riverlight",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3462.png",
+  "edition": 3462,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Gothic Girl - Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Arch"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Zhi Riverlight"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sunlight hits my fur just right, highlighting the soft patch of white on my chest, a little reminder of home even though my roots weren’t planted in any tribe. Sometimes I catch my reflection in the creek near **Flufflopia**, tracing the shimmer in my light brown eyes and wondering how much of that ancient wildness still lingers beneath my easy smiles. I drift between jobs and dreams, never quite tied down, preferring the freedom of the unknown over a rigid routine. There’s a quiet thrill in hopping between little gigs, sometimes dabbling in the odd world of blockchain, like when I helped a friend with a few tokens on the **$MEGA** network. Life here suits a wanderer like me, even if a small part of me wonders about the lost traditions I never fully knew. I guess breaking molds is in the blood, even without a tribe’s banner to carry around."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3462
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Yuki Hilltemple",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4988.png",
+  "edition": 4988,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Voidrunner-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Yuki Hilltemple"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft brush of a breeze through the meadow always feels like a quiet conversation, a reminder that I, **Yuki Hilltemple**, am out here somewhere between the past and the present, just a rabbit with a knack for drifting through days without a fixed plan. My fur might be a bit tousled and my small, thoughtful eyes often catch the tilt of shifting clouds, but I like it that way  , messy and unpolished like the many loose ends in my thoughts. I sometimes wonder if the ancestors would scoff at my uncertain ways or if they’d enjoy how I blend old whispers with new rhythms, especially when a few fractions of **ETH** pulse quietly through our lives thanks to the gentle hum of the **MegaETH** network. It’s funny how something so digital quietly slips into the soil beneath my paws, joining old stories with new hopes, just like me."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4988
+    }
+  ]
+}

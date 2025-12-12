@@ -1,0 +1,52 @@
+{
+  "name": "Kaori Shinytail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4636.png",
+  "edition": 4636,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kaori Shinytail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That quiet moment, sitting by the riverbank with the sun just dipping behind the trees, felt like the only place where **Kaori Shinytail** could untangle her thoughts without the rush of somewhere she had to be. Her soft, slightly messy ears twitched as a gentle breeze lifted a stray lock of fur from her forehead, reminding her how she never quite fit into any one tribe or long-term routine. Some days felt like carrying whispers of her ancestors’ paths, even if she wandered her own way now. The light gleaming off the water made her golden eyes catch the colors, a little like the faded glow of those old **MegaPunks** legends, stories of risk and luck echoing somewhere beneath the surface of her quiet, drifting life. Though she didn’t hold a fixed job, there was a comfort in knowing her steps followed where the wind took her, always soft, always curious, searching for what felt like home in a world that often rushed too fast."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4636
+    }
+  ]
+}

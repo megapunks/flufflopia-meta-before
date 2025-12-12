@@ -1,0 +1,52 @@
+{
+  "name": "Zara Taxi-ear",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1251.png",
+  "edition": 1251,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Zara Taxi-ear"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Dirt still clings to my paws from this morning’s dash through the bramble tangle, but somehow my tangled fur and tired eyes don’t feel quite out of place here. There’s a quiet kind of freedom in drifting from one odd job to another, especially when you refuse to be pinned down by tribe or label. Sometimes I catch myself wondering if my ancestors would be proud or just plain baffled by how the world flows now, with tiny promises settled on the **MegaETH** network like whispers no one hears but everyone trusts. It’s been a long day of hopping between gigs, but as **Zara Taxi-ear**, a rabbit without fixed roots or roles in **Flufflopia**, I’m getting used to savoring the small victories and soft rhythms of this ever-shifting life. The slight scruffiness of my fur might make me look like I don’t have it together, but underneath all that, there’s a quiet grit that most don’t see right away. Predictability isn’t my thing, but knowing I can always pick up the pieces and keep going ,that’s my kind of steady."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1251
+    }
+  ]
+}

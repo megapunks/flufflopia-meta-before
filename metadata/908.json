@@ -1,0 +1,52 @@
+{
+  "name": "Ali Goldenfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/908.png",
+  "edition": 908,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "ROUGE Lady- Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Warm Sharp Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ali Goldenfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight streams through the cracks of my small attic room, catching the glint of my slightly crooked glasses and the soft russet tint of my fur. Some days I wonder if the quiet streets of **Flufflopia** know the same kind of restless energy I feel ,like there’s something just out of paw’s reach, always teasing me forward. Without a fixed job, I drift between odd jobs and dreams, but I carry a quiet pride that even in this shifting life, I hold onto pieces of my past, those whispered family tales about long journeys through wild forests and endless fields. The weight of those stories makes me hesitate every time I think about settling down, yet the allure of digital whispers from the **MegaETH** network sometimes pulls me toward new, unseen paths. It’s as if the city and the coins in my pockets are both parts of a puzzle I haven’t quite figured out yet, but I keep digging, one soft step at a time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 908
+    }
+  ]
+}

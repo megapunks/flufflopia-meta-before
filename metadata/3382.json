@@ -1,0 +1,52 @@
+{
+  "name": "Sasha Pineburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3382.png",
+  "edition": 3382,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "TheGuy-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Slate Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sasha Pineburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The freckles on my nose catch sunlight like tiny sparks of an old Flufflopian sun ritual, reminding me how much I love wandering without a fixed plan. Sometimes, my slightly messy fur feels like a soft rebellion against all those buttoned-up rabbits who stick to neat schedules. Falling between moments, I drift through memories of ancestors who stitched their paths from wild roots and shared fires. The quiet hum of the **MegaETH** network flickers through the grass as neighbors exchange whispers of garden swaps and small favors, settling debts in fractions of **ETH** rather than words. As **Sasha Pineburrow**, a rabbit without a tribe but with a heart full of stories, I find peace knowing that floating untethered can feel like flying in the Flufflopian sky, even when the wind pulls you toward uncertain places."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3382
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Robin Fuchsler",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4340.png",
+  "edition": 4340,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "TheGuy-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Slate Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Fuchsler"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Some days it feels like my soft, slightly messy fur is the only thing grounding me in this ever-shifting forest that I call home. When the wind rustles just right, I can almost hear echoes of my ancestors' quiet footsteps in the underbrush, even if **Robin Fuchsler** has never quite found a fixed role or tribe to settle into. Wandering through the dense greens, I’m not really searching for a job or a label, just a place where my patchy gray and white coat doesn’t make me stand out too much. Sometimes I catch glimpses of the **MegaETH** network’s shimmer ,the pulsing data streams flickering above the treetops like fireflies ,while I’m daydreaming about maybe trading some **$MEGA** tokens to finally fix that torn bit near my ear.\n\nLife without a clear tribe feels a little like drifting, but I like to think of myself as a free spirit rather than lost. There’s a kind of comfort in not being tied down, though it also stirs a quiet question inside me, the kind that buzzes softly when the sun sets and I’m alone with my thoughts: what legacy do I carry from the whiskers of those who came before, and how do I shape mine now? It’s a soft kind of tug, one I’m still figuring out among the roots and rhythms of **Flufflopia**."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4340
+    }
+  ]
+}

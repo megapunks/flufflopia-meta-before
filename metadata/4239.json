@@ -1,0 +1,52 @@
+{
+  "name": "Rhea Signalflare",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4239.png",
+  "edition": 4239,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "ROUGE Lady- Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Warm Sharp Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rhea Signalflare"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft twitch of my whiskers catches the faintest scent of damp earth, a reminder that today's wandering won't be as aimless as it feels. With my slightly messy brown fur catching stray sunlight, I find myself weaving through crowds that only half-see me ,a trick of the urban jungle I call **Flufflopia**. There’s something comforting about slipping unnoticed past the rush of chatter, especially since having no fixed role can sometimes feel like drifting without anchor lines. Still, pockets of kindness bloom here; like when a vendor accepted a few fractions of **$MEGA** just because I helped unpack crates this morning. It’s moments like these that make me think maybe my ancestors would’ve chuckled at how a rabbit with no tribe finds a place in a world powered quietly by the **MegaETH** network beneath our paws. No grand legacy in my story, but maybe there’s quiet strength in simply belonging anywhere at all."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4239
+    }
+  ]
+}

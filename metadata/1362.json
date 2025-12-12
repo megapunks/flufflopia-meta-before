@@ -1,0 +1,52 @@
+{
+  "name": "Mika Coldstream",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1362.png",
+  "edition": 1362,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "TheGuy-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Slate Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mika Coldstream"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the late afternoon light hits the soft fur around my ears makes me think about how easy it is to get caught up in the quiet routines here in **Flufflopia**, especially when you don’t really belong to any tribe or have a fixed job. I’m **Mika Coldstream**, just a rabbit with a slightly messy coat and faded blue eyes, wandering through the market stalls where whispers of the **MegaETH** network pulse quietly beneath every transaction. Sometimes I wonder if my ancestors, those long-gone wanderers of the northern forests, ever imagined their kin would be so plugged into a world where tokens like $MEGA flow as naturally as fresh clover in spring. I don’t have a clear place yet, and maybe that’s why I linger on the edges of things, not quite fitting, but still part of this soft, ever-moving rhythm."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1362
+    }
+  ]
+}

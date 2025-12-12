@@ -1,0 +1,52 @@
+{
+  "name": "Robin Peakwhisk",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3129.png",
+  "edition": 3129,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Cappuccino-Playboy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Blocky Short"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Peakwhisk"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The afternoon sun caught the flecks of gold in my usually messy fur just right, making it look like I tried to tame the wild a little today, even though I hadn’t. Wandering through the underbrush of **Flufflopia**, it’s easy to get lost between daydreams and the hum of distant wind, but being known as **Robin Peakwhisk**, the soft-spoken wanderer without a tribe, means I carry a patchwork of stories stitched from everywhere and nowhere. My amber eyes never seem to settle on one place for too long, which makes sense if you think back to the long tales my ancestors whispered ,they traded the comfort of roots for the vast chase of freedom, and I suppose I inherited some of that restless heart. Some say they spot me crypto-curious, chatting quietly about the **MegaETH** network or watching how the **$MEGA** token wobbles like the stars when the night comes around, but for now, I’m just roaming. It’s the small things between hops ,the soft crunch of leaves beneath paws, the swirl of a breeze ,that feel more like home than any block or code ever will."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3129
+    }
+  ]
+}

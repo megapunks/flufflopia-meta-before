@@ -1,0 +1,52 @@
+{
+  "name": "Robin Hasenberg",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3060.png",
+  "edition": 3060,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Hasenberg"
+    },
+    {
+      "trait_type": "Story",
+      "value": "I never thought my slightly messy fur and those wrinkled old ears would get me noticed, but out here in the bustling marketplace of **Flufflopia**, they somehow do. Stumbling over my own thoughts while clutching a crumpled note about a part-time gig felt almost embarrassing, but then a stranger laughed softly, offering a gentle nod. Being **Robin Hasenberg**, known less for steady work and more for drifting between odd jobs without a tribe, means I’ve had to get used to moments like that ,where my quiet presence is both a comfort and a puzzle. Sometimes I wonder if my ancestors, the bushy-tailed folks who ran free over forgotten fields, would recognize this world where payments shoot through the **MegaETH** network faster than a thump of a rabbit’s foot. Still, I like the unpredictable rhythm of it, the dance between shadows and sunlight under the soft hum of city life that never really feels like home, but always feels necessary."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3060
+    }
+  ]
+}

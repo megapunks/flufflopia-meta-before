@@ -1,0 +1,52 @@
+{
+  "name": "Chloé Lerose",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1776.png",
+  "edition": 1776,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Chloé Lerose"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight flickers through the tall grass, catching in my soft, slightly tousled fur as I lie back after another day bouncing between odd jobs. It’s funny how even without a set path, a rabbit like me can make a small space in this wild world of ours. Some days, my hazel eyes reflect the calm of the open plain, other times they mirror the restless energy that drives me to try something new ,whether that’s weaving baskets or helping out with small deliveries. Chloé Lerose, they call me, though I’m no part of any tribe or long-standing group. I move freely, like the gentle wind that once carried tales of my ancestors through Flufflopia’s meadows.\n\nThere’s something quietly comforting about not belonging to one place for too long, even if it means craving deeper roots now and then. Stories of **MegaPunks** remind me how luck and timing can shape who feels truly free, and I like to think I’m moving just right somewhere between hope and chance. My simple outfit, a loose vest and worn trousers, suits my hands-on lifestyle, always ready to get a bit dirty or chase a new dream. Maybe one day, the name **Chloé Lerose** will echo alongside those big legends, but for now, I’m good just living softly in the moment."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1776
+    }
+  ]
+}

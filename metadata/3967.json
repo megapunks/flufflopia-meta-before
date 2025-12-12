@@ -1,0 +1,52 @@
+{
+  "name": "Lyra Hullrunner",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3967.png",
+  "edition": 3967,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lyra Hullrunner"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of leaves underpaw always reminds me that no matter how far I wander, the quiet wilderness still whispers in my soul. Today, my slightly messy fur caught bits of sunlight as I darted through tall grasses, feeling the breeze pull my thoughts between the old stories my ancestors shared and the unsure rhythm of life here in **Flufflopia**. Without a fixed job, I drift through towns, sometimes trading rare roots for a few fractions of **$MEGA**, watching how the crowd glances at their devices for a silent vote on the **MegaETH** network. It’s funny how this world moves fast, yet some part of me still longs for the slower, softer days beneath the great oaks where my forebears ran free. Maybe that's why I wear these green eyes wide open, always chasing a new moment while holding on just enough to whatever calm history I carry inside."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3967
+    }
+  ]
+}

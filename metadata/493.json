@@ -1,0 +1,52 @@
+{
+  "name": "Amit Moonpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/493.png",
+  "edition": 493,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Tiger's Eye- Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Punk Angle"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Amit Moonpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch my reflection in the gleam of a dew drop and wonder if this slightly crooked patch of white fur on my ear counts as my own kind of urban badge, like a **Flufflopian** street artist’s signature. The city can be loud, but I keep to the quiet corners, hopping through forgotten gardens where ancestral whispers seem to curl around my whiskers like the mists of old lore. No fixed title pins me down, but the rhythm of my days ,chasing elusive scents, sketching little dreams in dirt, and tracing invisible threads between the neon flickers and whispering leaves ,reminds me I’m part of something bigger, even if it’s just the soft hum beneath the buzzing of the **MegaETH** networks.\n\nWandering through the pulse of our city, something about those deep eyes staring back at me feels like a tether to stories my ancestors once told. Stories that painted the moonlight like a tapestry just out of reach. I’m Amit Moonpaw, a wanderer with a patch of fur that locals joke is a ‘stardust streak,’ a little badge for a rabbit who’s always chasing the next glimmer, be it on a neon billboard or in the promise of a fresh carrot somewhere just beyond the next hedge. In Flufflopia, that chase is life, and though my path drifts free, it’s stitched with the quiet pride of belonging."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 493
+    }
+  ]
+}

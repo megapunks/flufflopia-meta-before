@@ -1,0 +1,52 @@
+{
+  "name": "Aria Parkbench",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1193.png",
+  "edition": 1193,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Lipstick Rose-Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Sad Curve"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Aria Parkbench"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight spilled unevenly through the cracked ceiling of my tiny hideout, dust motes dancing in lazy spirals around my twitching whiskers. The soft fuzz of my ears turned a little pink against the gentle warmth, a reminder that even though I don't belong to any tribe, I carry the quiet steadiness of generations behind me. Sometimes it feels like the past whispers through my slightly scruffy fur when the wind ruffles it just right. These days, I spend a lot of time wandering around Flufflopia, nudging my way through cozy crowds, trying to find my next opportunity without any fixed plans. My name is **Aria Parkbench**, a soft soul without a formal title, but I catch the rhythm of the city in gentle pulses  , from the hum of **MegaETH** keeping everyday trades secure to the casual exchanges of a few fractions of **$MEGA** that flow like a secret current. The light in my tired brown eyes tells stories only a loner like me could share, and I like to imagine one day they’ll sparkle with a goal worth hopping toward."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1193
+    }
+  ]
+}

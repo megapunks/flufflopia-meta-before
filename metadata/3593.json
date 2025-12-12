@@ -1,0 +1,52 @@
+{
+  "name": "Tian Jadeleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3593.png",
+  "edition": 3593,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Tian Jadeleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fingers twitching nervously beneath my worn sleeves, I watch the digital hum of the **MegaETH** network pulse lazily through the café’s glitchy holo-screen. Not exactly the steady beat of the old forest drumsticks, but there’s a rhythm here, one that keeps the stray mechanics and code-weavers like me ticking. Sometimes I catch a glimpse of my reflection in the cracked glass ,a splash of dirt-streaked fur and a pair of tired green eyes that have seen more sideways deals and unexpected tips than any proper job would allow. In this city, I’m just **Tian Jadeleaf**, drifting between small odd jobs, no tribe to claim me yet somehow anchored to every face that exchanges a nod or a few fractions of $MEGA with me quietly. The past whispers through my bones, softer than it used to, but it’s always there reminding me there’s more than circuits and tokens to life even when you’re barely holding onto both."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3593
+    }
+  ]
+}

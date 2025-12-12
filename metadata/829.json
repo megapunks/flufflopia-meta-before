@@ -1,0 +1,52 @@
+{
+  "name": "Miro Frosttail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/829.png",
+  "edition": 829,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Street Ballad-Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Miro Frosttail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft morning light hits my pale gray fur just right, catching that one stubborn tuft that refuses to lie flat no matter how many times I smooth it down. Sometimes I wonder if my slightly crooked whiskers give me a bit more character or just make me look like I overslept again. Living without a fixed job in **Flufflopia** means I drift through days chasing small joys and the faint glamour of possibilities. I’m **Miro Frosttail**, and even though I didn’t come from a flashy tribe or legendary line, part of me still carries that itch to prove myself, maybe because the stories older bunnies told about their ancestors seem like soft echoes behind my quieter days. I catch myself thinking about the **MegaETH** network deals and others zooming through crypto like it's a race I missed, yet here I am content with slow sips of dandelion tea and soft hops, weaving my own rhythms in the loose fabric of this world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 829
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Nora Mondtal",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/50.png",
+  "edition": 50,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Manga Girl"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nora Mondtal"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds drift lazily above me as I dig through the soft earth, my paws turning familiar soil one more time. The little nick behind my right ear itches from yesterday’s tussle with a stubborn bramble, a badge of living life on my own terms here in **Flufflopia**. Sometimes I wonder if my ancestors, those bold rabbits who first roamed these fields, ever dreamed I’d spend my days chasing loose coin on the **MegaETH** network rather than the wild carrot patches they once fought for. I don’t have a fixed job; wandering and small trades keep me afloat ,whether it’s bartering some freshly picked herbs or sneaking an extra look at today’s $MEGA chart. My eyes, a muted shade of chestnut, scan the horizon with this quiet mixture of restless hope and soft confidence. It might not be the grandest rabbit tale, but this is the rhythm of **Nora Mondtal**'s everyday: a little rough around the edges, a little uncertain, but entirely mine."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 50
+    }
+  ]
+}

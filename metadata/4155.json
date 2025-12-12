@@ -1,0 +1,52 @@
+{
+  "name": "Pixel Signalflare",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4155.png",
+  "edition": 4155,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Pixel Signalflare"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fiddling with the tiny, worn patch on my sleeve, I wondered how my slightly tousled fur and those soft, uncertain eyes could ever stand out in a world buzzing with shiny MegaPunks and flashy gadgets. Living somewhere in the hazy edges of **Flufflopia**, it's easy to feel like just another face in the crowd, especially without a clear tribe or job to lean on. Yet, that quiet uncertainty fuels something different inside me, a shift away from what my ancestors might have expected of a rabbit. When my thoughts drift into the neon glow of the **MegaETH** network, I imagine a place where I belong, tangled not in obligations but in choices, even if the payout’s just a few scattered $MEGA tokens and the odd smile.  \n\nI’m not chasing the spotlight or the latest crypto craze, but there’s something soft and raw about embracing this gentler pace of life ,moments caught between the rushing streams of data and the simple warmth of a quiet burrow. Sometimes I think about how hard it must have been for those early Flufflopians to survive, carving out a home from nothing. I don’t feel like their warrior, more like the quiet signal flare trying to send a message that it’s okay to be undefined, to drift and explore without a script. It’s a strange kind of freedom, seeing the world with these soft, uncharted eyes."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4155
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Aria Signalflare",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4035.png",
+  "edition": 4035,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Aria Signalflare"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the morning light hits my fur always makes me pause, even on the busiest days in **Flufflopia**. My slightly messy ears twitch as I try to decide between wandering to the berry bushes or testing my luck with a rare trade on the **MegaETH** network ,there’s always something new slipping through the market haze. I don’t have a fixed job, but some days, that freedom feels like a blessing and others, a soft kind of loneliness, especially when I think about the stories my ancestors might whisper through the rustling grasses. People often say my hazel eyes carry a streak of restless hope, and maybe they’re right. Even if I’m just Aria Signalflare, without a tribe or title, I carry this quiet pulse between the past and all the could-bes that stretch ahead."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4035
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Sacha Chevalier",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1807.png",
+  "edition": 1807,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sacha Chevalier"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I find myself staring at the patch of sunlight spilling across the floor, wondering if it ever gets old, this quiet way life moves in **Flufflopia**. My fur’s a little tousled today, like I’ve been chasing more thoughts than carrots. Nobody calls me by a tribe name or pins a label on me; **Sacha Chevalier** just drifts through days without a set job, and honestly, that’s what makes it fun and frustrating all at once. There’s this part of me, maybe wrapped up in echoes of old family stories, that hankers for something solid, but the world hums with tiny clicks of **MegaETH** payments, small flurries of $MEGA flipping hands in cafes and markets, and I’m happy slipping through those cracks, unseen ,just a soft blur trying to figure out where I land by nightfall. My eyes catch the glint of a threadbare scarf in the corner, a reminder that even without roots tethered deep, I’m wrapped in stories, some half-forgotten, some just beginning."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1807
+    }
+  ]
+}

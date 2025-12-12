@@ -1,0 +1,52 @@
+{
+  "name": "Samir Lotuswhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/794.png",
+  "edition": 794,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Samir Lotuswhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes, when the sun dips just right and paints the fields gold, I catch myself wondering if my slightly messy fur and crooked whiskers carry whispers of an ancient trail the **Lotuswhisker** line once traveled. It’s funny how no one really knows where I belong, not even me, since I’ve never been part of a tribe or city like most do in Flufflopia. Wandering between small jobs here and there keeps me connected to this wide, quiet world where things pulse just beneath the surface ,like the steady hum of the **MegaETH** network that everyone depends on, even if they don’t say it aloud. I like this small freedom, though. It’s unpredictable, and sometimes that uncertainty feels like the only real home I’ve got."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 794
+    }
+  ]
+}

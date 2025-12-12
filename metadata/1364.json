@@ -1,0 +1,52 @@
+{
+  "name": "Sadie Tunnelwhisk",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1364.png",
+  "edition": 1364,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Vintage Beauty"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sadie Tunnelwhisk"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes, the gray tint in my fur feels like a mirror of the cloudy sky outside the Burrow Borough, the part of **Flufflopia** where I’ve found my rhythm weaving through the quiet hollows. My name is **Sadie Tunnelwhisk**, and even though I don’t have a set job, hopping between odd errands around town keeps me tangled in stories and little dramas that never get boring. The way my ears twitch when I overhear folks talk about the old tunnels of our ancestors makes me wonder how much of that history shapes my unsteady path. I’m far from a traditionalist, but a soft pull toward those roots lingers, especially when I’m just sitting with a warm cup of dandelion tea and watching the rare sunbeam hit the worn leather strap of my satchel. There’s a subtle buzz from conversations about the **MegaETH** network ,tech whispers that sound as foreign as the fabled deep burrows once were ,yet I like thinking I’ll eventually find a way to bridge those worlds, paws in the earth and eyes on the next horizon."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1364
+    }
+  ]
+}

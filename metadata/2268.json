@@ -1,0 +1,52 @@
+{
+  "name": "Inga Glacierstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2268.png",
+  "edition": 2268,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Inga Glacierstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft weight of worn jeans and a loose, faded flannel reminds me of all the quiet afternoons spent wandering through the woods near **Flufflopia**. The silver tint to my fur catches the sun just right, a little nod to the river paths my ancestors once traveled, though I’ve never fully claimed their stories as my own. Sometimes it’s tricky, blending the old whispers with the easy freedom of today. Being **Inga Glacierstep**, without a fixed job or tribe, means I choose my own rhythm ,part dreamer, part wanderer ,sometimes sketching patterns inspired by the slow block confirmations on the **MegaETH** network, sometimes just staring at the horizon, wondering where the next step will take me. It's a subtle mix of restlessness and calm, but it feels like belonging, even if I’m still figuring out exactly where that belongs to."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2268
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Cami Boatleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2708.png",
+  "edition": 2708,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Cami Boatleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft crease in my worn jacket catches the morning light just as I gnaw on a patch of clover, thinking about how tangled my days can get without a proper rhythm. Sometimes, when the wind plays through my slightly messy brown fur and the edges of the forest shimmer with all those glowing vibes from the **MegaETH** network, I wonder if wandering without a tribe means I’m missing out or just carving my own path. There’s been whispers in the leaves about old family roots, but as **Cami Boatleaf**, I’m mostly just a rabbit figuring out where I stand in this ever-spinning world ,no fixed job, no clear label, just a string of small adventures and the quiet hope that one day, I’ll find a place that feels entirely like home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2708
+    }
+  ]
+}

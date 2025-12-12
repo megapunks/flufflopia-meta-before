@@ -1,0 +1,52 @@
+{
+  "name": "Neon Stardust",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4185.png",
+  "edition": 4185,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "The Dude-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "High Arch Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Neon Stardust"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft shimmer of neon blue in my eyes matches the faint glow of the city lights reflecting off the puddles where I hop. Sometimes I wonder how much of my restless spirit comes from the distant tales of my ancestors, even though I belong to no formal tribe here in **Flufflopia**. That sense of belonging to something bigger feels just out of reach, much like the fleeting signal of a **MegaETH** transaction speeding through this tangled urban maze. My fur might look a little messy after a long wander, but it’s a badge of all the small adventures and quiet moments spent chasing shadows and dreams. Without a fixed job, I drift here and there, blending in with the hum of the city while quietly piecing together a story that feels truly mine."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4185
+    }
+  ]
+}

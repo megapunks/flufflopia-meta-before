@@ -1,0 +1,52 @@
+{
+  "name": "Robin Snowridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2962.png",
+  "edition": 2962,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Snowridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft morning light filters through the thinning clouds as my paws sink into the damp earth just beyond Flufflopia’s edge. With a clump of morning dew on my slightly messy fur, I pause to watch the way the city hums quietly even before the bustle truly begins. It’s funny how my eyes, more hazel than gray, catch the skylight’s shimmer and remind me of the ancestors who roamed these lands long before the noisy corridors of **Flufflopia** glimmered with neon and spinning wheels of the **MegaETH** network. I don’t chase a fixed job; sometimes I’m a courier between nodes, other times just a spectator scribbling scraps near the neon signs. Somehow, that in-between place feels right ,a whispered secret from the past mixing with the pulse of the present in the heart of the city."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2962
+    }
+  ]
+}

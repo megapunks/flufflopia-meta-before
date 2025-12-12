@@ -1,0 +1,52 @@
+{
+  "name": "Mei Jadeleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3874.png",
+  "edition": 3874,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Manga Girl"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mei Jadeleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft weight of morning dew clings to the edges of my slightly tousled fur as I watch the sunlight dapple through the leaves. It’s the kind of quiet moment that reminds me why wandering without a fixed path feels like home, even if it means never quite belonging anywhere. My amber eyes catch flashes of green from the trees, making me think of long-gone times before **Mei Jadeleaf** ever hopped along these fields. Coins and favors slip through pockets like whispering breezes in **Flufflopia**, where even small kindnesses get registered on the **MegaETH** network, turning friendships into tiny, lasting lights. A loose thread in my collar reminds me I’m no city-bound creature, but a soft wanderer with no formal tribe, no grand title, just a restless heart and a knack for finding stories in forgotten corners. Sometimes I wonder if my ancestors' paws ever considered life beyond the burrow or if they too dreamed of crossing the horizon that now pulls me forward with every new step."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3874
+    }
+  ]
+}

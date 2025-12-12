@@ -1,0 +1,52 @@
+{
+  "name": "Alex Duval",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2150.png",
+  "edition": 2150,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Voidrunner-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Alex Duval"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That little flick of my ear always gives me away ,everyone calls me **Twitch** because no one can stop me from poking at things that might just hide the next big secret. I was born with fur dusted like early snowfall, and it’s those icy white patches that remind me I’m from nowhere special, but somewhere endless. Wanderlust lives in my bones, even if I never held a title or tribe to claim. Sometimes I sneak into the hidden webs of the **MegaETH** network, scanning for a hint of a forgotten token or a whispered story hiding like a shadow beneath the surface. The city might not have a name, but it hums with life ,neon flickering through my glassy eyes as I race through alleys softer than carrot patches and stranger than any daylight dream. Somewhere deep down, I guess I’m hunting for a place that feels less like floating and more like home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2150
+    }
+  ]
+}

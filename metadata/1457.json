@@ -1,0 +1,52 @@
+{
+  "name": "Nova Radiantcore",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1457.png",
+  "edition": 1457,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nova Radiantcore"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft patter of rain mingled with the gentle twitch of my whiskers as I gazed out from the worn bench tucked beneath a thinning branch of wildflowers. Stray strands of my messy fur glued to my damp cheeks, reminders of the restless breeze whispers from my ancestors, though nothing about **Nova Radiantcore** ever felt tied down, not by old roots or new paths. I’m floating somewhere between soft wishes and the adrenaline of uncertain days, drifting without a precise role, watching tiny threads of **$MEGA** flicker across the screens in nearby windows as deals and dreams hum quietly in the pulse of the city. Sometimes I wonder if my restless paws could ever settle, or if chasing the next unknown is what’s written in my flickering eyes. Even with no tribe or fixed purpose, there’s a kind of grace in living like a feather caught in the gentle swirl of a breeze that knows where it’s headed but never quite lands."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1457
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Devi Templeburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/381.png",
+  "edition": 381,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Devi Templeburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes, the soft twitch of my whiskers feels like a tiny rebellion against the smooth, buzzing world of **Flufflopia**. I've lost count of how many times my slightly messy fur caught the light just right, making me look like I belong on one of those flashy **MegaPunks** portraits, even though I don’t actually own any. Truthfully, I drift through days without a fixed path, bouncing between odd jobs and quiet moments that remind me of centuries-old burrows my ancestors once claimed. It’s strange feeling untethered in a place humming with **ETH** transactions and neon dreams, but I like that unpredictability. The faded stripes on my worn coat, once just a detail, now feel like a small badge of honor ,proof that I’m here, figuring things out, one soft, steady hop at a time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 381
+    }
+  ]
+}

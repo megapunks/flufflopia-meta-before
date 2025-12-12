@@ -1,0 +1,52 @@
+{
+  "name": "Jonas Bunreich",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3558.png",
+  "edition": 3558,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Street Ballad-Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jonas Bunreich"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the sun hits my slightly messy fur this morning makes me think about how different life is from the old tales my ancestors whispered under starlit skies. I’m not tied down by any tribe or fixed job, which can be thrilling and scary all at once. Wanderlust pulls me toward unknown paths, and some days the soft buzz from the distant **MegaETH** network makes me wonder if I should dive into the digital world rather than forage under real leaves. As **Jonas Bunreich**, a little rabbit with patchy ears and wide eyes always chasing something, I like to take things slow and figure out where I really belong before the city’s hustle gets the best of me. It’s that odd mix of feeling both completely free and quietly restless that shapes my days here, scattered between soft shadows and the promise of new sights to explore."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3558
+    }
+  ]
+}

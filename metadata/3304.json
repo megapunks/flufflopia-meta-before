@@ -1,0 +1,52 @@
+{
+  "name": "Jana Fuchsler",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3304.png",
+  "edition": 3304,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Voidrunner-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jana Fuchsler"
+    },
+    {
+      "trait_type": "Story",
+      "value": "There’s a quiet rhythm to watching the dawn spill over the fields, the way the sunlight brushes my slightly messy fur and turns my tired eyes gold. Living without a fixed job in **Flufflopia** means mornings like this are rare little gifts, moments to remind me why I even try to leave my burrow. I’m **Jana Fuchsler**, a rabbit who’s traded chasing roots and carrots for chasing chances  , no tribe to define me, just the gentle hum of the **MegaETH** network flowing through the world like secret veins of promise. Sometimes it feels like my ancestors would blink twice if they saw me now, fumbling with tiny fractions of $MEGA on some screen instead of foraging the old way, but a part of me still holds that quiet pride in the simple life they knew. For now, the wind carries the scent of wildflowers and possibility, and I can’t help but think that maybe, just maybe, the next roll of this city’s dice will be mine."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3304
+    }
+  ]
+}

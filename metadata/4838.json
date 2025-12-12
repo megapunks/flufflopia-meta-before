@@ -1,0 +1,52 @@
+{
+  "name": "Toshi Alleyecho",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4838.png",
+  "edition": 4838,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "TheGuy-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Slate Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Toshi Alleyecho"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Catching a breeze through my slightly tousled fur always feels like a tiny rebellion against the quiet hum of the **MegaETH** network weaving through every shadow of Flufflopia. Some call me **Fuzzy Toes**, a nod to the way my paws always seem to get tangled in the wildflower meadows near the riverbend. I never had a fixed job; chasing whims and small dreams suits me fine, especially when those dreams come wrapped in echoes from a past I only glimpse in sunlight and soil. Today I found a shiny leaf, almost like a forgotten coin, and imagined it trading hands in some distant market where ancestors might have bartered hope alongside **ETH** tokens. Life here makes room for soft adventures, and though the world nudges me toward something more solid, the easy scratch behind the ear of daydreams keeps me rooted in this simple wonder."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4838
+    }
+  ]
+}

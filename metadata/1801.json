@@ -1,0 +1,52 @@
+{
+  "name": "Mathis Lepin",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1801.png",
+  "edition": 1801,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "ROUGE Lady- Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Warm Sharp Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mathis Lepin"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of the forest floor beneath my paws reminds me how little direction I’ve ever had ,no tribe, no steady job, just the wanderer mathis lepin, drifting through Flufflopia’s quiet edges. My fur is a bit ruffled today, dusted with shadows from the tall pines, and those elusively searching green eyes of mine catch every flicker of light like a memory chasing its own tail. Sometimes I wonder if my ancestors, who might have been storytellers or wanderers themselves, left behind more than just this restless feeling. Navigating the small exchanges and promises that flow unseen across the **MegaETH** network feels like an invisible dance in the background of my days, especially when I scrape together a few fractions of $MEGA to trade for fresh carrot bundles or a warm spot to nap. Flufflopia isn’t always certain or clean like the fields where rabbits once thrived, but it’s my quiet rhythm, and I move through it, learning to lean into the unknown without losing the softness of who I am."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1801
+    }
+  ]
+}

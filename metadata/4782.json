@@ -1,0 +1,52 @@
+{
+  "name": "Miko Moonlantern",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4782.png",
+  "edition": 4782,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Chili-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Vintage Beauty"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Aqua Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Miko Moonlantern"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight catches the soft tufts of fur by my ears, casting a golden glow that makes me feel a little less tangled inside. The day’s quiet hum in **Flufflopia** always pulls me toward the garden, where I dig around, pretending I’m unearthing secrets left by my ancestors. My name is **Miko Moonlantern**, though I rarely introduce myself outright ,names here float like fireflies, catching you when you least expect it. I’m not tied down to any tribe or title, which means the world feels both wide and a little empty sometimes, like a puzzle missing a piece I’m not sure I’m meant to find.\n\nI wear a sweater knitted from faded blues and greens, a reminder of home without the pressure of belonging. My eyes, a calm mix of grey and honey, watch the buzzing leaves as a few cents of **ETH** slip quietly from my pocket, a small gesture sent to support a shared garden project on the **MegaETH** network. Sometimes I wonder if the roads my ancestors hopped across under moonlight still ripple beneath the city’s modern hum, if their courage seeps through these soft paws in moments when I feel tethered between wanting to settle down and needing to keep wandering."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4782
+    }
+  ]
+}

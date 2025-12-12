@@ -1,0 +1,52 @@
+{
+  "name": "Nate Highrise",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1732.png",
+  "edition": 1732,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nate Highrise"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The weight of my slightly messy fur and tired eyes doesn’t always tell the story I want. It’s been one of those days wandering the edges of Flufflopia, unsure if I’m chasing something or just running in circles. The buzz from the distant markets filled with whispers of **$MEGA tokens** feels like a different language altogether, one I’m still learning to understand but don’t quite belong to yet. Sometimes I wonder if my ancestors, the quiet ones who worked the soil and spoke in soft huddles under moonlight, would recognize the strange, digital horizon I’m drifting toward. Still, I keep moving, a soft-natured wanderer named **Nate Highrise**, carrying a loose hope that one day this uncertain path will feel like it’s truly mine."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1732
+    }
+  ]
+}

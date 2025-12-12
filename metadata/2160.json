@@ -1,0 +1,52 @@
+{
+  "name": "Inès Beaumont",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2160.png",
+  "edition": 2160,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Inès Beaumont"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun feels warm on my fur even if the wind has that crisp edge of early morning. My oversized sweater, a little threadbare at the cuffs, always reminds me of quieter days when I wandered through fields instead of city streets. It’s funny how life winds up here in **Flufflopia**, far from any tribe or roots, just me  , **Inès Beaumont**  , trying to figure out if I’m more city creature or wanderer at heart. People say my hazel eyes hold a softness, but they don’t know how fiercely I guard the space where dreams and doubt meet. I’m no corporate rabbit; my days slip between odd jobs and sketching ideas that might one day take flight on the **MegaETH** network, a pulse of future hopes I’m only just learning to trust. Between this and tangled thoughts about where I come from, every step feels like a quiet rebellion and a tender invitation all at once."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2160
+    }
+  ]
+}

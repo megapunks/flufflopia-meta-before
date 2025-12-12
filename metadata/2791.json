@@ -1,0 +1,52 @@
+{
+  "name": "Sami Creekfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2791.png",
+  "edition": 2791,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sami Creekfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the weight of undefined purpose feels heavier than the earth beneath my paws, but there’s a quiet charm in just wandering without a fixed course. The soft tufts of my fur, ruffled by an indifferent breeze, catch stray crumbs of sunlight as I muse on the whispers of my ancestors, those long-gone carpenters who shaped wood with care and steadiness. Here in the open fields of **Flufflopia**, I’m just **Sami Creekfur**, a shaggy-eyed wanderer who doesn’t quite fit a mold but never lacks wonder. The rhythm of the **MegaETH** network hums faintly through the grass, reminding me the world moves even when I’m still ,sometimes that’s enough to keep going, even if the next hop is unknown."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2791
+    }
+  ]
+}

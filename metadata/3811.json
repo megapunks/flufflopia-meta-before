@@ -1,0 +1,52 @@
+{
+  "name": "Ping Cloudtail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3811.png",
+  "edition": 3811,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Lipstick Rose-Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Sad Curve"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ping Cloudtail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Warm sunlight slipped through the cracked window, catching the faint scatter of gray and white in my fur. Sometimes I wonder if the soft messiness of my coat reflects the way my thoughts wander ,here one moment, drifting somewhere else the next. Around **Flufflopia**, nobody really pins me down with titles or jobs. I’m just **Ping Cloudtail**, known for being a little unpredictable, the kind of rabbit who picks up odd tasks and moves with the breezy rhythms of the city, never quite tied to a long-term plan. I like the hum of daily life around the **MegaETH** network, how it quietly stitches tiny promises between neighbors, a gentle kind of trust that never feels forced. Sometimes when I sit still enough, I catch the faint echo of ancestors who once lived with clearer direction, but here in this soft, shifting world, I’m free to write my own kind of story, fur ruffled, heart unbound, and eyes open wide to what might come next."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3811
+    }
+  ]
+}

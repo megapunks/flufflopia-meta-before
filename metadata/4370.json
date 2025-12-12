@@ -1,0 +1,52 @@
+{
+  "name": "Frieda Bergpfote",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4370.png",
+  "edition": 4370,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Frieda Bergpfote"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the sun hits my slightly messy fur makes the morning feel softer somehow. You’d think living without a fixed job would mean I have all the time in the world, but ears twitching and twitchy paws tell a different story. Sometimes I catch myself wishing I belonged somewhere, like a proper tribe or a bustling city, but being **Frieda Bergpfote**, drifting through Flufflopia, free as the wind ,that’s my kind of life. I don’t wear fancy collars or badges like some, just my worn scarf that smells faintly of wild carrot fields, a small but steady reminder that I'm here, now. Payments for tiny favors or shared secrets glide silently through the **MegaETH** network all around me, keeping trust ticking softly like the beat of my own heart. It’s strange to think my ancestors might have thrived on a steady path, but me? I’m happy tracing my own, patchy and full of small, perfect moments just like the ones this morning brings."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4370
+    }
+  ]
+}

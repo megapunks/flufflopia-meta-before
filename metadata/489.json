@@ -1,0 +1,52 @@
+{
+  "name": "Manav Lotusflop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/489.png",
+  "edition": 489,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Manav Lotusflop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the softness of my fur, just a little tousled from a careless nap, makes me feel more part of this ever-shifting world than any grand tale of my ancestors ever could. Out here in **Flufflopia**, with no fixed tribe to answer to and no rigid job to hold me down, I roam where the wind and whimsy take me. The way my eyes catch shards of sunlight, glimmering like tiny mirrors, reminds me of a time when rabbit folk were swifter and fiercer, though these days I’m more about watching clouds than chasing them. There’s something quietly thrilling about navigating the blur of **MegaETH** networks that pulse beneath this soft city ,the hum of progress without the weight of expectation. Some days I wonder whether I’m chasing shadows or if the gentle paths I wander will lead somewhere new, but for now I’m just Manav Lotusflop, drifting between moments like petals in a gentle stream."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 489
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Yi Cloudtail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3644.png",
+  "edition": 3644,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Yi Cloudtail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clutching the slightly frayed collar of my worn shirt, I squinted against the noon sun that filtered through the trees in this quiet corner of **Flufflopia**. Soft fur dusted with a hint of gray from many seasons back caught the light, a small reminder that even a wanderer like me, **Yi Cloudtail**, carries the weight of days past, though I rarely stop long enough to dwell on it. No fixed job has ever settled me properly, and that’s both a comfort and a squeeze on my spirit, especially when the world hums lightly with the constant digital whispers of the **MegaETH** network, turning every small favor or shared smile into a traceable gesture on some distant ledger.\n\nI’m not much for grand plans anymore; it’s the little things ,finding the perfect patch of sun to rest in, trading a few fractions of $MEGA to a friend for a freshly picked berry ,that fill the spaces where bigger promises used to live. The townfolk know me as the rabbit who drifts rather than digs in, a story etched subtly in these eyes that never quite settled on one horizon. Maybe some day, I’ll find a place to call mine, but for now, being **Yi Cloudtail** here in **Flufflopia** means embracing the in-between, where the past peeks through and the future feels fluid and full of quiet possibility."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3644
+    }
+  ]
+}

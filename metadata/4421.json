@@ -1,0 +1,52 @@
+{
+  "name": "Ren Shinytail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4421.png",
+  "edition": 4421,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ren Shinytail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight splashes through the leaves, catching on the slight curve at the tip of my ear and the subtle dimples where my fur gets a little scruffy after a long day outside. Sometimes I wonder if anyone notices how the light makes my silver tail glint ,maybe a little like one of those shiny tokens from the **$MEGA** traders buzzing through the **MegaETH** network. Not that I’m a trader myself; drifting without a fixed job means a lot of moments spent counting the warmth of soft grass or chasing the flicker of shadows, trying not to get tied down by anything too serious. There’s a pull sometimes, whispering from the past, telling me about the tribes that roamed these fields before all this. I’m no part of that history, but I carry a bit of it in my restless paws, always curious, always moving. **Ren Shinytail** seems like a name meant for the kind of rabbit who’s always one step away from the next small adventure, even if she’s just sitting quietly under a tree in **Flufflopia** waiting for the breeze to tell a new secret."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4421
+    }
+  ]
+}

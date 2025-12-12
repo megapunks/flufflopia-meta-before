@@ -1,0 +1,52 @@
+{
+  "name": "Yani Boatleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2666.png",
+  "edition": 2666,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Lipstick Rose-Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Vintage Beauty"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Aqua Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Sad Curve"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Yani Boatleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft morning light catches in my slightly messy fur as I fumble with the knot on my worn scarf. There’s a familiar knot of anxiety tied up in me too, wondering if today I’ll find some work or just wander through another lazy day in **Flufflopia**. My green eyes flicker with a half-smile at the thought that even without a fixed job, this uncertain rhythm is kind of my thing. There’s an old whisper from my ancestors that hints I should settle, but I like how things crackle quietly like the **MegaETH** network ,small promises and little favors flowing unseen, keeping the day moving. Sometimes I imagine slipping through it all, a soft undefined rabbit in a city that demands more certainty, but for now, I’ll just keep stepping forward, letting the breeze comb through my fur and maybe stumble onto a tiny bit of ETH by lunchtime."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2666
+    }
+  ]
+}

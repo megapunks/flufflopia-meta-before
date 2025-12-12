@@ -1,0 +1,52 @@
+{
+  "name": "Robin Cloudridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2180.png",
+  "edition": 2180,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Cloudridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Soft fur tangled slightly from chasing winds, I caught a glimpse of myself in the still water by the old oak. No tribe claims me, just the magic of wandering through open meadows and moonlit paths. Calling me **Cloudy Whiskers** wasn’t just a joke from the neighbors ,it fits the light sparkle in my eyes when I dream about distant horizons or the forgotten tales whispered by my ancestors. Sometimes I wonder if those ancient whispers shaped this restless flutter inside me, or if it’s just the thrill of whatever comes next.\n\nTrading roots for scattered gigs, I bounce from moment to moment like the unpredictable currents of the **MegaETH** network that some of the tech-savvy bunnies rave about. Though my pockets don’t hold much **ETH**, the wild chase feels like a secret game with every sunrise. There’s a quiet pride in being a nomad of this fluffy world, and while I’m no expert at planting deep, I keep my spirit warm with soft memories and the hope that wherever I land, I’ll find a patch of sun just for me."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2180
+    }
+  ]
+}

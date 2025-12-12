@@ -1,0 +1,52 @@
+{
+  "name": "Sasha Dunkelwald",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/41.png",
+  "edition": 41,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sasha Dunkelwald"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes when the sun hits the grass just right, it feels like the whole world is holding its breath. That glow makes my slightly messy fur look almost golden, though I know my big, restless eyes tell a different story. Living without a tribe is strange in **Flufflopia**, but it suits me ,sometimes I’m **Sasha Dunkelwald**, the runner who chases quiet corners of the glen, other times just a shadow fading under the moon. The old tales of my ancestors whisper in the breeze, reminding me that roots can be felt even without chains or clans. Lately, I’ve been thinking about how the **MegaETH** network connects us all in ways older than spoken words, like an unseen web of tiny debts and favors. Maybe that’s enough to keep a lone rabbit like me tethered somewhere between past and future."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 41
+    }
+  ]
+}

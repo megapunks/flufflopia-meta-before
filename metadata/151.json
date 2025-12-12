@@ -1,0 +1,52 @@
+{
+  "name": "Saga Whitesummit",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/151.png",
+  "edition": 151,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Saga Whitesummit"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds brushed lazily over the tips of my ears, their soft shadows slipping across the light dusting of gray in my otherwise white fur. Patchy but tidy enough, some might say, for **Saga Whitesummit**, a rabbit who drifts through Flufflopia without a fixed job or tribe to claim. Today, the little bustle of trading $MEGA for tiny handcrafted trinkets was quieter than usual, which gave me time to think about the long hours I spent lately watching the flickering listings on the **MegaETH** network, wondering if my ancestors, who roamed far wilder meadows, ever imagined a world where magic ticked through digital pulses. Sometimes I feel caught between those old whispers and the humming present, a soft undefined restlessness that pulls me forward and tugs me back all at once. My eyes, a gentle hazel that hints at sleepy afternoons in dappled shade, catch the light differently when I’m lost in thought ,like they’re holding onto a secret I haven’t quite told myself yet."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 151
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Liv Coldstream",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1069.png",
+  "edition": 1069,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Liv Coldstream"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of my loose cream sweater brushing against the worn wooden bench feels like the only solid thing in a day full of shifting moments. I stare out at the scattered patches of tulips in the meadow, the way their petals catch the light reminds me of old stories whispered by my ancestors, though I’ve never quite belonged in any tribe. Sometimes, that feels like freedom and other times, a quiet ache. As **Liv Coldstream**, someone who drifts without a fixed job or label, I’ve learned to read the subtle language of the city’s heartbeat, where transactions slip through the veins of the **MegaETH** network, moving softly like a breeze among friends and strangers. My eyes catch a glint from the pocket where I keep a few fractions of $MEGA, not to boast but as a reminder that even in a world that changes too fast, small things hold steady."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1069
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Jamie Streetstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1663.png",
+  "edition": 1663,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jamie Streetstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the dawn light brushes over my shaggy, weathered paws makes me think about how long it’s been since I wandered the mossy forest edges surrounding **Flufflopia**. There’s a quiet kind of magic in these trees, and I swear sometimes I catch whispers from the old legends my ancestors left behind ,about sky-high carrot towers and the secret dance of twilight paws. Living without a fixed job means I’m more like a river in spring, flowing where the day takes me, carrying bits of old folk tales and new rhythms. I tie a loose leaf to my ear, a little badge of the “wild stray runner” look, the local way to say you’re a free spirit with a story tucked inside your fur. Jamie Streetstep, they call me ,sometimes with a knowing nod, like they understand the restless pulse beneath soft eyes that always scan the horizon for the next adventure or whisper of a $MEGA token hiding in a moss patch. It feels strange yet good, the balance between the tales I carry and the life I’m making without a tribe, just a lone rabbit chasing shadows and dreams under the vast Flufflopian sky."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1663
+    }
+  ]
+}

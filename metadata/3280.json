@@ -1,0 +1,52 @@
+{
+  "name": "Sasha Howlingwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3280.png",
+  "edition": 3280,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sasha Howlingwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Soft fur ruffled by the morning breeze, a splash of dirt on my whiskers from yesterday’s little adventure. Light blue eyes stare past the clouds, tracing the intricate dance of a leaf drifting down. It strikes me how different this feels from the old stories whispered in my dreams, those tales from ancestors whose footsteps I never heard but somehow follow. Lately, I float through the meadows without a fixed path or tribe, just the quiet hum of the world around me and my own restless heart. **Sasha Howlingwind** doesn’t chase tradition or labels like some rabbits back then. Instead, I watch the gleam of a small, glowing screen someone dropped near the berries and think about how easy it is to exchange a few fractions of **ETH** for a fresh snack, how the **MegaETH** network pulses silently beneath the surface of everything we do. It feels like a strange new kind of magic that’s less about the past and more about the here and now. My fur is often a mess because I don’t bother with fancy grooming ,there’s comfort in being soft-edged and a little wild, a lot like how I keep steering my days: gentle but untamed."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3280
+    }
+  ]
+}

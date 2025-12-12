@@ -1,0 +1,52 @@
+{
+  "name": "Jori Winterfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/348.png",
+  "edition": 348,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jori Winterfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fur still a little tousled from the morning breeze, I traced the fading paths of old leaves beneath my paws, wondering if my restless soul would ever settle in one place. There’s a softness to being in **Flufflopia**, where the sun always seems to play on the edges of the world, but the pull of wandering never quite loosens its grip. The faint shimmer of the **MegaETH** network pulses somewhere beyond the hills, hinting at a future where coins like **$MEGA** might finally let me fund the little comforts I crave. Sometimes, I catch myself staring into the dusty streaks that catch in my lashes and wonder if the ancestors I never met ever felt this restless too. Still, sprigs of thyme and clover in my coat remind me I'm more than just a wanderer ,maybe someone who belongs before they even know where."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 348
+    }
+  ]
+}

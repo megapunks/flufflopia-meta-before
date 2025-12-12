@@ -1,0 +1,52 @@
+{
+  "name": "Lian Moonflake",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/691.png",
+  "edition": 691,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sailor Fuko girl- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "No Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lian Moonflake"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds drift lazily above while my soft, slightly messy fur catches the gentle breeze, a reminder that I’m not made for fuss. Somewhere deep inside, there’s a quiet pull from ancestors who might have hopped through forest shadows, but now I find my rhythm in the gentle chaos of **Flufflopia**, where my days unfold without any fixed job or rigid plans. Sometimes I catch myself watching the old timers smile about the legendary **MegaPunks** era, those playful days weaving luck and daring through the glowing threads of the **MegaETH** network. It’s funny how one can feel connected and untethered at once. My wide, curious eyes trace each passing moment with a soft wonder that’s mine alone, and for now, that feels like enough."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 691
+    }
+  ]
+}

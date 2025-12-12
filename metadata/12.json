@@ -1,0 +1,52 @@
+{
+  "name": "Runi Moonflake",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/12.png",
+  "edition": 12,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Runi Moonflake"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight squeezes through the leaves just right, making my soft gray fur shine with hints of silver, like a whisper from my woodland ancestors who hopped through quieter times long before me. It’s funny how I don’t belong to any tribe in this buzzing world of **Flufflopia**, yet I carry a bit of their calm wherever I wander. Some people ask why a rabbit like me, **Runi Moonflake**, seems so restless when the meadows stretch endless. I figure maybe it’s that spark inside, the kind that keeps me chasing whatever the day throws my way without a fixed path to follow.\n\nThe worn little scarf I wrapped around my neck feels warmer somehow when I’m near the old community market, where colors bounce off every stall like a happy dance. I trade small handmade crafts for stories and a smidge of **ETH** sometimes, enough to keep my pockets bright without too much fuss. Though I have no steady job and my days drift like fluffs on the breeze, I cling to the hope that somewhere between these lively streets and the quiet rustle of leaves, I’ll find a place that feels like more than just a passing moment."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 12
+    }
+  ]
+}

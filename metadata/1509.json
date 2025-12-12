@@ -1,0 +1,52 @@
+{
+  "name": "Olivia Rooftopflop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1509.png",
+  "edition": 1509,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dream Lady"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Olivia Rooftopflop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way sunlight catches my slightly messy fur makes me forget for a moment that I’m just figuring things out in this vast world of **Flufflopia**. Some days I wander with no fixed purpose, which suits someone like me ,**Olivia Rooftopflop** ,who’s never quite settled on what her main job should be. I wear a faded scarf I found in a quiet corner once, a little reminder that even without a tribe, there's a thread of history tangled beneath the soft, uncertain edges of who I am. Sometimes I imagine what my ancestors might think of me dabbling in these new-fangled digital markets, tossing around small bits of **ETH** like casual magic, but mostly I just enjoy the freedom of crafting my own path. It’s a strange, beautiful balance between the old and the new, between the past’s steady roots and today’s playful scatter."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1509
+    }
+  ]
+}

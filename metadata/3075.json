@@ -1,0 +1,52 @@
+{
+  "name": "Nina Icepaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3075.png",
+  "edition": 3075,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Chili-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nina Icepaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The chill in my fur reminds me that the world outside is wide and waiting, even if my heart hesitates. Scruffy ears twitch at every crack of twig or rustle in the frost, while my pale blue eyes search for something steady amid the blur. I’m **Nina Icepaw**, no title or tribe to bind me, just a soft, wandering soul in this wild landscape. There’s a quiet pride in moving through the snow like this, untethered but aware, carrying the flickering echoes of ancestors who never stayed still either. Sometimes the hum of the **MegaETH** network in distant cities mingles with the whispering woods and makes me wonder what it means to belong when every day feels like a fresh chance to start.\n\nClumsily stitching together warmth from worn threads and sharper instincts, I tiptoe between what’s familiar and what beckons beyond. My fur is no polished coat, but it’s mine ,messy, a little wild, just like the dreams I chase even when they don’t always fit. The stories of the bold **MegaPunks** drift through conversations like sparks, and maybe there’s a bit of that luck and change in me too, though I move quietly, not for show but for the simple joy of the next breath, next step, next small miracle beneath the endless sky."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3075
+    }
+  ]
+}

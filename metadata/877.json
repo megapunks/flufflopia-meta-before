@@ -1,0 +1,52 @@
+{
+  "name": "Amir Dunehopper",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/877.png",
+  "edition": 877,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Amir Dunehopper"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the sun hits my whiskers makes me feel like I’m glowing from the inside out, even if my fur is still a bit messy from sleeping in. People around here call me **Amir Dunehopper**, though my closest friends just stick to **Dustfoot** ,a nod to those dusty little paws I get after wandering the outskirts of Flufflopia all day. There’s something about being untethered without a fixed job that lets me mix the old and new; my eyes carry a spark I think my ancestors once had when they chased secrets beneath the dunes. I’m not part of any tribe, but that doesn’t mean I wander alone. Between exploring hidden nooks and swapping tales under starlit skies, I sometimes muse about how Flufflopia’s pulse rides a quiet rhythm, like the subtle hum of the **MegaETH** network supporting bustling trade without anyone fussing over it. I might not have fancy collars or riches in shiny $MEGA coins, but the freedom to pick where and when to hop is worth every crumb dropped along the way."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 877
+    }
+  ]
+}

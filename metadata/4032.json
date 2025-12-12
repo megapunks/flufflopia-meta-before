@@ -1,0 +1,52 @@
+{
+  "name": "Cosmo Dockstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4032.png",
+  "edition": 4032,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Cosmo Dockstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes it feels like my two-tone fur and the tired shoes I never quite replace are the only things grounding me when the world around **Flufflopia** spins too fast. Chasing odd jobs and odd ideas keeps me foxed but strangely free. I’m **Cosmo Dockstep**, which sounds more poet than rabbit, but hey ,I’m figuring it out every day. I lean on the subtle hum of the **MegaETH** network sometimes, not because I’m a tech wizard, but because it offers quick moves when sticky situations come knocking. My ancestors whispered of a life tied to the earth, but I’m tangled in circuits and neon lights, finding my own rhythm between those roots and the here and now. A twitch of my whiskers, a slow blink ,it’s just enough to remind me I’m still the same rabbit underneath, figuring out how to hop in places no map has drawn yet."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4032
+    }
+  ]
+}

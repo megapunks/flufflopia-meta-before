@@ -1,0 +1,52 @@
+{
+  "name": "Orion Orbitwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1195.png",
+  "edition": 1195,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Orion Orbitwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Paws twitching in the soft earth beneath the glimmering moonlight, the slight messiness of my fur whispers of late nights spent wandering Flufflopia's wild meadows, chasing fragments of old legends. They say the eyes of **Orion Orbitwhisker** carry the chill of starlit journeys, a sparkle called the “Night’s Tender Core” by the elders, as if every glance could weave a tale or unlock a secret waiting in the night. Life without a fixed job means I’m a collector of moments rather than coins, drifting between shadow and light just like the proud ancestors once said we would ,those who roamed free beneath uncharted skies. Though there's no tribe to bind me, I carry the soft pulse of the world’s quiet magic in my heart, a gentle rebellion blooming in my thoughts about belonging and freedom. Sometimes, while curating curiosities for a friend dabbling in **$MEGA** tokens, I wonder if the vast web of the **MegaETH** network will ever capture this feeling ,or if some things are meant to remain wild, like my restless spirit."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1195
+    }
+  ]
+}

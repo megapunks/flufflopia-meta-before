@@ -1,0 +1,52 @@
+{
+  "name": "Zara Rooftopflop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1244.png",
+  "edition": 1244,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Zara Rooftopflop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch my reflection in the rain-spotted window and wonder how this slightly crooked ear and faded tuft of fur have become part of me, part of the quiet rhythm I live by. Out here in the soft light of **Flufflopia**, where every small exchange hums on the **MegaETH** network beneath the surface, I stroll without a fixed direction or job, letting the day choose me instead. There’s a gentle freedom in not belonging to any one tribe or plan, though sometimes that leaves an odd kind of emptiness. **Zara Rooftopflop** isn’t a name signed in grand registries, but it’s mine, marked by subtle scrapes from climbing old rooftops and dreams that flutter like whispered legacies. Between the mix of soft fur and the pull of scattered stories, I carry just enough of my past to keep me grounded while chasing the uncertain sparkle of what I might become."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1244
+    }
+  ]
+}

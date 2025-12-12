@@ -1,0 +1,52 @@
+{
+  "name": "Hugo Morel",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2227.png",
+  "edition": 2227,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Hugo Morel"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight flickers through the soft mess of fur on my ears as I crouch by the creek, tracing the ripple patterns with my whisker twitch. The old tales my ancestors whispered, calling this trickle a \"silver thread beneath the green,\" never felt more alive here in **Flufflopia**. Somehow the quiet hills echo a restless hum lately, like the subtle shifts of the **MegaETH** network ,always moving, unseen but shaping everything. Without a fixed job, bouncing between odd gigs feels like living in a woven tapestry where each thread is a scratchy hope or a small kindness. I tug gently at the worn lapel of my jacket, a remnant from a friend who swore it brought luck like the legendary **MegaPunks** once did, a tiny talisman for someone still figuring out where they belong. The world outside hums with connection, but inside this soft fur and these wandering thoughts, it’s the search for a quiet place between belonging and endless wander that makes all the difference."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2227
+    }
+  ]
+}

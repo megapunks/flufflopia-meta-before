@@ -1,0 +1,52 @@
+{
+  "name": "Tara Lanternhop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/646.png",
+  "edition": 646,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Tara Lanternhop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Leaves crunch softly underfoot as I hop along, my fur a little tousled after a breezy afternoon nap. The sunlight catches in my slightly crooked whiskers, making me feel like a bit of a wanderer even on familiar paths. Life without a fixed job can be strange in **Flufflopia**, but there’s freedom in not being tied down, even when the pull of something steady tugs at me. My name is **Tara Lanternhop**, though some days I wonder whether I’m more of a free spirit or just drifting, caught between the quiet traditions of those long-gone forest ancestors and the constant hum of the world weaving tiny deals through **MegaETH**. Sometimes I think if I could just stitch those threads together, I might find where I really belong. Until then, I keep my paws ready for whatever the day might bring, just a rabbit with no clear path but plenty of soft earth beneath me."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 646
+    }
+  ]
+}

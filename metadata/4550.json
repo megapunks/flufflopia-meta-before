@@ -1,0 +1,52 @@
+{
+  "name": "Mei Rainstreet",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4550.png",
+  "edition": 4550,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Marinie Quinn- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dream Lady"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Joker"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mei Rainstreet"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Soft sunlight skims over the tips of my slightly tangled fur as I shuffle through the quiet paths of Flufflopia, the city where I’ve never quite settled into any role. Pockets of stories sometimes slip from strangers’ lips and I catch myself wondering about my place beyond these fleeting moments ,no fixed job, no clear tribe, just Mei Rainstreet, a rabbit with more questions than answers. The faint hum of the **MegaETH** network buzzes in the background, as payments and small favors ripple silently through the city, tying everyone together in a web I’m still learning to navigate. My bright eyes often reflect that quiet curiosity, sometimes weighed down by the gentle ache of ancestral roots I sense but barely understand. Yet, with a worn jacket wrapped a little too tight and a heart nudged by possibility, this uncertain life feels strangely like home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4550
+    }
+  ]
+}

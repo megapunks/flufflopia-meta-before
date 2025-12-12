@@ -1,0 +1,52 @@
+{
+  "name": "Rho Modulebun",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/824.png",
+  "edition": 824,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rho Modulebun"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the light hits my slightly messy fur makes me think about those long days running around **Flufflopia**, trying to snag a few honest bites without feeling like I’m chasing my own shadow. Sometimes, I catch my reflection in a puddle and see these careful, curious eyes that hardly match the carefree vibe I put on when weaving through the busy paths of the city. Being **Rho Modulebun**, with no real tribe to call home or fixed job to hold onto, means every day carries this happy uncertainty that keeps me on edge and sort of alive in a way my ancestors would find unfamiliar. There’s a quiet pull inside me, a mix between wanting to just settle down and the thrill of endless possibilities, especially when I think about trading a few $MEGA tokens I stumbled upon while hopping around the open markets downtown. The city’s pulse feels so immediate and real when I’m right there in it, just me, a bit of fur out of place, and the weight of being part of something larger than any simple label could ever capture."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 824
+    }
+  ]
+}

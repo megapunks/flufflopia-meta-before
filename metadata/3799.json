@@ -1,0 +1,52 @@
+{
+  "name": "Alex Weidenfell",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3799.png",
+  "edition": 3799,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Chili-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Alex Weidenfell"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That jittery itch in my paws always kicks in when the dusk softens over Flufflopia's wavy grasslands, making everything shimmer like a secret whispered just for me. Wearing this faded, slightly tattered coat makes me look like one of the old stories, a kind of grassroots explorer no one quite bets on ,something the wiser elders call \"wind-woven garb,\" as if it’s stitched from the breath of long-gone ancestors. Nobody out here knows what my next gig will be, which fits the rhythm of my unpredictable days quite well; I’m **Alex Weidenfell**, just a wanderer without a tribe, always chasing the thrill that comes from suddenly spotting a **MegaPunk** character glitching through the lavender haze. The quiet hum of the **MegaETH** network pulses beneath the wildflowers, a reminder that even the loners are part of something bigger, something almost alive. Sometimes I wonder if my restless feet belong to me or if they’re inherited echoes from a distant story ,maybe my great-grandfur, a forgotten adventurer who once danced with shadows under stranger moons."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3799
+    }
+  ]
+}

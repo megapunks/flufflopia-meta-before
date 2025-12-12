@@ -1,0 +1,52 @@
+{
+  "name": "Beta Dockstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4015.png",
+  "edition": 4015,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Beta Dockstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch my reflection in a puddle and wonder who this scruffy-eared rabbit really is beneath the chipped fur and half-stitched jacket. The streets of **Flufflopia** never slow down, even when I feel like I’m trailing behind my own footsteps. I've drifted through more odd jobs than I can count, no fixed role that fits just right, but plenty of chances to trade a few fractions of **$MEGA** here and there, thanks to the quiet threads of the **MegaETH** network keeping promises invisible to most eyes. Grandma told stories of ancestors who ran with purpose and pride, something I reckon I’m still figuring out. For now, I’m Beta Dockstep, a soft-spoken wanderer with a twitchy nose and a loose grip on what tomorrow might bring."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4015
+    }
+  ]
+}

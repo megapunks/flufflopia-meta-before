@@ -1,0 +1,52 @@
+{
+  "name": "Robin Stonecliff",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4505.png",
+  "edition": 4505,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Stonecliff"
+    },
+    {
+      "trait_type": "Story",
+      "value": "There’s a quiet thrill in the way my fur catches the light during early morning hops, that soft shimmer that the old Flufflopians called the “Dawn’s Whisper.” Every patch on my slightly messy coat feels like a tiny story of wandering and discovery. Some days, when I pause by the glistening creek, I let my thoughts drift to the hidden trails my ancestors might have explored, even though I belong to no tribe in **Flufflopia**. Being **Robin Stonecliff**, without a fixed role or bound traditions, means I get to shape my own path ,a little unpredictable, sure, but alive with possibility. Sometimes, when the chatter of the town hums like the buzzing nodes of the **MegaETH** network, I wonder if my roots could sync with these new rhythms, or if I’ll always be a lone rabbit chasing shadows between the logs of history. Yet, despite the unknown, there’s something freeing in this in-between space, like holding a shimmering token of chance in my paw, waiting for the perfect moment to spend it."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4505
+    }
+  ]
+}

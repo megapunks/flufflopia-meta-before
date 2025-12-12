@@ -1,0 +1,52 @@
+{
+  "name": "Haru Towerlight",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4447.png",
+  "edition": 4447,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Chili-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Haru Towerlight"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sunlight feels warm on my whiskers as I hop across the soft mossy ground, thoughts swirling about like leaves in a gentle breeze. Wearing that slightly wrinkled blue scarf I love, I sometimes wonder if my loose, untamed fur reflects more than just my lazy mornings ,it feels like a small rebellion against all the structured lives in Flufflopia. Even though I don’t belong to any tribe or hold a steady job, being **Haru Towerlight** gives me this quiet kind of freedom that city bunnies might envy. Sometimes I catch myself drifting toward old stories of distant relatives, who thrived in tight-knit clans, but my heart’s too restless for that kind of certainty. Trading a few scraps of my time for **ETH** here and there, I keep things loose, knowing I’ll always be chasing whatever feels alive and real, not just some token promise."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4447
+    }
+  ]
+}

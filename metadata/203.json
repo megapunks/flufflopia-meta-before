@@ -1,0 +1,52 @@
+{
+  "name": "Kiran Festivalear",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/203.png",
+  "edition": 203,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "The Dude-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "High Arch Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kiran Festivalear"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes it feels like my soft, slightly messy fur and those wide eyes miss the finer details when I’m dreaming up something new. I’m **Kiran Festivalear**, wandering through Flufflopia without a fixed path or tribe to define me, but that’s kind of the point. The quiet buzz of the **MegaETH** network trickling through the air is faint, only something I catch because I’m always curious, not because I ever really chase the tokens or trends. I tend to watch the world as it moves, letting its rhythm shape my day more than any job or schedule could. Maybe my ancestors would have called me a drifter, although I see it as a kind of freedom, an open invitation to find joy in unexpected places without the weight of expectation pressing down on me."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 203
+    }
+  ]
+}

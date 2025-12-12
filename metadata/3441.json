@@ -1,0 +1,52 @@
+{
+  "name": "Sami Cloudridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3441.png",
+  "edition": 3441,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "TheGuy-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Slate Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sami Cloudridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Crunching softly on a sprig of clover while watching the sunset blur into the fields, it hits me that there’s nowhere else I’d rather be in **Flufflopia**. The slight scruff around my ears and the half-stitched-up patch on my favorite vest don’t really say “professional” but somehow that’s perfectly fine in a place like this. My days drift between odd jobs and quiet moments, tucked away from any tribe or label  , just me, **Sami Cloudridge**, figuring out what soft steps I want to take next. Sometimes I think about the stories of my ancestors who raced through forests chasing the wind, but today’s pace feels just right. The faint hum of the **MegaETH** network spins invisibly in the background, like a steady heartbeat keeping promises alive while I’m here, simple and content."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3441
+    }
+  ]
+}

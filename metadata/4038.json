@@ -1,0 +1,52 @@
+{
+  "name": "Lumen Starboard",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4038.png",
+  "edition": 4038,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lumen Starboard"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft tug of my worn scarf against my whiskers reminds me how much I lean into old comforts, a tiny rebellion against the buzzing chase of Flufflopia’s bright streets. My fur gets a bit messy after diving through bushes, but it’s just part of the dance ,being **Lumen Starboard** means balancing the outdoors wildness with cozy afternoons at the little cafe where I sometimes help out. No fixed job keeps life unpredictable, which suits me fine, though sometimes I wonder if the stories of my ancestors tug at my heart more than I realize. I catch the glint of blue in my eyes when the sun hits just right, reflecting the quiet hope I carry about finding my own place, something beyond the constant hum of **ETH** trades and whispers over **$MEGA** tokens floating around. There’s a softness in this restless rhythm, the gentle mix of old roots and new dreams waiting for me to claim them."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4038
+    }
+  ]
+}

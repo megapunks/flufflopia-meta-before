@@ -1,0 +1,52 @@
+{
+  "name": "An Jadeleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3937.png",
+  "edition": 3937,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "An Jadeleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Soft afternoon light spills through the cinnamon leaves, catching the worn edges of my favorite scarf ,the one my grandmother called my **Flufflopian Lucky Loop**. Somehow it makes me feel less like a wandering soul without a tribe and more like a quiet thread woven through the endless patchwork of **An Jadeleaf’s** days. I keep my eyes sharp beneath a hint of sunburnt fur, ears twitching at the subtle hum that the **MegaETH** network leaves behind in town ,a steady echo reminding me that even forgotten steps are never truly lost. Sometimes, when everything feels a bit scattered, I imagine the daring tales of the **MegaPunks** who shaped our world, turning randomness into wonder, much like how I piece together moments of quiet joy from a life with no fixed path."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3937
+    }
+  ]
+}

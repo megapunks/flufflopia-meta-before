@@ -1,0 +1,52 @@
+{
+  "name": "Iris Signalflare",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/167.png",
+  "edition": 167,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Iris Signalflare"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Waking up with the sun slipping through the cracks in my tiny cabin feels like a quiet victory, even if the day ahead is unwritten. My fur’s still a little tousled from sleep and if I’m honest, I don’t mind the rumpled look ,it’s just part of being **Iris Signalflare**, the soft-spoken wanderer in this sprawling forest of **Flufflopia**. No tribe claimed me, no fixed job pins me down, which means I get to drag my old satchel around and meet whoever crosses my path. Sometimes, when I peek at my reflection, those dusky green eyes remind me of the wild places my ancestors once roamed, places where every footstep meant a story shared by the wind. Nothing quite like a quiet pause beside the glowing flowers of the **MegaETH** network to think about how far I’ve come, and how the $MEGA tokens I’ve gathered feel like pieces of a new kind of freedom ,messy, spontaneous, and mine to hold."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 167
+    }
+  ]
+}

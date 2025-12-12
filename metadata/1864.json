@@ -1,0 +1,52 @@
+{
+  "name": "Romain Lapointe",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1864.png",
+  "edition": 1864,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Romain Lapointe"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds drift low over the tangled roots where I found my favorite patch of clover, and for a moment the world slowed just enough to catch my breath. Only a soft bruise of mud on my paw and the faint sheen in my watery eyes remind me I’m still here, in this quiet corner of **Flufflopia**, far from the buzz of city hustle. Sometimes I wonder if I lost something important by shunning the loud crowds and limelight, but then a breeze carries the scent of wild thyme and I feel steady as the ancient thump of rabbit heartbeats buried in my veins. Not having a fixed job means every day is a little gamble, like those daring tales whispered about the **MegaPunks** who rewrote fortunes with a wink. Maybe I’m just a humble wanderer with slightly messy fur and dreams too soft for neon lights, but in this vast quiet, I’m a part of something quietly strong."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1864
+    }
+  ]
+}

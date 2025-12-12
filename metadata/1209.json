@@ -1,0 +1,52 @@
+{
+  "name": "Mia Billboardtail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1209.png",
+  "edition": 1209,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mia Billboardtail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Cloudy skies always seem to match the mood when I’m wandering through the tangled bushes just outside **Flufflopia**. My fur might be a bit tousled from chasing after the tiniest blossoms, and those soft brown eyes of mine tend to flicker with daydreams more than caution. It’s strange how sometimes I catch myself wishing for a steady role, something more than this no-fixed-job shuffle, but then the wind picks up and I remember how much I love the unpredictability. My name’s **Mia Billboardtail**, though I imagine my ancestors would have found my modern restlessness quite baffling ,they preferred solid traditions and clear paths. I’ve been poking around this latest app tied to the **MegaETH** network, hoping to earn a few $MEGA tokens, not because I’m into crypto hype but mostly to buy better boots for this endless wandering. Life feels like a fluffy mystery, and maybe that’s all right."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1209
+    }
+  ]
+}

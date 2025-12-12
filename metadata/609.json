@@ -1,0 +1,52 @@
+{
+  "name": "Halo Iontrail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/609.png",
+  "edition": 609,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Halo Iontrail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the softness of my fur catching the morning light makes me wonder how much of my past still lingers beneath this city air. The tangled patch behind my ears, messy from a restless night, reminds me I’m no one’s polished showpiece but just **Halo Iontrail**, drifting where the breeze takes me. Searching for work today felt less like a chore and more like playing hopscotch across the alleys of **Flufflopia**, chasing little chances that never quite stack up. Between sips of dandelion tea and watching data trickle through the **MegaETH** network on my cracked holo, I realize the ground I stand on is softer than it seems, shaped by old roots and new streets, and I’m learning to bounce as much as I burrow."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 609
+    }
+  ]
+}

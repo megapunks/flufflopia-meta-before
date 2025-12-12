@@ -1,0 +1,52 @@
+{
+  "name": "Beta Iontrail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2130.png",
+  "edition": 2130,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Beta Iontrail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes it feels like my soft, slightly scruffy fur carries the weight of a thousand forgotten trails, even though my path is anything but fixed. Walking through the mossy underbrush of Flufflopia, I can’t help but smile at how **Beta Iontrail** always seems to get lost ,yet somehow discovers something new every time. Most days, I drift between small jobs and whimsical errands, never tied down, but there’s this quiet itch in me, a tug of longing that perhaps I’m meant for more than just wandering. The way my cloudy grey eyes catch the light makes me think of an old ancestor ,brave, maybe a little reckless ,who once leaned into the unknown just as I do. Lately, I’ve noticed how more than a few of my exchanges tip in a few fractions of **ETH**, routed through the soft pulse of the **MegaETH** network, stitching Flufflopia’s little economy together like a gentle breeze rustling through the trees. If only I could find a purpose not just spun from the wind but anchored in something steady, something mine."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2130
+    }
+  ]
+}

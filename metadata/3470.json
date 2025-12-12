@@ -1,0 +1,52 @@
+{
+  "name": "Hanna Dunkelwald",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3470.png",
+  "edition": 3470,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Hanna Dunkelwald"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The worn threads of my favorite scarf sometimes catch on the brambles as I hop through the thickets, a reminder that even in **Flufflopia**, nothing stays perfectly neat for long. The sunlight filters softly through the leaves, catching my dark eyes just right to spark little flecks of amber, like the old tales say: eyes that hold the twilight secrets of our ancestors. I’m **Hanna Dunkelwald**, drifting between no fixed job and quiet curiosity, always drawn to the quiet hum of small trades and gentle chatter about who left what trace on the **MegaETH** network today. It’s funny how this invisible ledger makes me feel rooted, even without a tribe to claim. Some days the weight of belonging nowhere and everywhere presses heavy on my chest but other days, wandering softly like dust, I think that’s exactly where I’m meant to be ,part of the world’s whisper, a fleeting note in Flufflopia’s long, woven song."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3470
+    }
+  ]
+}

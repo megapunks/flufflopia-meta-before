@@ -1,0 +1,52 @@
+{
+  "name": "Brook Highrise",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1220.png",
+  "edition": 1220,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Cappuccino-Playboy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Blocky Short"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Brook Highrise"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch my reflection after a long walk and wonder if the faded streaks in my fur tell stories no one in **Flufflopia** cares to hear. That slightly messy tuft on my head is less about style and more about a hundred small adventures I never wrote down. It’s funny how I drift through days with no fixed role, just a soft urge to explore, even if it means feeling kind of like a ghost between places and faces. The glimmers in my eyes catch the light like I’m always a bit on the verge of discovery ,they remind me of the many ancestors I’ve never met but somehow feel close to when quiet hits. There's a rumor that the **MegaETH** network’s new art drop might finally help me claim a little space, a pixel of identity in a vast, buzzing world. For the first time it feels like maybe this wandering spirit could stick somewhere, even if just for a moment."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1220
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Yani Mangroveear",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2728.png",
+  "edition": 2728,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Yani Mangroveear"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes when the sun dips low, casting long shadows over the mossy banks where I nestle, I catch myself tracing the curve of my slightly messy fur and thinking about where I’ve ended up. The quiet rhythms of **Yani Mangroveear**’s days float easy, mostly ,scavenging soft leaves, dodging the occasional bigger critter, and just soaking in the half-forgotten whispers of my ancestors, who once raced through wild woods far from here. Being without a tribe doesn’t bother me much but sometimes it feels like walking a thin line between belonging everywhere and nowhere all at once. On the bright side, living in this patchwork world of soft green and scattered light means I get to watch the puzzles of **Flufflopia** unfold around me, feeling the pulse of odd new things like the strange hum of the **MegaETH** network in the air, something my paws will likely never fully understand but that keeps the forest a little more tangled and alive."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2728
+    }
+  ]
+}

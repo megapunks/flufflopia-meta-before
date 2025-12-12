@@ -1,0 +1,52 @@
+{
+  "name": "Jamie Crosswalk",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1255.png",
+  "edition": 1255,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Street Ballad-Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jamie Crosswalk"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Shuffling through the soft dirt with my slightly messy fur catching dew in the early light, there’s something about the way the sun filters through the leaves that makes me feel less like just a bunny and more like part of a bigger story. Sometimes, when the chill bites a little harder and the wind whispers of places I’ve never been, I catch myself wondering if my ancestors, the ones who might have hopped through far wilder lands, ever thought about settling or just wandered endlessly. Out here, in this quiet patch of **Flufflopia**, I’m just **Jamie Crosswalk**, without a tribe or a job to pin me down, but with enough time to notice the little patterns in the grass and the way the blockchain buzz sometimes hums in the background of my day ,tales of distant cities trading $MEGA coins while I nibble on clover. There’s freedom in maybe-not-knowing, and for now, that’s enough to keep my paws moving forward."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1255
+    }
+  ]
+}

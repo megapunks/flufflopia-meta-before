@@ -1,0 +1,52 @@
+{
+  "name": "Robin Dunkelwald",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3534.png",
+  "edition": 3534,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Dunkelwald"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Thoughts tangle like the soft mess of fur around my ears, the light brown and cream fluff sticking out in ways that no amount of brushing can quite tame. Today was one of those slow days wandering near the edge of town, where I feel the pull of something just beyond reach ,maybe it’s the whisper of old stories passed down by the shadowy ancestors of the **Flufflopia Rabbit Folk**, or just the city’s hum of distant chatter on the **MegaETH** network threading quietly through every tiny trade and favor. I’m Robin Dunkelwald, a rabbit in between jobs and worlds, always chasing the next sign or connection without quite settling into any role. Sometimes I think about how the steady rhythm of this place could slow without the silent beat of the network, just like how my own restless paws twitch for something steady beneath these restless whiskers. Still, it’s the unknown that calls loudest sometimes, and I lean into those quiet moments where nothing is fixed but the soft, slightly ragged fur that makes me ,well, me."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3534
+    }
+  ]
+}

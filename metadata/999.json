@@ -1,0 +1,52 @@
+{
+  "name": "Cyra Astropad",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/999.png",
+  "edition": 999,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Cyra Astropad"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft weight of my worn scarf brushes against my cheek as I watch the sunset fade behind the silver groves near the edge of Flufflopia. My eyes, a bit too sharp and bright for most rabbits around here, catch every flicker of fireflies waking up in the warm air. There’s an itch inside me that’s hard to name ,maybe it’s the itch of knowing I’m not tied down by any tribe or label like most other fluff-hoppers, or the quiet longing to belong somewhere beyond the meadows I scavenger through with no fixed job. Every tiny flutter in the bushes feels like a forgotten story from my ancestors whispering, urging me to take a lick of courage and find my own way with the slow hum of **MegaETH** weaving through our little swaps and trades. I’m just **Cyra Astropad**, neither lost nor found, hopping through moments that matter. That’s enough for now."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 999
+    }
+  ]
+}

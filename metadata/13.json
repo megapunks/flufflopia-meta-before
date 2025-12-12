@@ -1,0 +1,52 @@
+{
+  "name": "Mona Weidenfell",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/13.png",
+  "edition": 13,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mona Weidenfell"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the sunlight filters through these towering grass stalks makes my eyes squint just right, reminding me why they call me **\"Sootfoot\"** ,a nickname earned because my paws always seem a touch dirtier than the others, no matter how soft or fluffy the fur tries to be. Sometimes I wonder if my roots matter at all, if the quiet echoes from a tribe long forgotten still pull at my heartstrings, or if the freedom of drifting without a name or job in this patch of **Flufflopia** is all that counts. Every hop brings a new rhythm, a rhythm I barely keep pace with but love all the same. I chuckle to myself thinking how small favors traded in fractions of $MEGA ripple through our woodland like whispered promises, simple but sacred. The gentle weight of those digital nods blends with the forest hum, reminding me there’s a world both ancient and unspoken underneath my messy grey fur and the twitch of my nose."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 13
+    }
+  ]
+}

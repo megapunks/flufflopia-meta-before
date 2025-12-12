@@ -1,0 +1,52 @@
+{
+  "name": "Amit Saffronleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/640.png",
+  "edition": 640,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Phantom-Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Amit Saffronleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Nudging a tuft of my slightly messy fur behind an ear, I remember how my great-grand-hop told me I carry the \"whispered breeze of forgotten glades,\" though I’m far from those ancient woods now. The soft gleam of my amber eyes, like warm hearths on chilly nights in the village, draws me through another busy market morning here in **Flufflopia**. No fixed job tugs me down, but the gentle hum of the **MegaETH** network weaving through tiny trades keeps me afloat  , a quiet rhythm to follow when my thoughts drift. Sometimes I wonder if the ease of my days masks the restless stir of a lost path, the one that older paw-prints traced before my time. For now, I’m Amit Saffronleaf, part wanderer, part dreamer, stitching soft moments into the fabric of this bustling world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 640
+    }
+  ]
+}

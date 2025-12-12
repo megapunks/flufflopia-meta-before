@@ -1,0 +1,52 @@
+{
+  "name": "Adel Dateburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/703.png",
+  "edition": 703,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Adel Dateburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch my reflection in the ripples of a creek and almost don’t recognize the rabbit staring back. My fur, now a bit tousled from a day of wandering the fields, still wears that soft glow locals call the **Flufflopian dusk shimmer** ,an old-world phrase from my ancestors who believed moonlight could weave courage into one's coat. I'm **Adel Dateburrow**, and though I drift without a fixed job, I carry the stories of my family in every hop and twitch. Crossing the meadows near the edge of town, I hear whispers about the new **MegaETH** network making the rounds among the younger hares, buzzing like fireflies on a summer night. Sometimes I wonder if my life would be different if I chased those glimmering lights or stayed rooted in the slow, steady rhythm of Flufflopia’s earth beneath my paws. Either way, those bright eyes peeking out between strands of grass remind me that in this endless green, every soft step counts."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 703
+    }
+  ]
+}

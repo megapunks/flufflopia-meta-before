@@ -1,0 +1,52 @@
+{
+  "name": "Yuki Hilltemple",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4715.png",
+  "edition": 4715,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "No Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Yuki Hilltemple"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Tugging the collar of my oversized green jacket a little tighter, the soft breeze from this corner of **Flufflopia** nudges my thoughts back to everyday worries. The slightest curl in my whiskers betrays the lingering doubt inside me: can someone like me, a drifter with no fixed place or tribe, really make a mark here? Somehow, between the odd gig picking herbs and the slow hum of the **MegaETH** network keeping small trades safe, I find pockets of peace. My grey fur might blur into the crowd, but these warm, earnest eyes have stories that belong only to **Yuki Hilltemple**. I’m not sure if my ancestors, who roamed far from the glow of any city, would recognize this soft blend of uncertainty and hope, but today, it feels just right. The day is young, and I have plenty of time to chase a few quiet sparks of meaning in this boundless, bustling world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4715
+    }
+  ]
+}

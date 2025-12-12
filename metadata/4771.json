@@ -1,0 +1,52 @@
+{
+  "name": "Mei Riverbridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4771.png",
+  "edition": 4771,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kira Kira- Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mei Riverbridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes, the weight of tiny decisions feels heavier than the whole world. My fur is usually a mess by noon, especially after early morning scavenging around the old creek, but today I caught myself staring too long at a cracked phone screen ,not mine, obviously ,and wondering if I should sell a little of my $MEGA stash to fix it. Living without a fixed job in **Flufflopia** means each choice strays between survival and a sort of freedom that’s both thrilling and exhausting. Everyone talks about ancestors trekking wide forests, but I dream about quiet corners where I’m not just **Mei Riverbridge**, the wandering rabbit, but someone who belongs somewhere. The hum of the **MegaETH** network in the background feels like a pulse of invisible trust, a soft promise that even when coins are few, support might be just a few hops away."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4771
+    }
+  ]
+}

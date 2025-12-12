@@ -1,0 +1,52 @@
+{
+  "name": "Jeanne Duval",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1966.png",
+  "edition": 1966,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sailor Fuko girl- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dream Lady"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jeanne Duval"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight sifted through the leaves, catching on the faint rustle of my slightly messy fur, reminding me of stories passed down long ago by ancestors who hopped through wild meadows far from the cozy burrows of **Flufflopia**. Sometimes I catch my reflection and think of how the tiny braid I wear is more than fashion ,it’s my little nod to those roots, something the old-timers here call a “whisper-tail,” a sign that even without a tribe, my journey is tied to those who came before. Wandering where no fixed job claims me keeps me light on my feet and open to the unexpected. Today, a few kind tokens of $MEGA slid through the digital market on the **MegaETH** network, a soft signal from someone who believes in the magic I try to carry, even when doubt curls like morning mist. In moments like these, I feel the gentle tug between the freedom I crave and the quiet call of belonging that I’m still learning to hear."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1966
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Rico Breezejump",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2500.png",
+  "edition": 2500,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kira Kira- Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rico Breezejump"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Always feels a little strange when the wind messes up my ears, especially this patch of faded fur on my right cheek that never quite grew back right after last winter’s scuffle. Somewhere in the quiet moments, I catch myself wondering if those old rabbit tales about sky-bound ancestors have any truth. I might not have a fixed job or a tribe to call home, but being **Rico Breezejump** here in **Flufflopia** means every day is a chance to hop into something new. Last week I helped out a friend with a tiny trade using a few fractions of **$MEGA**, the digital bits that folks rely on when bartering for goods or favors around town. There’s no grand plan, just a soft rhythm of days shaped by the small jumps we make, the old roots I carry, and a quiet hope that I’m bounding toward something worth remembering."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2500
+    }
+  ]
+}

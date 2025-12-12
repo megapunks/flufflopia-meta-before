@@ -1,0 +1,52 @@
+{
+  "name": "Om Spicefur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/567.png",
+  "edition": 567,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Om Spicefur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way sunlight filters through the leaves feels like a quiet promise today, soft and warm on my fur that’s gotten a bit tousled running through the fields. Sometimes I catch my reflection in a creek and wonder if the curious glint in my eyes is just from the dust or something deeper, part of the restless streak tangled in my bones. Being **Om Spicefur**, without any tribe to call home, means I’m a bit of a wanderer ,never settling but always searching for where the next moment might lead me. It’s funny how the faint hum of the **MegaETH** network, barely noticeable beneath the chatter of the forest, comforts me like a steady heartbeat reminding me everything I do here is logged somewhere safe, even if my past feels scattered across time. Some days, I feel the shadows of ancestors who knew their roots well, but me, I’m writing a chapter that isn’t tied down, just a rabbit chasing stories no one else can tell."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 567
+    }
+  ]
+}

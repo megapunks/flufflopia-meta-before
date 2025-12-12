@@ -1,0 +1,52 @@
+{
+  "name": "Erik Fellmann",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4142.png",
+  "edition": 4142,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Chili-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Erik Fellmann"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of leaves underfoot reminds me why I never quite settled into routine work. Scruffy fur catching a little sun, I like to think it mirrors the messy way my thoughts wander through Flufflopia’s quiet corners. Nobody really pins me down ,I’m **Erik Fellmann**, drifting a bit like the clouds that lazily float above. The idea of sticking to one place or tribe feels oddly restricting, even if my ancestors probably had that grounded connection; today, I chase whatever the moment offers, a little wild, mostly free. Sometimes I sneak a glance at my cracked old smartwatch, wondering if I should dive deeper into the **MegaETH network**, just to see what happens when ancient instincts meet slick, new tech. But for now, I’m content just to watch my reflection shimmer faintly in a puddle, a rabbit who’s part wanderer, part dreamer, and entirely his own."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4142
+    }
+  ]
+}

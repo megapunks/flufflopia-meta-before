@@ -1,0 +1,52 @@
+{
+  "name": "Vega Nebulapaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3993.png",
+  "edition": 3993,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Marinie Quinn- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dream Lady"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Joker"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Vega Nebulapaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds drift lazily above the meadows where I chase the quiet hum of the wind through wildflowers. Sometimes, I catch my reflection in puddles, my soft fur kissed by sunbeams, feeling like a forgotten stitch in Flufflopia’s sprawling tapestry. With eyes that shimmer the way the old tales call “moon-danced emeralds,” I wander without a fixed purpose, carrying the whispers of forgotten elders in each twitch of my whiskers. Lately, the pull between building a life rooted in these simple moments and questioning the path of my **wildcrafted heart** feels sharper than a winter thorn. I’m **Vega Nebulapaw**, floating through days and nights, wrapped loosely in the rhythm of stories spun by the wind and the faint digital pulse of the **MegaETH** network that hums quietly under the soft earth, a silent companion to the wandering soul I am."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3993
+    }
+  ]
+}

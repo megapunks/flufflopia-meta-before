@@ -1,0 +1,52 @@
+{
+  "name": "Jie Wallhop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3498.png",
+  "edition": 3498,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jie Wallhop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the sunlight hits the soft curve of my ears today feels like an old song from the meadows where my ancestors once hopped freely. There's a restless itch beneath my fur, something the folks in **Flufflopia** call the \"whisperwind,\" as if the breeze itself nudges me toward chasing dreams without a fixed trail. Wearing this slightly rumpled scarf, a \"moonloop\" they say it looks like, I trace the edges of my day with half-smiles and quiet hope. Sometimes, I wonder how different life would be if I had a label ,a tribe to call my own ,but for now, **Jie Wallhop** is enough, a rabbit embracing the unknown. The stories of **MegaETH** drift through our burrows, hints of a world where even the wildest wanderers find a path, and maybe that's where I belong, somewhere between the ancient fields and a tomorrow woven in tokens of promise."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3498
+    }
+  ]
+}

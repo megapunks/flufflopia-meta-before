@@ -1,0 +1,52 @@
+{
+  "name": "Haru Shinytail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4932.png",
+  "edition": 4932,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Starborn-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Haru Shinytail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filters through leaves, casting shifting patterns over soft, slightly messy fur and a twitching nose that never seems to stop smelling out new adventures. Bare feet barely make a sound on the cool grass, and though there's no fixed place to call home, the world feels wide and open enough for **Haru Shinytail** to find small moments of peace between the day's uncertainties. Sometimes the quiet hum of the **MegaETH** network buzzes faintly in the back of my mind, a reminder that even when memory tricks me or things seem tangled, there’s a thread of truth holding everything steady. It’s funny because though I don’t belong to a tribe or follow a set path like my ancestors might have, that restless hope stirs beneath this soft exterior ,something daring me to keep moving, keep discovering who I am beyond the shadows of those long-past stories."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4932
+    }
+  ]
+}

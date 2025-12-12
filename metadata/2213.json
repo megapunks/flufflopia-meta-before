@@ -1,0 +1,52 @@
+{
+  "name": "Anaïs Morel",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2213.png",
+  "edition": 2213,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Anaïs Morel"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That quiet shiver running through my long ears means a storm might be coming, but it makes no difference when my paws are soaked chasing after driftwood along the swamps near **Anaïs Morel’s** usual hangout spot. I don’t really have a fixed job or a tribe to call my own, just the winding marshes and the way the soft mud clings to the tattered cuffs of my cotton shirt, proof of a day spent far from any civilized hustle. Sometimes when the wind settles, I catch myself wondering about the stories hidden deep beneath these wetlands ,the ones that my ancestors might’ve whispered to the tall cattails while dreaming about distant lands. My brown eyes, usually full of a playful spark, often flicker with that odd tug between wanting to stay rooted here and the restless pull of everywhere else. Talking about coins lately, a few friends mentioned hopping on the **MegaETH** network, and while I’m still figuring out what the fuss is about, I guess even out here the world’s getting smaller by the minute. But for now, I’m just happy letting the rain soak my fur a bit longer before the evening hush sweeps in."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2213
+    }
+  ]
+}

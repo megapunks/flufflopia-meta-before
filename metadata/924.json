@@ -1,0 +1,52 @@
+{
+  "name": "Robin Trailhopper",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/924.png",
+  "edition": 924,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Trailhopper"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Tangled in the long strands of my slightly messy white fur, I found a speck of dust that reminded me how scattered my thoughts had become. They say those with eyes as soft and stormy as mine carry the weight of untold journeys ,some call it the “Skymirror gaze,” a legend in my little corner of **Flufflopia**. It suits me, I guess, especially on mornings when the Thistle Meadow feels too quiet for the kind of restless dreaming that fills **Robin Trailhopper’s** mind. No fixed tribe or burrow roots me here. I wander, gathering stories, hopping between wildflowers and forgotten tales, all the while wondering which whispers of my ancestors rustle in the wind beneath my paws. Sometimes I think the faint hum of the **MegaETH** network buzzing through the distant roots hints at a larger web of paths yet untaken, but for now, the earth beneath my feet is enough to anchor me, softly calling."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 924
+    }
+  ]
+}

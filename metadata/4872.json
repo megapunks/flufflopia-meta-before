@@ -1,0 +1,52 @@
+{
+  "name": "Rhea Stardust",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4872.png",
+  "edition": 4872,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rhea Stardust"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of leaves mingled with the faint hum of the **MegaETH** network buzzing somewhere beneath the ground, and I found myself tugging at the loose sleeve of my worn lavender sweater. Somewhere between the small folds of my slightly messy fur and the quiet sparkle in my eyes, there’s this restless part of me ,**Rhea Stardust**, who drifts without a fixed home or tribe to call her own. Sometimes, I think about the distant ancestors who roamed wider fields and braved bolder nights, their stories tucked deep in the whispers of the breeze, yet here I am, orbiting around possibilities that hover like tiny glowing motes caught in the uneven light. People might say I have no real path, but sometimes the best journeys don’t follow maps; they unravel one small, hopeful thread at a time, all while the gentle glow of growing networks like **MegaETH** keeps our quiet world spinning in unnoticed harmony."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4872
+    }
+  ]
+}

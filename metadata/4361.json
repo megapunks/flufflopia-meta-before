@@ -1,0 +1,52 @@
+{
+  "name": "Greta Frostmeadow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4361.png",
+  "edition": 4361,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Greta Frostmeadow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Tangled in my slightly messy fur this morning was a spark of doubt nobody could quite see, but I felt it deep inside while hopping through the meadows. I’m **Greta Frostmeadow**, a nomad without a fixed job, drifting between open fields and digital spaces like the endless scroll of some **MegaETH** network feed. The soft blue of my eyes catches more than just sunlight; they catch memories of an old world where my ancestors dug burrows and trusted the earth, now meeting the glitchy pulse of tokens and pixelated dreams. Some days I wonder if I’m chasing those shiny $MEGA coins for real freedom or just filling a quiet hole that’s always been part of me. It’s strange living between two worlds, but this restless heart of mine finds a little comfort in knowing both can be a home, even if only for a moment."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4361
+    }
+  ]
+}

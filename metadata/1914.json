@@ -1,0 +1,52 @@
+{
+  "name": "Elise Duval",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1914.png",
+  "edition": 1914,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Elise Duval"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the sunlight caught the blue shimmer in my eyes made me feel like **Elise Duval, Flufflopia’s own “Moonbeam Hopper”**, a nickname I earned from my runs across the silver fields at dawn. I like to think it’s a little nod to the long, wild stories my ancestors once whispered under starry skies, though my life is far from those old grassy plains. Today, I balanced the flimsy threads of my day, chasing odd jobs and weaving through the noisy hum of the **Flufflopia market** while keeping one ear on the distant buzz of the **MegaETH** network, hoping some $MEGA tips might drop into my pocket. There’s a softness beneath the messy tuft of fur that never quite settles, just like my unsettled soul, searching quietly between the kaleidoscope of possibilities this wild city throws at me. It’s easy to forget sometimes how much life changes when you’re not tied down by tribe or place, but also how much you carry with you, like a shadow from long ago that dances just beyond the edge of your eye."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1914
+    }
+  ]
+}

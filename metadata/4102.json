@@ -1,0 +1,52 @@
+{
+  "name": "Kira Kleegrund",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4102.png",
+  "edition": 4102,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kira Kleegrund"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight slipped through the edges of the tangled bushes where I was hiding, flickering over the soft, slightly messy fur that I never quite found the patience to groom perfectly. There’s something peaceful about moments like this, when the world quiets and I’m just **Kira Kleegrund**, without the usual noise or expectation. Being from no tribe or city means my days drift without a fixed schedule, which suits me fine even if it leaves me wondering now and then if I should pick a path or a place to finally stick to. The distant hum of the **MegaETH** network makes me smile; the future’s always a little closer in Flufflopia, and even though I’m not chasing tokens like some of the others, it feels oddly hopeful. Someone once told me my bright eyes reminded them of the old legends, those long-forgotten Flufflopian tales where rabbits weren’t just small and quick but wise keepers of secrets. I don’t know if that’s true but maybe, just maybe, it’s enough to believe there’s more to an aimless wanderer than meets the eye."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4102
+    }
+  ]
+}

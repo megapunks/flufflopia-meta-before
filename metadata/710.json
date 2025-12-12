@@ -1,0 +1,52 @@
+{
+  "name": "Ali Dateburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/710.png",
+  "edition": 710,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ali Dateburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fiddling with the frayed cuff of my jacket, I watch the light slip through the tangled branches, casting long shadows over the soft ground beneath my paws. The quiet rustle reminds me that even without a steady job or a tribe to call my own, there's a rhythm to life in **Flufflopia** that feels somehow grounding. Sometimes I catch myself wondering about my ancestors, those long-ago diggers and wanderers, who carved out burrows beneath the ancient oaks. Their stories seem to settle inside me like a hidden warmth beneath my slightly messy fur and those always curious, alert eyes. Wandering aimlessly isn't always easy, especially when the buzz about the **MegaETH** network slips into conversations at the local market and nobody seems to notice my hesitation around it. Still, being **Ali Dateburrow** means embracing the uncertainty and finding small beauties in every quiet, wandering day."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 710
+    }
+  ]
+}

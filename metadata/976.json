@@ -1,0 +1,52 @@
+{
+  "name": "Heba Oasisstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/976.png",
+  "edition": 976,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Chili-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Heba Oasisstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Curled up on a patch of moss, the sunlight catching the soft brown of my fur just right, I let my thoughts drift. Even with no fixed job, the rhythm of life here in **Flufflopia** feels woven with small magic. Today, my worn-out shoes carried me through the market where yarn and beams of fresh blueberries caught my eye, but it was the quiet hum of the **MegaETH** network beneath the chatter that reminded me how connected we all are, like an unseen thread stitching stories together. Sometimes I catch myself wondering about the paths my long-gone ancestors might have traced across this land, and how different their day-to-day could be from my own hopeful wandering as **Heba Oasisstep**, just a rabbit trying to find a little comfort in these restless times. My eyes hold that mix of curiosity and calm, the kind that keeps me moving forward even when the future feels soft and uncertain."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 976
+    }
+  ]
+}

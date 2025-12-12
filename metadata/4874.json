@@ -1,0 +1,52 @@
+{
+  "name": "Mina Sakuraflop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4874.png",
+  "edition": 4874,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Pale Fairy-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Faint Marks"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mina Sakuraflop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes it feels like my cream-colored fur catches every stray breeze just right, reminding me how connected I am to a world that never quite stops moving. Living in the soft shadows of **Flufflopia**, I wander without a fixed plan, which suits me just fine. There’s a quiet thrill in watching the glowing web of the **MegaETH** network pulse beneath the city’s hum, even if I’m not a coder or trader. I’ve never been one for rigid schedules or stiff roles, preferring to let curiosity guide my days as I hop from one cozy nook to the next, ears twitching at each new story. Sometimes I catch the echo of old tales from my ancestors, their soft steps woven into the woodland trails, reminding me of roots I carry even while I stretch towards something new and unknown. In this mix of past and present, I find a strange peace, wrapped up in my casual clothes and the rhythm of a city that’s never fully hers or mine, just somewhere in between."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4874
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Lev Frostcliff",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2869.png",
+  "edition": 2869,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lev Frostcliff"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The cold breeze tugged at my loose, worn jacket as I shuffled through the quiet woods, my messy fur damp from the morning mist. Sometimes I wonder how I ended up drifting like this, no tie to any tribe or city, just **Lev Frostcliff**, a rabbit with no fixed job, chasing pockets of warmth wherever they might appear. My sharp eyes catch glimmers of sunlight filtering through the trees, reminding me of why I keep moving rather than settling down. The old stories about my ancestors talk of a long-standing home and roots deep in the earth, but for me, life feels more like a scattered patchwork of small moments and passing connections.\n\nI’m not alone in this ,whispers from the remote corners of Flufflopia say some are leveraging the new world buzz around networks like the **MegaETH** chain and trading $MEGA tokens, chasing fleeting fortunes while we all try to keep our balance. Still, I prefer to keep my feet firmly on the ground. Somewhere between dodging thorns and chasing shadows, I find that no fixed place defines me. It’s the quiet pulse of the trail beneath my paws that feels like home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2869
+    }
+  ]
+}

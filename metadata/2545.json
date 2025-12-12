@@ -1,0 +1,52 @@
+{
+  "name": "Lito Waveburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2545.png",
+  "edition": 2545,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lito Waveburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft scrape of my paws on the mossy ground reminds me how much the world outside Flufflopia’s tangled burrows has changed. Every morning, I stroke the tiny, silvery feather tied to my ear ,some call it the “whisper plume,” a nod to ancient wanderers lost in time, while for me it’s a quiet reminder of roots I never quite squeeze into. Balancing the pull of those memories against my loose days wandering makes life feel like an endless ripple across the surface of a pond. I don’t fit cleanly into any tribe or tradition, and that’s fine ,being **Lito Waveburrow**, with eyes the color of new rain, means I’m always chasing the next subtle shimmer between worlds. Sometimes I wonder if the old tales of **Flufflopia**’s ancestors, who once spoke in dreams and danced through leaves, live quietly inside me, or if they're just beautiful stories meant to keep me company when big decisions don’t come easy. Between browsing tales on the **MegaETH** network and watching the sun blink off the dew, I find my way in the spaces others overlook."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2545
+    }
+  ]
+}

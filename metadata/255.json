@@ -1,0 +1,52 @@
+{
+  "name": "Arya Saffronleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/255.png",
+  "edition": 255,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Arya Saffronleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Running my fingers through the soft tangles of my fur, I catch a glimpse of my reflection in a puddle and smirk. There’s this stubborn streak in me ,maybe something inherited from somewhere long ago ,whispering that I’m built for more than just daily hopping and nibbling clover. Sometimes, the tangled mess of my ears and the rough patch above my left eye remind me how much I don’t quite fit the neat standards others expect. **Arya Saffronleaf**, no fixed job, no clear path, just drifting through the corners of this big world. The sun warming my back feels good, like a quiet promise. My little adventures often involve scrolling through stories about the latest from **Flufflopia’s** underground **$MEGA** scene, where a few bunnies gamble on tokens and digital art. It’s a pull I don’t quite understand yet, but maybe one day I’ll weave that part into my own version of a life worth leaving behind."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 255
+    }
+  ]
+}

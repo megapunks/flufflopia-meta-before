@@ -1,0 +1,52 @@
+{
+  "name": "Anika Festivalear",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/220.png",
+  "edition": 220,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "TheGuy-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Aqua Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Slate Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Anika Festivalear"
+    },
+    {
+      "trait_type": "Story",
+      "value": "A breeze brushes through the soft curls of fur around my ears, a subtle reminder that even in this quiet corner of Flufflopia, time drifts forward like the slow shuffle of ancient paws. The cracked leather satchel I carry, a little worse for wear, is my badge of honor as **Anika Festivalear** ,a wanderer without a fixed path but filled with stories no one else dares to share. Today, I caught my reflection in a puddle and thought how those eyes, wide like night bloom petals, hold the glimmer of both old roots and new dreams, a dance between the whispered tales of ancestors and the buzzing flow of the **MegaETH** network weaving our city’s heartbeat. The scent of fresh clover and the faint hum of trading tokens like $MEGA swirl around me as I ponder if I’ll chase the horizon or settle into the quiet rhythm that has cradled so many who think they belong nowhere and everywhere all at once."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 220
+    }
+  ]
+}

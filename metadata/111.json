@@ -1,0 +1,52 @@
+{
+  "name": "Robin Peakwhisk",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/111.png",
+  "edition": 111,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Gothic Girl - Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Arch"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Peakwhisk"
+    },
+    {
+      "trait_type": "Story",
+      "value": "My fur still carries the faint scent of rain as I hop down the worn cobbles, chasing the last light of the day. The way my dark whiskers twitch when I’m deep in thought might seem twitchy to others, but to me, it’s the rhythm of dreaming awake. Even without a settled tribe, being **Robin Peakwhisk** means I carry a quiet pact to find softness in an ever-buzzing world. Sometimes I wonder if my ancestors, those wild hares who roamed wide fields long before cities grew, ever imagined their quiet footsteps would blend with the subtle digital murmur of the **MegaETH** network beneath our feet. Today, a few fractions of $MEGA slipped through a kind stranger’s vote to support a tiny garden project I had started, and that little connection felt like proof a wanderer like me can still plant roots, however light."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 111
+    }
+  ]
+}

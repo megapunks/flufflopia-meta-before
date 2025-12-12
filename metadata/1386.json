@@ -1,0 +1,52 @@
+{
+  "name": "Mila Crosswalk",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1386.png",
+  "edition": 1386,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Winter's Tale-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dream Lady"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Classic Edge"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mila Crosswalk"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds drift lazily above while my twitchy ears catch every distant chatter and rustle ,it's one of those soft mornings in **Flufflopia** when even the light feels like it wants to linger. The slipperiness of dawn has a way of untethering my mind, and here I am, sitting with my slightly rumpled fur, a merry twinkle in my eye, wondering if today I’ll find a new adventure or just another playful tangle in the tall grass. There’s a folk saying around here that a rabbit’s lucky charm isn’t a four-leaf clover but the way their paws send rhythm to the earth, a dance that echoes our ancestors’ whispers. Sometimes I imagine those whispers ,maybe my great-grandfluff could have been one of the bold **MegaPunks**, hopping through risk and luck like it was a dance floor beneath the bright stars of a spinning sky. This no-fixed-job life keeps me light though it hums with a quiet itch for something more solid, a toe-hold in the swirling tides of chance. Yet here I stay, **Mila Crosswalk**, embracing the unknown trails between the flower patches, knowing any small hop could be a leap into the wild magic of today."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1386
+    }
+  ]
+}

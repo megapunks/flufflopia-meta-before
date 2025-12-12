@@ -1,0 +1,52 @@
+{
+  "name": "Haru Rainstreet",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4422.png",
+  "edition": 4422,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Rich Kid-PlayBoy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Long Curve"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Haru Rainstreet"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch myself staring at the faint shimmer in my hazel eyes and wonder how much of that restless spark comes from being **Haru Rainstreet**, a wanderer with no fixed job and no tribe to tame the wild thoughts inside me. Flufflopia feels both enormous and somehow too close, like the streets whisper stories from my ancestors just beneath the surface of every twitch and hop. My worn jacket clings to my slender frame, frayed at the edges from too many nights spent under neon lights where the chatter about the latest $MEGA tokens drifts into the air like a distant promise I’m not sure I’m ready to chase. I like the freedom of not belonging, even if it means nights are colder and mornings a bit lonelier. There’s comfort knowing I carry the pulse of this city inside me, even if it’s just a soft beat, because being **Haru Rainstreet** means I’m still writing my story one unpredictable step at a time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4422
+    }
+  ]
+}

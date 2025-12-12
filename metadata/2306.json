@@ -1,0 +1,52 @@
+{
+  "name": "Victor Garnier",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2306.png",
+  "edition": 2306,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Victor Garnier"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Counting the little freckles on my nose ,the kind my grandmother used to call “stardust kisses” ,I wonder if anyone else in **Flufflopia** notices how faded a rabbit’s past can feel. My fur is a bit messy today, the way the breeze caught it while I was wandering through the marketplace, tangled like overdue thoughts. No fixed job tethers me yet, but that’s okay ,there’s freedom in a soft, undefined path. Sometimes I imagine my ancestors hopping across wild fields, their world loud with leaf-crunch and shriek of hawks, so different from the hum of quiet deals and votes on the **MegaETH** network echoing beneath cobblestones here. I’m just Victor Garnier, a rabbit chasing small joys and trying to spin those faded roots into something new without losing the softness that makes me who I am."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2306
+    }
+  ]
+}

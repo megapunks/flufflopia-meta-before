@@ -1,0 +1,52 @@
+{
+  "name": "Ilka Northwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1395.png",
+  "edition": 1395,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ilka Northwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft scratch of my paws on the cobblestones never fails to pull me back from whatever daydream I’m tangled in. Scruffy ears flopped slightly to one side, loose strands of fur catching the late afternoon light as I navigate the quieter alleys of **Flufflopia**. I’m running errands again, juggling small favors in exchange for a few fractions of **$MEGA**, trying not to think about how distant my ancestors’ tales feel in this slick, networked world. Sometimes I wear my faded jacket like armor ,it’s nothing special, but the pockets hold little mementos, proof that even a rabbit without a fixed path can leave a soft mark. I’m **Ilka Northwind**, drifting softly between whatever jobs pay in the whispers of this city’s rhythm, quietly shaping my place alongside the buzzing pulse of **MegaETH** keeping us all just connected enough."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1395
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Robin Cloudridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4473.png",
+  "edition": 4473,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Cloudridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes my thoughts wander like the soft tufts of fur tangled in my whiskers after a long day. Sitting beneath the broad leaves outside my small home, I trace the silver glint in my eyes ,an inherited hint from ancestors who once roamed wild fields beyond the city’s edge. The way the light catches my slightly messy chestnut fur makes me feel both grounded and kind of restless. Without a fixed job, I drift between odd tasks, listening in on whispers shared through the quiet hum of the **MegaETH** network, where even the smallest favors get recorded in the hum of **Flufflopia’s** soft currents. Being **Robin Cloudridge**, adrift but not aimless, carries its own kind of quiet pride, even when I wonder if I should chase something sharper than these soft, uncertain days."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4473
+    }
+  ]
+}

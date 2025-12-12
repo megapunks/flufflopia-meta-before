@@ -1,0 +1,52 @@
+{
+  "name": "Haru Moonlantern",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4801.png",
+  "edition": 4801,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Haru Moonlantern"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Staring at the soft fade of twilight, my slightly messy fur catching the last warm rays, I wonder how many footsteps have wandered these quiet paths before me. No fixed job pins me down, which gives me the freedom to explore every nook of this strange, sprawling world, yet sometimes it makes me long for something steadier ,something to hang my thoughts on like the lantern I carry on moonlit nights. The rhythm of the **MegaETH** network hums faintly in the background of Flufflopia’s everyday bustle, a gentle pulse I’ve learned to trust even if my roots are never quite settled. As **Haru Moonlantern**, I drift softly through the crowd, a bit of a mystery wrapped in fur, always between here and somewhere else, seeking a quiet place to belong."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4801
+    }
+  ]
+}

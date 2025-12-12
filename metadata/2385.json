@@ -1,0 +1,52 @@
+{
+  "name": "Mira Seafoamtail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2385.png",
+  "edition": 2385,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mira Seafoamtail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fur lightly tousled from a quick scamper through dew-drenched clover, the soft shimmer in my eyes catches the first morning glow like tiny pools of seafoam. Living untethered feels like a quiet rebellion, even though whispers of my past trace back to the sylvan roots of **Flufflopia** where ancestors thrived beneath ancient oaks. There’s a certain freedom in being **Mira Seafoamtail**, with no tribe to claim but a heart full of stories and an ear always perked toward the distant hum of **MegaETH** transactions flowing through the wind. My worn canvas satchel, patched up in a way locals call \"moonbeam stitches,\" carries more than scattered carrots ,it holds dreams spun from dust and daring, much like the tales the **MegaPunks** wove when they first shaped our world. Some days, the call of belonging feels like a gentle tide pulling close, yet I’m content sailing my own currents, as wild and soft as the breeze on my fur."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2385
+    }
+  ]
+}

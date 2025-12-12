@@ -1,0 +1,52 @@
+{
+  "name": "Robin Summitbun",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1877.png",
+  "edition": 1877,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Summitbun"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The twitch in my whiskers won’t stop today, like a quiet call from my ancestors who once roamed wild under gleaming moonlight. The soft, faded patch on my ear ,a mark they say in **Flufflopia** means a dreamer’s seed planted deep ,reminds me I’m not just a wanderer but a collector of stolen moments. Skipping between market stalls, I try to keep pace with the subtle hum of the **MegaETH** network behind every small trade, every shared joke. Sometimes it feels like my heart races to the rhythm of unseen token transfers, even though I don’t hold a proper job or tribe, just the title of a free spirit in this patchwork world. The worn edges of my scarf are a cozy armor against that restless pull, and when I catch the flicker of green in my eyes, I wonder if they see the path ahead or just the echoes of the soft undefined place where I belong."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1877
+    }
+  ]
+}

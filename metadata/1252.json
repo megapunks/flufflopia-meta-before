@@ -1,0 +1,52 @@
+{
+  "name": "Lian Driftleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1252.png",
+  "edition": 1252,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sailor Fuko girl- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lian Driftleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight catches the worn edges of my favorite jacket, the one that’s too big but somehow feels like a second skin over my slightly messy fur. The day’s quiet, but my mind keeps jumping to how a few hops around the city might turn up some interesting scraps or a kind glance. Being **Lian Driftleaf** in this sprawling patchwork of life has its moments ,no fixed tribe, no steady job, just a rabbit trying to find a rhythm in the jumble. Some nights I wonder if the echoes of my ancestors, soft and far away, pull me toward something greater or if I’m just meant to wander like the breeze through the fluffed leaves. People occasionally nod, talking about the latest shared efforts keyed through the **MegaETH** network, little digital handshakes that stitch this place tighter. I’m no big player in those games but catching a sliver of **ETH** here and there keeps the belly full, even if the heart still races for a place that feels like truly mine."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1252
+    }
+  ]
+}

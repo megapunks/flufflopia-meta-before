@@ -1,0 +1,52 @@
+{
+  "name": "Neel Petaltrail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/271.png",
+  "edition": 271,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Neel Petaltrail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch myself tracing the faded outline of a dandelion puff on my favorite jacket sleeve, the loose fur around my ears tangled from a long day bounding through tall grass. It’s not like I’ve got a fixed path in **Flufflopia**, but somehow that’s exactly what makes this place feel like home. The scent of wildflowers and the faint hum of the **MegaETH** network overhead remind me of how far I’ve wandered from any traditional tribe. I keep telling myself this world suits me more ,the way my pale eyes search for the next quiet patch to rest, the way I drift easily from one small adventure to the next, never really tied down. There’s a soft tug now and then when I think of my ancestors, like a whisper present in the wind, though I’m carving out something entirely my own in this endless meadow of possibilities."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 271
+    }
+  ]
+}

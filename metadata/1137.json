@@ -1,0 +1,52 @@
+{
+  "name": "Noor Lotuswhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1137.png",
+  "edition": 1137,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Noor Lotuswhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight tiptoed through the leafy canopy as I adjusted the little scarf tangled in my slightly messy fur. Sometimes, the soft breeze feels like a whisper from my ancestors, reminding me that I am more than just **Noor Lotuswhisker**, the wanderer without a tribe. I’ve never been one for sticking to a label or a fixed place, which makes mornings in this quiet spot my favorite time to dream away the day’s hustle. Even though I float between jobs and gigs, I keep one eye on the **MegaETH** chatter buzzing far beyond the woods ,it’s like a secret rhythm that somehow weaves into the edges of my simple life. There’s comfort in knowing that whether I’m hopping through patches of dandelions or diving deep into a new adventure, I carry the easy warmth of Flufflopia’s forgotten tales on my whiskers. It’s a delicate balance, feeling rooted and yet untethered, but it suits me just fine."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1137
+    }
+  ]
+}

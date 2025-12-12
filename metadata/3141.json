@@ -1,0 +1,52 @@
+{
+  "name": "Igor Riverice",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3141.png",
+  "edition": 3141,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Igor Riverice"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The quiet crunch of frost underfoot makes a strange companion on mornings like this in **Flufflopia**, where I often find myself lost in thought before the sun fully wakes. My fur’s a bit tangled from a restless night and my amber eyes catch the pale light dodging through the skeletal branches. Without a fixed job or a tribe to anchor me, the world sometimes feels wide and aimless  , but there’s a strange freedom in that. I’m **Igor Riverice**, drifting like a leaf on a slow stream, leaning into the soft tension between the roots of my past and the ever-shifting currents of today. Some days the digital whispers from **MegaETH** bring hope, sparks of a new path with $MEGA tokens humming promise under my paws, but mostly I just savor each unexpected turn, thorough and unpredictable like the frost-etched earth beneath me."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3141
+    }
+  ]
+}

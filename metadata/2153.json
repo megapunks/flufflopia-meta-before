@@ -1,0 +1,52 @@
+{
+  "name": "Alex Lapointe",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2153.png",
+  "edition": 2153,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Alex Lapointe"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes when the sun dips low, casting long shadows through the soft moss of Flufflopia, I catch myself staring at my paws, thinking how the colors blend right with the earth beneath me. The way my slightly tousled fur catches the fading light feels like a small nod to my ancestors, those long-gone burrowers who believed the world was stitched together by whispered stories and shared trust  , the kind of quiet magic that still hums through the digital vines of the **MegaETH** network. Even without a tribe to call my own, being **Alex Lapointe** means I carry pieces of that old rhythm in my heart. It’s a quiet conflict, balancing the urge to move freely without roots while feeling the gentle pull of something deeper, a story waiting in every twitch of my ears. On some evenings, when the city hums low and the breeze smells like wet earth and new beginnings, I catch old ones whispering that I wear my freedom like a cloak, but my eyes tell a thousand silent adventures that only Flufflopians can read."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2153
+    }
+  ]
+}

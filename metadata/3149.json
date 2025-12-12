@@ -1,0 +1,52 @@
+{
+  "name": "Misha Silentpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3149.png",
+  "edition": 3149,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Misha Silentpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The quiet twitch of my whiskers in the cool morning air always pulls me back from the labyrinth of thoughts tangled beneath my ears. Wearing my faded blue jacket with a small tear on the sleeve tells more about the roads I’ve wandered than any polite introduction ever could. Some days, the world feels as soft around the edges as my own fur, yet on others, the shadows remind me of stories whispered by my ancestors, crafty hares who mastered patience and speed. Living without a clear path or tribe makes everything a little wilder, but it also means the streets of **Flufflopia** are my canvas. Between errands and fleeting chances, I imagine how the early bold players like **MegaPunks** reshaped luck ,maybe one day my own gambles in this vast city will echo their daring. For now, I’m just **Misha Silentpaw**, moving quietly but never disappearing."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3149
+    }
+  ]
+}

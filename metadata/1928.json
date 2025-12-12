@@ -1,0 +1,52 @@
+{
+  "name": "Camille Lerose",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1928.png",
+  "edition": 1928,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Camille Lerose"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft clatter of my worn sneakers against the cracked pavement keeps rhythm with the quiet thoughts swirling in my head. Small tufts of fur peek out from the sleeves of my faded jacket, a habit I don’t bother fixing anymore. Sometimes I wonder if the calmness I feel now in **Flufflopia** was already stitched into my ancestors or if it’s something I’m building from scratch, one slow day at a time. Being **Camille Lerose** without a fixed job means I’m free to wander the city’s corners where the electric hum of the **MegaETH** network barely makes a sound but always steadies the backbeat of daily life. It’s funny how such a hearty web of connections can give a rabbit like me this odd sense of certainty when everything else feels so fluid. I catch my reflection in a shop window ,a face with tired eyes that still sparkle with mischief, fur a little messy but full of stories untold. Maybe that’s my real role here: keeper of small moments that don’t fit in ledgers or tokens, but that mean everything just the same."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1928
+    }
+  ]
+}

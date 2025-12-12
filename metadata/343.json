@@ -1,0 +1,52 @@
+{
+  "name": "Arya Festivalear",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/343.png",
+  "edition": 343,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Arya Festivalear"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The faint crunch of dried leaves beneath my paws never gets old, even after all these seasons. **Arya Festivalear**, with my slightly messy fur catching the early light, I weave through the tangled underbrush of **Flufflopia** on a quiet morning like this, feeling both restless and oddly at peace. I don’t have a fixed job, and honestly, that’s just fine with me ,there’s something freeing about drifting between odd jobs and small adventures, even if it means the future’s a little hazy. Sometimes I wonder how much of my ancestors’ cautious ways live on in me or if I’m carving a path that’s more me than tradition. I caught a glimpse of the new **$MEGA** market bustling in the distance earlier; everyone’s talking about it, but for now, I’m content following my own rhythms rather than chasing every flashy token. My bright eyes take in the soft pulsing glow of that city’s skyline far beyond the woods, and I can’t help but smile at how messy life is ,perfect for someone like me who’s never really belonged to a single tribe or title."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 343
+    }
+  ]
+}

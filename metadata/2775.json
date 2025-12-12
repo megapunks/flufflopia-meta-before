@@ -1,0 +1,52 @@
+{
+  "name": "Robin Lakeview",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2775.png",
+  "edition": 2775,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Rich Kid-PlayBoy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Long Curve"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Lakeview"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Warm sunlight sneaking through the grove makes my soft fur glisten, but the scruffy patch behind my left ear still stands out. Sometimes I wonder if **Robin Lakeview** could have fit better in some clan with a proper name and roots, but here in **Flufflopia**, drifting from one small job to the next feels just right. Most days I blend into the crowd, my slightly rumpled coat matching the gentle colors of the meadow, and I swear I hear whispers of ancestors who once hopped across grand forests long before the **MegaETH** network hummed beneath our paws. Today I scurried between errands, quietly hoping a few small favors paid in **$MEGA** would soon land in my pocket, enough to patch up my worn shoes and maybe snag a daisy or two for someone special. The freedom is fleeting but sweet, a delicate balance between wandering and belonging that suits me fine."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2775
+    }
+  ]
+}

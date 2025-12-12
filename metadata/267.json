@@ -1,0 +1,52 @@
+{
+  "name": "Devi Lanternhop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/267.png",
+  "edition": 267,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "No Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Devi Lanternhop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "A sudden breeze tosses my soft, slightly messy fur as I duck under the hanging blossoms along the trail. Sometimes it feels like my wandering paws don’t really belong anywhere, like I’m caught between the quiet past my ancestors lived and the restless flutter of life right now. Nobody in **Flufflopia** can quite pin down who I should be. Some days, I’m just **Devi Lanternhop**, a rabbit figuring out where her next meal or moment of peace comes from. Other times, I’m something a little stranger ,like a ghost from a forgotten burrow, softly tracing the edges of memories I never fully embraced. The way my eyes catch dappled light makes me think of the long afternoons I spend watching the sky shift over this patchwork city. I might not have a steady job, but that’s okay. Catching tails of stories from the drifters hopping through here adds more color than any fixed title ever could. Lately, I’ve been tinkering with some ideas on the **MegaETH** network, hoping to find a way to leave something behind, a little spark of me, in this ever-changing place."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 267
+    }
+  ]
+}

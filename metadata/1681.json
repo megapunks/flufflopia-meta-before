@@ -1,0 +1,52 @@
+{
+  "name": "Evan Taxi-ear",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1681.png",
+  "edition": 1681,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Evan Taxi-ear"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft twitch of my ears blends into the quiet hum of the market square, where tiny bits of **ETH** trade hands under the warm glow of streetlamps. Out here, in the patchwork shadows, **Evan Taxi-ear** is just another face with fur a shade too dark from a rain-soaked morning, but those patchy flecks along the edges catch the light like faint memories of a lineage I barely know ,something old stirring beneath the everyday. I never settled into any tribe or job, slipping through the cracks like a whisper. The worn jacket I found at a corner stall carries a faint scent of mint and rust, pairing well with the lingering hope that maybe the next handshake ,digitally anchored somewhere on the **MegaETH** network ,could send me a sign, a chance to claim a story that’s truly mine."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1681
+    }
+  ]
+}

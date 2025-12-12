@@ -1,0 +1,52 @@
+{
+  "name": "Anaïs Fontaine",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2074.png",
+  "edition": 2074,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Anaïs Fontaine"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight pooled softly on the scruffy patch of fur at my neck, reminding me how much I’d always preferred a little imperfection over polish. Being **Anaïs Fontaine**, with no strict title or tribe to lean on, shapes each day into a fresh shuffle of choices and chances. I tuck a loose strand behind one ear, thinking how the quiet rhythms of the **MegaETH** network echo the unpredictable paths my life dances through, every decision like a throw of the dice, much like the pioneers of **MegaPunks** who still inspire me to push a little further.\n\nSome days weaving through the wild meadows feels more like scripting a new chapter than just wandering. My eyes catch glimmers of something that might be ancestor whispers or just hopeful daydreams from a soft-undefined place inside, blurring the line between past and present. Without a fixed job, I’m free to chase small thrills in the open fields or barter stories and $MEGA tokens with fellow wanderers, each step reminding me that sometimes, the richest paths are the ones no one maps out in advance."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2074
+    }
+  ]
+}

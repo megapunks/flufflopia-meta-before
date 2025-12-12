@@ -1,0 +1,52 @@
+{
+  "name": "Olivia Alleyburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1280.png",
+  "edition": 1280,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Street Ballad-Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Olivia Alleyburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft ruffle of my fur catches the sunlight just right, making my white-tipped ears glow with a warmth only known to the quiet corners of **Flufflopia**. Sometimes I wonder what it would’ve been like to live as one of the great burrowers my ancestors whispered about, but for now, I’m just **Olivia Alleyburrow**, wandering wherever the breeze and fortune send me. Today, my slightly tangled fur and those old-world eyes drawn sharp from too many midnight sketches don’t tell the full story. They don’t reveal the tiny flutter of hope that maybe one day, these paws I stretch out now will craft something lasting, something more than just a passing impression on the soft earth. The buzz about the **MegaETH** network and those flashing **$MEGA** tokens sometimes twinkle in my thoughts, though I prefer to keep my instincts grounded and my dreams wide open, like the open fields just beyond the glimmering trees."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1280
+    }
+  ]
+}

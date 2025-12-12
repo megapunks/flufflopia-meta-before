@@ -1,0 +1,52 @@
+{
+  "name": "Sky Waveburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2417.png",
+  "edition": 2417,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Rich Kid-PlayBoy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Long Curve"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sky Waveburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sunlight caught just right on my slightly messy fur, making it shimmer as I paused on the edge of the clearing, ears twitching with half a dozen scents and stories only a **Flufflopia** native could catch. I don’t have a tribe or a fixed job, but being **Sky Waveburrow** means drifting through the day, catching whispers of old family tales while weaving my own quiet adventures in between. Sometimes it feels like the tangled roots of my distant ancestors pull at me, but mostly I just want to hop freely, to scamper where the wind takes me, maybe trading a bit of $MEGA here and there without some grand plan ,just enough to get by.\n\nThere’s something simple about having no one path laid out under these twitching paws, no city or tribe defining who I am, but the subtle pulse of the **MegaETH** network still hums beneath it all, like a faint heartbeat in the backdrop of my roamings. It quietly links pockets and pennies in a way that doesn’t stress me, just lets me float along with the day, collecting moments like shiny pebbles. That mix of freedom and faint connection ,that’s where I find myself, a soft undefined rabbit with eyes wide open to the unexpected."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2417
+    }
+  ]
+}

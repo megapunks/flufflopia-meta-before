@@ -1,0 +1,52 @@
+{
+  "name": "Maksim Snowburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3263.png",
+  "edition": 3263,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Cappuccino-Playboy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Blocky Short"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Maksim Snowburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The chill tickles my nose as I dig through a patch of wild carrots, my **soft gray fur** blending with the snowy earth beneath. Sometimes I catch myself wondering if my ancestors, those strong burrowing rabbits, ever dreamed of a life this uncertain, hopping city to city without a true tribe to call home. In **Flufflopia**, where the hum of the **MegaETH** network keeps small trades and favors flowing, I’m just Maksim Snowburrow, a wanderer with no fixed job but a quiet hope to find where I belong. The worn ribbon tied clumsily around my ear is my only marker, a small comfort in a world built on shifting paths and whispered deals in $MEGA, reminding me that even without roots, there’s a trail worth following."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3263
+    }
+  ]
+}

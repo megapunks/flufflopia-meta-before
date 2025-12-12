@@ -1,0 +1,52 @@
+{
+  "name": "Sasha Fellmann",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4990.png",
+  "edition": 4990,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sasha Fellmann"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight bounced off the soft gray fur framing my face, casting shadows that reminded me of old stories whispered by my ancestors, tough as the tangled roots of the forest they once called home. Staring down at my worn boots, stained with the dust of untamed paths, I felt that pull between where I come from and the scattered life I've chosen now. Nobody in **Flufflopia** really ties themselves down, and neither do I. Sometimes I wonder if having no fixed job leaves a hole or creates space, but when a few fractions of **ETH** slip smoothly through the **MegaETH** network for a favor done, I smile and think maybe it’s just a matter of trust. Call it the **Sasha Fellmann** way or the “wanderer’s weave,” a phrase the old ones around here use to explain the way my mismatched eyes catch light like tiny constellations. The **softundefined** part of me thrives in this imbalance ,a quiet dance between roots and restless feet."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4990
+    }
+  ]
+}

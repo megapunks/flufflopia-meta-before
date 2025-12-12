@@ -1,0 +1,52 @@
+{
+  "name": "Devi Bazaarwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/164.png",
+  "edition": 164,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "ROUGE Lady- Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Warm Sharp Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Devi Bazaarwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way my ears twitch whenever I catch a scent of wild carrots reminds me how much I don’t belong to any tribe, even if my slightly messy fur looks like I’m trying to blend into the fields like some long-lost relative. Sometimes I wonder if this constant drifting is tied to who I am ,**Devi Bazaarwhisker**, the rabbit with no particular roots but a thousand small homes in her heart. I found myself fiddling with the little necklace I picked up trading some odd trinkets for a bit of **ETH** while wandering through the market, feeling the city’s hum in my chest but still distant, like I’m watching someone else’s adventure. The glow from those bright eyes in the reflection caught me ,it’s both curious and unsure ,and I thought maybe that’s the kind of quiet magic worth chasing today."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 164
+    }
+  ]
+}

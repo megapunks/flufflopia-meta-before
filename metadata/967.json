@@ -1,0 +1,52 @@
+{
+  "name": "Nabil Nilewatcher",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/967.png",
+  "edition": 967,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nabil Nilewatcher"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filters through the swaying leaves, casting a warm glow on the slightly messy fur around my ears as I crouch by the stream, fingers tracing the cold water’s edge. The ripples remind me that in **Flufflopia**, even the quiet moments carry the weight of long journeys ,ancestors hopped these lands long before anyone dreamed of tokens or networks. The soft hum of the **MegaETH** network buzzing faintly in the background connects me, a wanderer with no fixed job, like a tether cast back to the bustling cities I’ve never called home. Still, I’m just **Nabil Nilewatcher**, neither tied to a tribe nor bound by tradition, navigating between the nostalgia of what came before and the reckless charm of this ever-shifting world. Somewhere deep down, a part of me wonders what it means to belong when your path isn’t marked by flags or stories, but by the brave, slightly reckless leaps of a rabbit chasing meaning."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 967
+    }
+  ]
+}

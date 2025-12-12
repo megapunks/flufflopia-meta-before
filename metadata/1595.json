@@ -1,0 +1,52 @@
+{
+  "name": "Mia Alleyburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1595.png",
+  "edition": 1595,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Pale Fairy-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Faint Marks"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mia Alleyburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fingers twitching in the dappled light filtering through the meadow, I watched a leaf drift lazily on the breeze and thought about how odd it was to have no fixed role to define me. Being **Mia Alleyburrow**, a rabbit who drifts between small jobs and whimsical ideas, means sometimes the world feels both mine and a little too sprawling. The soft twitch in my ear and the loose strands curling around my neck remind me of quiet evenings back home, where stories of old burrows and long-gone relatives’ adventures still shape what I dream. I’ve never belonged to a tribe like some choose to do, but the endless open fields of **Flufflopia** give me the kind of freedom that no one else sees as clearly. Someone recently joked about me launching a tiny café that runs entirely on the **MegaETH** network, helping customers pay with $MEGA coins without a fuss. It’s a silly idea, yet it’s the kind of whimsy that feels right for me, tangled somewhere between wild traditions and modern beats."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1595
+    }
+  ]
+}

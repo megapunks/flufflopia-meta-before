@@ -1,0 +1,52 @@
+{
+  "name": "Alex Fluffeau",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1978.png",
+  "edition": 1978,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Marinie Quinn- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Joker"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Alex Fluffeau"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That warm twitch behind my ear always makes me feel like someone’s watching, or maybe it’s just the ghosts of my ancestors hopping through the soft dirt here in **Flufflopia**. I’m known by some as **WhiskerWobble**, a nickname picked up because of the way my fur curls just so after rain. No fixed job holds me down, which suits me fine ,I’m happiest weaving through gardens and chatting with neighbors, sometimes trading a few fractions of **$MEGA** for fresh clover, thanks to the invisible threads of the **MegaETH** network humming quietly beneath our paws. Though I wear a simple woven vest and my eyes catch the light with just a hint of mischief, it’s the balance between feeling rooted and free that keeps me hopping forward every dawn."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1978
+    }
+  ]
+}

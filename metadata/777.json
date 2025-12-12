@@ -1,0 +1,52 @@
+{
+  "name": "Nadir Desertwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/777.png",
+  "edition": 777,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Cappuccino-Playboy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Blocky Short"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nadir Desertwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun warmed my fur just enough to make me forget how far away the old carrot fields felt from the dusty paths I wander now. Every thread of my loose shirt rustled softly with each step, reminding me that my roots lie in the quiet rhythms of soil and sprout, even if my days in **Flufflopia** are shaped by errands and small trades without fixed purpose. Sometimes I catch my reflection in a shiny crypto-screen, those bright eyes seeming to question if I’m a rootless wanderer or someone with a story still waiting to unfold. The hum of the **MegaETH** network pulses beneath market chatter, whispering promises of just a bit of $MEGA here and there to keep me going, but I know there’s more to this life ,more than exchanges or fleeting deals. Somewhere between the crumbs of an old carrot biscuit and the soft flick of my tail, I’m learning that drifting isn’t about losing yourself, but finding what’s truly yours in a world that’s always moving."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 777
+    }
+  ]
+}

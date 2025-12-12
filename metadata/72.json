@@ -1,0 +1,52 @@
+{
+  "name": "Mona Bergpfote",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/72.png",
+  "edition": 72,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dream Lady"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mona Bergpfote"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Soft sunlight filters through the worn curtains as I toy with the frayed cuffs of my hoodie, the cotton threadbare in places from too many restless nights. Sometimes I wonder if my slightly messy fur matches the chaos in my thoughts, especially when I think about belonging ,or maybe not belonging ,anywhere in particular. Being **Mona Bergpfote** means drifting through this patchwork world without a tribe to call my own, but with a heart full of quiet hope. I’m not much for fixed jobs, preferring instead to wander the streets where whispers of past generations and the hum of **MegaETH** pulse beneath each step. There’s something oddly comforting in knowing that even if the world’s pace changes, the soft stories of those who came before me are tucked somewhere deep, a secret web connecting me to more than just today. Every few days, a little tip of **$MEGA** might find its way into my hands, a reminder that even in uncertainty, there’s a thread of support weaving me through this ever-shifting cityscape."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 72
+    }
+  ]
+}

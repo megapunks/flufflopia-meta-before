@@ -1,0 +1,52 @@
+{
+  "name": "Sonya Moonstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3170.png",
+  "edition": 3170,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Winter's Tale-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Classic Edge"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sonya Moonstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Second thoughts stir beneath my soft, silver-tipped fur as I watch the gentle hum of the **MegaETH** network flicker through town. It’s funny how this invisible thread connects everyone, while I drift without a home or a steady purpose. In the quiet moments, I catch my reflection ,big, thoughtful eyes with a hint of twilight, and fur that’s messy from tumbling through dappled fields ,and wonder if my ancestors ever felt this restless, or if it’s just the way being **Sonya Moonstep** happens in this wide, shifting world. Trading small favors for a few fractions of **ETH** here and there doesn't make me rich, but it weaves me into the everyday tapestry, even if I don’t quite belong to any tribe or title.\n\nSometimes I feel caught between silence and the pulse of Flufflopia’s chatter, unsure if I’m chasing a name or simply chasing sunlight on my twitching nose. The truth is, I’m just somewhere in between ,not quite anchored but not ready to drift away either. I don’t have a tribe marking my ways, no fixed job to tie my paws, yet the freedom feels like a soft kind of weight. It’s a balancing act, being this wandering spark in a world that values chains of trust, and maybe that’s exactly where the adventure lies."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3170
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Jay Riverview",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1621.png",
+  "edition": 1621,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jay Riverview"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight caught the ragged edges of my slightly crooked whiskers as I sat chewing on dandelion stems, wondering how many other rabbits in **Flufflopia** felt this tug between quiet roots and restless paws. The tuft of fur on my ankle was always a little messy, the same way my thoughts never quite settled ,some days like the wind, other days stuck in a loop. Trading little favors here and there, I ran odd errands with no fixed plan, always keeping a few decimals of **ETH** handy just in case the next deal or favor came across the **MegaETH** network quiet as a whisper. It’s strange, this push and pull between wanting to belong somewhere solid and the pull of the horizon that my ancestors surely knew, even if I just chase it in moments between bets on the next big idea or a laugh with someone who sees the world a little less anchored. Being **Jay Riverview** means carrying that soft uncertainty with a hopeful flick of the ears."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1621
+    }
+  ]
+}

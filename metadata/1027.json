@@ -1,0 +1,52 @@
+{
+  "name": "Robin Evergreen",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1027.png",
+  "edition": 1027,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Street Ballad-Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Evergreen"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes it feels like my soft brown fur holds a little of the old woodland whispers, even though I've long traded those forest shadows for the gentle hum of **Flufflopia**. My bright eyes scan the bustling market, where every tiny trade of herbs or handcrafted trinkets settles through the quiet taps of the **MegaETH** network ,like invisible threads weaving together our small lives. I lose myself in the rhythm of these exchanges, wondering if my restless paws will ever settle into one spot or if I’ll always be chasing stories just out of reach. Wearing my worn scarf, which the townsfolk jokingly call my “whisper-wind wrap,” I feel both seen and a little adrift, a soft silhouette caught between what was and what could be. **Robin Evergreen** might not have a fixed home or a clear title, but in this drifting light, that's exactly where I belong."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1027
+    }
+  ]
+}

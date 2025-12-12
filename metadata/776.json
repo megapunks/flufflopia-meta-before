@@ -1,0 +1,52 @@
+{
+  "name": "Ali Dunehopper",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/776.png",
+  "edition": 776,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ali Dunehopper"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Stretching out my legs beneath the sprawling oaks, I catch the sunlight tinting my fur, that soft, dusty brown that barely hides the few scrapes earned while chasing down fleeting shadows. Out here in **Flufflopia**, it’s easy to forget that my days don’t come with a neat schedule or tidy purpose. Without a fixed job, I’m just Ali Dunehopper, winding through the long grass, partly curious, partly restless, trying to figure out what comes next. Sometimes I wonder if the stories passed down from old burrow-dwellers had more to them, if my ancestors knew secrets for finding something steadier. For now, I’m content to dream about a future flickering somewhere beyond the reach of the quiet woods, maybe involving a cheeky trade with one of those flashy MegaPunks or a little play on the **MegaETH** network, though those things sometimes feel like a world away from the worn paths I prefer. Being a wanderer suits me, but part of me still hopes for the day I’ll find a place, a role, or a clan that feels like home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 776
+    }
+  ]
+}

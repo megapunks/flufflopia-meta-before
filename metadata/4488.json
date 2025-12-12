@@ -1,0 +1,52 @@
+{
+  "name": "Kaori Riverbridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4488.png",
+  "edition": 4488,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kaori Riverbridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The morning light always catches my whiskers just right, making me look a little scruffy but alive, which somehow feels like a promise for the day ahead. Wandering the quiet edges of Flufflopia, I tug my worn jacket tighter and think about how unlike my ancestors I am ,never tied down to one patch of earth or one predictable morning routine. My name’s **Kaori Riverbridge**, and without a tribe or a fixed job, my life folds and unfolds like the leaves by the riverbank. I still catch myself watching that slow current, wondering if somewhere beneath it flows an old rhythm meant to call me back to where I come from, even as I chase dreams that shimmer brighter than any old tale. The way Flufflopia's streets wind and hum around me, humming a softer kind of wild, it makes walking feel less like drifting and more like belonging ,at least, that’s what I like to believe when the world gets too noisy. Sometimes I check my little screen, glancing at the **MegaETH** network, hoping my few tokens might nudge me closer to a fresh start, but mostly I live for the moment, with the wind on my fur and the hope that today’s path is the right one."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4488
+    }
+  ]
+}

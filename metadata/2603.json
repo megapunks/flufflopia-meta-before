@@ -1,0 +1,52 @@
+{
+  "name": "Kiko Mangroveear",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2603.png",
+  "edition": 2603,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kiko Mangroveear"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the light hits my fur in the late afternoon reminds me I haven’t quite settled into this patch of Flufflopia, even if my slightly messy coat looks like a few weeks of wandering just rolled together. Feet twitching, I watch the dance of shadows beneath the old willow. Sometimes, I feel like **Kiko Mangroveear**, a rabbit without a fixed job or tribe, is just a name whispered in breezes ,neither lost nor found. There was a time when my ancestors’ tales hummed in my ears, stories of root tunnels and hidden glades, but these days, it’s the glimmer of the **MegaETH** network and whispered trades in **ETH** tokens that set my thoughts racing. The world’s changing fast; I’m here, blending old trails with new paths, figuring out where the soft edges of my future might be."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2603
+    }
+  ]
+}

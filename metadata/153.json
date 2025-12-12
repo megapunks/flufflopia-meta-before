@@ -1,0 +1,52 @@
+{
+  "name": "Vikram Ghatwalker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/153.png",
+  "edition": 153,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Aqua Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Vikram Ghatwalker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Mud on my worn paws always reminds me that life in **Flufflopia** is messier than the smooth fur I keep tidy. The soft, dusty earth clings to my legs after a day spent hopping between gardens, searching for the ripest roots or the freshest carrot tops. Folks sometimes laugh at my modest look ,patchy chest fur and a slightly crooked twitch in my left ear ,yet they don’t see how the quiet corners I explore reveal more stories than any polished coat ever could. I don’t hold a steady job, never have, and that’s fine by me. Floating between little gigs, helping a friend here, delivering a package there, I’m skein and thread in the fabric of this city. The whispers about the **MegaETH** network threading through Flufflopia come and go as background noise, like the rustle of leaves or the distant hum of the market square. Somehow, beneath it all, I feel linked to something older inside me, a pulse from a time when my ancestors roamed wilder meadows, shadows in moonlight. Maybe that’s why I can’t stick to one path ,I’m still chasing those long-ago trails, just in a softer, quieter way."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 153
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Helga Fellmann",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3300.png",
+  "edition": 3300,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Helga Fellmann"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight spilled through the cracked window, dust motes floating lazily as I twisted the frayed cuff of my sleeve. The messy tufts of fur catching the light remind me I’m far from pristine, much like life here in **Flufflopia**. Sometimes I wonder if all these aimless days hopping between odd jobs will ever stack up to something bigger or if I’m just a shadow of my ancestors who roamed wild and sure. There’s a quiet swell of freedom in not belonging to any tribe, but it’s also a whisper of loneliness in the background. Whether I’m chasing small trades through the streets or decoding the latest shifts on the **MegaETH** network, it hits me that this patchwork city is the closest thing I have to home. **Helga Fellmann** might not have a fixed role, but maybe that’s its own kind of story worth telling."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3300
+    }
+  ]
+}

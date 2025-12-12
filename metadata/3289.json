@@ -1,0 +1,52 @@
+{
+  "name": "Misha Snowburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3289.png",
+  "edition": 3289,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Misha Snowburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Daylight leaks softly through the tangled branches, casting a dappled glow on the slightly messy fuzz behind my ears, the shade locals in **Flufflopia** call \"morning dew whispers.\" Wandering these familiar woods, I often catch myself lost between the calm heartbeat of today and the stories my ancestors might have told, whispers of burrows dug in moonlit haste and seasons measured by the silver shimmer of starflowers. The way my amber eyes catch the shimmer of light reminds me that while I have no tribe to claim, my path as **Misha Snowburrow** feels tied to both the earth beneath and the dreams beyond. I keep one ear alert to the gentle hum of the **MegaETH** network nearby, a subtle pulse beneath the forest’s breath, proof that even in this soft-living life, a new rhythm quietly calls. Sometimes I wonder if these quiet trails will echo long-term with tales of the little rabbit who danced between old roots and the bright flicker of new trails."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3289
+    }
+  ]
+}

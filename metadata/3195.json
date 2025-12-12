@@ -1,0 +1,52 @@
+{
+  "name": "Misha Steepehopper",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3195.png",
+  "edition": 3195,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Marinie Quinn- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Aqua Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Joker"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Misha Steepehopper"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of leaves and the warm sunlight filtering through the trees always remind me why I love wandering without a fixed destination. Some call me **Misha Steepehopper**, but around here I’m just the **Dusty Whisker**, named for the faint dust that clings to my slightly messy fur after a day spent exploring. I don’t belong to any tribe, which sometimes feels like floating without a map, but it also means I’m free to chase whatever whim tickles my fancy ,whether that’s nibbling on wild clover or watching the faint shimmer of the **MegaETH** network pulse quietly through the village’s daily hum. My hazel eyes catch every subtle movement though, tracing long shadows on the ground that echo stories of ancestors who once knew every burrow like the back of their paw. There’s a gentle pride in carrying a memory I can’t fully name yet somehow feel inside, even when I’m just hopping along the dappled paths of our patchwork home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3195
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Kenta Shrineleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4656.png",
+  "edition": 4656,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "TheGuy-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Aqua Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Slate Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kenta Shrineleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rumble of the city never really leaves my ears, even when I’m crouched beneath a bloom-heavy bush, stealing a quiet moment. My slightly scruffy fur is a mismatch with the sleek, tech-thread jacket I found tossed near the market ,something that marks me a little differently in **Flufflopia’s** ever-moving crowd. Sometimes I wonder if that old rhythm in my bones, passed down through nameless ancestors who never owned a single gadget, is just a faint echo in this buzzing world wired through the **MegaETH** network where a few fractions of **ETH** shape your chances more than a strong hop or sharp eyes. I’m just **Kenta Shrineleaf**, drifting wherever feet and whispers take me, soft as a secret yet restless like the wind-carved trails I roam. Today, that restlessness feels a little heavier, but maybe tomorrow brings a new rhythm to tap my paws to, even if that rhythm hums in code instead of heartbeats."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4656
+    }
+  ]
+}

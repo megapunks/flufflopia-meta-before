@@ -1,0 +1,52 @@
+{
+  "name": "Chen Neonfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3643.png",
+  "edition": 3643,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Chen Neonfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That twitch in my whisker’s been bugging me all day while I chased down crumpled bits of parchment in the alley. The sunlight caught just right on my slightly messy chest fur and those sharp hazel eyes, making me wonder if any of my old clan’s tales were true or just dusty myths. As **Chen Neonfur**, nowhere near tied to a tribe or steady job, I slip between gigs like a shadow over the cobblestones. Sometimes I dream about a quieter life, where my only project is a patch of soft grass rather than a stack of unread messages buzzing on the **MegaETH** network. But the rhythm of easy ETH exchanges keeps me afloat in this city’s swirl, and somehow that’s enough for now ,even if the call of roots feels like a whisper beneath my skin."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3643
+    }
+  ]
+}

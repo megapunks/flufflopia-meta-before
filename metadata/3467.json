@@ -1,0 +1,52 @@
+{
+  "name": "Kira Waldpfote",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3467.png",
+  "edition": 3467,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Winter's Tale-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Classic Edge"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kira Waldpfote"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Thoughts tumble around my head while I’m lying in the soft grass, the faint scent of clover mingling with the distant buzz of the **MegaETH** network running quietly through all our devices here in **Flufflopia**. My fur, a bit tousled like I’ve been racing the wind, catches the sunlight just right ,sometimes I catch myself wondering if that untamed edge is a whisper from my ancestors, even if I don’t belong to any one tribe. There’s a comforting freedom in having no fixed title, no job that pins me down day after day, though sometimes I worry if I’m missing out by not choosing a path. Still, when I glance at my reflection in the pond and see those curious, dark eyes, it feels like they’re brimming with stories nobody’s heard yet. Maybe I’ll find a way to tell them all someday, for now I’m just Kira Waldpfote, chasing quiet moments that taste like possibility."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3467
+    }
+  ]
+}

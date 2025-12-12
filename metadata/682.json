@@ -1,0 +1,52 @@
+{
+  "name": "Hassan Crescenttail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/682.png",
+  "edition": 682,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Cappuccino-Playboy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Blocky Short"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Hassan Crescenttail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fingers twitching through the loose strands of my unkempt fur, it’s funny how a few scars tell tales no one really asks about. In **Flufflopia**, they say a crescent moon patch over your eye is \"lunar luck,\" but my name, **Hassan Crescenttail**, feels more like a shadow I’m chasing than a charm. Without a fixed job or tribe, the world rolls past in bits and glimpses like the ticking of tiny $MEGA deals traded quietly on MegaETH behind the scenes ,too subtle for most, but enough to seed small chances. Sometimes I catch myself wondering if the stories whispered in my ancestors’ fields still echo inside me, or if I’m just another rabbit wandering without roots in the wide open fluff of today. The glint in my soft, dark eyes knows the uncertainty, but it’s also the same spark that keeps asking what’s next beyond the next twitch of that well-worn tail."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 682
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Elise Bonnet",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1887.png",
+  "edition": 1887,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Elise Bonnet"
+    },
+    {
+      "trait_type": "Story",
+      "value": "A hoodie way too big for me slips down one shoulder as I squint against the afternoon sun, ears twitching with every faint rustle of the grass around **Elise Bonnet**'s quiet little clearing. My fur isn’t pristine like it used to be ,there’s this soft messiness that’s become part of my look, a kind of signature for someone who’s mostly drifting day to day without a fixed home or job. The shadows of those who came before me flicker in the breeze, reminding me that even if I don’t claim a tribe, I carry a tangle of old stories deep inside. Sometimes I wonder if those tales made me restless or made me who I am. I’m not chasing grand riches, but I keep an eye on the edge of the network, that whisper of the **MegaETH** realm, where coins and tokens flit out of reach like skylarks. It’s funny how a simple patch of grass and a worn jacket can feel like the roadmap to something bigger when you’re not sure where you belong."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1887
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Clara Lapointe",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1803.png",
+  "edition": 1803,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Clara Lapointe"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sunlight warmed the worn edges of my soft gray fur as I twirled an old threadbare scarf, a hand-me-down that’s been called the “Whisper Ribbon” by those who know Flufflopia’s quieter tales. It curls around my neck, a constant reminder that even though I wander with no fixed tribe, I carry every forgotten story in my heart. Sometimes I catch myself wondering if my restless paws will ever find a place to stay, but for now, I love chasing the subtle hum of the **MegaETH** network flowing through our city, like an invisible river carrying tiny favors and whispered promises. I’m **Clara Lapointe**, a wanderer at heart, still learning how to balance the softness of my curious eyes with the unseen weight of a legacy left by ancestors who knew the meaning of roots. There’s freedom in the unknown, but the pull of where I came from can be felt in every quiet step I take."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1803
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Taylor Blockhopper",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1463.png",
+  "edition": 1463,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Taylor Blockhopper"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun is just slipping behind the tall grasses when I catch myself wondering if chasing scattered dandelion seeds is really the best way to spend a day, but then a breeze ruffles my slightly messy fur, and it feels right to be out here, quiet and unhurried. With a worn leather satchel slung over my shoulder, part of the reason I look like I haven’t bothered with much of a plan today, the streets of **Flufflopia** hum faintly with the distant buzz of the **MegaETH** network, something I’m still trying to understand as casually as I nibble on clover. There’s no fixed job waiting for me around the corner, just the loose comfort of knowing that my name, **Taylor Blockhopper**, belongs somewhere between old family tales whispered under the full moon and the digital rustle of flowing tokens like **$MEGA**. It’s strange but comforting, belonging to both and neither, as if my ancestors’ gentle hop connects me to the soil even while my mind drifts among distant data streams."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1463
+    }
+  ]
+}

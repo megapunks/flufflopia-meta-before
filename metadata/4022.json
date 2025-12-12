@@ -1,0 +1,52 @@
+{
+  "name": "Neon Nightport",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4022.png",
+  "edition": 4022,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Neon Nightport"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight caught the edges of my slightly tousled, silvery fur in a way the old tales would call the “whisper of the moonbeam,” a quiet signal to anyone who knows how to look. Out here, far from any roots or tribes, **Neon Nightport** wanders with no fixed place but a restless heart full of small dreams. Sometimes I imagine the distant echoes of my ancestors hopping through winding forests, though my own path is more digital than dirt. Today felt different, maybe because I caught a glimpse of a flicker on the **MegaETH** network ,a subtle spark that reminded me of those bold **MegaPunks** who built trust where none existed before. That little pulse of connection is enough to keep me going, even when the pieces of my story don’t quite fit together yet."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4022
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Robin Snowridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1608.png",
+  "edition": 1608,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Snowridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fur slightly tousled from running through the underbrush, there was always something about the way the morning light caught my hazel eyes that made me consider whether life in **Flufflopia** was meant to be this tangled mix of calm and chaos. Somewhere between nibbling on clover and pondering if today was the day I’d finally figure out what to do with myself, I find comfort in the quiet hum of the **MegaETH** network flickering on my cracked old screen. I’m **Robin Snowridge**, never tied to one role or routine, just a rabbit chasing fleeting moments and half-understood dreams ,maybe it’s the hint of my distant ancestors who mapped starry skies guiding me through the night more than a clear path in the daylight. Sometimes I catch myself wondering if I’m running in circles or just gathering stories for the next curious soul who asks where their place might be in this vast patchwork world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1608
+    }
+  ]
+}

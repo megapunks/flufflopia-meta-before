@@ -1,0 +1,52 @@
+{
+  "name": "Pixel Modulebun",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4212.png",
+  "edition": 4212,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Pixel Modulebun"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the morning sun hits my soft, slightly messy fur makes me wonder how much I’ve changed since those quiet days when my ancestors roamed wild fields. My name is **Pixel Modulebun**, though I don’t really have a fixed job to define me anymore ,I drift between odd gigs, sometimes helping with digital art projects linked to the **MegaETH** network or trading a few **$MEGA** tokens, though I mostly just enjoy the freedom. My blue-grey eyes catch every flicker of light and shadow around, reflecting the small but vibrant world I navigate. Living without a tribe sometimes feels like wearing clothes that don’t quite fit, but I’ve found my kind of peace in the chaos, balancing between the past’s calm roots and the fast pace of today’s pixelated chaos."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4212
+    }
+  ]
+}

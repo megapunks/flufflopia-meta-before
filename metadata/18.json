@@ -1,0 +1,52 @@
+{
+  "name": "Cosmo Signalflare",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/18.png",
+  "edition": 18,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Cosmo Signalflare"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Too many whiskers tangled in my face, and that scruffy little tuft of fur sticking up like I forgot to comb it properly ,typical **Cosmo Signalflare**. I can’t help it; the wild air of Flufflopia always messes me up before I get to anything important. Most days I drift through whatever job catches my eye, never quite sticking to one, but today felt different. Wandering past the old oak where elders once sat telling tales of long-furred ancestors, I found myself caught between that urge to root down and the pull to stay endlessly adrift. Sometimes I wonder if the restless flutter in my chest is just a glitch in the quiet calm of this place, or if it’s something more like a call to leap farther than any rabbit here has dared. Sometimes I even muse about trading a few **ETH** coins for a shiny gadget from the market to track my next big leap, but somehow the thought feels too much like chaining myself to a plan. So I just kept hopping, messy fur and all, a soft buffer between the past and whatever the next unwritten moment holds."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 18
+    }
+  ]
+}

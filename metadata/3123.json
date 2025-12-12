@@ -1,0 +1,52 @@
+{
+  "name": "Roman Caveflop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3123.png",
+  "edition": 3123,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Cappuccino-Playboy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Blocky Short"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Roman Caveflop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "When the rain blurred the edges of the wildflower fields, it felt like the world softened just enough for me to catch my breath. My fur, usually a bit unruly from chasing shadows, stuck close to my skin under the coat I stitched myself from old scraps around **Flufflopia**. Sometimes I wonder if my ancestors, those quiet folk who instead of running embraced the stillness, would recognize this restless heart of mine. As **Roman Caveflop**, a wanderer with no fixed job or tribe, the days blend between small favors and odd jobs, mostly paid in a mix of **ETH** and trust. The **MegaETH** network hums beneath it all, a silent thread connecting me to friends scattered like soft footsteps across the land. No matter where I end up at sunset, the tangle of uncertainty feels a little easier when I remember that even a rabbit without a burrow can find a place tangled somewhere in the quiet hum of the world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3123
+    }
+  ]
+}

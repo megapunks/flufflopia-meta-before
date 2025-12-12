@@ -1,0 +1,52 @@
+{
+  "name": "Rico Seegras",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4236.png",
+  "edition": 4236,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rico Seegras"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Feet tucked beneath my soft, slightly messy fur, I watch the last glimmers of daylight fade beyond the tangled brush that edges my patch of Flufflopia. The quiet hum of the **MegaETH** network feels like a distant heartbeat in the background, keeping promises none of us need to speak aloud. It’s funny how **Rico Seegras**, which I guess is what people call me, drifts through this world with no footholds like a proper tribe or steady job. Sometimes I wonder if my ancestors would recognize this life ,rootless, paper-thin like the worn patches on my faded jacket sleeves. But maybe my freedom to drift and explore, to lean into that soft unease, that’s the closest thing I have to an identity. A rabbit without a burrow but with enough curiosity to stake a quiet claim on this wild, tangled place."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4236
+    }
+  ]
+}

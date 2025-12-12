@@ -1,0 +1,52 @@
+{
+  "name": "Dev Festivalear",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/310.png",
+  "edition": 310,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Tiger's Eye- Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Punk Angle"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Dev Festivalear"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The breeze tussled my ears while I dug my paws into the dirt, trying to find a patch of wild clover nobody else had spotted yet. Sometimes I wonder if my slightly messy fur and those curious hazel eyes give away too much about my restless spirit, always hopping from one tiny adventure to the next without a real plan. Being **Dev Festivalear** means neither a tribe nor a fixed job, just a soft sense of belonging to the flutter of moments that pass through Flufflopia’s quiet glades. It’s weird knowing my ancestors thrived in a world less tangled by chains like **MegaETH**, where memories felt fleeting but lived fuller between the fields and skies. Still, here the whispers of the past mix gently with the low hum of digital chatter, and even a softfoot wanderer like me can find small ways to trade a bit of ETH or cheer for the legend of **MegaPunks** who dared to dream bigger than the burrows around us. Maybe tomorrow I’ll settle down somewhere, but today there’s just this patch of clover, the scent of rain, and the carefree pulse of the moment."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 310
+    }
+  ]
+}

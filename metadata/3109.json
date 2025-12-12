@@ -1,0 +1,52 @@
+{
+  "name": "Kirill Whitehill",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3109.png",
+  "edition": 3109,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kirill Whitehill"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That soft chill on my whiskers in the morning brings memories of my grandfather’s tales, though I am far from those old days. The way my slightly messy fur catches the dawn light makes me feel a little less invisible in this quiet world. Wandering aimlessly without a fixed path sometimes feels like both a curse and a gift. Being **Kirill Whitehill** in Flufflopia means wearing the uncertainty with a sort of shy pride, balancing moments when I’m unsure if I should settle or keep hopping toward whatever's next. The smooth hum of the **MegaETH** network near the market stalls is oddly comforting, like the silent heartbeat of the city paying attention to every small deal or favor. Maybe one day I’ll put some of those fractions of **ETH** to better use than just another snack, but for now, I’m learning to live between the pauses, finding softness in the in-between."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3109
+    }
+  ]
+}

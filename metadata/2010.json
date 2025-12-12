@@ -1,0 +1,52 @@
+{
+  "name": "Antoine Duval",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2010.png",
+  "edition": 2010,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Antoine Duval"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft glow of the afternoon sun warms my slightly messy fur as I sit outside, watching shadows stretch across the cracked pavement. I never bothered much with polishing my worn jacket or taming these untamed ears; they fit my mood better this way ,messy, uncertain, real. Some days, I wonder if my restless feet and the loose grip on any long-term plan make me typical of **Antoine Duval**, the rabbit who never quite settled down in **Flufflopia**. It’s funny. I keep drifting through small jobs, never fully grounding. But maybe that’s part of who I am, a quiet rebellion against the calm lives of my ancestors, who settled centuries ago in the fields. Still, when I peek at my phone, I see a faint sparkle of the future in the apps running on **MegaETH** and the occasional glance at **$MEGA** prices. It’s like a wild carrot dangling just out of reach, promising something more if I keep hopping forward."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2010
+    }
+  ]
+}

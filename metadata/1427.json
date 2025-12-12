@@ -1,0 +1,52 @@
+{
+  "name": "Lily Billboardtail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1427.png",
+  "edition": 1427,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lily Billboardtail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filters through the soft cottonwood leaves, warming the gentle curls that always seem to fall just a bit into my eyes. Sometimes the tousled fur around my ears feels like a silent reminder that I’m not quite like the other rabbits in **Flufflopia**, with no tribe to lean on or titles to claim. I wander through the fields without purpose most days, content with my patchworked coat and hopeful heart. There’s a freedom in not having a fixed job, though it also stirs a quiet longing to build something lasting ,maybe a small patch of flowers or a tidy burrow of my own. The stories of the **MegaPunks** echo softly in my mind ,pioneers who turned risk into community ,and I imagine what kind of brave mischief I might hatch if I dared to step further into that world. For now, though, my feet carry me lightly, chasing whatever hope the breeze might be whispering next."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1427
+    }
+  ]
+}

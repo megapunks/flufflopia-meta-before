@@ -1,0 +1,52 @@
+{
+  "name": "Clara Waldpfote",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/35.png",
+  "edition": 35,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Starborn-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Manga Girl"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Clara Waldpfote"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds drift lazily over the quiet meadow while I nudge my worn satchel a little higher on my shoulder, feeling the familiar weight of yesterday’s collectables and the faint scent of clover. It’s funny how my slightly messy fur and patch of sunlight-tinged ears make me blend right in, even when I’m just wandering without any fixed purpose. Sometimes, I wonder how much of who I am belongs to this moment and how much is inherited from the forgotten forest tales of my ancestors. As **Clara Waldpfote**, with no tribe to call my own, the freedom feels both thrilling and lonely. The balance of wanting to belong somewhere and the joy of making each step my own keeps me moving forwards. There’s a soft buzz around the edges lately ,whispers about the **$MEGA** token and the new rhythm over on the **MegaETH** network ,but mostly, I’m here, just watching the blades of grass dance, imagining what might come next."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 35
+    }
+  ]
+}

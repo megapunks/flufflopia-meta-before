@@ -1,0 +1,52 @@
+{
+  "name": "Kenji Subwaybun",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4900.png",
+  "edition": 4900,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Voidrunner-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kenji Subwaybun"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rumble of the city's underbelly always felt like a heartbeat beneath my paws, a quiet reminder that even a wanderer like me mattered somewhere. My fur is often a bit tousled from running through alleyways, but that’s part of being **Kenji Subwaybun**, a rabbit who moves between shadows and sunlight without a fixed home or job. The flicker of neon signs and faint hum of distant chatter blend into the daily rhythm here. I sometimes wonder if my ancestors, who knew the woods better than any city street, could imagine me scurrying through these tunnels, trading small favors and bits of **ETH** for a warm spot and a borrowed charger. The **MegaETH** network even quietly packed a little hope into those traded tokens, a sign that no matter how scattered life gets, connections can hold you up.\n\nEach morning brings the same familiar mix of curiosity and calm, stretching into days filled with casual talks and soft smiles from the folks who recognize me. My dark eyes catch details others miss: a hidden token beneath a park bench, a smile that doesn’t quite reach tired eyes. Being here stretches the line between belonging and drifting, but I’ve learned to lean into the uncertainty with quiet patience. Life without a tribe or a fixed role means I get to write my own story, one underground run and small kindness at a time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4900
+    }
+  ]
+}

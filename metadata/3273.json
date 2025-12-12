@@ -1,0 +1,52 @@
+{
+  "name": "Misha Birchfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3273.png",
+  "edition": 3273,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Misha Birchfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fur always a bit tousled from chasing the wind through the dew-soaked meadows, I sometimes catch my reflection in a puddle and think about the old tales ,how my ancestors roamed these lands as shadowy sprites before dawn, their eyes two flickering stars. These days, wandering without a set path feels oddly free, though there’s a whisper inside me calling for something more steady. The soft gleam in my deep green eyes makes others call me a \"Fernlight wanderer,\" a nickname from **Flufflopia** legends that somehow fits my restless heart. Living untethered, I’ve learned to read the quiet signals of the woods, and though I’m not tied to any tribe, I do roll with my own rhythm, trading stories for berries and small trinkets. Sometimes, on slow evenings with the **MegaETH** network humming nearby, I wonder if there’s a place for a vagabond like me in the wide, blinking future. For now, I bask in the patchwork warmth of these long, twisting paths beneath the sky."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3273
+    }
+  ]
+}

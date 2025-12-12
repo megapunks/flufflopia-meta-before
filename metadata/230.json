@@ -1,0 +1,52 @@
+{
+  "name": "Robin Cloudridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/230.png",
+  "edition": 230,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Cloudridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of leaves felt oddly peaceful today, something rare for **Robin Cloudridge**, who usually found her days tangled like the wild patterns of her slightly messy fur. Sitting quietly by the old oak, she traced the cracked lines on the bark with a gentle paw, wondering if her wanderer spirit could ever settle. She wasn’t born into a tribe or bound by a fixed job, just floating on the small currents of this world, often chasing fleeting moments that brought lightness but little rest.\n\nDespite that restless heart, there was a quiet pride in knowing she navigated the fast rhythms of Flufflopia, a place that hummed softly with the flow of the **MegaETH** network beneath its surface. Sometimes, when she watched the bold moves of others, she thought about those legendary **MegaPunks** and their fearless dice rolls; maybe that spark lived somewhere in her too. The worn edges of her favorite scarf wrapped snug around her neck reminded her that while she fit nowhere perfectly, she belonged nowhere less."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 230
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Yuki Rainstreet",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4666.png",
+  "edition": 4666,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Yuki Rainstreet"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the soft morning light caught my slightly messy fur made me pause, tracing the faint scars left by a careless tumble months ago. In **Flufflopia**, where quiet deals flicker through the **MegaETH** network like whispered secrets, those little imperfections feel like badges of some unseen adventure. Sometimes I wonder if my restless heart belongs anywhere at all, no roots in any tribe or steady job to anchor me, just the endless breeze that carries me from one nook of this world to another. People call me **Yuki Rainstreet**, though Rainstreet is more of a rhythm in my steps than a real home. Today, with my worn jacket loose around my arms, I feel the pull of past lives ,maybe of ancestors who roamed open meadows ,but mostly, I carry only the now and whatever might come with the next breath. Every small gesture, every quiet nod of a deal settled in $MEGA, gently shapes the story I’m still learning to tell."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4666
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Franz Dunkelwald",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3210.png",
+  "edition": 3210,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Franz Dunkelwald"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds whisk past my grassy knoll while the soft hint of wild thyme brushes against my fur, slightly tousled from the morning breeze. There’s a curious comfort in these untamed fields, a quiet hum that calls to the distant rhythms of **Flufflopia**, where I drift without a fixed role but with a heart full of small adventures. Most days I trace old footpaths, those whispered trails my ancestors once hopped, carrying memories of soft pawprints that never quite fade. My ears catch the faint crackle of a nearby transmission on the **MegaETH** network, a subtle reminder that the future buzzes alongside nature’s calm. Maybe today I’ll chase a rare shadow or trade a few tokens like $MEGA with a wandering merchant ,nothing set in stone, just the gentle flow of a rabbit who’s never quite ready to settle, always balancing on the soft edge of belonging and freedom."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3210
+    }
+  ]
+}

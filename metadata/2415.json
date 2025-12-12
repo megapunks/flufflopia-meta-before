@@ -1,0 +1,52 @@
+{
+  "name": "Kara Reefwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2415.png",
+  "edition": 2415,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kara Reefwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Dawn feels different when your fur is still a little damp from the mist rolling over the fields just outside **Flufflopia**. There’s a quietness that almost hums, like the world is holding its breath, and I’m just the soft footstep weaving through it. My eyes, the kind that catch the smallest glimmers of sunlight and turn them golden, watch the day slowly stretch awake while I ponder yesterday’s small wins and tomorrow’s uncertain flourishes. Being **Kara Reefwhisker** means often balancing on the edge between feeling rooted and drifting free, a little like the faint echoes of distant ancestors who never quite settled down but always found their way home. Some days, chasing a patch of clover feels as important as following whispers of the old rhythms, and I like to think there’s a bit of both in how I wander ,never fixed but quietly whole. The odd digital buzz from my pocket, a soft glow hinting at some new hop in the **MegaETH** world, reminds me the future is just as wild and waiting as the grassy meadows I know best."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2415
+    }
+  ]
+}

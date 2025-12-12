@@ -1,0 +1,52 @@
+{
+  "name": "Freya Moonflake",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1948.png",
+  "edition": 1948,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Gothic Girl - Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Arch"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Freya Moonflake"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight warmed the edges of my soft, slightly tousled fur as I padded barefoot through the quiet glades around home. Sometimes I catch myself wondering how the ancient rhythms of my ancestors, long gone from the forests, still hum faintly inside me despite my unpredictable days and no firm ties to any tribe. The scratch of my whiskers and the cool breeze make such thoughts feel distant though; today, possibilities stretch out wide like the leaves above. Being **Freya Moonflake**, with no fixed office or label, means I can chase odd jobs or small deals woven through the pulse of the **MegaETH** network, where tiny streams of **ETH** flicker like fireflies in the background of everything I do. Sometimes I worry about where this path leads, but for now, the gentle sway of the wild calls me onward ,curious, unpinned, and quietly hopeful."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1948
+    }
+  ]
+}

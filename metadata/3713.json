@@ -1,0 +1,52 @@
+{
+  "name": "Hao Neonfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3713.png",
+  "edition": 3713,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Hao Neonfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sunlight trickling through the leaves always makes my soft silver fur gleam just enough to earn me my favorite nickname, **\"Glowtail.\"** There’s this steady hum in the back of my mind, like a quiet promise from the wilds of Flufflopia that my ancestors once roamed, wild and free. Though I drift from place to place without a fixed job, I find magic in small moments ,the rustle of leaves, a forgotten token from the old days, or a passing conversation about the latest trend on the **MegaETH** network. My striped, ever-so-slightly messy whiskers twitch with every new discovery, a subtle reminder that even without a tribe or title, I carry a quiet sort of belonging in this ever-turning world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3713
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Rowan Tunnelwhisk",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1675.png",
+  "edition": 1675,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rowan Tunnelwhisk"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the warren feels too quiet, like a big empty shell beneath the roots. If I were anywhere else, maybe I’d feel less like a loose thread waiting to unravel. But here in **Flufflopia**, wandering through low sunlit meadows with my slightly messy fur and those oddly earnest eyes, I find scraps of spark ,small trades, a quiet favor settled in **$MEGA**, or a whispered promise on the **MegaETH** network. None of it puts down roots, though, and maybe that suits me. After all, without a tribe or fixed role, I’m just **Rowan Tunnelwhisk**, carrying a little flicker of somewhere past, chasing a feeling of belonging wherever it might bloom next."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1675
+    }
+  ]
+}

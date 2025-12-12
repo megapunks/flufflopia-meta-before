@@ -1,0 +1,52 @@
+{
+  "name": "Ira Moonpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/584.png",
+  "edition": 584,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ira Moonpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The faint shimmer of moonlight makes my gray fur look almost silver tonight as I sit by the quiet creek, fingers idly tracing patterns in the cool water. People in **Flufflopia** say my eyes hold a little mystery, like I’m carrying stories longer than anyone expects, even though I drift through days with no fixed plan or place. There’s comfort in that wandering, though sometimes the pull of something steadier whispers in the back of my mind. I don’t belong to any tribe ,not tied down or boxed in ,but maybe that’s just a modern twist on what my ancestors once meant by family. A few old tales, in between the hum of the **MegaETH** network, remind me that luck still spins its wheel under these stars. Some nights like this, I figure the frost of history and the flicker of the future sneak into one soft heartbeat, and I’m exactly where I need to be."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 584
+    }
+  ]
+}

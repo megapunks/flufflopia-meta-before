@@ -1,0 +1,52 @@
+{
+  "name": "Aya Mirageflop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/780.png",
+  "edition": 780,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Aya Mirageflop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Warm sunlight brushes across my fur, turning the soft brown patches near my ears golden. Today, the sky outside feels unusually wide and open, like the old tales my ancestors whispered ,they once roamed free without the buzzing of the **MegaETH** network linking everything, even the smallest trades of **ETH** among us. Lately, I’ve been caught between chasing odd jobs here and there and the quiet pull of a past I don’t fully understand. In the mirror, my tired eyes are a little brighter than the worn jacket I grabbed on a whim, signaling more than my usual wanderer’s mark. Being **Aya Mirageflop** without a tribe means I’m a bit of a puzzle, drifting between whispers of belonging and the soft independence that keeps me moving. Sometimes I wonder if I’ll ever land, or if floating like this is just my way of staying alive in a world that keeps asking for more pieces of me."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 780
+    }
+  ]
+}

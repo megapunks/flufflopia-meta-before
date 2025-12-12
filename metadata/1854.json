@@ -1,0 +1,52 @@
+{
+  "name": "Sila Moonflake",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1854.png",
+  "edition": 1854,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sila Moonflake"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft fur around my neck is a little messy from the wind, but I don’t mind ,there’s something calming about the randomness of it, like the twists and turns of my days. Living without a fixed job in **Flufflopia** means I get to wander where my little paws lead me, sometimes taking odd jobs or trading stories with the elders who seem to hold echoes of a time when our kind roamed with purpose and tradition. I catch myself thinking about those ancestral paths, even though I’m mapless now, and wonder if they ever felt the same flutter of uncertainty mixing with excitement. My hazel eyes often reflect the soft glow of twilight here, blending with the subtle hum of the **MegaETH** network buzzing somewhere beneath the quiet earth. It’s not so strange to hear about this digital world in the burrows we call home; sometimes it feels like a link between what’s lost and what’s still possible. I might not know exactly where I’m headed, but the freedom feels good, like I’m writing my own kind of legacy one small, hopping step at a time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1854
+    }
+  ]
+}

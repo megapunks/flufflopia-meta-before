@@ -1,0 +1,52 @@
+{
+  "name": "Mico Shellpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2780.png",
+  "edition": 2780,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mico Shellpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight caught just right on the faint smudge of dust on my whiskers as I leaned against the old oak, loosening the worn cuff of my sleeve. Life here in **Flufflopia** doesn’t come with a steady paycheck, and some days the chill seeps a little deeper into my bones when the jobs dry up. Still, the light twitch of my ears and the softness of my fur give me away ,**Mico Shellpaw** always finds a way. People around here expect a lot from a rabbit without a tribe or title, but I prefer it that way. There’s freedom in the not having to belong to something fixed, even if it’s a constant push-pull between wanting roots and the itch to wander another path. I’m not quite sure if my ancestors would have called this a quiet rebellion or just plain stubbornness. Seeing others talk about their stacks of $MEGA tokens makes me wonder if my luck will ever come from the digital wilds rather than the wildflowers underfoot. For now, I wear my patch of slightly messy fur like a badge, a reminder that I’m still here carving out my own rhythm in this tangled world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2780
+    }
+  ]
+}

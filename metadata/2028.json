@@ -1,0 +1,52 @@
+{
+  "name": "Lina Beaumont",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2028.png",
+  "edition": 2028,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lina Beaumont"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the orange light filters through the worn wooden slats feels like a quiet invitation to slow down, breathe, and just be for a minute. I often find myself sitting here, with my slightly messy fur catching the last warmth of the day, wondering if I’ll ever settle into a rhythm that isn’t all over the place. Maybe it’s the urge inherited from my ancestors, who knew their roots but were always moving on. This little tucked-away spot in **Flufflopia** has become my made-up headquarters, my safe zone from the noise and constant shuffle of the world outside. Without a tribe to call my own, I drift through days like a leaf on a stream, sometimes wishing for something more steady but mostly learning to trust the softness of my own company. Running small errands or swapping stories with locals, I carry a small charm of hope that one day I’ll figure out my place while keeping that spark of freedom alive. The murmur of the **MegaETH** network in the background is just a gentle reminder that the world is bigger, linked in invisible threads, and maybe that’s enough for now."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2028
+    }
+  ]
+}

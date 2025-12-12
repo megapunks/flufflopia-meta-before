@@ -1,0 +1,52 @@
+{
+  "name": "Lina Fontaine",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1765.png",
+  "edition": 1765,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lina Fontaine"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Every time I catch my reflection in a rain-spattered window, I notice how my slightly messy fur seems to mirror the unsettled rhythm of this morning. I was halfway through weaving a basket when a soft ping from the **MegaETH** network reminded me of a small favor someone sent ,just a few fractions of $MEGA ,to help cover seeds for spring planting. It’s these tiny ripples that keep the neighborhood alive, even though I don’t belong to any tribe or have a fixed job. Living without that kind of label means days fold into one another with no grand plan. Sometimes I wonder if the rhythm of my ancestors, those bold souls who thrived beneath starlit skies, still hums in my twitchy nose or the way the sunlight hits my whiskers. But for now, I’m just **Lina Fontaine** in a world that hums quietly beneath the buzz of distant trade and little acts of kindness."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1765
+    }
+  ]
+}

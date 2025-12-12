@@ -1,0 +1,52 @@
+{
+  "name": "An Lanternstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3605.png",
+  "edition": 3605,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Winter's Tale-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Classic Edge"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "An Lanternstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The city lights of **Flufflopia** flicker softly beneath my feet as I weave through the crowded market, my ears barely catching the murmur of deals sealed in the midnight hour. There’s something comforting about the way my slightly tousled fur catches the glow from the lantern stalls, earning me the old nickname from the elders: “the wandering ember.” Sometimes when the weight of not having a fixed job presses too hard, I remind myself that every step is part of a dance I’ve been rehearsing since birth. Life here isn’t about clinging to one thing; it’s about flowing between chances and chances missed. I bet my reflections sparkle more than the shiny tokens traded on the **MegaETH network** ,the way some say I sparkle is almost like a whispered promise that my restless heart will find its rhythm, one hop at a time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3605
+    }
+  ]
+}

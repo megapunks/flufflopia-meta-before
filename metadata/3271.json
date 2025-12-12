@@ -1,0 +1,52 @@
+{
+  "name": "Sasha Moonstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3271.png",
+  "edition": 3271,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sasha Moonstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes it feels like my slightly messy fur mirrors the jumble in my head, especially when I'm wandering through the quiet corners of **Flufflopia** without any fixed job to tie me down. The soft glow from the cracked window catches the green spark in my eyes, reminding me of the stories my ancestors whispered about hopping through wild meadows, free and unburdened. Even though I don’t belong to any tribe these days, there’s a gentle pull toward something rooted, something more stable ,maybe a tribe of creatives or dreamers. Until then, I’m just **Sasha Moonstep**, drifting through moments, chasing small joys, and occasionally trading some $MEGA tokens with friends to keep the sparks alive."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3271
+    }
+  ]
+}

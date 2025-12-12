@@ -1,0 +1,52 @@
+{
+  "name": "Haru Moonlantern",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4691.png",
+  "edition": 4691,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Haru Moonlantern"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft sunlight barely filters through the scruffy leaves as I nudge at a forgotten clover patch, feeling the rough soil crumble between my paws. Even without a tribe to call home, there's a quiet freedom in wandering ,no rules, no expectations, just me and the breeze. My fur's a bit tousled today, not quite how I'd like it but fitting for the kind of day where plans dissolve like sugar in tea. Sometimes I wonder if my ancestors ever dreamed of a life outside the warrens, or if their stories are just shadows I carry without knowing. Out here in the wide unknown, the pulse of the **MegaETH network** hums faintly beneath the surface, a quiet promise that even these endless fields have their own kind of connectivity. It’s strange, feeling so untethered yet somehow threaded into a larger rhythm. Being **Haru Moonlantern**, without a fixed place but plenty of heart, means finding magic in small moments like these, where the world feels open enough to breathe."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4691
+    }
+  ]
+}

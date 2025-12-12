@@ -1,0 +1,52 @@
+{
+  "name": "Dana Palmshade",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1099.png",
+  "edition": 1099,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Dana Palmshade"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Soft whiskers twitch as the late sun filters through the dappled leaves above, casting playful shadows on my worn leather jacket. I can almost hear the laughter from a distant burrow where my friends still scroll through their glowing MegaETH feeds, trading whispers of **$MEGA** deals like it’s yesterday’s carrot gossip. Being called **“Palmshade,”** a nickname from those early days when my fur caught every stray leaf in our neighborhood, reminds me I never truly belonged to any tribe, which is both a relief and a quiet puzzle. There's freedom in not having a fixed role, yet sometimes the past calls up faint echoes ,my ancestors were known for their steady, contemplative ways, investing in long-term fields rather than hopping after fleeting chances. But here in Flufflopia, I tiptoe the line between old roots and new paths, finding joy in small, unscripted moments while knowing that every tiny pact made on the MegaETH network quietly shapes tomorrow’s forage."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1099
+    }
+  ]
+}

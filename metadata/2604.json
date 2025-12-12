@@ -1,0 +1,52 @@
+{
+  "name": "Basti Gullstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2604.png",
+  "edition": 2604,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Basti Gullstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight bounced softly off the worn edges of my old scarf, that faded swirl pattern our elders call the \"Whisper of Hollowberry,\" even though I’m not from any tribe to claim such things. They say it’s a sign of wanderlust, and maybe that suits **Basti Gullstep** better than any patch of soil back home. I was half-lost yesterday, tangled in a maze of wildflowers and shadows near the creek, when a flutter of bright coin-shapes caught my eye ,it was some sort of small token dropped by a traveler using the mysterious **MegaETH** network, a shiny neighbor in the endless web of what some in Flufflopia call the “Digital Burrow.” It reminded me that no matter where these twitching feet lead, the world’s moving in bits and bytes alongside roots and twigs. My eyes, one as grey as a silent dawn and the other a soft russet, catch both sides of that line every day. Sometimes I wonder if my ancestors would’ve understood the buzz of this new realm or smiled quietly, in that knowing way they always did when the wind rustled through the elder oaks beyond the hills."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2604
+    }
+  ]
+}

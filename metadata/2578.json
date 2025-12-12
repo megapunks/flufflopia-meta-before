@@ -1,0 +1,52 @@
+{
+  "name": "Sky Coconutfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2578.png",
+  "edition": 2578,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sky Coconutfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft glow of dawn sneaks in through the dusty window, catching the faint silver flecks tangled in my fur. Somehow, being Sky Coconutfur means I always seem to carry a bit of wildness in my eyes, like I’m still holding onto stories my ancestors whispered under starry Flufflopia skies. Today, I’m not tied to any tribe or formal job, which feels equal parts freeing and a little lonely. The world shifts around me, packets of data and the quiet hum of the **MegaETH** network threading through every small interaction I have. People here don’t just trade goods or stories; we exchange trust in tiny fractions of **ETH**, as if the currency itself keeps our promises safe long after we forget. Wearing my slightly wrinkled jacket and a scarf I knitted last winter, I’m ready for whatever comes, even if it’s just another day of wandering and wondering who I might become next."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2578
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Kari Frosttail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1375.png",
+  "edition": 1375,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kari Frosttail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The light hit my pale blue eyes just right this morning, making me pause to appreciate how those quiet shades often catch people off guard. Out here without a fixed job to pin me down, I drift between odd tasks and little adventures, feeling both free and a bit untethered. My fur’s a touch messy from the night breeze, but it suits **Kari Frosttail** well ,like a soft reminder that I’m not trying to fit into anyone’s mold. Sometimes I wonder if the tales from my ancestors, buried somewhere in the forest shadows, still echo in my restless paws. Even the tiny debts I settle quietly on the **MegaETH** network remind me life flows in its subtle currents, much like my thoughts wandering through the day without a clear destination or tribe to call home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1375
+    }
+  ]
+}

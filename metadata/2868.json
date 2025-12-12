@@ -1,0 +1,52 @@
+{
+  "name": "Roman Frostcliff",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2868.png",
+  "edition": 2868,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Roman Frostcliff"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sunlight feels softer today through the tall grass, almost like it’s teasing me, inviting me to slow down and just be. These worn-out brown patches on my fur remind me of restless nights under the open sky, but there’s a quiet pride in every strand. Out here in **Flufflopia**, where stories of bold **MegaPunks** mingle with the hum of the **MegaETH** network running silently beneath the surface, it’s easy to feel small and tangled in the weight of endless possibilities. Sometimes I wonder if I belong anywhere at all without a tribe to name, without a steady job to claim, but then the wind ruffling my ears whispers that freedom has its own kind of home. It’s strange, carrying the soft echoes of my ancestors who chased different lights, while I chase my own in this shifting world that feels both new and strangely familiar."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2868
+    }
+  ]
+}

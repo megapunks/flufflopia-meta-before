@@ -1,0 +1,52 @@
+{
+  "name": "Emma Streetstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1729.png",
+  "edition": 1729,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Emma Streetstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rumble of the city beneath my paws never fails to remind me that even a rabbit like me has to keep moving, even if it’s just from one quiet corner to the next. My slightly messy fur catches stray sunbeams through the cracked window of this tiny loft, where I spend most mornings sketching out ideas I’m not quite brave enough to chase yet. Out here in this sprawling world, where the **MegaETH** network quietly scribbles everyone’s small stories onto invisible pages, it’s almost comforting to know that no matter how scattered my thoughts get, there will be proof I was here. Sometimes I wonder if my ancestors felt this same restless twitch in their noses, or if they just settled down under open skies without such worries. But for now, **Emma Streetstep**, figuring out whatever “work” means day to day, clings to the small rhythms that make a place feel like home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1729
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Sacha Lambert",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1927.png",
+  "edition": 1927,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sacha Lambert"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The softness of my slightly messy fur catches the light just right when I settle beneath the sprawling oak, watching the clouds drift lazily across the sky of **Flufflopia**. It’s funny how my hazel eyes, always so curious, can get lost in those endless wisps, thinking about whether I’ll find a steady way to earn a living or just keep hopping from one odd job to the next. I’m not tied to any tribe, which frees me up, but sometimes that lack of belonging feels like a quiet itch I can’t reach. Even as I squint at my worn boots, reminders of many tiny adventures, I sense the pull of my hidden roots and wonder if those whispers from my ancestors will guide me or just fade into the breeze. On days like this, the gentle hum of the **MegaETH** network signals through the air, a reminder of worlds beyond these meadows, tempting but strangely distant, like a secret I’m only half ready to unravel."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1927
+    }
+  ]
+}

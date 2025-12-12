@@ -1,0 +1,52 @@
+{
+  "name": "Om Petaltrail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/424.png",
+  "edition": 424,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Om Petaltrail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Patchy sunlight dappled the soft fuzz of my ears while I nibbled a clover, eyes squinting through the calm of early day. Sometimes I wonder if the long whiskers twitching along my snout are a gift from old Flufflopian ancestors who knew how to read the wind better than any map. Not that I have a steady job ,floating between one small task to another suits **Om Petaltrail** just fine, like a leaf carried gently on the streams of the **MegaETH** network where quiet favors and tiny deals orbit every nook of Flufflopia. My fur, a little tousled from last night’s dreams, feels like the soft banner I wear for the life I chose instead of roots. Some say that’s restless, but I think it’s the way our paws learn new paths beneath these endless skies. It’s funny how a pair of old stitched boots, their once-bright laces frayed to the color of corn silk, can hold stories of wanderers all over the glades. They say in Flufflopia we all have a “whisker’s whisper,” a secret breeze that pulls us where we need to be ,even if it’s nowhere anyone else can point to."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 424
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Misha Stormfield",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3162.png",
+  "edition": 3162,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Misha Stormfield"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filtered through the slightly messy fur I never bothered to tame, catching the faint silver streaks that hinted at restless nights and long conversations with the stars above **Flufflopia**. Today felt like one of those in-between days, neither fully lazy nor full of purpose, just drifting with a soft certainty that kept me steady. I caught my reflection in a puddle and smiled quietly at my bright, curious eyes that always seemed to be chasing something just beyond reach, while the familiar hum of the **MegaETH** network buzzed gently in the background of the bustling market. Without a fixed job or tribe, I’ve learned to float with the ebb and flow of this place, trading small favors or bits of **ETH** to keep my belly full and my paws busy. The past of my ancestors felt like a distant drumbeat, sometimes calling softly but never loud enough to pull me fully away from the slow, playful pulse of today."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3162
+    }
+  ]
+}

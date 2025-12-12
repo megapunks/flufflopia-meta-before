@@ -1,0 +1,52 @@
+{
+  "name": "Lian Stargaze",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2458.png",
+  "edition": 2458,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "ROUGE Lady- Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Warm Sharp Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lian Stargaze"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds skimmed over the rooftops of **Flufflopia** as I adjusted the loose scarf around my neck, its faded gold threads catching the weak sunlight. Every day felt like a quiet dance between the past and what I was trying to carve out now. My slightly messy fur made me look more like a wild dreamer than the casual wanderer I hoped to be. Shedding the weight of my family’s long-gone tribe always felt like peeling off a skin too tight but also too familiar. I’d been drifting through odd jobs, nothing fixed, not even a name on a door ,just me, **Lian Stargaze**, chasing the next whisper of what life in this city might really mean. Sometimes I wonder if ancestors left clues hidden in my restless eyes or if all the tokens and networks they don’t understand will ever matter to someone like me. But for now, a little chaos suits my world just fine."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2458
+    }
+  ]
+}

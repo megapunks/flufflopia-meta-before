@@ -1,0 +1,52 @@
+{
+  "name": "Anya Snowburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3392.png",
+  "edition": 3392,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Phantom-Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Anya Snowburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft ripple of my fur catches the morning light just right, a little messy after another restless night wandering the quiet fields outside **Flufflopia**. There’s something grounding about the way the dew clings to the grass, reminding me I’m not just a dreamer but also **Anya Snowburrow**, a rabbit who’s still figuring out how to stick around here without a map or a label. Some days I think about my ancestors, the silent ones who trusted the rhythm of the land more than the hum of the new **MegaETH** network buzzing through our world, a world where even favors and small debts float quietly in the background of daily life. The breeze carries whispers of old stories, but right now, my worn paws trace the dirt with that same restless hope, hoping to find a place where wandering feels less lonely and more like something I’m meant to do."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3392
+    }
+  ]
+}

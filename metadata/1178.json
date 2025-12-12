@@ -1,0 +1,52 @@
+{
+  "name": "Skye Highrise",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1178.png",
+  "edition": 1178,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dream Lady"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Skye Highrise"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds drift lazily above, their shapes sparking memories of the tales my ancestors wove about the sky paths and star whispers. The soft buzz of **Flufflopia** hums beneath my paws, a familiar rhythm that fills me with restless curiosity. My ears twitch as I adjust the loose scarf around my neck, a little ragged from my wanderings but still called \"Moon’s Whisper\" by the city’s old timers. The sunlight catches the tips of my fur, revealing hints of ash-gray like a faded mural, marks of a past that feels both far and near. I spend mornings flipping through scraps of stories and evenings helping friends with small trades or clever favors, moving quietly through the pulse of **MegaETH** that smooths payments and nudges hope along winding streets. Sometimes, when the wind shifts just right, I catch whispers of those legendary **MegaPunks** who dared to sketch new dreams on Flufflopia’s canvas. Their boldness feels like a secret pact urging me to find the balance between roots and wandering light."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1178
+    }
+  ]
+}

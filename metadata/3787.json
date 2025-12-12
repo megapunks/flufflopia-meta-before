@@ -1,0 +1,52 @@
+{
+  "name": "Jie Wallhop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3787.png",
+  "edition": 3787,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jie Wallhop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun bounced off my slightly messy fur, making my gray markings look like little zigzag brushstrokes ,Flufflopians say it’s the “Lightning Tail” look, a nod to our ancestor’s speed and mischief. While hopping near the berry patches, I often catch myself wondering why **Jie Wallhop** never quite fits the mold of a fixed role, whether trader or tracker like others in **Flufflopia**. Maybe it’s because I carry too much quiet curiosity and not enough certainty about where the next day will take me. My golden eyes linger on the glowing emblem stitched onto my satchel, a small token from a fledgling venture tied to the **MegaETH** network that everyone talks about but few fully understand around here. It’s subtle, but having that little connection sparks something ,a reminder that even if I’m lost between traditions and tomorrow, I’m still part of something bigger, something buzzing just beneath Flufflopia’s soft surface."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3787
+    }
+  ]
+}

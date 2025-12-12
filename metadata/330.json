@@ -1,0 +1,52 @@
+{
+  "name": "Riya Moonpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/330.png",
+  "edition": 330,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Lipstick Rose-Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Sad Curve"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Riya Moonpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft flicker of the crescent moon outside my window reminds me why I’m called **Riya Moonpaw**, though my fur never quite sheds the tangled chill of last night’s restless dreams. I flick my ears, scanning the quiet corners of my little world where nothing much seems to settle ,no steady job to hold me down, no tight tribe to define me. Sometimes I wander the edges of big-city neon markets, where digital coins like $MEGA glide through conversations like whispered secrets, enough to make any rabbit twitch with curiosity or unease. But mostly I stay close to the earth, feeling the hum of old rhythms deep in my bones, soft remnants from ancestors who might have raced under a real full moon somewhere far, far away. It’s a strange mix ,my slight, scruffy coat catches stray wind and pixel light while my heart quietly wonders if, one day, I’ll find a place not just to survive but to truly belong."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 330
+    }
+  ]
+}

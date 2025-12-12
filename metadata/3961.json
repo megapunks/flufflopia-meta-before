@@ -1,0 +1,52 @@
+{
+  "name": "Kira Signalflare",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3961.png",
+  "edition": 3961,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sailor Fuko girl- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kira Signalflare"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The light caught the slight messiness of my fur just right, making me feel a little less like the scatterbrained rabbit I often worry I am. In **Flufflopia**, where everyone seems to have a clear purpose, I float somewhere in between  , no tribe, no fixed job, just curious and always chasing small sparks of meaning. People say my bright eyes hold stories, but mostly I’m wrestling with feeling untethered, as if I’m trying to tune in to a frequency that’s just a little out of reach. My name’s **Kira Signalflare**, though most days I think I earn that middle part of the spark more than the steady signal. The buzz around the **MegaETH** network sometimes reaches my world, a reminder that even here in this soft, wild place, luck and boldness can flip everything overnight. Some days I wonder if the legendary **MegaPunks** ever felt this jittery, this full of raw potential, quietly waiting for their moment to ignite something new."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3961
+    }
+  ]
+}

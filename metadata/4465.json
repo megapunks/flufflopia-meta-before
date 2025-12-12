@@ -1,0 +1,52 @@
+{
+  "name": "Yuki Alleyecho",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4465.png",
+  "edition": 4465,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Cappuccino-Playboy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Blocky Short"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Yuki Alleyecho"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds drift lazily above the lavender fields where I spent the morning weaving small baskets from willow branches. My faded shirt still smells faintly of the forest where I gathered the twigs, but my fur has that soft, dusty look the sun leaves at day’s end. Sometimes when I pause to watch the sky, I think about my ancestors who once lived in dens much darker and quieter than the clear air of **Flufflopia**. It’s strange balancing between that old life and my own carefree wanderings, but as **Yuki Alleyecho**, I like to believe the soft rustle of the leaves speaks of both worlds. There’s a certain thrill knowing a few friends are trading bits of **ETH** to back the latest digital art project I helped design, something that once seemed so distant from my small hands.\n\nEven though I don’t belong to a tribe, the stories tucked in my bones often guide me like a gentle whisper. Today, I caught a glimpse of my reflection in a creek, the silver in my eyes flickering like tiny stars, reminding me I’m threads of many tales woven together. It keeps the days from feeling empty and gives me purpose when the sky turns long and quiet, like the world is holding its breath just for me."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4465
+    }
+  ]
+}

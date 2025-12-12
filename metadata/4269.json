@@ -1,0 +1,52 @@
+{
+  "name": "Lotte Waldpfote",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4269.png",
+  "edition": 4269,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Gothic Girl - Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Arch"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lotte Waldpfote"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch myself staring at the abandoned burrow where my ancestors once lived, thinking about how life has shifted beneath the sky in **Flufflopia**. The soft rustle of my slightly messy fur feels like a quiet rebellion against all the noise around me. Being **Lotte Waldpfote**, with no fixed job and an uncertain path, often pulls me between craving comfort and chasing the next whimsical adventure. People say my amber eyes hold too much hope, like I’m always waiting for that moment when something clicks, maybe a stray $MEGA token or a sudden spark on the **MegaETH** network. Every day I walk the sun-dappled meadows, figuring out what it means to belong without the weight of a tribe or a defined role. Maybe that’s the freedom or the gentle burden of being me."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4269
+    }
+  ]
+}

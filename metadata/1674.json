@@ -1,0 +1,52 @@
+{
+  "name": "Freya Winterfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1674.png",
+  "edition": 1674,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Vintage Beauty"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Freya Winterfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft twitch of my whiskers barely stirs the quiet air around me as I watch the fading light pool between the cracking twigs underfoot. It’s funny how **Freya Winterfur** sometimes feels caught between worlds ,there's the ease of hopping through the fields outside, the warmth of my slightly messy fur catching the last sun, but always a distant echo, a whisper of old times when rabbits shaped the land with steady paws and careful hearts. No tribe, no grand title, just the quiet rhythm of days spent here, where even the smallest exchange can flow through the **MegaETH** network without fuss or fanfare. I like knowing that, with a few quick taps, help, stories, and promises can cross invisible threads, knitting the soft edges of this odd, sprawling world together. Sometimes, the thought that I hold pieces of that connection in my fur and bones gives me a strange kind of comfort in this restless, button-bright life."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1674
+    }
+  ]
+}

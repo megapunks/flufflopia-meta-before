@@ -1,0 +1,52 @@
+{
+  "name": "Mia Tunnelwhisk",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1516.png",
+  "edition": 1516,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Pale Fairy-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Faint Marks"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mia Tunnelwhisk"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes when the sky drapes itself in evening colors, I find my old, slightly messy fur tangled with the cool breeze and the restless thoughts of my past adventures. Living without a fixed job in **Flufflopia** means every day has the chance to surprise me ,whether I’m hopping through the forest in search of wild carrots or just watching the way light slips off the leaves. I guess that’s part of why **Mia Tunnelwhisk** suits me, even if my whiskers sometimes twitch with the longing for a steadier path. There’s a quiet pull from the stories my ancestors left behind, whispered in the rustle of grass and heard faintly in the rhythm of the **MegaETH** network they developed; it’s like a subtle hum beneath the world I know. Not having a tribe feels strangely freeing but lonely, a little like standing on a patch of soft moss that could grow or crumble any day, and maybe that’s where my true journey lies."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1516
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Sahil Lanternhop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/198.png",
+  "edition": 198,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sahil Lanternhop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Barely noticed the worn edge of my favorite blue jacket as I scampered through the tangled roots near the old burrow where daylight barely reached. The soft flicker of my thoughts wandered between the gentle rustling of leaves and the pang of wondering if I’m really meant to settle anywhere since I have no proud tribe to call home. **Sahil Lanternhop** isn’t a name whispered in legends here, but the quiet pulse of the distant **MegaETH** network hums with a strange familiarity, promising a sort of memory even if I float untethered. I brush a lock of fur from my eyes, thinking that maybe the real story isn’t where you come from but the tiny footprints you leave behind while hopping through this scattered world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 198
+    }
+  ]
+}

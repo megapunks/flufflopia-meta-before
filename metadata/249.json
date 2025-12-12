@@ -1,0 +1,52 @@
+{
+  "name": "Devi Dustroad",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/249.png",
+  "edition": 249,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "No Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Devi Dustroad"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun warmed my fur in that careless way that made me feel like the world wasn’t quite so complicated, even if my fuzzy ears twitched at every odd sound. Clutching the frayed strap of my old satchel, I wandered through the quiet fields outside **Flufflopia**, thinking about how different this patch of earth felt compared to the busy streets where I’m known simply as **Devi Dustroad**, the rabbit without a fixed job. My slightly messy fur caught the breeze as I imagined what my ancestors would say if they saw me chasing small chances instead of the grand legacies they left behind. Sometimes it’s a quiet tug between wanting something steady and craving the thrill of risk, the same kind of gamble that made **MegaPunks** legends for playing luck and hope smarter than anyone else.  \n\nThere’s a wild kind of magic in knowing that, whether I’m hopping along dirt paths or staring down the glowing lines of the **MegaETH** network from my cracked screen, every choice spins the wheel a little bit. Maybe I don’t have a tribe or a title, but I have this quiet confidence that I’m exactly where I’m supposed to be ,bouncing between moments, willing to take my chance, soft paws and all."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 249
+    }
+  ]
+}

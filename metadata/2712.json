@@ -1,0 +1,52 @@
+{
+  "name": "Mico Stormreef",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2712.png",
+  "edition": 2712,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mico Stormreef"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft gleam in my hazel eyes catches the morning sun as I fiddle with the threadbare scarf wrapped around my neck ,the kind they call a **Whisperwind Loop** in Flufflopia, said to carry the quiet stories of our ancestors on the breeze. Sometimes I wonder if those old whispers still shape who I am or if I’m just making it up as I go, hopping through the tangled rhythms of the day without a fixed perch. Nobody in the tribe, no steady job, just me, **Mico Stormreef**, skimming between moments like leaves on a stream. Today I snagged a little gig helping sort tokens on the **MegaETH** network, which feels like threading together scattered memories of community with tiny bits of **$MEGA** ,small, but enough to keep the heart ticking and the stories blending in with the streets. The city’s hum feels softer to me than the bustle of the market, like I’m always tuning into a different frequency, caught somewhere between the old roots and whatever grows next."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2712
+    }
+  ]
+}

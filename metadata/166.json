@@ -1,0 +1,52 @@
+{
+  "name": "Arya Riverjump",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/166.png",
+  "edition": 166,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "ROUGE Lady- Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Warm Sharp Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Arya Riverjump"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The worn edges of my cozy vest caught the fading sunlight as I hopped through the soft moss, feeling that old familiar itch of restlessness stirring inside. There’s something about the way my slightly messy fur shines under Flufflopia’s mellow sky that makes me wonder if my ancestors ever thought about this endless wandering, this quiet search for a place that feels like home. I lean on the simple rhythm of the day, hopping from one small job to another, never bound to one role but always tied to the gentle pulse of the land. Sometimes, when the whisper of the **MegaETH** network hums softly in the background, I imagine trading a few scraps of $MEGA for a real signpost, something definite amidst this softly drifting life. But for now, I am **Arya Riverjump**, a rabbit who lives by the moment, figuring out what it means to belong when belonging isn’t written in any tribe or map."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 166
+    }
+  ]
+}

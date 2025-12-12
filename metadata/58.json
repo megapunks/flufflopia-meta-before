@@ -1,0 +1,52 @@
+{
+  "name": "Robin Bunreich",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/58.png",
+  "edition": 58,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Gothic Girl - Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Arch"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Bunreich"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun was just beginning to dip when I realized my paws were muddy again from wandering through the thickets outside **Flufflopia**. Wearing my favorite faded jacket that’s a little too big, the one that hides my slight messiness when I’m not quite ready for company, I paused to catch my breath. Sometimes it feels like my eyes, a dull chestnut, tell a story my ears don’t want to hear ,one of quiet hopes tangled with the long-ago memories of my ancestors who knew the land better than I ever will. It’s funny, juggling the feeling of being untethered in a place where every burrow seems temporary, where having no fixed tribe means the world is wide open but lonesome too. On good days I think about selling some of my random coin scattered across the **MegaETH** network just to buy something lasting, but most of the time I’m content just chasing the next moment without plans or labels."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 58
+    }
+  ]
+}

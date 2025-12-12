@@ -1,0 +1,52 @@
+{
+  "name": "Freya Coldstream",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2109.png",
+  "edition": 2109,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Freya Coldstream"
+    },
+    {
+      "trait_type": "Story",
+      "value": "These days, the slightly messy tuft of fur atop my head feels like a badge for all the restless nights spent chasing ideas I can barely pin down. Working without a fixed job isn’t the easiest life in **Flufflopia**, but it suits me  , Freya Coldstream, known among the few friends I have for being a bit unpredictable yet endlessly curious. Some mornings, when the sun filters through the leaves just right and sparkles catch my hazel eyes, I imagine the old stories my ancestors wove, where luck was a wild thing to be courted like a breeze. Maybe that’s why I can’t help but smile every time someone mentions the legendary **MegaPunks**; they remind me how even in chaos, you can find a thread of magic to hold onto. Sitting here with a loose thread on my worn sweater, I wonder where this uncertain path will twist next, but somehow, the thrill of the unknown keeps me going."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2109
+    }
+  ]
+}

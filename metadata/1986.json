@@ -1,0 +1,52 @@
+{
+  "name": "Louis Bonnet",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1986.png",
+  "edition": 1986,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Louis Bonnet"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The breeze brushed through my fur like a gentle hum, reminding me why I often lose myself wandering the open meadows outside **Flufflopia**. My ears, slightly askew from a childhood tumble, twitched at every whisper of grass. Sometimes I wonder if I’m too soft for this world or maybe just the right kind of gentle for a place wrapped in the subtle magic of the **MegaETH** network, where favors and debts move quietly beneath the surface. Carrying no tribe, no fixed title, I float through days with no grand plan but plenty of time to dream. The faint sparkle in my chestnut eyes reflects a past I barely know, an ancient lineage whispered about when the stars are sharp enough to listen. For now, I’m just **Louis Bonnet**, figuring out what it means to belong ,whether that’s to a city, a story, or simply to myself."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1986
+    }
+  ]
+}

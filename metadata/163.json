@@ -1,0 +1,52 @@
+{
+  "name": "Rakesh Lanternhop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/163.png",
+  "edition": 163,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kira Kira- Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rakesh Lanternhop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That flicker of neon light always catches me when I pass by the old market streets of **Flufflopia**, where shadows twist between crumbling brick and the soft glow of forgotten bulbs. My fur is still a little scruffy from yesterday’s rain, and that stray tuft by my ear refuses to stay down no matter how many times I brush it. Between hopping from one odd job to another without anyone giving me a label ,or a tribe ,I've learned to blend in while standing out just enough. Sometimes, I've caught myself wondering if the ancestors who once raced under endless open skies would understand this wired city life or laugh at my rusty, too-bright gadgets I carry for a quick trade on the **MegaETH** network.\n\nMost days I’m just Rakesh Lanternhop, trying to make sense of a world that spins faster every hour. I’ve got soft hands from handling delicate things I barely know how to fix and eyes a bit too curious, the kind that catch the faint hum of commerce even when the city's asleep. It’s strange, feeling like you belong nowhere but everywhere all at once. Watching kids chase holograms while I clutch a faded photo of open fields makes that contrast sharp ,yet somehow, this restless heart finds comfort in the glow of screens and quiet corners, always waiting for the next chance to hop into something new."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 163
+    }
+  ]
+}

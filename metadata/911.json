@@ -1,0 +1,52 @@
+{
+  "name": "Mariam Dateburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/911.png",
+  "edition": 911,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sailor Fuko girl- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mariam Dateburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of grass under my paws is a small comfort when the world feels loud and a little too fast. Lately, I’ve been tangled between moments of quiet and that restless itch of not quite fitting anywhere. My ears perk up every time something hums about the **MegaETH** network ,it’s strange how a pulse of tech can feel like a thread connecting all of Flufflopia’s corners, even when I have no fixed job or place to call my own. I catch my reflection in the clear pond, noticing the faint tangles in my fur, the same way ancestors might have caught glimmers of their future in these waters. Shyly, I then smooth down my slightly messy whiskers, reminding myself I’m **Mariam Dateburrow**, no tribe, no label, just someone inching toward a sense of belonging under this wide, fluffy sky."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 911
+    }
+  ]
+}

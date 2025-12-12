@@ -1,0 +1,52 @@
+{
+  "name": "Arjun Festivalear",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/429.png",
+  "edition": 429,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Arjun Festivalear"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch my reflection in a puddle and barely recognize the rabbit staring back ,patchy chest fur tamed by long days under the sun, eyes narrowed but sharp, always twitching with curiosity. It’s funny how the world around me shifts so fast in **Flufflopia**, from the busy chatter of other creatures to the quiet hum of the **MegaETH** network that some of my friends are obsessed with. I don’t have a fixed job which probably suits my restless spirit better; wandering through new meadows, hearing whispers of my ancestors who once thrived in quieter woods, makes me feel part of something bigger yet still totally free. Being **Arjun Festivalear** means balancing those old echoes with my current world, chasing joy where it lands without feeling tied down. Maybe someday I’ll pick up one of those $MEGA tokens like the herd talks about, but for now, I’m just happy to be a rabbit who’s never in one place for too long."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 429
+    }
+  ]
+}

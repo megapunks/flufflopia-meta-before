@@ -1,0 +1,52 @@
+{
+  "name": "Noor Stargaze",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/276.png",
+  "edition": 276,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Noor Stargaze"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That soft rustle of grass underfoot always feels a little like a secret handshake from the wild, even here where so many come and go without a second glance. Curled up in my worn jacket, the faint scent of dew mingling with hints of early bloom, I’m reminded how being **Noor Stargaze** means living in this quiet space between wanting to belong somewhere and carving out my own little corner. My fur is never quite neat, the way my eyes catch light when I look skyward a little sideways like I’m waiting on a shooting star or an update on the **MegaETH** network that’s quietly humming in the background of every small trade around here. I can’t say I have any grand title in **Flufflopia**, no fixed job tied down, but maybe that’s the point ,the stories I collect and share between sips of chamomile feel like an inheritance older than any map or contract signed with $MEGA. It’s those tiny, gentle moments that stitch together what makes me, me."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 276
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Lotte Kleegrund",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/61.png",
+  "edition": 61,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Winter's Tale-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Manga Girl"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Classic Edge"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lotte Kleegrund"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The chilly morning air always makes my ears perk up a little more, even when the sun is just barely spilling over the horizon. With my fur still a bit tousled and my coat showing faint traces of the wild bramble scratches from yesterday’s wandering, I tug on my rumpled jacket, feeling a strange comfort in the worn fabric against my side. Sometimes I wonder how much of me is just a passing shadow here in **Flufflopia**, a city buzzing softly in the background, and a bit of a drifting spirit from the untethered past of my family. Every day offers a new corner to explore or a small mystery tucked between the patches of moss and forgotten pathways. Taking a quick glance at my cracked screen, I see a message about a tiny transfer of **ETH** for some quirky collectible on the **MegaETH** network  , the way transactions pulse quietly through town feels like a heartbeat beneath the foliage. I’m called **Lotte Kleegrund** to some, a soft echo among the louder voices with fixed jobs that I never quite caught onto, but this gentle, uncertain freedom suits me just fine."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 61
+    }
+  ]
+}

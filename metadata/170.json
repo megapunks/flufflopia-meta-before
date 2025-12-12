@@ -1,0 +1,52 @@
+{
+  "name": "Devi Chaiwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/170.png",
+  "edition": 170,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sailor Fuko girl- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Devi Chaiwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Thoughts tangle like the slightly messy fur on my ears after a long day wandering through the fields of **Flufflopia**. There’s something about the way the sun kisses the horizon here that makes me feel like everything is just within reach, even when my path feels uncertain. Carrying only my worn satchel and a few scraps of wisdom I picked up chasing shadows, I’m still figuring out what it means to be **Devi Chaiwhisker**, a rabbit without a tribe or a fixed job but with a restless heart. Sometimes I wonder if my ancestors, those steady furballs who all had clear roles and places, would be surprised by how much I gamble on dreams and the tides of the **MegaETH** network for bits of luck. They say the **MegaPunks** changed everything, turning chance into a game we all play, but for me, it’s not just luck ,it’s about weaving who I am every step I take, patching together belonging from somewhere between the fields and the stars."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 170
+    }
+  ]
+}

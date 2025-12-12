@@ -1,0 +1,52 @@
+{
+  "name": "Sami Frostmeadow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/870.png",
+  "edition": 870,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sami Frostmeadow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sunlight hits the soft curve of my whiskers just right this morning, and I can’t help but pause, feeling the little warmth against my pale fur. Sometimes I think the slight tangle in my coat tells more about my day than any words could. Wandering through the quiet fields beyond **Flufflopia**, where the echoes of my ancestors’ footsteps still seem to linger in the rustling grass, I find myself caught between wanting to settle somewhere and the restless pull of nowhere in particular. It’s a strange balance for someone like me, Sami Frostmeadow, who never quite fit into any tribe or title but carries a quiet hope anyway. I traded the predictable for whatever comes next, sometimes selling small trinkets and stories to travelers, other times just soaking up moments. The flicker in my amber eyes ,maybe it’s the longing for roots or maybe just the need to belong ,keeps nudging me forward, like the soft hum of the **MegaETH** network humming beneath the surface of everything, a hidden thread in the web of my days."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 870
+    }
+  ]
+}

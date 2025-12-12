@@ -1,0 +1,52 @@
+{
+  "name": "Arya Templeburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/379.png",
+  "edition": 379,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Arya Templeburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun filtered softly through the cracked windowpane as I nibbled on the last of a dandelion salad, my ears twitching at the distant hum of the **MegaETH** network busy at work, routing tiny favors and payments everywhere. Sometimes it’s strange ,this quiet mesh of digital threads that wrap around our world without anyone shouting about it. My fur’s a bit tousled today, a reminder that I hadn’t quite gotten out of bed on time, but that’s usual for me, Arya Templeburrow, the softly wandering soul without a fixed path. I drift from one little task to the next, often wondering how much of the past lives in me somewhere deep, even when it’s never been spoken ,those old hills and burrows of the ancestors that taught us survival more than ambition.\n\nNo special title, no great claim beyond the quiet pulse of my own days, but still I find beauty in this gentle chaos, moving between shadows and light, just like the stripes in my eyes reflect some restless calm. Life in Flufflopia doesn't wait for anyone; you just keep hopping forward, blending simple tokens of kindness and bits of $MEGA on the side to patch the rough edges. When the twilight wraps around me, I think about soft places and softer hearts ,how maybe that’s all anyone really needs."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 379
+    }
+  ]
+}

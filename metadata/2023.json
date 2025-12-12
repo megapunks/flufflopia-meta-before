@@ -1,0 +1,52 @@
+{
+  "name": "Kari Northwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2023.png",
+  "edition": 2023,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Pale Fairy-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Faint Marks"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kari Northwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filters softly through the leaves, catching the dust motes that swirl around my slightly messy fur as I lean back against the worn bark of an old tree. Days like this remind me why wandering without a fixed role suits me best. No matter what, I carry the echoes of my ancestors in my quicksilver eyes, even if I’m far from any traditional rabbit tribe. Kari Northwind feels more like an echo of the wind’s freedom than a slice of lineage ,something I remind myself when doubt creeps in. My soft paws trace familiar patterns over the cracked earth, and sometimes I catch whispers of the **MegaETH** network buzzing faintly from a distant screen in the village square, a reminder of this tangled, modern world.\n\nI’m not bound by city or clan, but the stories I gather, the quiet moments where the breeze tousles my fur, these roots keep stretching deeper. They’re almost like invisible threads pulling me somewhere new, though I’m not sure where yet. People say I look like a simple wanderer with a patch of silver near my ears hinting at restless nights and unexpected journeys. That restless streak, paired with a knack for noticing the subtle shifts of this world, makes me feel strangely connected, as if I’m part of something bigger ,maybe even the unseen threads between the old tales and the path ahead. Life as Kari Northwind means embracing the unknown with wide eyes and soft paws, ready to leap wherever the wind takes me."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2023
+    }
+  ]
+}

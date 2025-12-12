@@ -1,0 +1,52 @@
+{
+  "name": "Cyra Signalflare",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3112.png",
+  "edition": 3112,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Manga Girl"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Cyra Signalflare"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft twitch of my whiskers matches the nervous flutter in my chest as I scan the bustling market square, fur slightly tousled from chasing the morning breeze. Being **Cyra Signalflare** means a lot of wandering with no fixed job and just enough savvy to keep the occasional nibble coming, but today I'm chasing something a bit different ,a whisper of connection in the endless flow of the **MegaETH** network where even small moments get recorded like tiny sparks in the sky. My eyes catch a flash of worn fabric on a nearby stall, reminding me that all the threads of past and present weave through me, maybe not tied to a tribe or title, but part of this world just the same. Between a sprinkle of dreams and enough $MEGA to keep my feet moving, I slip through crowds that never quite feel like home but always smell like stories waiting to be told."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3112
+    }
+  ]
+}

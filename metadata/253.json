@@ -1,0 +1,52 @@
+{
+  "name": "Om Dustroad",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/253.png",
+  "edition": 253,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Om Dustroad"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The morning sun hits just right through the cracked window, catching the few flecks of dust that settle on my worn jacket. Somehow, today feels like the day to finally shake off the weight of wandering without a purpose. I've got these **soft, slightly rumpled ears** that twitch at every small sound, a reminder that even though I drift from place to place, my senses keep me grounded in the moment. Out here, where the world spins with whispers of old tales and the faint hum of the **MegaETH network** connecting us all, I sometimes wonder if the luck of the **MegaPunks** founders ever actually reached a restless soul like me. Odd how the past stirs quietly underneath, while I’m still figuring out what it means to just be Om Dustroad, no tribe, no fixed path, just hoping the next step feels right enough to call something like home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 253
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Kaisa Icewhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/793.png",
+  "edition": 793,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kaisa Icewhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun barely filtered through the tangled branches as I shuffled along the forest floor, my fur catching little flecks of light that made the usual messiness of my coat seem almost deliberate. Sometimes I wonder if my streak of stubbornness comes from some wild ancestor who thrived in these woods long before the noise of **MegaETH** buzzed through daily chatter. Being a wanderer without a fixed job isn’t easy, but there’s freedom in never quite belonging anywhere, even if that means evenings spent counting the stars and questioning if I’ll ever find my place. People around here know me as **Kaisa Icewhisker**, a name whispered with a mix of curiosity and warmth, and while I don’t claim a tribe, there’s a quiet pride in living untethered from any pack or burrow. There’s something soft but fierce inside me, a tension between chasing roots or embracing the open trail, and somehow, that keeps my restless paws moving forward."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 793
+    }
+  ]
+}

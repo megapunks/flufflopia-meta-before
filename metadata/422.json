@@ -1,0 +1,52 @@
+{
+  "name": "Sanjay Festivalear",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/422.png",
+  "edition": 422,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sanjay Festivalear"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustling of leaves was the only soundtrack as I nibbled on a patch of dandelions, my slightly messy fur catching the last rays of sun. Sometimes, I wonder if drifting without a clear path makes me less grounded, especially without a **tribe** to lean on. But the quiet freedom suits me ,no schedules, no titles, just the slow pulse of **Flufflopia’s** meadows around me. I’m **Sanjay Festivalear**, the kind of rabbit who watches shadows lengthen and thinks about old stories their ancestors might have whispered before sleep. Though my eyes hold a cautious spark, everyday life feels stitched by little pleasures and patches of ETH spent on shared meals, reminders that even a soft, wandering soul like me belongs somewhere, even without a name carved in stone."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 422
+    }
+  ]
+}

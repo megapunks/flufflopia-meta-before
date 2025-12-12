@@ -1,0 +1,52 @@
+{
+  "name": "Alva Northwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1430.png",
+  "edition": 1430,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Alva Northwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The weight of my slightly messy fur felt oddly comforting as I watched the sun dip behind the tangled brambles of **Flufflopia**. There’s a quiet tension in the air that matches the restless thoughts twisting inside me. Without a fixed job, I wander, a soft undefined thread in the patchwork of my patchy little world, unsure if my restless feet carry me toward something more or just further from who I used to be. Sometimes I catch myself wondering if the whispers from my ancestors ever seep through the breeze or the wobbly glow of the evening stars, nudging me back to forgotten paths. **Alva Northwind** might look like any other rabbit with my quick eyes and twitchy nose, but there’s a flicker inside that keeps pulling me toward unseen horizons, somewhere between the old stories and the digital hum of the distant **MegaETH** network humming silently beneath our lands. It’s funny, the way hope and uncertainty dance when you’ve lived without labels long enough to forget what it means to belong."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1430
+    }
+  ]
+}

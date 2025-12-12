@@ -1,0 +1,52 @@
+{
+  "name": "An Wallhop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3456.png",
+  "edition": 3456,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Gothic Girl - Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Arch"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "An Wallhop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The gentle rustle of leaves underfoot is the soundtrack to my wandering thoughts as the evening light dims over the wide fields. Sometimes I catch a glimpse of my reflection in a rain puddle ,a rabbit with a coat more scruffy than groomed, eyes that hold a hint of both curiosity and worry. **An Wallhop** is not just a name but a kind of quiet promise to myself: keep moving, keep learning. The world beyond these meadows whispers stories older than me, hints of ancestors who lived a harder, slower life. Sitting beneath a thorny bush, I sort through the day’s little wins and misses, knowing that laying low or bouncing away too fast isn’t always the answer. Occasionally someone sends a small favor through the **MegaETH** network, a token signal that even without a fixed job, I’m part of this buzzing, shifting neighborhood. The tales of **MegaPunks**, with their bold rules and laughter ringing loud, remind me there’s courage in carving your own trail ,even for a soft, soft rabbit with a messy coat."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3456
+    }
+  ]
+}

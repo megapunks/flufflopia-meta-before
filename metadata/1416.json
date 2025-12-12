@@ -1,0 +1,52 @@
+{
+  "name": "Grace Billboardtail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1416.png",
+  "edition": 1416,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kira Kira- Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Grace Billboardtail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Leaning against the rough bark of a tall tree, I watch the sunlight dance through the leaves, casting little shadows over my slightly messy fur. It’s funny how the patches of sunlight make me feel like I’m carrying a tiny world of warmth right on my shoulders. In **Flufflopia**, where every day blends into the comforting hum of the forest, I’m just **Grace Billboardtail**, no fixed job and no grand tribe to claim. Sometimes I wonder if my ancestors, those long-ago wanderers with crisp, perfect coats, ever felt this kind of freedom ,this soft blur between what I was born into and what I’m becoming.  \n\nThe city buzz is quieter here, but the stories still buzz around me like a distant melody, the kind you think you recognize but can never quite place. I spend a lot of time sketching ideas for a little cafe that serves tea and fresh clover leaves ,it feels like a small rebellion against the rush of coins and the endless chatter about **MegaETH** networks and tokens that nobody outside the city really understands. It’s strange how those shiny digital things can feel so far away from the simple joys of this forest patch. My amber eyes catch a flash of movement nearby ,a flash of something wild but inviting ,and I grin, knowing that my place isn’t forced into a label or a title. It’s out here, in these quiet moments, that I belong."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1416
+    }
+  ]
+}

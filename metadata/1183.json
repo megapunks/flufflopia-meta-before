@@ -1,0 +1,52 @@
+{
+  "name": "Brook Taxi-ear",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1183.png",
+  "edition": 1183,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "The Dude-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "No Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "High Arch Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Brook Taxi-ear"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft weight of my whiskers brushes against the worn leather strap of my satchel, the one locals in **Flufflopia** call the “whisper curl,” said to catch passing tales like morning dew. Somehow, the stories never tire me, not even after a long chase through winding fields and tangled woods. Ears perked, eyes bright with a scatter of flecks that sparkle like morning frost, I wander without a fixed map but with a heart full of wanderlust. Sometimes, when the glow of moonlight touches my fur just right, I remember whispers from my ancestors ,rabbits who once tracked the old paths by stars and shadows. Even now, as a freelance soul named **Brook Taxi-ear**, my days are stitched together by curious encounters and the soft hum of **MegaETH** transactions humming through the ether, lending a quiet rhythm to our bustling world. I may lack a firm place or title in this sprawl, but the freedom keeps my spirit nimble, forever ready for the next tale to fold itself into my own."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1183
+    }
+  ]
+}

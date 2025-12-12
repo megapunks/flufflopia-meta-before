@@ -1,0 +1,52 @@
+{
+  "name": "Sacha Rivière",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1766.png",
+  "edition": 1766,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sacha Rivière"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The slight twitch of my whiskers caught the cool scent of damp earth just after the rain, and for a moment, being just **Sacha Rivière** felt like enough. My fur, a little tousled from chasing wind-whipped leaves, blended softly into the grays and browns of this quiet clearing. No fixed job ties me down, but the rhythm of the day, the small trades and loans settled quietly through **MegaETH**, roots me firmly in this simple ebb and flow. Sometimes I wonder about the long line of soft-footed ancestors, those wanderers of endless meadows, and how their restless hearts beat in mine, even as I choose to stay just a while longer in this peaceful pause."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1766
+    }
+  ]
+}

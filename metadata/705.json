@@ -1,0 +1,52 @@
+{
+  "name": "Dana Crescenttail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/705.png",
+  "edition": 705,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Voidrunner-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Dana Crescenttail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds drifted lazily overhead while the sun warmed the patch of clover where I sat, tail twitching in thought. The faint shimmer of my slightly unruly fur caught the light just right, a little like those flickering tokens on the MegaETH network I keep hearing about. Not that I care about coins much ,my real treasure is time to wander and watch the world unfold. Sometimes, I wonder what the ancestors thought about roaming without strict roles, unlike the busy Beaverfolk down the river. Out here in Flufflopia, free from tribal ties and without a fixed job, **Dana Crescenttail** moves by her own rhythm. It’s a strange kind of independence, especially when echoes of a life filled with expectations buzz softly in the back of my mind, but right now, this quiet moment feels like exactly where I’m meant to be."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 705
+    }
+  ]
+}

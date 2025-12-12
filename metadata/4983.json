@@ -1,0 +1,52 @@
+{
+  "name": "Daichi Moonlantern",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4983.png",
+  "edition": 4983,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Aqua Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Daichi Moonlantern"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds drift lazily over the patch of clover where I sit, my soft ears twitching at every distant sound. The slight messiness of my fur often makes me feel like I never quite fit into one tribe or another, but that’s fine with me ,I’m **Daichi Moonlantern**, a wanderer without a fixed role in Flufflopia. Sometimes I catch myself daydreaming about the long-lost stories my ancestors whispered about, those old rhythms of the land that still hum quietly beneath the chaos of today. I wear my favorite worn-out jacket because it smells like the dusty trails and promises I chase, not because it’s fashionable. It’s funny how the world moves so fast, yet the slow rhythm of my thoughts keeps pulling me back to simple moments like this. The bustling magic of **MegaETH** spins alongside, a new kind of luck and chance, but I’m more stirred by what runs through my veins ,the restless hunger to keep exploring without knowing exactly what I’m searching for."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4983
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Rene Lambert",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2171.png",
+  "edition": 2171,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rene Lambert"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Flicking a loose strand of fur from my worn jacket, I watch the sun tilt behind the waving grass, reminding me how quiet days can still feel full. Living without a set plan has its perks, especially when wandering through patches of soft earth, contemplating what comes next. Being **Rene Lambert** means carrying a mix of doubts and small hopes, neither tied to a tribe nor a city but shaped by gentle memories of ancestors who once rooted themselves deep ,something I chase differently, with light steps and an easy smile. The faint swirl of green in my eyes might catch you off guard, but it’s just a quiet echo of those times, fading and returning with the breeze. Sometimes I wonder if the bold moves of early risk-takers like the **MegaPunks** echo in my own story, asking me to take chances even when I feel more like drifting than racing."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2171
+    }
+  ]
+}

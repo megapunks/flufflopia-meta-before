@@ -1,0 +1,52 @@
+{
+  "name": "Jie Jadeleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3560.png",
+  "edition": 3560,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Street Ballad-Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jie Jadeleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sleeves rolled up, paws tracing the delicate lines on my favorite patchwork shirt, I watch the sun melt behind a scruffy hedge in the corner of Flufflopia’s open market. The hum of quiet chatter and the soft jingle of coins reminds me how uneven life is without a fixed gig ,sometimes I’m the one piecing together a lost trinket or delivering messages, other times just a spectator to the buzz swirling around those who chase the latest $MEGA trends. My grayish fur has a few stubborn curls that refuse to behave, probably a nod to the wild roots whispered about by my ancestors, though I’m more at home in this ever-moving flow than any long-ago tradition. My name is **Jie Jadeleaf**, the soft voice in this patchwork of traders and dreamers, living and learning in the quiet pulse of **Flufflopia**. The network weaves through daily life like a gentle thread, connecting my small moments with stories bigger than mine, and somehow that feels just enough."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3560
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Olga Stormfield",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2872.png",
+  "edition": 2872,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Winter's Tale-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Classic Edge"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Olga Stormfield"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Soft paws digging through the chilly earth, I try to focus on the rhythm instead of the nervous flutter in my chest. The gentle weight of my worn scarf reminds me I’m not quite a stranger to being overlooked ,just a quiet wanderer in the noise of **Flufflopia**. My light brown fur, a bit tousled from the morning breeze, catches a stray sunbeam and sparkles faintly, like a little nod to the **Stormfield** family roots that whispered tales of wild open fields and the occasional daring chase. Some days, the uncertainty of the next step feels heavier than my little backpack, yet I find small joy in knowing that even the simplest promise can settle smoothly through the **MegaETH** network, like a tiny thread keeping me connected to the city's pulse. Out here, drifting with no fixed job or label, it’s oddly comforting to just be ,blending into the soft hum of this vast, kind world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2872
+    }
+  ]
+}

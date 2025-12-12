@@ -1,0 +1,52 @@
+{
+  "name": "Ali Palmshade",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/925.png",
+  "edition": 925,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ali Palmshade"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight trickled through the soft leaves where I sat, the orange glow catching the lean angles of my long ears and the thin strands of tumble fur that always made me look like I’d just woken up from a long nap. In **Flufflopia**, they call this the “sleepy shadow shimmer,” something our older bunnies say traces back to the quiet forests our ancestors once roamed. Every morning, I find myself a new patch of grass to feel that connection ,to the earth, to old stories, and to my own tangled thoughts. I’m **Ali Palmshade**, drifting without a fixed place or tribe, chasing small jobs and kinder moments. Sometimes I wonder if the roots tug at me or if I’m meant to keep wandering. Today, a tiny deal for some fresh clover sent through **MegaETH** buzzed quietly in my pouch, a reminder that even in soft uncertainty, the world’s pulse flows steady beneath my paws. It’s funny how, without a clear path, the feeling of being quietly held by a thousand unseen chains can be the biggest comfort of all."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 925
+    }
+  ]
+}

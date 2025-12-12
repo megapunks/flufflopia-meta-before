@@ -1,0 +1,52 @@
+{
+  "name": "Mico Shellpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2389.png",
+  "edition": 2389,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mico Shellpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft flicker of neon reflected off my slightly messy fur as I wandered the quieter streets of **Flufflopia**, feeling oddly out of place yet oddly at home. Everyone thinks being a rabbit means sticking to the bushes or hopping nervously through the undergrowth, but me? I’m **Mico Shellpaw**, a restless soul who drifts between odd jobs like a whisper in the wind. My eyes catch a glimpse of the glowing **MegaETH** sign above the ramen shop, reminding me that even in this fuzzball of a city, the future pulses in code and coins. Sometimes the digital clutter feels like a long-term weight on my paws, like my ancestors’ stories of open fields and wide skies, but here I am, tangled up in circuits and stories of my own, hopping forward one step at a time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2389
+    }
+  ]
+}

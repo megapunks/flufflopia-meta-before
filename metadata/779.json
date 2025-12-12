@@ -1,0 +1,52 @@
+{
+  "name": "Nadir Sphinxear",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/779.png",
+  "edition": 779,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nadir Sphinxear"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Drifting through the soft dew of early morning, the sun catching the swirl of my slightly tousled fur, I feel that curious pull to wander yet again, searching for a hint of belonging in this vast, whispering world of **Flufflopia**. The gentle weight of my worn satchel reminds me I carry no fixed path, like a leaf caught between currents, though my amber eyes, reflective like melted honey, quietly map all the secret stories of this land where rabbits once traced ancient trails under starlit skies. Sometimes I wonder if those long-ago wanderers expected their descendants to trade timeless rhythm for digital flickers, yet somehow even the shimmering threads of the **MegaETH** network feel familiar, like a hidden burrow just beneath the surface. Naming myself **Nadir Sphinxear** was a quiet rebellion, a soft echo of the riddles and dreams I gather from the winds, carving an identity spun from threads of mystery, freedom, and a yearning that never quite settles."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 779
+    }
+  ]
+}

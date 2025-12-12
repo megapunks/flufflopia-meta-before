@@ -1,0 +1,52 @@
+{
+  "name": "Mira Dustroad",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/251.png",
+  "edition": 251,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mira Dustroad"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the wind catches the loose strands of my fur just right, and I’m reminded of those old Dustroad tales, whispered by ancestors who never stayed tied to one burrow. I dart between patches of clover and barefoot grass, chasing the fleeting glints of $MEGA sent in tiny kindnesses through the **MegaETH** stream that hums softly beneath Flufflopia’s streets. Nobody in the **Dustroad line** expects much from me ,I hold no tribe and no fixed role, yet here I am, a little wild and a little worn in spots like a well-loved cloak. My eyes, shaded a soft honey mix, catch everything and nothing all at once, like I’m both part of a story and just passing through it, trying to make sense of the dance between root and ripple without losing my own step."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 251
+    }
+  ]
+}

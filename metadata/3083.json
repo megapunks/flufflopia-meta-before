@@ -1,0 +1,52 @@
+{
+  "name": "Galina Silentpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3083.png",
+  "edition": 3083,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Galina Silentpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Something about the way the light catches the slight crookedness of my left ear sets my mind racing. Between the soft fluff of my fur and the quiet shuffle of my paws across the underbrush, there’s an odd comfort in being **Galina Silentpaw**, wandering without a fixed role. Though some still expect me to lean on the traditions of my ancestors, those stories whispered under starlit skies, I find myself drawn to the unpredictable pulse of the city’s edge. I’m known to drift near the marketplaces where whispers of **$MEGA** tokens and shadowy trades on the **MegaETH** network flicker like distant fireflies. There’s an odd thrill in balancing what I’m meant to be from old tales and what the bright neon days coax me toward ,never quite a shadow, never entirely the light."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3083
+    }
+  ]
+}

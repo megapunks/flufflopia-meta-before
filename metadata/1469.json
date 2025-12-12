@@ -1,0 +1,52 @@
+{
+  "name": "Nyx Voidwalker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1469.png",
+  "edition": 1469,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nyx Voidwalker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds tumbled lazily above while my slightly messy grey fur caught the breeze, a little reminder that not every day in **Flufflopia** is about hustle. Tongue stuck out as I tried once again to balance on a rolling log at the creek, pretending I’m some kind of expert acrobat. I’ve never had anything as simple as a fixed job or a tribe to lean on, which sometimes feels freeing but other times like wearing shoes that don’t fit quite right. Being **Nyx Voidwalker** means wandering between moments, never quite rooted. Still, pockets of the old world whisper in the rustle of grass, suggesting my ancestors might have had more structure, more certainty than I do. Maybe that’s why the newest twist in the **MegaETH** network intrigues me ,there’s a strange kind of belonging in those digital chains that my paws haven’t quite found on the ground. It’s odd, a soft tug of belonging and freedom all in one, and sometimes that’s exactly how I want to be."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1469
+    }
+  ]
+}

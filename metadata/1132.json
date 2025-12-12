@@ -1,0 +1,52 @@
+{
+  "name": "Nahla Dunehopper",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1132.png",
+  "edition": 1132,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nahla Dunehopper"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Watching the sun dip below the dunes, a flicker of orange in my rough paws makes me think about how different my days in **Flufflopia** are from those my ancestors might have had back when “hop” meant something more urgent and less like a casual step. My sprightly ears, a little messy from the wind, twitch as I imagine the stories buried in those old sands, but for now, I’m just Nahla Dunehopper ,without a name in any tribe or a fixed job, free to wander and wonder. Sometimes, when I’m sitting quiet, my thoughts spin around little things like the ever-clicking world of **ETH** tokens and the new crazy craze of **MegaPunks**. Somehow I’m drawn to how that mix of old roots and digital footsteps mirrors my own pull between being grounded and drifting. No fancy outfit today, just my usual worn scarf and a determined glint in my dark eyes, ready for whatever this soft, unpredictable world throws next."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1132
+    }
+  ]
+}

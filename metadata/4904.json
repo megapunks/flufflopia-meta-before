@@ -1,0 +1,52 @@
+{
+  "name": "Karl Kleegrund",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4904.png",
+  "edition": 4904,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Karl Kleegrund"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds sifted through the tall grass like drifting memories, and I could almost hear my ancestors whispering on the wind ,those long-ago rabbits who shaped the rhythms of Flufflopia without ever naming a home or job. Loose tufts of fur caught in my sleeve gave away how I'd been tumbling through the fields much longer than I’d planned. The way my eyes caught the sun reminded some old-timers of the “morning glow of a harvest carrot,” a quiet nod to that warm, earthy heritage. With no tribe to lean on and no fixed role to tether me, **Karl Kleegrund** drifts like the gentle pulse of the world itself, carrying small dreams stitched from the light threads of passing days. Sometimes, when a bit of **ETH** shifts quietly under a paw or the faint buzz of the **MegaETH** network hums through a forgotten burrow, I like to think those legendary **MegaPunks** would smile at how even wanderers can find their place in the patchwork."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4904
+    }
+  ]
+}

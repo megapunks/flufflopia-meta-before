@@ -1,0 +1,52 @@
+{
+  "name": "Sasha Glacierwhisk",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3089.png",
+  "edition": 3089,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sasha Glacierwhisk"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight spilled over the soft curve of my shoulder, catching the pale blue glint in my eyes ,something my ancestors used to call the “Winter Whisper.” It’s funny, really, how the stories of long-lost tribes still linger in the way I twitch my whiskers or let my fur get a bit tousled by the breeze as I wander through quiet meadows. Being **Sasha Glacierwhisk** without any tribe feels like floating on a cloud of endless possibilities but also a shade of untethered longing. I drift between odd jobs around **Flufflopia**, sometimes trading a tale or two about the old ways, while watching the shimmering numbers flicker on the **MegaETH** network. It reminds me that while my roots are ancient, this world is pushing forward, and maybe I’ll find my own path right in the middle of these wild blossoms and digital dreams."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3089
+    }
+  ]
+}

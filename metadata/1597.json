@@ -1,0 +1,52 @@
+{
+  "name": "Jordan Riverview",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1597.png",
+  "edition": 1597,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sailor Fuko girl- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jordan Riverview"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sunlight warmed my slightly tousled fur as I sank into the soft grass, watching the lazy swirl of leaves drift above. Sometimes it feels like I’m caught between too many worlds ,one foot still tapping to the quiet rhythms of **Flufflopia’s** ancestral forests, the other searching for the next step in a city that buzzes with invisible nodes of trust and transaction. Nobody really asks how I make my day, not when the flow of **MegaETH** keeps things humming quietly beneath every small deal and shared smile. I fiddle with the worn bracelet wrapped around my wrist, a tiny reminder that even without a fixed role, there’s a thread holding me together, something familiar and soft beneath the uncertainty. Maybe that’s just who **Jordan Riverview** is ,a quiet blend of old roots and restless wanderings, always searching, never quite settled but happy to find comfort in the little moments in between."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1597
+    }
+  ]
+}

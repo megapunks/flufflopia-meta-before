@@ -1,0 +1,52 @@
+{
+  "name": "Nanuq Northwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2218.png",
+  "edition": 2218,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "TheGuy-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Slate Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nanuq Northwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The chill in the air bites a little sharper than usual, and I tug my scruffy, salt-and-pepper fur tighter around my neck. My eyes scan the horizon, always restless, never quite settling. They say I look soft on the outside, with my slightly unkempt coat and those wide, curious eyes, but inside, it’s a jumble of old whispers and new dreams tangled up like the roots of those ancient forests my ancestors once knew. I’m **Nanuq Northwind**, a wanderer without a tribe, drifting through the quiet echo of this world. Sometimes the hum of the **MegaETH** network feels like a faint reminder that even here, in Flufflopia’s endless open fields, the pulse of progress won’t slow for anyone ,even a rabbit like me with no fixed role. My days slide by in patches of restless hope, trying to figure out what paths will let me run free without losing pieces of myself along the way."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2218
+    }
+  ]
+}

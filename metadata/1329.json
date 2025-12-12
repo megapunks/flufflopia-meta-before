@@ -1,0 +1,52 @@
+{
+  "name": "Harper Skylinepaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1329.png",
+  "edition": 1329,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Chili-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Harper Skylinepaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fur a bit tousled from the morning breeze, I sat at the edge of a quiet clearing, watching how the light danced through the trees with my usual slow, curious eyes. Being **Harper Skylinepaw** means often feeling caught between a restless urge to wander and the comfort of familiar paths. Not belonging to any **tribe** here in Flufflopia lets me roam freely, but sometimes the shadow of ancestors who did have a place weighs on my mind. I figure I’m crafting my own rhythm, weaving in moments of playfulness and stillness, like those old stories whispered about the daring **MegaPunks** who once shaped this world’s wild chances. It’s strange how even small deals for a bit of **ETH** can hinge on trust built through invisible threads, making life feel like a quiet ledger balanced between risk and heart."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1329
+    }
+  ]
+}

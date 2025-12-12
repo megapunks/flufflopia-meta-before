@@ -1,0 +1,52 @@
+{
+  "name": "Henrik Seegras",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/49.png",
+  "edition": 49,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Chili-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Henrik Seegras"
+    },
+    {
+      "trait_type": "Story",
+      "value": "A breeze rustling through the soft tufts of my slightly messy fur always reminds me why I left the safety of **Flufflopia’s** cozy warrens. People say my amber eyes shimmer like the forgotten tales of my ancestors, the wandering woods-rabbits who once shaped the land’s hidden lore. Some days I wonder if my lack of a tribe makes me untethered or uniquely free, striding through life like a leaf on the wind rather than a rooted tree. My worn scarf, a gift from a friend working in the bustling trade hubs, carries a faint scent of wild herbs and hints at long-term dreams beyond just hopping from day to day. Even while I bounce through the meadows experimenting with a few tokens of the **MegaETH** network tucked quietly in my pouch, it’s the pulse of the earth beneath my paws that keeps me grounded, reminding me how much there still is to explore."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 49
+    }
+  ]
+}

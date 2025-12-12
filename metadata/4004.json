@@ -1,0 +1,52 @@
+{
+  "name": "Cyra Nightport",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4004.png",
+  "edition": 4004,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Cyra Nightport"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The wind tugged softly at the edges of my worn, magnetic-blue scarf ,a little touch I picked up from the old tailors of **Flufflopia** who swear it’s like wearing a piece of sky on your skin. I was wondering if my slightly messy fur gave me away again, that same frazzled look my ancestors once prized in the forests beyond the city, back when rabbits like me were whispered to roam with the stars in their eyes. It’s strange to think that now, dodging between the soft hum of the **MegaETH** network and chasing quiet moments of stillness, I float through the world without a fixed tribe or label. Sometimes I feel like a whisper caught between old roots and new rhythms, a soft shadow in a city that’s always buzzing for the next small deal or a few fractions of $MEGA. But for now, there’s just me, my thoughts tangled like the velvet dusk outside, and a quiet hope that the day will unfold with unexpected warmth."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4004
+    }
+  ]
+}

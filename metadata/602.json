@@ -1,0 +1,52 @@
+{
+  "name": "Mira Petaltrail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/602.png",
+  "edition": 602,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Winter's Tale-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Classic Edge"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mira Petaltrail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight catches the tip of my slightly messy fur just right as I sit by the old maple tree, the one that’s been here longer than anyone can remember. Sometimes I wonder if the roots hold stories passed down from my ancestors, whispering through the soil of **Flufflopia** beneath my paws. It’s quiet, except for the soft rustle of leaves and the distant hum of the **MegaETH** network humming like unseen magic. Without a fixed job to tie me down, days drift like dandelion fluff on the breeze, and I chase whatever moment feels right ,whether it’s a fresh patch of clover or a chance to watch the sun set behind fields that once carried the footsteps of bold **MegaPunks**. I may not have a tribe, but the lightness in my chest reminds me that belonging isn’t just where you’re from, it’s who you choose to chase after."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 602
+    }
+  ]
+}

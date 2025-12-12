@@ -1,0 +1,52 @@
+{
+  "name": "Rei Rainstreet",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4966.png",
+  "edition": 4966,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rei Rainstreet"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The chill in the morning air isn’t quite as sharp as it used to be, but I still pull my faded blue scarf tighter, feeling the soft tug of the threads against my slightly messy fur. There’s a quiet rhythm to this neighborhood, and even though I don’t have a fixed job, I’m always chasing something just out of reach ,maybe a good story, or a moment that feels like it belongs to **Rei Rainstreet** alone. Sometimes I wonder if my ancestors, who once thrived on open fields, would recognize the quiet hum of the **MegaETH** network weaving through the city's whispers, carrying tiny bits of **ETH** to keep dreams afloat. My hazel eyes catch the glow of a distant screen, and I smile at the thought that even someone like me, without a tribe or a proper label, can find a place in the dance."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4966
+    }
+  ]
+}

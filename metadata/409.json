@@ -1,0 +1,52 @@
+{
+  "name": "Sanjay Lanternhop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/409.png",
+  "edition": 409,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Gothic Girl - Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Arch"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sanjay Lanternhop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight slips through the tall grass, brushing softly against the slightly tousled fur on my ears, a trademark of those who wander Flufflopia’s quieter meadows long past the bustle of daybreak. Sometimes I catch the glint in my eyes and think it looks like a flicker of that old-world fire, whispered about in the legends of my line ,though no tribe claimed me then and none does now. **Sanjay Lanternhop**, the name rolls easy enough on tongues here, where I drift without a fixed job but gain stories traded like currency between cups of wild mint tea. There’s magic in the heft of an old leather satchel at my side, worn smooth from restless hands and plans half-formed like the flicking of a coin in the sacred **MegaETH** network game some city kids swear by. Life here is soft, yet sharp with possibility, like knowing I could vanish into the next sunrise or light a spark in a world reluctant to dream anew."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 409
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Daichi Shrineleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4444.png",
+  "edition": 4444,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Phantom-Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Daichi Shrineleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fingers twitching nervously while chewing on a bit of grass, the soft hues of my fur tend to get me noticed, but not for any flashy reason ,I just look like I wandered out of a quiet meadow. Sometimes I wonder if this unsettled feeling inside has to do with not belonging anywhere in particular, no tribe to call home, no fixed job to mark my days. Out here, amidst the vast quiet of **Flufflopia**, my name ,**Daichi Shrineleaf** ,feels more like a whisper. I’ve drifted through shadows of old stories my ancestors might’ve carried, but now the rhythm of my life beats to an unpredictable tune, hopping between bits of odd jobs and moments of stillness. The shiny glint of my eyes, a quiet green, catches the light when I sneak a glance at the booming chatter about the **MegaETH** network; some day maybe I’ll dive in, but for now, I’m content weaving my own path, unsure if the future holds roots or wings."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4444
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Nyx Modulebun",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/952.png",
+  "edition": 952,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nyx Modulebun"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of leaves underfoot and the gentle sway of the meadow always pull my mind to simpler rhythms, even if my thoughts often zigzag like a rabbit dodging foxes. Roughly patched-up denim and a bit of dust cling to my fur, hardly the sharp look you’d expect in **Flufflopia**, but it suits me just fine. Colors blur around the edges today, especially through my tired, bright eyes that rarely stay put when there’s a whisper of a new adventure just a twitch away. There’s something about being **Nyx Modulebun**, neither tethered to a tribe nor chained to a fixed path, that feels oddly freeing. Ancestors might have had clear roles centuries ago, but I find my joy in the in-between, hopping lightly between shadowed freedom and a quiet hope for what’s next. The soft thrum of **the MegaETH** network in the background reminds me how the old world and the new pulse together, like the flicker of a twitching nose sensing where to land next."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 952
+    }
+  ]
+}

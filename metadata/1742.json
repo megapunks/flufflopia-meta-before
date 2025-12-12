@@ -1,0 +1,52 @@
+{
+  "name": "Taylor Parkbench",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1742.png",
+  "edition": 1742,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Chili-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Taylor Parkbench"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft sunlight slipping through the tall grasses always feels like a quiet invitation to pause, even when my mind is racing with the usual scatter of thoughts. Wearing my faded old jacket with the slightly ragged cuffs feels like carrying a part of my past self ,one that never quite fit the neat paths other rabbits seemed to take. Sometimes, I catch my reflection in a pond and notice how my eyes, a calm shade of moss green, look like they belong to some wild ancestor who chased stars rather than deadlines. My days drift between odd jobs here and there, never settled but somehow always enough to keep me afloat in **Flufflopia’s** soft chaos. Lately, I’ve been tinkering with digital nets in the quiet corners of the market, trying to make sense of whatever this new **MegaETH** chain whispering in the background means for a rabbit like me who’s never owned much but still dreams bigger than a burrow beneath an old oak. The tension between where I come from and where I’m heading hums softly alongside my heart, but maybe that’s just how stories grow ,one uncertain step at a time in the life of **Taylor Parkbench**."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1742
+    }
+  ]
+}

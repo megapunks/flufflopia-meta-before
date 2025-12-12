@@ -1,0 +1,52 @@
+{
+  "name": "Pavel Frostcliff",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3004.png",
+  "edition": 3004,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Pavel Frostcliff"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch myself staring at the uneven tufts of fur around my ears, wondering how much of my mood it steals or lends. Out here in the quiet, with nothing but the soft rustling grass and a cool breeze brushing against my whiskers, those little imperfections feel like badges of a life that’s never quite settled. The city of **Flufflopia** thrives on hustle and shimmer, but I drift ,no steady job to hold me down, no tribe to claim, just the wry comfort in being **Pavel Frostcliff**, a rabbit who’s slowly piecing together what kind of story he wants to tell. I’m not chasing the glint of the **$MEGA** token or the rush of the **MegaETH** network. Instead, I try to find little joys in things like crooked smiles or the way sunlight sketches patterns on my paws ,tiny treasures for someone who’s always danced on the edge of here and somewhere just out of reach, like those old legends of the **MegaPunks** who flipped their fates by embracing the unknown."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3004
+    }
+  ]
+}

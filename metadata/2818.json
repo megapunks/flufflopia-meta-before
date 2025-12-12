@@ -1,0 +1,52 @@
+{
+  "name": "Mico Reefwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2818.png",
+  "edition": 2818,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Cappuccino-Playboy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Blocky Short"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mico Reefwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "There’s something about the way the morning light catches on my slightly messy fur that reminds me I’m still figuring out who I am outside of all those quiet expectations. Sometimes, while munching on clover patches just beyond the worn paths, I catch myself wondering if the restless energy bubbling inside is a nod to my ancestors or just my own wild heart refusing to slow down. Living here in **Flufflopia**, a place where the hum of the **MegaETH** network flows beneath every transaction, I drift between odd jobs with no fixed rhythm, carrying the curiosity of a dreamer who’s never quite belonged to any tribe or title. The strands near my whiskers twitch when I think about what a long-term commitment feels like, even though the comfortable uncertainty is what fuels the spark in my hazel eyes. Being **Mico Reefwhisker** means embracing those in-between moments and knowing that sometimes, it’s okay to hide a little while plotting the next hop forward."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2818
+    }
+  ]
+}

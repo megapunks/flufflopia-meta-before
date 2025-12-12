@@ -1,0 +1,52 @@
+{
+  "name": "Sami Hilltop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/844.png",
+  "edition": 844,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sami Hilltop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the way my whiskers twitch when the wind shifts reminds me I’m more than just **Sami Hilltop**, the rabbit who wanders loosely through this sprawling field. My fur isn’t exactly pristine; it tends to get messy by noon, which suits this unplanned life of mine perfectly. Without a tribe or a fixed job, there’s a freedom in the unpredictability, even if it means sometimes I feel a little untethered. The soft glow of the **MegaETH** network flickers faintly on my older gadgets nearby, and I wonder if this restless, wandering spirit I have traces back to my ancestors who roamed wider lands long before we knew about tokens like **$MEGA** or digital art collections held by elites with their **MegaPunks**. There’s comfort and a pinch of curiosity in knowing those roots are there, even if I mostly just want to feel the grass underfoot and see where today’s path might lead."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 844
+    }
+  ]
+}

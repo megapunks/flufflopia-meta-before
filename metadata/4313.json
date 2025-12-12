@@ -1,0 +1,52 @@
+{
+  "name": "Niko Frostmeadow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4313.png",
+  "edition": 4313,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Niko Frostmeadow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft morning light catches in the strands of my slightly messy fur as I trace the edges of the small garden patch I’ve been tending. There’s something grounding about dirt under my paws, even if my heart sometimes drifts to wondering if I’m meant for more than just quiet days here in **Flufflopia**. I don’t belong to any tribe, never really settled on a job either, which makes me a bit of an odd rabbit ,like a leaf caught between branches. The green in my eyes shines brighter when I imagine tapping into the city's hum, where everyday promises shuffle quietly through the **MegaETH** network, keeping life moving without a fuss. Sometimes I wonder if my ancestors hopped across worlds with more purpose, but for now, I find comfort in the small moments, a twitch of whiskers and the slow warmth of the sun on my back, making this untethered freedom feel like home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4313
+    }
+  ]
+}

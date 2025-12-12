@@ -1,0 +1,52 @@
+{
+  "name": "Robin Lakeview",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3372.png",
+  "edition": 3372,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Lakeview"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That moment when the dappled sunlight hits just right and makes my slightly messy fur feel like it’s glowing ,that’s when I remember why I wander so aimlessly through Flufflopia. Not all rabbits have a fixed job or tribe, but as **Robin Lakeview**, drifting between fences and backyard gardens has its own rhythm. I know everyone around, from the old stoic hawk to the jittery field mice, yet I’m always a step apart, caught in that soft **inner conflict** of wanting to belong but loving the freedom of no roots at all. Sometimes I even joke to myself that if I had a nickel for every tiny $ETH token I’ve chipped through sharing, I could buy a whole meadow, but truth is, the quiet pulse of the **MegaETH network** is what makes small trades and favors hum smoothly in this scattered world.\n\nI keep my eyes sharp and my ears loose like a traveler who’s seen the long tail of our ancestors racing wild through the grass but who chooses to chase simpler joys instead. Today, sitting under a wildflower patch, velvet-soft paws twitching from daydreams about forgotten rabbit runs, I felt the kind of peace that comes from being a little lost but entirely myself in the weave of Flufflopia’s ever-moving crowd."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3372
+    }
+  ]
+}

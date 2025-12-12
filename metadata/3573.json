@@ -1,0 +1,52 @@
+{
+  "name": "Yi Silktrail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3573.png",
+  "edition": 3573,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Yi Silktrail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of my slightly messy fur catches every brave breeze, a gentle reminder that even without a tribe, I carry the quiet spirit of my ancestors tucked behind my ears. When I wander through the woolly meadows of **Flufflopia**, the sun often catches the golden glint in my eyes, the “Silken Light,” they call it around here, hinting at a heritage older than the burrows themselves. Life without a fixed job feels like balancing on a tight rope of freedom and uncertainty, especially when whispers of the **MegaETH** network make even the shyest rabbits wonder about new ways to hop through life. Sometimes I wonder if the legacy of my paws will stretch beyond these fields, but for now, I cherish the soft moments between fluttering leaves and dreams spun from the same thread as my name, **Yi Silktrail**."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3573
+    }
+  ]
+}

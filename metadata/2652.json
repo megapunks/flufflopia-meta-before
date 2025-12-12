@@ -1,0 +1,52 @@
+{
+  "name": "Luna Stormreef",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2652.png",
+  "edition": 2652,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Luna Stormreef"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The chill of the morning breeze tussled the longer strands of my fur, making me squint just a little as I hopped along the fringe of the wildflower meadow. Being **Luna Stormreef** means there’s always a bit of restlessness beneath the surface ,even without a fixed job or a settled tribe to call my own. Sometimes I wonder if it’s just the whisper of my ancestors, slipping through the soft rustle of leaves, nudging me toward something I haven’t yet figured out. My eyes catch the glint of a tiny shard of crystal on the ground, and I know in this world where the **MegaETH** network hums quietly beneath the surface, that even small marks have their stories. That piece feels like proof: no matter how scattered or unclaimed, there’s always a trace you leave behind, something that connects you even if you don’t fit any mold."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2652
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Amir Crescenttail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/733.png",
+  "edition": 733,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "The Dude-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "High Arch Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Amir Crescenttail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fingers twitching with the thrill of a new dawn, the soft rustle of my slightly messy fur catches the morning light just right ,like the old Flufflopia saying goes, “a tail brushed by sunlight brings fresh paths.” I guess that’s why I, **Amir Crescenttail**, keep wandering without a fixed job or tribe. There’s a sort of quiet magic in not knowing where the day might lead, even if my amber eyes sometimes flicker with a hint of longing for something steady. Life here folds and folds like the pulses flowing through the **MegaETH** network ,a subtle hum beneath the city's lively beat, reminding me that even when the path feels untethered, it’s all connected somehow. The stories of the **MegaPunks** who shaped this world are often whispered on breezy nights, and their fearless sparkle pushes me forward when doubt tugs at my ears. I don’t carry much, just this loose coat and a heart full of wandering dreams, balancing what’s inherited and what I’m still stitching together in the fabric of Flufflopia."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 733
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Elsa Northwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1293.png",
+  "edition": 1293,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Elsa Northwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft tug of the wind through my slightly messy gray fur always reminds me of the quiet forests my ancestors once called home, though here in **Flufflopia**, time flows a little differently. Today, I wandered past the buzzing open markets, where a small vendor accepted a few fractions of **ETH** for fresh clover ,a reminder that even in a world tangled with the **MegaETH** network, simple pleasures still breathe life into the city. My name’s **Elsa Northwind**, no fixed job tying down my feet; I drift between odd jobs and moments of peace, chasing inspiration under the wide-open sky. Sometimes I catch myself wondering if I’ll ever fully belong here or if the pull of a long-lost tribe will someday call me back to roots deeper than anything this modern patchwork can offer. For now, I’m content to blend in, with my soft, hopeful eyes scanning the horizon for the next small adventure."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1293
+    }
+  ]
+}

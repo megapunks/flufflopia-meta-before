@@ -1,0 +1,52 @@
+{
+  "name": "Robin Bergpfote",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3050.png",
+  "edition": 3050,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Bergpfote"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft thump of paws on damp earth always brings me back to something simple, something from those distant days when my ancestors ran wild through Flufflopia’s meadows. Sometimes I catch my reflection in a puddle ,messy fur a little darker than usual, eyes blinking like they’ve seen too many sunrise hops. Nobody pins me down with a label, but out here in this loose world, that’s exactly the point. **Robin Bergpfote** keeps no fixed job, and it suits me fine. I drift between places, finding odd bits of garden and alley to call home. That afternoon I spotted the neon glow from a café window flashing on wet cobblestones and thought about the buzzing **MegaETH** network powering the city’s underground trade, though it feels like a world apart from my own barefoot wanderings. Still, the pull to keep moving, to stay soft and undefined, is the only steady rhythm in a life that never quite fits a mold."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3050
+    }
+  ]
+}

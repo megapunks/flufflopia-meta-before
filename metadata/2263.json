@@ -1,0 +1,52 @@
+{
+  "name": "Robin Hilltop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2263.png",
+  "edition": 2263,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Hilltop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Something about the way the sunlight strikes the tips of my slightly messy fur makes me think today might just be the day to try something different. The world feels a little softer around the edges when I’m out hopping along, bare paws brushing through the dewy grass. I’m not tied to any particular tribe or role here in **Flufflopia**, which means I have the freedom to wander and sample all sorts of odd jobs  , some days I help organize the little markets, other days I’m just a bystander watching stories unfold. There’s a quiet part of me that wonders about the long-term, about where I come from and if my ancestors ever faced the same kind of freedom or if it was just a steady routine forever. But for now, I’m just Robin Hilltop, eyes always curious, a heart pulled between the calm of tradition and the wild pulse of this place. I’ve even toyed with investing a bit in **ETH**, figuring it’s a modern way to build something new from the roots that made me who I am."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2263
+    }
+  ]
+}

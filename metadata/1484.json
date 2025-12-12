@@ -1,0 +1,52 @@
+{
+  "name": "Chloe Blockhopper",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1484.png",
+  "edition": 1484,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Chloe Blockhopper"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight spilled through the leaves as I chewed absentmindedly on a dandelion stem, wondering if the others in **Flufflopia** noticed how the wildflowers here echoed my own slightly messy fur ,untamed but soft. Sometimes I imagine my ancestors hopping through fields far wider than these, and though I drift between odd jobs without a real title, there’s something freeing in not being tied down. The spark in my amber eyes kindles whenever I think about that new project someone mentioned, running a small side hustle on the **MegaETH** network. It feels right to mix a bit of old-world simplicity with a touch of this buzzing digital world. People say being a no-fixed-job rabbit is risky, but for now, I’m just happy following my own path, one bounce at a time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1484
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Éloise Chevalier",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1870.png",
+  "edition": 1870,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Street Ballad-Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Éloise Chevalier"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft gleam in my eyes betrayed a restlessness that even the quiet fields outside **Flufflopia** couldn’t soothe. Every day felt like balancing the lightness of my slightly tousled fur with the weight of unspoken expectations. Wanderers often told me my look was “like a breeze trapped in a carrot patch,” a compliment that I wore like a secret badge. I sometimes muse on the distant tales of my ancestors, fur-clad explorers who once charted paths by moonlight, though now I drift through the markets and crowds, finding small moments between worlds. Without a fixed path or tribe, I drift but remain rooted, a soft soul seeking comfort in the hum of the **MegaETH** network, where whispers of new possibilities pulse through Flufflopia’s streets as if carried by the wind itself. Sometimes I wonder if belonging means holding fast or gently letting go."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1870
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Arjun Templeburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/430.png",
+  "edition": 430,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "TheGuy-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Slate Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Arjun Templeburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft sunlight filtered through the trees just as my slightly rumpled fur caught a gentle breeze, making me feel oddly connected to all those long-ago burrow-dwelling ancestors I never even met. Some days, floating between here and there, I wonder if drifting without a tribe is a freedom or a quiet kind of loneliness. **Arjun Templeburrow** isn’t pinning himself down to one thing anymore, and flitting through the day with no fixed job means sometimes I miss having a solid spot in this world ,but then again, it lets me sit with my thoughts as much as I want, hopping between new friends and fresh patches of clover. They say the **MegaETH** network is buzzing in nearby cities, and sometimes I wonder if I should plug in somehow, but for now, I’m just content tracing the shapes of the sunlight on the ground, living soft and undefined."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 430
+    }
+  ]
+}

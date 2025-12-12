@@ -1,0 +1,52 @@
+{
+  "name": "Runi Whitesummit",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1645.png",
+  "edition": 1645,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Starborn-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Aqua Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Runi Whitesummit"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Crunching the last dandelion fluff between my toes, I glanced down at my slightly messy light-brown fur, still catching stray leaves from the morning breeze. Being just **Runi Whitesummit**, drifting through Flufflopia without any tribe to claim or job title pinned on, feels like both freedom and a quiet kind of loneliness. Sometimes I catch myself wondering how the steady paths of my ancestors might have shaped their days, while mine twist loosely, like the wild roots beneath the tall trees around me. The soft gleam of my eyes often reflects the sky, scattered with clouds drifting like forgotten thoughts, and today, they flickered with equal parts hope and doubt about where my next step would take me. Someone once joked I lived by the rhythms of the **MegaETH** network, hopping from one small gig to another, chasing the faint promise of a token here, a chance there, but mostly it’s just about moving forward ,in my own kind of way."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1645
+    }
+  ]
+}

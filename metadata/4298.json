@@ -1,0 +1,52 @@
+{
+  "name": "Robin Trailhopper",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4298.png",
+  "edition": 4298,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Trailhopper"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds hung low as I hopped through the wildflower fields near the edge of **Flufflopia**, my soft grey fur ruffling in the breeze. Sometimes I catch my reflection in a puddle and wonder if the slight crooked twitch in my left ear comes from some long-lost ancestor who was a bit of a rebel or just clumsy like me. I’m called **Robin Trailhopper** by the few friends I have, though I’ve never belonged to a tribe or settled into a particular role around here. The city’s buzz from afar reminds me of the busy traders swapping coins like **ETH** or whispering about who snagged the rarest **MegaPunks**. I don’t chase that world much; instead, I wear my weathered, hand-stitched vest and leather boots like armor, a quiet shield for days when I feel like the odd rabbit out. Yet out here, with the rustling grass and the creak of old trees, being a wanderer feels exactly right."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4298
+    }
+  ]
+}

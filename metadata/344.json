@@ -1,0 +1,52 @@
+{
+  "name": "Anand Chaiwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/344.png",
+  "edition": 344,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Anand Chaiwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fingers twitching against the soft, worn fabric of my coat, I watch sunlight filter through the canopy above, painting dapples of warm gold on the forest floor. This morning, the air carries that familiar zest only found in **Flufflopia**, a scent mixed with fresh clover and the faint hum of the distant **MegaETH** network, whispering of some new line of code that might change everything. Being **Anand Chaiwhisker**, I never really held tightly to one path, and my slightly scruffy fur ,locals joke I wear my wild-energy “like a crown of unbound whiskers” ,always matches my restless spirit. Sometimes, when the day stretches long and the shadows lean in, I wonder about the stories my ancestors might tell, tales of burrows and brave leaps through moonlit fields, still echoing somewhere in this soft skin. For now, though, I’m content sitting here, letting the world move and hum while I decide what this day will become."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 344
+    }
+  ]
+}

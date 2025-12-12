@@ -1,0 +1,52 @@
+{
+  "name": "Pavel Howlingwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3062.png",
+  "edition": 3062,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Pavel Howlingwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "A breeze tangled through the wisps of fur around my neck as I perched on the rim of an old tree stump, eyes caught by the fading light of the sun dipping behind the distant hills of **Flufflopia**. Sometimes I wonder if the soft rustle beneath my paws carries whispers from ancestors who ran these meadows long before the clutter of the **MegaETH** network hummed through the air. Wearing my favorite patchy vest that’s just comfy enough to feel like a second skin, I’ve become this drifting kind of rabbit ,no fixed burrow, no strict path ,always chasing that elusive balance between belonging and wandering. Folks used to say my eyes have a “moonlit flicker,” like a secret spark of old tales hiding behind my quiet smile, as if the spirit of some forgotten tribe laces the soft twitch of my nose. Life passes gently here, and even when luck feels scarce, a nod toward the legend of the **MegaPunks** reminds me that sometimes, rolling the dice means finding a moment’s grace deep in the unpredictability of it all."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3062
+    }
+  ]
+}

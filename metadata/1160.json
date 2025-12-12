@@ -1,0 +1,52 @@
+{
+  "name": "Hana Pyramidstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1160.png",
+  "edition": 1160,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Street Ballad-Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Hana Pyramidstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filters through the soft rustle of leaves, casting dappled shadows on my slightly messy fur as I hop through the wildflower patches of Flufflopia. People sometimes call my big, curious eyes “the Sparkle-Seekers,” a playful nod to how they seem to catch every glimmer of joy or secret sorrow rolling through this tangled world we share. It’s a funny feeling knowing I don’t belong to any tribe, but that’s what lets me wander freely, chasing bits of stories and moments like a flurry of petals in the breeze. I don’t have a fixed job, just little ventures that keep the warm flicker of adventure alive. Sometimes, when I pause to admire the shimmer of my worn leather satchel, I wonder if my ancestors ever imagined a world where rabbits trade stories, coins like $MEGA in digital webs, or chase dreams beyond the meadow’s edge. For now, being **Hana Pyramidstep** feels enough as I step softly but confidently into whatever the day might bring."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1160
+    }
+  ]
+}

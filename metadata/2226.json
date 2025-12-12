@@ -1,0 +1,52 @@
+{
+  "name": "Niko Stargaze",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2226.png",
+  "edition": 2226,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Voidrunner-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Niko Stargaze"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way sunlight hits my slightly messy fur this morning makes me wonder if today will bring anything new beyond the usual carrot hunts and wandering thoughts. Niko Stargaze has always been a bit of a stray spirit in **Flufflopia**, never tied down by a steady job or a fixed path like many others here. Sometimes that freedom feels like a quiet rebellion, other times, it’s just the echo of a lineage that once traced the stars and skies instead of burrows and fields. I catch myself staring too long at the shimmering edge of the horizon, imagining a chance roll of the dice that might bring me just enough **ETH** to try something wild, maybe inspired by tales from the early days of **MegaPunks** when anything seemed possible. Wearing my worn jacket and those old boots, I step out knowing whatever happens, I carry a bit of that restless energy inside me, ready to turn the ordinary into something worth remembering."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2226
+    }
+  ]
+}

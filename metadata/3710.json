@@ -1,0 +1,52 @@
+{
+  "name": "Mona Waldpfote",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3710.png",
+  "edition": 3710,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Chili-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Manga Girl"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mona Waldpfote"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Soft morning light catches the tip of my slightly tangled fur as I wander through dew-kissed clover patches, trying to forget the awkwardness of yesterday’s stumble in front of the crowd. In **Flufflopia**, being a no-fixed-job kind of rabbit means every day’s an open field of possibilities and little embarrassments, all mixed like wildflowers. Sometimes I think about the distant paws of my ancestors who thrived on steady burrows, yet I’m more tangled up in daydreams than roots. My name is **Mona Waldpfote**, and I carry the quiet thrill of adventure in my bright eyes while balancing the gentle pull of comfort. Between chasing the latest gossip on the **MegaETH** network and nursing my rusty patience, I’m learning what it means to be both unmoored and full of hope."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3710
+    }
+  ]
+}

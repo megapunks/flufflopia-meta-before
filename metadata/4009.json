@@ -1,0 +1,52 @@
+{
+  "name": "Sami Frostmeadow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4009.png",
+  "edition": 4009,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sami Frostmeadow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The city buzzes quietly around me, shadows flickering through the alley where I rest my paws, feeling the soft chill seeping into my worn-out sweater. It’s a funny thing, living without a tribe, drifting through days with no fixed job, never quite tied down. Sometimes I wonder if my ancestors ever imagined this kind of life, free but uncertain, where a few fractions of **$MEGA** can pay for a meal but not a sense of belonging. My grey eyes catch the faint glow of screens nearby, humming the pulse of the **MegaETH** network threading the city’s heartbeat, moving invisible favors and debts in the air.\n\nSometimes my fur gets a little messy, like the thoughts tangled in my head, wondering what comes next. I’m just **Sami Frostmeadow**, trying to make sense of the world without the map of a tribe guiding me. There’s comfort in small moments like this, the smooth texture of fresh clover between my fingers or the way the city’s light brushes against my nose. No grand purpose, no legacy carved in stone, just the quiet hope I find in being soft but steady, unanchored but still here."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4009
+    }
+  ]
+}

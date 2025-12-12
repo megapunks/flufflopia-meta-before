@@ -1,0 +1,52 @@
+{
+  "name": "An Silktrail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3537.png",
+  "edition": 3537,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Chili-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "An Silktrail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "There’s something soothing about the way my slightly messy fur catches the morning light, like the gentle weave of a forgotten yarn. Today, me ,**An Silktrail**, with worn-out paws wandering not for a fixed job but for little moments ,found myself watching a tiny network of roots sprawling beneath the earth. It’s almost like the local chatter about the **MegaETH** network; everything is quietly connected, even when you can’t see it. My big, soft eyes, usually scanning for berries or a hiding place, felt caught between worlds ,my own calm, simple life and a vague whisper from an ancient lullaby about long-lost kin, deep in the stories my fur seems to remember without words. Just a simple rabbit, I guess, trying to understand where the past ends and the now begins, all the while hoping the next hop leads to a warm spot and a place to breathe easy."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3537
+    }
+  ]
+}

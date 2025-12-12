@@ -1,0 +1,52 @@
+{
+  "name": "Nadya Howlingwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3335.png",
+  "edition": 3335,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dream Lady"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nadya Howlingwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That scruffy patch of white fur by my ear always feels like the quiet signature of old days I never quite lived, passed down maybe from ancestors no one talks about much. In the soft light of dawn, when **Nadya Howlingwind** pauses by the wild carrot fields just outside **Flufflopia**, the hum of the morning feels like a fresh start but also a reminder of how unsettled I sometimes am, chasing day jobs that don’t stick and corners of the forest where stories might still whisper. My eyes catch the shimmer of distant tech glow ,I overheard someone mention the **MegaETH** network and the odd pulse of **$MEGA** tokens that float through the chatter here, but somehow I stay rooted, more drawn to the tang of fresh earth than digital noise. There’s no tribe to call home, no clear path laid out, just this gentle messiness of fur, dreams, and days unplanned that feels, strangely enough, like freedom."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3335
+    }
+  ]
+}

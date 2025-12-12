@@ -1,0 +1,52 @@
+{
+  "name": "Reem Dateburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/916.png",
+  "edition": 916,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Reem Dateburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft fur around my ears still holds the faintest tangle from yesterday’s breeze, reminding me that life in **Flufflopia** rarely stays neat for long. Sitting by the creek, I tug on my slightly worn scarf, a hand-me-down from some distant relation I barely remember, feeling both rooted and adrift without a clear tribe or a steady job to anchor me. My name, **Reem Dateburrow**, often drifts on the wind like a forgotten tune, but I like it that way ,it leaves room to explore who I might want to become today. The quiet hum of the **MegaETH** network feels like a heartbeat beneath the rustling leaves, settling small favors and whispered promises between neighbors, a subtle reminder that community isn’t always about formal ties. Sometimes, when my sharp eyes catch glimmers of light on the water’s surface, I wonder if there’s a path linking my past with this unpinned present, or if I’m just a soft blur in the vastness of Flufflopia’s ever-changing story."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 916
+    }
+  ]
+}

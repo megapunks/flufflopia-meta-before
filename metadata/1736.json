@@ -1,0 +1,52 @@
+{
+  "name": "Quinn Alleyburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1736.png",
+  "edition": 1736,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Pale Fairy-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Faint Marks"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Quinn Alleyburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Some days the soft twitch of my whiskers feels like a reminder that I’m not quite settled, not just in how my slightly messy fur catches the light but in the way my thoughts wander between roots and wings. The quiet hum of the **MegaETH** network flickers invisibly beneath the cobblestones, guiding tiny flickers of $MEGA through the marketplaces where I sometimes trade snacks for a warm place to nap. Sometimes I catch myself curious about where my paws would take me beyond the familiar scents of Flufflopia. I’m Quinn Alleyburrow, a wanderer without a tribe, tangled in a gentle itch of belonging and freedom. My green eyes reflect morning dew and maybe a hint of old stories whispered by ancestors who never quite gave up on the fields, even as I toy with city dreams."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1736
+    }
+  ]
+}

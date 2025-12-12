@@ -1,0 +1,52 @@
+{
+  "name": "Rei Crossinghop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4507.png",
+  "edition": 4507,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rei Crossinghop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Dust clings to my slightly messy fur as I hop through the underbrush, the sun slipping behind the spruces and casting long shadows over the soft earth. Not having a fixed job means my days drift like clouds, making me wonder if the quiet rhythms of **Flufflopia** once belonged to my ancestors, those earthen folk who’d read the winds and stars. The shade of my hazel eyes sometimes catches a shimmer from the faint glow of a worn **MegaETH** chip nestled in my pouch ,proof I’m tangled somewhere between old tales and the humming digital pulse of now. No tribe claims me yet but I carry their whispers, and maybe that’s enough, at least for today."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4507
+    }
+  ]
+}

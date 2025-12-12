@@ -1,0 +1,52 @@
+{
+  "name": "Noor Lotuswhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1073.png",
+  "edition": 1073,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Marinie Quinn- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Joker"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Noor Lotuswhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the tuft of fur behind my ear feels a little wild, like it’s trying to remind me of the fields my ancestors once roamed, but here in **Flufflopia**, I’m just **Noor Lotuswhisker**, the rabbit without a fixed job or tribe. I shuffle through tiny tasks, hopping between odd gigs and favors that get recorded quietly on the **MegaETH** network, so small debts never get forgotten. My eyes, a quiet shade of brown, watch the world with equal parts curiosity and hope, even when the weight of not quite belonging nips at the edges of my day. It’s funny how a wanderer like me can find pieces of home in the softest moments ,the smell of fresh clover in the air or the gentle hum of the city settling down. Those moments are mine, even if I share them with no one."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1073
+    }
+  ]
+}

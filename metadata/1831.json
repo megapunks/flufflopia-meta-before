@@ -1,0 +1,52 @@
+{
+  "name": "Camille Lambert",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1831.png",
+  "edition": 1831,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Camille Lambert"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun was dipping behind the tall wildflowers that wove through the fields near **Flufflopia**, casting long shadows on my slightly messy fur. I caught a glimpse of my reflection in a puddle ,those hazel eyes of mine always catch people off guard, like they expect something fiercer than a rabbit with no fixed job. Some days I wonder if my ancestors who once roamed these lands with purpose would understand the kind of soft chaos I live in now. **Camille Lambert** isn’t chasing a tribe or legacy, just good moments and enough ETH to sneak a little carrot cake without guilt. It’s strange to think how the world flits between ancient roots and networks like MegaETH, but here I am, just trying to find a simple rhythm in the middle of it all."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1831
+    }
+  ]
+}

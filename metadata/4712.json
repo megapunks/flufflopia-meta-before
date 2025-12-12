@@ -1,0 +1,52 @@
+{
+  "name": "Kaori Rainstreet",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4712.png",
+  "edition": 4712,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kaori Rainstreet"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fur a little tousled from the morning breeze, the soft shimmer in my eyes feels like a secret handshake from the sky above **Flufflopia**. Today’s outfit, a patchwork shawl stitched from discarded threads, tells its own quiet story ,something old, something borrowed from a past I don’t quite own but can’t fully leave behind. Sometimes I wonder if my ancestors, those shadowy whispers of fur and twitching noses, knew their legacy would blend with this digital dance ,an occasional nod from the **MegaETH** network tucked somewhere in the background of my thoughts. Being **Kaori Rainstreet** means drifting through days with no fixed anchor, chasing mossy dreams that aren’t quite tethered to any tribe or job, just the pulse of the city beneath my feet. Sometimes it makes me feel like a lone song, soft but true ,half here, half somewhere strung across the silent wires of a world that hums both old magic and new promises."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4712
+    }
+  ]
+}

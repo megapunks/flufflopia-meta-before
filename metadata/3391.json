@@ -1,0 +1,52 @@
+{
+  "name": "Nadya Pineburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3391.png",
+  "edition": 3391,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Phantom-Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nadya Pineburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Patchy sunlight filters through the leaves, catching the soft dust on my whiskers as I shuffle through the underbrush, the faint scent of pine mingling with something old and wild beneath my paws. Sometimes I think about where I come from, even if no one ever named a tribe for me to belong to. Being **Nadya Pineburrow** means weaving quiet paths through a life without fixed jobs or rigid routines. My fur’s slightly tousled from running through bramble and grass, a look that suits me better than any collar or badge ever could. The way the world hums along, with its sideways glances at the **MegaETH** network, makes me laugh sometimes ,like all this tech is a far cry from the whispered legends of my ancestors, who thrived on instinct and the pulse of the land. But here in Flufflopia, I’m carving out something soft, something mine, one small hop at a time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3391
+    }
+  ]
+}

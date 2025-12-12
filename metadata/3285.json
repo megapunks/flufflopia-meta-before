@@ -1,0 +1,52 @@
+{
+  "name": "Misha Steepehopper",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3285.png",
+  "edition": 3285,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Street Ballad-Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Misha Steepehopper"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun slides low enough to paint Flufflopia’s meadows in a soft amber, and I find my paws sinking into the earth, that familiar mix of dew and wild thyme scent that always pulls at something ancient inside me. Wearing my worn leather satchel, the one the elders say is shaped like a “cloud tuft caught in the breeze,” feels like a quiet nod to where I come from, even if my days don’t follow a set path. Some mornings, the world expects me to be a steady kind of rabbit, but wandering without a fixed job lets me chase stories and whispers that ripple through the grass, carried in the same gentle way the **MegaETH** network carries tiny promises and votes around town. My name’s **Misha Steepehopper**, and while no tribe claims me, I sometimes wonder if that makes my story a little like the wildflowers ,rooted somewhere, but always ready to bloom where the wind takes them."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3285
+    }
+  ]
+}

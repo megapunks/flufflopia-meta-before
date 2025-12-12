@@ -1,0 +1,52 @@
+{
+  "name": "Jeanne Lapointe",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2062.png",
+  "edition": 2062,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Winter's Tale-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Classic Edge"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jeanne Lapointe"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of leaves underfoot reminded me how small I feel sometimes, even with my slightly messy fur catching the light just right. Out here, far from the noise of **Flufflopia**, I let my thoughts wander, tangled between the echoes of my ancestors who thrived in the wild and this strange new life where I drift without a fixed job or a name tied to a tribe. Every so often, I stumble on a tiny gesture recorded on the **MegaETH** network, like a quiet nod from someone passing through, and it feels almost like belonging. Being **Jeanne Lapointe**, a rabbit without roots yet full of restless hope, I sometimes wonder if finding a home means holding still or simply trusting the way the wind blows."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2062
+    }
+  ]
+}

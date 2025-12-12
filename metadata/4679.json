@@ -1,0 +1,52 @@
+{
+  "name": "Nami Lanternstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4679.png",
+  "edition": 4679,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nami Lanternstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the soft rustle of my slightly messy, silver-flecked fur catches the light just right, and I think about how the old tales from **Flufflopia’s** ancestors whispered of moonlit lanterns guiding spirited feet through twilight. Out here, under these blinking overhead cables that hum faintly with **MegaETH**, I’m just **Nami Lanternstep**, wandering without a fixed job but full of quiet hopes. That tiny brass bell on my collar jingles like an old-world promise. It’s not about belonging to a tribe or a name etched in history; it’s about feeling the pulse beneath my paws, the subtle tug between the past’s whisper and the now’s soft glow. Sometimes, I imagine my footsteps sewing small threads of warmth into this spinning wild, hoping one day they stitch something uniquely mine."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4679
+    }
+  ]
+}

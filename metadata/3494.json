@@ -1,0 +1,52 @@
+{
+  "name": "Mei Cloudtail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3494.png",
+  "edition": 3494,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mei Cloudtail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the fluff around my ears feels a little too unruly for the day’s quiet errands, but I kind of like it like that. Sitting by the creek, watching sunlight splatter over ripples, I think about how far I’ve wandered from the farm where my ancestors hopped, long before the **MegaETH** network put our world on a new kind of map. I’m **Mei Cloudtail**, a wanderer without a set path, stitching together little jobs here and there, all over this flowing patchwork of fields and hidden thickets. The soft green coat I wear isn’t just for show; it’s a promise that I’m still connected to something softer, simpler, even if the city's hum sometimes pulls me away. Sometimes I wonder if that quiet farm life is really lost or just waiting for me to find it on my own terms again, maybe with a few fractions of **$MEGA** behind me to make that dream less wobbly."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3494
+    }
+  ]
+}

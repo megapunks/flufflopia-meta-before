@@ -1,0 +1,52 @@
+{
+  "name": "Mico Boatleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2811.png",
+  "edition": 2811,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mico Boatleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds whispered like old tales while I nibbled on a tuft of clover, thinking about the odd mix of fur and freedom I carry. **Mico Boatleaf**, they call me, a rabbit with no tribe and no fixed job, weaving through life’s soft edges here in Flufflopia. My slightly tousled ears catch every breeze, like ancestral echoes reminding me where I came from, though I'm tethered only to this curious, bustling present. Every transaction, whether a trade for a snug scarf or a favor in a quiet corner, flows through the gentle pulse of the **MegaETH** network, making even these smallest exchanges hum with possibility. Some days, the world feels too wide, and I wonder if finding my place means settling roots or simply following the wind longer. But right now, as the sun dips behind whispering trees, the rhythm of Flufflopia carries me onward, soft and steady like the flutter of a new beginning."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2811
+    }
+  ]
+}

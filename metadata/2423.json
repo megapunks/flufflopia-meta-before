@@ -1,0 +1,52 @@
+{
+  "name": "Zen Astropad",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2423.png",
+  "edition": 2423,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Zen Astropad"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight made the soft mess of my fur glow as I sat against the cracked bark of an old tree, watching a few leaves drift down like tiny boats on the breeze. Sometimes I wonder how **Zen Astropad** ended up here without a tribe or a fixed place, just a patchwork of odd jobs and half-finished daydreams. My amber eyes trace the flicker of distant tales whispered by the wind, hints of an ancestry that once knew a different kind of rhythm, one that sticks around just beneath the surface. It's funny to think about how luck still chills in the air around me, echoing the kind of chance the **MegaPunks** once thrived on, those bold players whose echoes mix with the soft rustling grass. Living in this quiet stretch, I’m not tied down, but that unsettled feeling keeps me alert, like the twitch of my whiskers when something just might change."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2423
+    }
+  ]
+}

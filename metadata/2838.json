@@ -1,0 +1,52 @@
+{
+  "name": "Boris Howlingwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2838.png",
+  "edition": 2838,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Boris Howlingwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds drift lazily above the glass rooftops of **Flufflopia**, and I can’t help but feel the soft tug of restless paws beneath my worn patchwork jacket. Even as **Boris Howlingwind**, the rabbit who never quite settled into any tribe, I carry whispered stories from my ancestors nestled deep in my bones ,those fur-worn legends of moon-gathering nights and wild carrot fields long gone. My hazel eyes catch the distant sparkle of the **MegaETH** network humming quietly in the city's veins, where favors and tiny payments flicker like fireflies, making my uncertain days a little less sharp. They say my slightly messy fur and the old stitched patch over my ear mark me as \"cloud-flecked,\" a nickname from the folks here when wind plays with the fluff, as if I’m always carrying a piece of sky on me. Life without a fixed role feels both freeing and a little lonely, but drifting through Flufflopia’s streets, I find small moments of belonging ,whether it’s a nod from a café cat, a shared joke in the market, or a bit of ETH sent like a secret wave. It’s a soft kind of wildness, this in-between place, where every twitch of a whisker might just start a new story."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2838
+    }
+  ]
+}

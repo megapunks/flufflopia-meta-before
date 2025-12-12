@@ -1,0 +1,52 @@
+{
+  "name": "Jori Reefwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2377.png",
+  "edition": 2377,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jori Reefwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Dust clings to my soft fur in stubborn patches, especially around the ears where I’m a little messier than I like to admit. My long whiskers twitch faster than my thoughts, which is saying something for **Jori Reefwhisker**, the wanderer without ties. Flufflopia’s winding grass paths don’t care for where I’m from or where I’m going, just that I move. Trading tiny favors here, sharing stories there, sometimes snagging a look at the glowing screens where others whisper about the **MegaETH** world ,crypto dreams woven into our everyday hustle. I’m no coder, no trader, but those flashes of another life tickle something quiet inside, maybe a hint from ancestors who never stayed in one burrow too long. While my eyes catch the shimmer of the warm sun sinking low, I’m learning to live in the soft space between old roots and new horizons."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2377
+    }
+  ]
+}

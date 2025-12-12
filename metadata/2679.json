@@ -1,0 +1,52 @@
+{
+  "name": "Mira Harborbun",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2679.png",
+  "edition": 2679,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mira Harborbun"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The rough edge of the city park’s concrete feels strange against my paws after wandering through soft moss and clover back home, but **Mira Harborbun** can’t stay in one place for too long. My light brown fur is usually a mess from chasing through tall grass or squeezing past market stalls in **Flufflopia**, and today a bit of wind tangled the fur by my ears just right, making me look like I spent the night outside, though I didn’t. No fixed job means no one expects a sharp uniform or a polished look around here ,not that I mind. Some nights, when I’m too tired to chase the feeling of belonging, I think about my ancestors who roamed wild meadows far from this city’s hum, though here I am, eyes flicking between old ledger books and the flickering light of my little screen, trading some **ETH** to make tomorrow a bit easier. If you asked me, the blend of muddy paws and faint digital glow suits me just fine."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2679
+    }
+  ]
+}

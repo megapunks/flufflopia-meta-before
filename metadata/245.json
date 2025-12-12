@@ -1,0 +1,52 @@
+{
+  "name": "Sonia Bazaarwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/245.png",
+  "edition": 245,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "ROUGE Lady- Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Manga Girl"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Warm Sharp Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sonia Bazaarwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight paints dappled patterns on my slightly tousled fur as I hop through the fields near the edge of **Flufflopia**. Sometimes I catch my reflection in a puddle and wonder if my curious eyes, the kind our ancestors called “whisker windows,” hide more tales than I’m ready to tell. Being **Sonia Bazaarwhisker**, with no fixed job and no tribe to tether me, feels like holding a loose thread from a tapestry woven long ago ,there’s freedom in the unknown, but a whisper of longing in the silent space where roots might have been. I once thought about dabbling in the glitches of the **MegaETH** network, seeing if the pulse of the city’s heartbeat might sync with my own, though the allure of old-world rhythms still hums beneath my paws, calling me back to simpler dreams."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 245
+    }
+  ]
+}

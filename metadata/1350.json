@@ -1,0 +1,52 @@
+{
+  "name": "Mia Neonwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1350.png",
+  "edition": 1350,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mia Neonwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That shimmer in my eyes tends to catch folks off guard, especially with my usual scruffy fur and the faint streak of dirt from a city alleyway tumble. Living as a no-fixed-job wanderer in **Flufflopia** means you get used to the unexpected, like the small surge of $MEGA that just landed in my account after a quick favor for a local artist. They say I’m neither part of any tribe nor fitting any neat category, but that’s exactly the point. I keep moving, sniffing out moments between the cracks, sometimes spilling old tales of my ancestors who once darted through vast wilds unlike this screen-lit maze we call home. It’s not about where I began but about the freedom in every unplanned hop forward, no names or roots holding me down ,just me, **Mia Neonwhisker**, chasing the quiet pulse beneath the hum of the **MegaETH** network that never truly sleeps."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1350
+    }
+  ]
+}

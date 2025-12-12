@@ -1,0 +1,52 @@
+{
+  "name": "Fadi Goldenfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/876.png",
+  "edition": 876,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Voidrunner-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Fadi Goldenfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The gentle rustle of my slightly unruly golden fur brushing against the tall willow leaves is the closest thing to a morning melody I know, a kind of Flufflopian lullaby that reminds me who I am. Since drifting away from any tribe and their long-held customs, being **Fadi Goldenfur** feels like painting over a faded family portrait with colors all my own, even if the ancestral whispers are still faint in the breeze. Some days, I catch myself wondering if my soft gaze, often described as “sun-kissed amber,” carries a little of that old-world curiosity or just a hunger for whatever the day’s hunt in the meadows might bring. It’s funny how a rabbit without a fixed job can still get pulled into tales of the **MegaETH** network’s adventures, trading a handful of $MEGA tokens here and there just to keep life interesting while finding out what stories the wind carries next.\n\nPeople around here say my fur shines like a “golden token of the dawn,” something between the charm of a forgotten legend and the spark of a new beginning in Flufflopia’s ever-changing dance. I’m learning to embrace this soft undefined state, dancing lightly between past and present, not quite rooted but never lost ,just a rabbit chasing sunlight through the grass, shaping my own patch of the world beneath glowing leaves."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 876
+    }
+  ]
+}

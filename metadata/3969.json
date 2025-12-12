@@ -1,0 +1,52 @@
+{
+  "name": "Iris Astropad",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3969.png",
+  "edition": 3969,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Winter's Tale-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Classic Edge"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Iris Astropad"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch my reflection in a shop window and wonder if these tired, slightly messy ears and soft gray fur tell the full tale of who I am. The sun warms my whiskers as I hop through this quiet corner of **Flufflopia**, the same place where my ancestors once felt the grass beneath their paws without a care for the growing web of digital whispers drifting through town. I’m **Iris Astropad**, and I don’t have a fixed job; some days I’m a courier of small secrets paid in fractions of $MEGA, other times I’m just a wanderer soaking in lazy conversations. The old lore hums faintly in my bones, but my life is more about quick smiles, a patchy vest that flaps behind me, and the tangled thoughts about where the past ends and I begin in this sprawling network, quietly stitched together by **MegaETH**."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3969
+    }
+  ]
+}

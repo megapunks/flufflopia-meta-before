@@ -1,0 +1,52 @@
+{
+  "name": "Sky Sunshore",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2668.png",
+  "edition": 2668,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sky Sunshore"
+    },
+    {
+      "trait_type": "Story",
+      "value": "This worn flap of my old coat, a little frayed at the edges, always reminds me that I’m not one to stay put or fit into neat roles. The soft gray fur around my neck curls just so, like the whispers of some long-lost tales from my ancestors who knew the forest better than this buzzing world we live in now. Out here, in the quiet buzz of the **MegaETH** network humming beneath everyday life, I drift between odd jobs and simple moments that keep me grounded. Sometimes I wonder if folks like me, with no tribe and no fixed path, are just shadows waiting to catch light. But then the sun hits right, and I catch my own reflection in a glass window downtown ,casual, a little messy, curious as ever ,and for a while the **Sky Sunshore** who dances through Flufflopia’s soft edges feels exactly where I’m supposed to be. The **MegaPunks** old legends say brought this realm to life might have been bold, but I like the soft weight of being a quiet player in the mix."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2668
+    }
+  ]
+}

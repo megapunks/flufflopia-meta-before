@@ -1,0 +1,52 @@
+{
+  "name": "Runi Pinejump",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2421.png",
+  "edition": 2421,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Runi Pinejump"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The worn patch on my left ear twitches every time the breeze carries whispers of a faraway forest, a reminder that even though I’m just a loose weekend wanderer here in **Flufflopia**, my heart holds onto dreams that stretch beyond the city lights. Balancing on weathered wooden crates, a tattered backpack settling heavier with each hurried step, I’m more than just **Runi Pinejump** with slightly messy grey fur and uneven whiskers; I’m a quiet dreamer caught between chasing scraps of odd jobs and the stories stitched deep in my bones from a time when my kin ran wild under open skies. The buzz of the **MegaETH** network hums through the marketplace as vendors accept fractions of $MEGA without fuss, but I’d trade all my tokens for a chance to leap free, to find a rhythm of my own away from all the noise and neon. Still, these cobblestone streets, tangled ears, and dusty boots are mine ,for now ,and I figure every small hop forward is a story worth telling."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2421
+    }
+  ]
+}

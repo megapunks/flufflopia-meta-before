@@ -1,0 +1,52 @@
+{
+  "name": "Nahla Sandpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1020.png",
+  "edition": 1020,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Winter's Tale-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dream Lady"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Classic Edge"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nahla Sandpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "There’s something in the way the morning light catches my whiskers that makes the world feel soft even when the dirt underpaw is cold and rough. Wearing my slightly messy fur as both armor and invitation, I wander through the cracks of forgotten paths, chasing quiet moments that remind me I’m not just a ghost in this bustling place. The **MegaETH** network hums faintly underfoot, subtle but constant, like the heartbeat of my city, while a few old tales about the **MegaPunks** echo like distant songlines from a time when risk was a different kind of art. I’m **Nahla Sandpaw**, no steady trade or tribe to lean on, just a nameless wanderer with eyes that hint at stories I’m still learning to tell and a soft pull between what I could be and what my ancestors whispered in the night."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1020
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Kabir Rainstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/411.png",
+  "edition": 411,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kabir Rainstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch my reflection in the glass window of a quiet cafe and wonder if the soft tuft of fur around my ears really makes me look like I could outrun any shadow chasing me through the fields. It doesn’t matter much, though ,most days, I’m just **Kabir Rainstep**, wandering through **Flufflopia** with no plan fixed, guided only by whatever whim captures me that morning. There’s a strange comfort in having no tribe or job setting the rules for who I am, even if a tiny part of me wonders what ancient paws and whiskers once carved into my past might say about this scattered life. Today, that curiosity pushed me toward the dim glow of a new arcade powered by the **MegaETH** network, where the buzz of blinking machines and slow laughter made it feel like home, if just for a little while."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 411
+    }
+  ]
+}

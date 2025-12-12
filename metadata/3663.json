@@ -1,0 +1,52 @@
+{
+  "name": "Shan Jadeleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3663.png",
+  "edition": 3663,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Shan Jadeleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the sun catches the pale gray of my fur makes me feel like I’m quietly blending into every corner of **Flufflopia**, a reminder that not all of us need a tribe to belong. Some days, when the wind twirls up the cherry blossom petals, I think about those old family notes passed down, about ancestors who chased the same wind but carried heavy burdens. Now, just wandering without a fixed job, I often find comfort in small transactions flickering through the **MegaETH** network ,a few fractions of **$MEGA** here and there, helping me keep my worn shoes tied and my spirit light. \n\nLooking down at my slightly messy ears, I understand it’s the little cracks and imperfect edges that shape stories worth telling. The city itself feels like a giant if-you-throw-it, it-bounced kind of gamble. Sometimes I joke that the **MegaPunks** figured out how to turn that into something almost as soft and warm as a patch of sunlight on a chilly morning. Life’s uncertain, but I have this quiet confidence tucked in my chest ,the kind that says you don’t always need a clear path or a loud role to make something real."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3663
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Logan Streetstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1577.png",
+  "edition": 1577,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Street Ballad-Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Logan Streetstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fur slightly tousled from yesterday’s breezy stroll, I caught a glimpse of myself in a cracked mirror and thought about the times I traded steady gigs for the freedom daydreams promised. **Logan Streetstep** isn’t tied down by any tribe or title, which feels like both a blessing and a whisper from the past ,like some wild ancestor urging me to keep moving, keep wondering. Most days I wander through the tangled edges of this world, pockets occasionally jingling with a few coins of **ETH** or a lucky hit of **$MEGA**, never enough to lock me into a routine but enough to keep hope flickering. The city hums around me, alive, neither friend nor foe, just a constant rhythm where I test my luck and line up my next step. It’s funny how the flicker in my hazel eyes feels sharper when there’s nothing certain to hold onto, yet somehow that same uncertainty makes every small victory taste sweeter, like a carrot freshly pulled from the earth on a clear morning."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1577
+    }
+  ]
+}

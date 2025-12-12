@@ -1,0 +1,52 @@
+{
+  "name": "Sky Gullstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2634.png",
+  "edition": 2634,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sky Gullstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Staring at the worn edge of my sleeve, I brush a few stray strands of fur from my face, feeling oddly anchored yet restless. People say being without tribe makes me a wanderer, though I’ve grown fond of this drifting life in **Flufflopia**. Not tied to any group, not bound to a role, just me and the soft weight of my own thoughts. My eyes catch the sunlight spilling through the wisps of morning haze, stubborn as the patches of dirt on my old boots. Some days I think about what my ancestors might have wanted for me ,more roots, more direction ,but there’s a strange comfort in this kind of freedom, like sketching my own path without anyone else’s lines in the way. The odd thing is, even when I’m drifting, part of me seems to be quietly logging the daily rhythms somewhere deep in the back of my mind, maybe like a hidden ledger on the **MegaETH** network. It keeps me company, this little secret softness, while I figure out what “belonging” actually means when you start with nothing but your own paws."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2634
+    }
+  ]
+}

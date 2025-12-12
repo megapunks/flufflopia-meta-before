@@ -1,0 +1,52 @@
+{
+  "name": "Chloe Neonwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1704.png",
+  "edition": 1704,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Voidrunner-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Vintage Beauty"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Chloe Neonwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the light hits my slightly messy fur this afternoon makes me think maybe I’m not just drifting through Flufflopia without a plan. Sometimes that old itch nags at me ,the feeling that my days should mean more than just hopping between scattered gigs or chasing fleeting whims. Still, **Chloe Neonwhisker** isn’t about to fold under nostalgia for ancestors who thrived on rigid paths, even if part of me wonders what legacy looks like without a tribe or a fixed place to belong. My amber eyes, always alert to the next burst of inspiration or gentle chaos, remind me that the pulse of **MegaETH** networks and the bold moves of the famed **MegaPunks** offer a kind of wild magic for anyone brave enough to chase it. Maybe it’s not about fitting into a mold but owning the freedom to color the story however I want."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1704
+    }
+  ]
+}

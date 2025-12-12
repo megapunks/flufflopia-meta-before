@@ -1,0 +1,52 @@
+{
+  "name": "Drift Orbitwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/596.png",
+  "edition": 596,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Drift Orbitwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Drifting through the bustling market of **Flufflopia**, my ears catch the soft hum of transactions slipping through the veins of the **MegaETH** network, threading the city together in a subtle, unspoken rhythm. My fur is a shade too ruffled today, a remnant from an accidental tumble while chasing a runaway pebble ,locals call that the “whispering wind shuffle,” a badge of hare-like clumsiness that I wear with ironic pride. They never see the flicker in my eyes, the tug between who I am now wandering as **Drift Orbitwhisker**, and the soft echoes of ancestors whose paws left prints in stories long since faded into twilight. Sometimes I wonder if the restless pulse under my feet remembers those older trails better than I ever will, but for now, I’m content weaving through crowds, a gentle blur stitched loosely between past and present."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 596
+    }
+  ]
+}

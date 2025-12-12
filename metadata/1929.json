@@ -1,0 +1,52 @@
+{
+  "name": "Robin Creekfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1929.png",
+  "edition": 1929,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Creekfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of leaves underfoot makes it easy to forget the buzz of the **MegaETH** network humming invisibly just beneath Flufflopia’s surface, but sometimes it creeps into my head. Today, with my fur still a little tousled from yesterday’s rain, I caught my reflection in a puddle and wondered if the old creek-folk would recognize the rabbit I’ve become. No fixed job means no simple story to tell, just a wandering pull to find bits of kindness, a patch of sun, or a small trade in **Robin Creekfur’s** life. My eyes, a patchwork of gold and brown, always flick to nearby shadows, a vestige from past generations who knew how to listen for danger in the wind, even if I mostly listen for the laughter of friends and the soft glow of quaint fluffle cafés where a few fractions of $MEGA can buy a warm carrot loaf. It’s an odd kind of freedom, being a little untethered in the bustling hum of this world, but the comfort of my quiet, restless heart keeps me moving forward, one hop at a time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1929
+    }
+  ]
+}

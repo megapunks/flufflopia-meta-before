@@ -1,0 +1,52 @@
+{
+  "name": "Fang Jadeleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3510.png",
+  "edition": 3510,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dream Lady"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Fang Jadeleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Nose twitching with the scent of pine and wildflowers, the day feels slower than usual, like the rhythm of the forest outside is nudging me to pause. My slightly messy fur catches flecks of sunlight through the canopy, making me look like **Fang Jadeleaf**, the “Driftwood Hopper” around these parts, though I never knew why that name stuck until I tripped over some roots while chasing a butterfly. No fixed job means I’m free to wander, but sometimes it’s a tug mixed in with the freedom ,wondering if my ancestors felt this pull too, after all those long journeys through untouched lands. Most days I just let my green eyes do the talking, exploring and learning, feeling small yet somehow important beneath the wide sky. They say elders speak of the early **MegaPunks** who rolled the dice of chance and luck, and I like to think their playful energy sparks in me when I find a hidden stream singing like a secret song just for me."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3510
+    }
+  ]
+}

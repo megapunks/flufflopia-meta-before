@@ -1,0 +1,52 @@
+{
+  "name": "Camille Chevalier",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1806.png",
+  "edition": 1806,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sailor Fuko girl- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Manga Girl"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Camille Chevalier"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the light hits my coat, that soft swirl of gray tangled with unkempt patches, reminds me I’m not exactly the polished type. I’m **Camille Chevalier**, wandering through the fields of **Flufflopia**, never quite tied down by a job or an expected path. Most days, I’m just chasing the breeze, listening for whispers of the old days when our ancestors hopped through wilder, untamed lands. There’s no grand title on my name, no tribe shaping my steps, but I carry the quiet strength of those roots beneath my tired eyes, still sharp enough to spot the tiniest leaf flutter or the shimmer of a rare **ETH** token in the brush. Sometimes I wonder if I should settle or if this gentle chaos is just how I’m meant to be ,always searching, never boxed in. Maybe that’s enough for me, a rabbit with a restless heart and a soft place in a world that feels just wide enough to dream in."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1806
+    }
+  ]
+}

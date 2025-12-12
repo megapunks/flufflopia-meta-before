@@ -1,0 +1,52 @@
+{
+  "name": "Sasha Bunreich",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4572.png",
+  "edition": 4572,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sasha Bunreich"
+    },
+    {
+      "trait_type": "Story",
+      "value": "I trace the rough edge of my ears with one hand, feeling the faint chill of early morning sneaking into my fur while the other clutches a wrinkled map of Flufflopia. Even though I’m just a few hops from where I started, the soft disorder of my light brown fur and the muddle of my thoughts make it feel like the world is much bigger today. As **Sasha Bunreich**, drifting without a fixed job but not without purpose, there’s a quiet thrill in knowing the **MegaETH** network records every small kindness and stumble I make, like some digital whisper from an invisible past. Sometimes I wonder if my ancestors, long gone but tucked in the stories I rarely tell, would recognize me in this fragile balance between old tricks and new tricks, between twitching nose and blinking screens. It’s not a straight path, no tribal roots to anchor me, just soft footsteps tangled in the present, chasing whatever feels honest."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4572
+    }
+  ]
+}

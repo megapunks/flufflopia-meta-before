@@ -1,0 +1,52 @@
+{
+  "name": "Ali Goldenfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1118.png",
+  "edition": 1118,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ali Goldenfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That moment when your soft fur catches a breeze just right, and you can almost forget the world outside your little nook. The city’s noises murmur faintly behind my ears while I chase down scraps of yesterday’s memories. Being **Ali Goldenfur** in **Flufflopia** means dodging the usual expectations about who I should be ,no fixed tribe or label to pin me down. I’m more like a wandering breath between the tall grass and the electric hum of the **MegaETH** network flickering in the distance. My pale hazel eyes sometimes reflect that shimmer, hinting at a world where old roots meet new code. Some days I wonder if my ancestors ever dreamed of tokens like $MEGA or this strange digital dance wrapping our lives now, but mostly I just keep moving, soft feet on uneven ground, trying to find where I fit when there’s no map and no fixed job to call mine."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1118
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Haru Riverbridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4902.png",
+  "edition": 4902,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "TheGuy-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Slate Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Haru Riverbridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the rush of a cloudy stream feels as familiar as my own heartbeat ,soft murmurs that remind me I’m still tethered to something older than my wandering paws. The strands of fur behind my ears catch stray light just so, a modest badge the folks in **Flufflopia** call the \"whisper-fluff,\" a little sign that maybe I trace back to river-clans long forgotten by time. Nobody asks much about tribe these days; most just see me as **Haru Riverbridge**, a wanderer who drifts between jobs and stories like clouds across the blue. My eyes, that dull-silver color, catch glimmers of the **MegaETH** world spinning quietly beneath all the hustle, where small deals and shared tales pass in $MEGA chips, though my pockets are usually empty on purpose. It feels strange sometimes, this soft tug between what’s left behind and what’s right in front of me, but I like to think that every twitch of my nose in the wind weaves me just a little closer to where I’m meant to be."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4902
+    }
+  ]
+}

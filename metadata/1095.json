@@ -1,0 +1,52 @@
+{
+  "name": "Noor Dunehopper",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1095.png",
+  "edition": 1095,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Noor Dunehopper"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun cast dappled shadows through the scraggly leaves, and I found myself eyeing the faint shimmer of my worn boots ,the ones everyone in **Flufflopia** calls “fog-catchers” because they gather morning dew like soft little traps. It’s funny how such a simple thing becomes part of your story. Some days, I feel like **Noor Dunehopper**, the rabbit with no fixed job but a heart full of restless wanderings, bridging whispers of past generations with the buzzing pulse of the present. My eyes, the warm shade of twilight grass, catch flickers of old legends mingling with city murmurs about futuristic dreams built on the **MegaETH** network. Sometimes I wonder if ancestors like those framed in the dusty scrolls ever imagined their descendants would trade secrets using tokens like **$MEGA** instead of stories told by firelight. There’s a soft tension between honoring those roots and chasing new horizons, but that’s exactly what makes every hop worth it."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1095
+    }
+  ]
+}

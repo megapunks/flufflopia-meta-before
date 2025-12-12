@@ -1,0 +1,52 @@
+{
+  "name": "Ali Oasisstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/684.png",
+  "edition": 684,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Phantom-Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "No Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ali Oasisstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The rhythm of my soft paws against the dirt paths feels oddly soothing today, even with my ragged blue scarf catching the occasional breeze. Sometimes, it’s hard to shake the feeling that I’m just a drifter without a fixed role, wandering Flufflopia with no tribe to call my own. Yet, I find quiet pride in being **Ali Oasisstep**, a rabbit who’s learned to read the subtle shifts in the wind and the bustling murmurs of the **MegaETH** network threading through the city’s veins. I don’t have a usual gig, but moving between stalls, delivering whispered secrets, and sometimes trading small bits of $MEGA lets me feel plugged in without needing a title. My fur’s a little messy, a reminder of restless nights and long-term dreams that don’t quite fit any one path, but maybe it’s that very unpredictability that keeps life interesting here."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 684
+    }
+  ]
+}

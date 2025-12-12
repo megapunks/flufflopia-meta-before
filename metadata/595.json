@@ -1,0 +1,52 @@
+{
+  "name": "Arya Festivalear",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/595.png",
+  "edition": 595,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Arya Festivalear"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Chasing the flicker of sunlight through the quiet forest, my slightly messy gray fur barely rustled the fallen leaves beneath my paws. Each step seemed to echo a distant rhythm from those who came before me, whispers of an ancestral kindness that never needed words. Sometimes I catch myself wondering if today’s small, odd jobs and casual trades will ever feel like more than passing moments ,like the long-term purpose my spirit craves. Wandering between sun-dappled clearings, my sparkling brown eyes catch a glint from a discarded data chip, silently humming **MegaETH**’s endless network beneath the trees. I tuck it close, reminded that even a rabbit without a tribe can follow threads that connect us all. Arya Festivalear, neither tied down nor lost, just softly weaving her own story in this noisy world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 595
+    }
+  ]
+}

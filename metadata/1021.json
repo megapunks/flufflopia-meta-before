@@ -1,0 +1,52 @@
+{
+  "name": "Mina Mirageflop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1021.png",
+  "edition": 1021,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mina Mirageflop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fur a little tousled and ears a bit uneven, the way they always are after a rambunctious day of exploring, I’m wandering along the soft moss that carpets the hollow logs near the glimmering pond. It’s funny how sometimes being from no tribe feels like drifting between worlds, part forgotten past and part sparkling now. The reflections in the water remind me of the pixel art I stumbled on last week, an old echo of the **$MEGA** tokens traded in the distant city, the pulse of a network far beyond my quiet home. Sometimes I wonder if a rabbit like me could ever find a place in the bustle, but for now, **Mina Mirageflop** prefers these small adventures, where the moss smells like a secret and the air hums softly with possibility."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1021
+    }
+  ]
+}

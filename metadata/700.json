@@ -1,0 +1,52 @@
+{
+  "name": "Rho Astropad",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/700.png",
+  "edition": 700,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rho Astropad"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fingers twitching with the sleepy fuzziness of dawn, I tug my worn jacket tighter around the loose ears I’ve never quite managed to keep neat. Out here, watching the slow, pulsing light over the hills, it’s easy to forget that I’m **Rho Astropad**, a no-fixed-job wanderer hopping between odd jobs and street corners in the unpredictable rhythm of **Flufflopia**. My eyes, the kind you might call a soft hazel if you squint, catch stray glimmers from the distant **MegaETH** network nodes blinking like fireflies, a reminder that even in this quiet, the world keeps spinning coins and stories I’m only halfway ready to chase. Sometimes I wonder if the restless heart in my chest is just a leftover beat from some long-ago ancestor who shivered under stars without comfy burrows, or maybe it’s just me, dreaming of the next break, the next slice of luck, like the old-timers say the **MegaPunks** once did."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 700
+    }
+  ]
+}

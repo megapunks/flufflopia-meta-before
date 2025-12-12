@@ -1,0 +1,52 @@
+{
+  "name": "Halo Starboard",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3171.png",
+  "edition": 3171,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Halo Starboard"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clutching my worn messenger satchel, the one my grandma called my \"whisper pouch,\" I squinted against the dappled sunlight spilling through Flufflopia’s tangled canopies. My fur's a soft patchwork of sunset gold and mossy green, like the forest floor after a rain ,some say it’s a sign of quiet luck, though all I feel is restless today. Being **Halo Starboard**, someone who drifts without a fixed job or tribe, means every day brings a new rhythm, sometimes in sync and sometimes a stutter. I juggled mint leaves for barter and caught whispers of trades made over small drops of **$MEGA** on the sly, marveling how the quiet pulse of the **MegaETH** network keeps even the smallest deals turning smooth beneath Flufflopia’s leaf-shadowed chatter. There’s a strange comfort, a silent tether between the wild call of my ancestors and this rustling buzz of now. Somewhere between the foxgloves and folded maps, I remind myself that belonging doesn’t always wear a badge or code ,it’s in the soft step you take where no one’s marked the path just yet."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3171
+    }
+  ]
+}

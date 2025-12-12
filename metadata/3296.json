@@ -1,0 +1,52 @@
+{
+  "name": "Sasha Steinhopp",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3296.png",
+  "edition": 3296,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sasha Steinhopp"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the softness of my worn vest feels like a gentle echo from my distant ancestors, who roamed wide meadows under starry skies, long before the city lights of **Flufflopia** cast their glow. The way my fur catches the sunlight reminds neighbors of a “morning dew bloom,” a bit of local magic whispered about among old-timers. As **Sasha Steinhopp**, the no-fixed-job wanderer, I drift through market crowds and quiet fields alike, chasing odd jobs or the next cozy corner to lose myself in thoughts. The hum of **MegaETH** pulses quietly beneath every trade and chatter, a steady rhythm making even the hustle feel a little softer today. Despite the uncertainty that comes with having no tribe or plan, I’ve learned that sometimes freedom tastes like fresh clover and a moment’s peace beneath a wide sky."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3296
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Boris Frostcliff",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3230.png",
+  "edition": 3230,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Boris Frostcliff"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the soft chill of an early morning sneaks through my slightly tousled fur and wakes me better than any alarm could. Sitting by the cracked bark of my favorite tree, I gaze out over the quiet fields where the wildflowers once swayed ,long before my kind drifted from the old forest burrows to the open meadows. The sun keys off my scratched spectacles, a souvenir from a half-forgotten market stall in **Flufflopia**. Being a rabbit without a tribe or fixed role in this wide, bustling world has its quirks but also its freedoms. When I'm not tinkering with odd jobs or daydreaming about the cryptic symbols in the latest **MegaETH** network drop, I find myself wondering how much of my ancestors' cautious wisdom has rubbed off on me. Maybe being loosely tethered to tradition makes it easier to chase moments instead of legacies. Still, the pull of those hidden roots tastes bittersweet on the tip of my tongue, like the first frost of winter trying to hint at stories yet told."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3230
+    }
+  ]
+}

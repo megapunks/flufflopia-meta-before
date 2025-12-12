@@ -1,0 +1,52 @@
+{
+  "name": "Clara Lerose",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2075.png",
+  "edition": 2075,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Clara Lerose"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes, the soft shuffle of my fur feels like a quiet echo from those old tales my ancestors whispered under moonlit burrows, even though I live untethered from any tribe now. The way my amber eyes catch the light hints I carry a story deeper than the everyday nibble of clovers. Walking through the market, hands tucked in pockets of a threadbare, well-loved jacket, I remind myself that life here floats between moments ,like small promises settled invisibly on the **MegaETH** network, where even the humblest day has its faint pulse of connection. Folks call this the “silent shimmer” of Flufflopia, a little nod to the way my worn coat catches a sparkle from the crowded streets. I’m just **Clara Lerose**, a wanderer without a fixed role, but sometimes I swear the breeze carries a whisper from the **MegaPunks**, those bold dreamers who shaped a future that even I dare to chase in small steps."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2075
+    }
+  ]
+}

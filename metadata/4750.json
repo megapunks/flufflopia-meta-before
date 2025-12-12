@@ -1,0 +1,52 @@
+{
+  "name": "Suzume Subwaybun",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4750.png",
+  "edition": 4750,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Winter's Tale-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Manga Girl"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Aqua Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Classic Edge"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Suzume Subwaybun"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That little twitch of my nose always gives me away before I even say a word. I’m **Suzume Subwaybun**, and I spend most days wandering through the meshy alleys and underpasses of Flufflopia, where the hum of life is stitched together by the quiet chatter of the **MegaETH** network keeping tiny promises on the side. My fur is often a little messy from leaning against damp walls, and I don’t fuss much about the tangled curls near my ears. No fixed job means I’m part dreamer, part scavenger, but mostly just someone trying to find a rhythm that suits a free rabbit with no tribe to tie her down. Sometimes I wonder about where my ancestors might have hopped before everything changed. Their shadows mix with mine when the city lights blur, and for a moment, it feels like I’m not quite as untethered as I thought."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4750
+    }
+  ]
+}

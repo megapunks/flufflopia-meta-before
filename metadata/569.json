@@ -1,0 +1,52 @@
+{
+  "name": "Sami Cloudridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/569.png",
+  "edition": 569,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sami Cloudridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The chill of early morning still clung to my slightly messy fur as I nibbled on a patch of clover beside the creek, thinking about the odd turns life in **Flufflopia** had taken me. Some days, I feel like the luckiest rabbit with my soft, patchy fur that makes me easy to spot in a crowd, and other days, I wonder if there's more to my story beyond just drifting through seasons with no fixed place, no tribe to call my own. I wandered into a little group talking about the **MegaETH** network the other day and couldn’t quite keep up with their big plans about tokens like $MEGA, but it sparked something ,a small itch to belong, to anchor myself somehow without changing who I am. Sometimes I catch myself staring at the sky, wondering if my ancestors, those wild and restless rabbits, ever dreamed of something steadier and softer, something like what I’m still trying to find in this restless world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 569
+    }
+  ]
+}

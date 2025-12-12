@@ -1,0 +1,52 @@
+{
+  "name": "Lev Icepaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3265.png",
+  "edition": 3265,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lev Icepaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fingers twitching with the soft fuzz of my worn mittens, there’s a strange comfort in how the chill curls around my sturdy tailcoat, even if my big hazel eyes betray the restless cloud of thoughts chasing one another. Luck isn’t something I carry with a pocketful of $MEGA tokens, though whispers of the old **MegaPunks** inspire a stubborn hope that steadies me ,maybe a trick passed down from my wild ancestors who knew every nook in Flufflopia’s hidden hollows. Lately, the quiet hum of the **MegaETH** network settles beneath my paws like a trusted heartbeat, making small promises between strangers feel less like guessing games and more like a delicate dance of trust. Life without a fixed job can feel like balancing on thin branches, but I find peace in the unpredictable rustle of the leaves, hopscotching through days with a patchy scarf and fur tousled by the morning wind."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3265
+    }
+  ]
+}

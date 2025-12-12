@@ -1,0 +1,52 @@
+{
+  "name": "Rina Peakwhisk",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4382.png",
+  "edition": 4382,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Winter's Tale-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Classic Edge"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rina Peakwhisk"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filtered through the tangled leaves, warming the soft gray fur on my shoulders just enough to chase off the morning chill, but my mind was tangled in a mess of worries. Chasing down odd jobs in **Flufflopia** isn’t the easiest path when you don’t belong to a well-known tribe, and sometimes I wonder if I’ll ever carve out a stable place for myself. Wearing these slightly worn clothes and flashing my bright hazel eyes, I often feel caught between worlds ,rooted nowhere but curious about everything. The stories the elders tell about **MegaPunks** still spark a flicker of hope inside me, a reminder that those bold pioneers shaped chances out of thin air. Someday, maybe I’ll find my own way to leave a mark on this world, even without a fancy title or a big name. For now, I’m just Rina Peakwhisk, trying to make a little magic from the unexpected, one small adventure at a time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4382
+    }
+  ]
+}

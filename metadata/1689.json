@@ -1,0 +1,52 @@
+{
+  "name": "Inga Northwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1689.png",
+  "edition": 1689,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Pale Fairy-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dream Lady"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Faint Marks"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Inga Northwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That moment when a breeze tousles my soft white fur and the sun warms my pale pink ears feels like a gentle reminder that I’m exactly where I’m meant to be. Somehow, the small things make me think about what it means to wander without a fixed path ,no official **tribe** to claim me, no steady **job** to define my days. I’m just Inga Northwind, a rabbit who rolls with the rhythms of Flufflopia, curious about every patch of clover and every whisper in the wind. Some days I imagine the stories my ancestors might tell if they heard about the world of **MegaETH** and those daring **MegaPunks** who rewrote the game ,how they would marvel at the leaps we make now, even if I’m still figuring out my own way to hop forward. Wearing my favorite comfy vest that’s a little scratched from adventures, I watch the horizon with both caution and hope because this uncertain life feels like the truest form of freedom."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1689
+    }
+  ]
+}

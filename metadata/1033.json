@@ -1,0 +1,52 @@
+{
+  "name": "Hana Lotuswhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1033.png",
+  "edition": 1033,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Voidrunner-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Vintage Beauty"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Hana Lotuswhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft chill of early morning clings to my fur as I sit by the patch of clover near the whispering willow tree. Lately, the way my slightly messy ears twitch at every rustle feels tied to something deeper, like the stories my ancestors once passed down. Even without a tribe, the echoes of those old trails hum inside me, pushing me to find my place in this endless green. Balancing between the quiet wonders of **Flufflopia** and the tangled networks of the **MegaETH** world can be confusing, but I carry the lightness of my namesake, **Hana Lotuswhisker**, through it all. My pale eyes trace the golden sunbeams weaving through branches, reminding me that sometimes, all we really need is to trust the soft rhythm of the leaves and the pull of our own instincts."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1033
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Miles Streetstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1505.png",
+  "edition": 1505,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Miles Streetstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Every morning, the soft rustle of my slightly tousled fur catches the light just right, earning me the occasional nickname from Flufflopians: **\"The Breeze-Tuft\"**. It feels strange carrying that along with the old tales whispered through the burrows about my ancestors' long journeys. The sky in my world isn’t always clear, but my gaze, sharp and curious, reflects the bright patches breaking through the grey. They say my **name, Miles Streetstep**, hints at a restless foot, and indeed, I peek over every hill and hedge, unsure where the next patch of adventure might bloom. Some days, I work odd jobs swapping stories or tracing lost paths, none claiming me but all shaping the soft edges of who I am. There's comfort, though, knowing this life on the move flows on the same currents that pulse through the hidden magic behind our lands ,a secret just like the whispered promise of the **MegaETH** network, quietly binding distant kin across the shadows without ever showing its face."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1505
+    }
+  ]
+}

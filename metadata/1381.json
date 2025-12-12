@@ -1,0 +1,52 @@
+{
+  "name": "Taylor Subwaytail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1381.png",
+  "edition": 1381,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Taylor Subwaytail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filters through the leaves, casting patchy light over my soft, slightly tousled fur that locals jokingly call the \"whisper-cloak\" of **Flufflopia**. Somewhere between chasing sunlight and dodging a sudden rain, I caught myself wondering if the restless energy in my eyes comes from my wanderer’s heart or the stories my ancestors left unsaid. Not tied down to any one role, the life of **Taylor Subwaytail** spins between odd jobs and playful escapes, like a dance on the edge of certainty. The city hums beneath my paws, alive with chatter about those mysterious **MegaPunks** and the unseen power of the **MegaETH** chain, but I mostly keep my gaze soft and curious, like a rabbit who knows the secrets of the forest but still dreams of open fields. Somehow, this blend of old-world tales and new-world digital pulse guides each step I take, promising that the next turn might just hatch a story worth sharing."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1381
+    }
+  ]
+}

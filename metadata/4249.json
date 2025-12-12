@@ -1,0 +1,52 @@
+{
+  "name": "Elia Evergreen",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4249.png",
+  "edition": 4249,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Elia Evergreen"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight flickers through the leaves, casting dappled shadows on my slightly disheveled fur that’s often called the “whispered moss” by those in **Flufflopia** ,a nod to how I blend into the soft greenery around. The cool breeze carries faint echoes of the patchwork tales from my ancestors, the quiet guardians of forest secrets, but those days feel distant now. Wandering without a fixed path, I let the rhythm of the land guide me, sometimes pausing by the old oaken stump to check my worn satchel, a quiet reminder of the small trades made in gentle exchanges of **ETH** throughout the day. It’s funny how the **MegaETH** network hums quietly underneath the bustling roots and burrows, keeping a calm ledger of moments and favors that no one forgets. The pull between the past’s stillness and my life’s endless wanderings often tugs at my heart, but for now, curiosity unfolds in the amber light, and I am simply **Elia Evergreen**, a soft shadow in a world that never stops humming."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4249
+    }
+  ]
+}

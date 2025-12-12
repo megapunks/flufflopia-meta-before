@@ -1,0 +1,52 @@
+{
+  "name": "Nora Seegras",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4500.png",
+  "edition": 4500,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nora Seegras"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft twitch of my whiskers matches the rhythm of the gentle breeze brushing through my fur, a reminder of the forgotten roots tangled deep beneath the daisies of **Flufflopia**. The old tales my ancestors whispered before the stars even winked at us still hum quietly in my mind whenever I slip into my favorite worn cloak, the one locals call a “cloud-veil,” for how it floats around me like a soft promise. It’s funny how such delicate things hold so much weight, like the tiny streams of **ETH** that zigzag unseen through our world, settling debts and dreams with a grace you barely notice. Sometimes I wonder if my restless heart and the drifting nature of my days come from that ancestral pulse or simply from being **Nora Seegras**, the wanderer without a label, always chasing the soft unknown with eyes shining a curious shade, somewhere between hope and hesitation."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4500
+    }
+  ]
+}

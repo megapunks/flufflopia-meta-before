@@ -1,0 +1,52 @@
+{
+  "name": "Rho Radiantcore",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1992.png",
+  "edition": 1992,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rho Radiantcore"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds drift lazily over Flufflopia, and I watch them while my slightly messy white fur fluffs in the warm breeze. Every day feels like a gentle dance between solitude and connection, especially since I don my favorite patchwork scarf, a little piece of my quiet rebellion against the usual tribe customs. There’s something about that scarf, something my ancestors would have whispered about with a phrase like \"woven breeze of the forgotten fields,\" as if it held secrets only visible to the wind. As **Rho Radiantcore**, with no fixed tribe to bind me, I wander between the tangled brambles of memory and today’s small, sparkling joys ,sometimes catching a glimpse of the shimmering **$MEGA** tokens flashing quietly in the marketplace, a soft reminder that even a free spirit can be part of something bigger. It’s in these moments, caught between past and future, that I find myself most alive."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1992
+    }
+  ]
+}

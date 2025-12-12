@@ -1,0 +1,52 @@
+{
+  "name": "Sven Foxridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/68.png",
+  "edition": 68,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sven Foxridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds drift lazily over the soft hills of Flufflopia while I fiddle with the loose thread on my tattered jacket, a relic passed down from one of my ancestors who once shaped tales in the old woodlands. The way my slightly messy fur catches the afternoon sun makes me think of the old phrase our folk use: “fur kissed by dawn’s first breeze,” a gentle nod to those who carry the wind’s stories without a fixed home. Without a tribe to claim, I wander from glade to glade as **Sven Foxridge**, a soft soul stitched between past and present, always chasing whispers of forgotten lore. Life here hums quietly through the small digital echoes of the **MegaETH** network, where a stray tip of a few fractions of $MEGA can brighten a day or open a door, but my true wealth lives in the open fields and the rhythm of the earth beneath my paws."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 68
+    }
+  ]
+}

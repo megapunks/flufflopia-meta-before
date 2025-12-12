@@ -1,0 +1,52 @@
+{
+  "name": "Elise Beaumont",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1884.png",
+  "edition": 1884,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Elise Beaumont"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight slips through the dappling leaves just as my hands brush the soft edge of a worn leather strap tied tightly around my wrist. They call it the \"whisper ribbon\" here in **Flufflopia**, a subtle nod to old tales about ancestors who danced in moonlight shadows, their stories tangled in every thread. Some days, that ribbon feels like a promise. Other times, it is a quiet reminder of my own **rootless nature**, never tied to one path or another, drifting on breezes of curiosity instead.\n\nWith my chestnut ears twitching to the hum of distant market chatter, I watch numbers float on glowing screens, flickering quietly like fireflies caught in the weave of the **MegaETH** network. Small trades buzz invisibly between hopeful paws, a faint rhythm beneath the thrum of daily life. I wear my slightly messy fur like a badge of freedom, stepping carefully ,never quite sure where today’s trail will turn. Being the untethered **Elise Beaumont**, without map or tribe, feels a bit like hopping between worlds, but something about the flutter of that ribbon still pulls me forward."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1884
+    }
+  ]
+}

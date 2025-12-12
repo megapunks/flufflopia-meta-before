@@ -1,0 +1,52 @@
+{
+  "name": "Karl Steinhopp",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/15.png",
+  "edition": 15,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Karl Steinhopp"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Those mornings when the dew still clung to the grass felt like tiny seconds stolen from a dream. The world was quieter then, perfect to run through the patches of wild clover and honeysuckle that tasted like home, even if **Karl Steinhopp** never quite belonged anywhere but the soft edges of wandering. His fur, a gentle blend of sandy browns with a streak of ash grey, was often teased by the locals as the \"whisper of the old cliffs,\" a nod to his long-ago ancestors who leapt cliffsides before cities rose. Today, he clutched a crumpled parchment with scribbles of trades and promises only the **MegaETH network** could quietly seal, the sort of trust that kept small hustles alive under the wide-open sky. No fixed job, no name on a door, just endless days of hopping between chores and unspoken debts, where every small loaf or bundle of herbs moved with the rhythm of a soft-hearted rogue’s ballet. In Flufflopia, that meant belonging enough to be missed, but never so much you couldn’t slip away with the next breeze."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 15
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Haruto Riverbridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4462.png",
+  "edition": 4462,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Haruto Riverbridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That soft, dusky glow where the meadow meets the river always pulls me back, reminding me how tangled my thoughts get here in **Flufflopia**. My whiskers twitch against the cool evening breeze as I fiddle with the threadbare collar around my neck, a little detail they call the \"Fleeting Breeze Knot\" among the old-timers. It’s funny how something so small can carry whispers of forgotten forests, even when I roam far from any tribe or ancient trails. Being **Haruto Riverbridge** means owning stories without a fixed path, and sometimes that feels like walking a tightrope over currents that want to sweep me into the unknown. I keep one eye on the shimmering threads of the **MegaETH** network, hoping the next leap in the vast digital meadows will catch my fancy, while my heart still chases the wildflowers that never need coin or code to flourish."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4462
+    }
+  ]
+}

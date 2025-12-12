@@ -1,0 +1,52 @@
+{
+  "name": "Fei Cloudtail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3649.png",
+  "edition": 3649,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Fei Cloudtail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Cold morning air nibbles at my nose as I shuffle through the dew-soaked grass, the faint tang of earth still clinging to my slightly messy gray fur. Some days, the weight of not belonging to any tribe feels heavier than others, like trying to fit into a pattern I never quite learned to sew. Yet, the freedom of wandering Flufflopia as **Fei Cloudtail** suits me more than any label could. My amber eyes catch the shimmer of the rising sun, reminding me of those old tales whispered by elders about the **MegaETH** days and the legendary **MegaPunks** who played with fate and fortune like it was a game. Maybe my path isn’t set by roots or rituals but by the quiet moments I collect, carving a life that's soft yet stubborn, just like me."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3649
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Riku Lanternstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4481.png",
+  "edition": 4481,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Riku Lanternstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft twitch of my whiskers catches the scent of rain drifting across the field where I chase sunbeams. My fur, a little tousled from the morning’s hop, blends quietly with the earth, yet those sharp green eyes of mine never stop watching. There’s a thrill in moving without a steady purpose, no fixed job to tie me down, just the open sky of **Flufflopia** calling me onward. Some days, I wonder if the restless beat inside me carries the memory of ancestors who navigated uncharted trails rather than settled burrows. Sometimes, in my pocket, I fiddle with a tiny device, helping neighbors trade a few fractions of $MEGA through the **MegaETH** network while I wait for a good breeze to lift me higher, like a lantern on a windless night. Here in the soft blur between what’s past and what’s next, I’m just **Riku Lanternstep**, a rabbit whose footsteps barely mark the grass but whose heart races like a wild song."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4481
+    }
+  ]
+}

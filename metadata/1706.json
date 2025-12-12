@@ -1,0 +1,52 @@
+{
+  "name": "Mia Highrise",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1706.png",
+  "edition": 1706,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Starborn-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mia Highrise"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight sifted through the leaves just right, and for a moment I almost forgot how often I lose track of time chasing those fleeting glimmers. Nestled here in the quiet edge of **Flufflopia**, my fur’s a bit messy today, but that’s just part of the charm I drag around. Somehow, the tangled coat makes me feel closer to my distant ancestors, who must have raced past open fields with nothing but the wind to count on. Without a fixed job, I drift through days gathering stories and small favors, swapping them with a wink and the occasional fraction of **$MEGA** earned quietly through the **MegaETH** network. The freedom is thrilling but also a puzzle ,each morning I wonder if this soft uncertainty is who I truly am or just one more habit I’ve learned to wear like my well-worn shoes. **Mia Highrise** might not have a tribe to call home, but sometimes I feel more at home in these gentle moments than anywhere else."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1706
+    }
+  ]
+}

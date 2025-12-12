@@ -1,0 +1,52 @@
+{
+  "name": "Sven Icewhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1112.png",
+  "edition": 1112,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sven Icewhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Staring down at my paws, a little calloused from hopping through the tangled underbrush, I tried not to think about the way my slightly crooked whiskers quivered when the wind carried the scent of the old forests where my ancestors once thrived. Sometimes the softness of my pale gray fur feels out of place in this buzzing city, but here in **Flufflopia**, being a wanderer without a fixed job means every day is a chance to discover something new about myself. I’m Sven Icewhisker, an easygoing rabbit who’s still figuring out how to spin small moments of kindness into a steady rhythm. I guess that’s what keeps me going, even when the hum of the **MegaETH** network feels distant and the weight of no real roots settles quietly on my chest. The smiles I trade with strangers as I hop past the market stalls ,those are the little sparks that remind me Flufflopia is home, even if the past is a soft shadow just out of reach."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1112
+    }
+  ]
+}

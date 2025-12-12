@@ -1,0 +1,52 @@
+{
+  "name": "Ralf Flitzler",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3000.png",
+  "edition": 3000,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Cappuccino-Playboy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Blocky Short"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ralf Flitzler"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes when I squint just right, the sunlight through my slightly messy amber fur makes the world seem softer, like it’s wrapped in a quiet hum of yesterday’s stories. Being **Ralf Flitzler** in a place where I don’t quite belong to any tribe feels odd, especially since my ancestors were known for their strong roots and steady rhythm. Most days I wander through the busy corners of Flufflopia, leaning into whatever odd job pops up or a chance encounter that might earn me a few tokens of **$MEGA**. The pulse of the **MegaETH** network is like a distant heartbeat below my paws, connecting the chaos of daily trades and tales without ever asking for much attention. I’m not big on long-term plans ,my loose, worn-out jacket and the curious glint in my eyes probably say that for me ,but I’m looking for a place to call quietly mine without losing that soft flicker of wildness my ancestors passed down."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3000
+    }
+  ]
+}

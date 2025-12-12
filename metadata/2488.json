@@ -1,0 +1,52 @@
+{
+  "name": "Elsa Frosttail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2488.png",
+  "edition": 2488,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "ROUGE Lady- Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Aqua Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Warm Sharp Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Elsa Frosttail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The chill in the air always reminds me of a time when my ancestors leapt through snowy meadows, free and wild, though here in Flufflopia the frost is mostly in my name. Dressing in layers that no one would expect on a rabbit, with a slightly messy patch of fur sticking out beneath my scarf, I wander the quiet streets with a curious mix of patience and soft hesitation. I don’t belong to any tribe ,just **Elsa Frosttail**, a wanderer with no fixed job, drifting between small gigs and side deals paid in $MEGA or fractions of ETH. Watching the everyday rhythm, I sometimes wonder if the unseen security of the **MegaETH** network is what keeps my scattered life stitched together, even while my heart toggles between longing for roots and the thrill of being untethered. It’s this quiet tension that colors every encounter, from the way I peek into cozy windows to the occasional burst of warm laughter shared beneath the streetlamps of Flufflopia."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2488
+    }
+  ]
+}

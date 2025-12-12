@@ -1,0 +1,52 @@
+{
+  "name": "Brook Crosswalk",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1210.png",
+  "edition": 1210,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Brook Crosswalk"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft thump of my worn shoes against the quiet earth keeps me grounded, even as my mind spins through the tangled skeins of forgotten dreams and half-finished plans. It's funny how the sun feels softer on my fur now than it did when I first drifted through these fields, but then, I’ve always been more wanderer than settler. Sometimes I wonder if my pale eyes, a shade that doesn’t quite match either the green of fresh grass or the hazy blue of the sky, reflect a bit of the old world flickering inside me. Without a clear place in **Flufflopia**, I drift from one little gig to another, never quite fitting in, never quite belonging. Somehow, the obscure whispers of the **MegaETH** network floating through the village gossip remind me that even here, promises are kept quietly between friends, balancing out the chaos of not having a fixed identity. The truth is, **Brook Crosswalk** feels like a name stitched together more by choices than by birthright, and maybe that’s enough for now."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1210
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Zoey Signalfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1539.png",
+  "edition": 1539,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Pale Fairy-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Manga Girl"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Faint Marks"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Zoey Signalfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight caught in my big, curious eyes as I sat tangled in my own thoughts, the soft strands of my slightly messy fur brushing against the bark beneath me. Being **Zoey Signalfur** means wanderlust, no fixed anchor, and that sometimes feels like carrying a world inside that’s both thrilling and heavy. The city whispers around me with quiet buzzes from the **MegaETH** network, reminding me how even without roots, stories get recorded somewhere out there, even if I forget my own from time to time. Most days I drift between odd jobs, always searching for a piece of belonging that might stick longer than a carrot in winter  , something my ancestors, who once thrived in the wilds, might barely recognize. But maybe that’s okay; there’s comfort in not fitting perfectly yet belonging still to the soft hush of the unknown."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1539
+    }
+  ]
+}

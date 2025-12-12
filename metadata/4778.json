@@ -1,0 +1,52 @@
+{
+  "name": "Pixel Iontrail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4778.png",
+  "edition": 4778,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Pixel Iontrail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft twitch of my whiskers is telling me the cool breeze from the northern meadows has finally settled around Flufflopia. I snagged an old woven scarf yesterday ,an heirloom from some long-lost burrow line, or so I like to think ,its loose threads falling like tiny rivers across my paws. I catch glimpses of my own reflection in the glass corners of market stalls, where my bright, curious eyes whisper stories instead of chatter. It’s funny; people say my fur glints like “stardust caught in moonlight,” a little Flufflopian myth that somehow feels right, though I’m more about the here and now than ancient trails. Most days I drift without a fixed job, riding the ebb of small favors and shared laughs in this wide, wild sprawl, letting the quiet hum of the **MegaETH** network knit me into its endless web of exchanges and promises. My name’s **Pixel Iontrail**, though sometimes I wonder if my true journey’s just starting beneath this soft, uncertain fur."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4778
+    }
+  ]
+}

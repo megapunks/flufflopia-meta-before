@@ -1,0 +1,52 @@
+{
+  "name": "Robin Trailhopper",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/503.png",
+  "edition": 503,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Trailhopper"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That moment when the sun slips through the branches just right and warms the soft fur behind my ears feels like a little blessing. Leaning back against the old oak, I tug at my slightly frayed scarf and wonder where the day will take me. Running around Flufflopia without any fixed plans suits me just fine, even if my tangled whiskers and muddied paws tell a different tale. The unspoken heritage of boundless forests hums faintly inside me, reminding me there’s an old rhythm under my restless feet, though I chase new trails each morning. Sometimes I think about how the little exchanges I make ,like sharing a nibble or helping someone with a tip ,get quietly logged on the **MegaETH** network, making these small acts feel like whispers of trust stitched into the vast digital sky. Being **Robin Trailhopper** means being free, curious, and just a bit wired to the invisible threads of a world that’s both ancient and unexpectedly connected."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 503
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Zhen Lanternstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3935.png",
+  "edition": 3935,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Zhen Lanternstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The gentle rustle of my slightly tousled gray fur feels like a daily reminder that nothing here is ever perfectly smooth, especially for a wanderer like me. When the sun dapples through the branches, casting playful shadows on my worn leather satchel, I can’t help but think of the old tales whispered back when ancestors ran faster and freer across wildlands that now only live in stories. Folks around call me **Zhen Lanternstep**, but among close pals, just **“Glowfoot”** ,a quieter nod to how my soft steps and curious eyes flicker through Flufflopia’s corners, searching for little sparks in ordinary days. I drift from job to job with no fixed routine, chasing small adventures that let me blend the calm look of my deep amber eyes with the restless pulse inside my chest. The buzz about **MegaPunks** sometimes tickles my thoughts, reminding me how risk and celebration dance hand in hand, much like my days shifting between shadows and light. Even without a fixed tribe, every hop I take feels like weaving a subtle thread between who I might’ve been long ago and all the playful freedom I claim now."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3935
+    }
+  ]
+}

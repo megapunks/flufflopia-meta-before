@@ -1,0 +1,52 @@
+{
+  "name": "Elise Rivière",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2322.png",
+  "edition": 2322,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Chili-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Elise Rivière"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun warming my ears as I slow down between the waving grass, I can’t help but think about the ripple of those old family tales, even if I’ve never belonged to a tribe. Just some soft edges of memory from ancestors who once mapped the skies with stars, not with cryptograph codes. Living in this world where the **MegaETH** network hums quietly beneath every trade and favor, it’s strange not having a set place or fixed job to anchor me. My patchy, slightly rumpled coat feels like a patchwork map of every napping spot and windy path I’ve claimed near the river. There’s a restless freedom in wandering, but also the itch of wanting something steady, a way to leave a lighter footprint beyond the soft thud of paws. Maybe that’s the quiet dream of **Elise Rivière** ,to be part of something bigger without losing the gentle, untethered rhythm of my own pulse."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2322
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Nicolas Duval",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1883.png",
+  "edition": 1883,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nicolas Duval"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the morning sun hits the tips of my ears makes me realize how much I love this quiet moment before the bustle starts. My slightly messy fur always feels softer when the air is crisp, and slipping into my worn jacket makes me feel ready for whatever comes next. Navigating life without a tribe in **Flufflopia** has its lonely edges, but it also means every choice is mine, no ancient pact to weigh me down. Some days I wonder if my ancestors had the same freedom or if they were tethered to old promises. Today, I’m chasing small gigs, mostly trading little bits of **ETH** from neighborhoods buzzing with whispers of **MegaETH**, knowing that even if I forget a face, the network remembers our brief exchanges. It’s not a fixed job, more like weaving through a patchwork of moments, but that’s exactly the kind of patchwork **Nicolas Duval** thrives in."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1883
+    }
+  ]
+}

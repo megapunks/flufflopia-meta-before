@@ -1,0 +1,52 @@
+{
+  "name": "Sable Astropad",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4052.png",
+  "edition": 4052,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sable Astropad"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun was just dipping behind the thicket as I fingered the little star charm hanging from my sweater, that soft knit I always pull over when the wind gets a bit too playful. Folks around here call me **“The Stardust Hopper,”** a nod to my ever-scattered thoughts and those pale, sparkly eyes that glare like a late-night glow. I can’t shake the feeling that my paws should be grounded somewhere, but they twitch skyward, chasing echoes of distant trails and shimmering tales whispered by the winds. Not tied to any tribe, I roam Flufflopia’s meadows with no fixed job, though sometimes I imagine the old stories of the **MegaPunks** rolling the dice for luck, like a ghostly cheer from another era nudging me to take a chance and leap a little higher. Sure, my fur might not be the loudest color in the warren, but it’s comfortable ,soft, familiar, me ,just like the familiar hum of the **MegaETH** network buzzing invisibly beneath our paws, quietly promising possibility."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4052
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Quill Astropad",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4535.png",
+  "edition": 4535,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Quill Astropad"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft scrape of paws against the rough bark of the old oak tree feels like the only certainty today, yet every twitch in my whiskers keeps me guessing. Living as **Quill Astropad**, a wanderer with no fixed job, means the wind often carries more questions than answers, especially when my slightly shaggy fur gets caught brushing the edges of forgotten roots. It’s funny how the hum of the **MegaETH** network feels more like background music to my daily meanders than a real thing. Sometimes I wonder if my ancestors, the fleet-footed rabbits who once thrived under open skies, ever imagined life would trail toward these quiet moments filled with half-remembered dreams and soft hops in the shadows of trees.\n\nToday, I’m searching more than just places; I’m chasing a feeling ,the tug between my restless spirit and the calm that comes with small, steady steps. The way the afternoon light filters through leaves reminds me that even in this wandering, there’s a rhythm, almost like the steady ledger of $MEGA tokens moving silently beneath our lives. Maybe that’s why I’m always tuning in, hoping the next trail will bring a story closer to who I want to be, not just who I seem to be when the day ends. Here in this quiet, with the forest whispering behind me and a soft flicker of hope ahead, running wild feels like a kind of home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4535
+    }
+  ]
+}

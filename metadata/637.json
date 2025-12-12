@@ -1,0 +1,52 @@
+{
+  "name": "Leif Winterfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/637.png",
+  "edition": 637,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Leif Winterfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft chill in the air stung my whiskers as I hopped through the dense brambles, my fur a little messier than usual after a hurried morning. It’s funny how living without a set tribe or role in **Flufflopia** both frees and confuses me ,I’m a wanderer without a map, yet I can’t quite shake the pull of long-ago ancestors who thrived on roots and burrows. The glow from an old, cracked stone reminded me of how disconnected I felt from the busy world, even with pockets occasionally jingling from a fortunate spin on the **MegaETH** network. My bright eyes flicked toward the horizon, curious about what this day might whisper, and I realized that for all my drifting, I carry a quiet strength in simply being **Leif Winterfur**, a spirit untethered yet quietly determined."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 637
+    }
+  ]
+}

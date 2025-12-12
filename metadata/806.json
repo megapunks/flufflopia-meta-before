@@ -1,0 +1,52 @@
+{
+  "name": "Miro Northwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/806.png",
+  "edition": 806,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Chili-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Miro Northwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The softness of my fur feels a little worn today, maybe from too many restless nights thinking about what's next. There’s a quiet urgency in the way the light falls on my whiskers, reminding me I’m no longer a rabbit who can just hop by without a thought. Living in the scatter of this bustling city has taught **Miro Northwind** that freedom is a tricky thing, especially without a tribe to lean on. Sometimes I find myself daydreaming about old stories ,hints of ancestors who knew their place better than I know mine. Yet here I am, drifting with no fixed job but a stubborn hope, imagining how a little bit of **ETH** could tip the scales, or maybe a small vote sealed on **MegaETH** to nudge my luck in this ever-spinning world. My eyes catch the shimmer of the city’s restless shine, and I wonder if I’ll ever settle into a role that feels less undefined than the one I carry now."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 806
+    }
+  ]
+}

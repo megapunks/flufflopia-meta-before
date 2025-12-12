@@ -1,0 +1,52 @@
+{
+  "name": "Theo Garnier",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2250.png",
+  "edition": 2250,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Theo Garnier"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun warms my ears as I stroll through the quiet, grassy patches beyond the old market square where tails twitch and paws patter softly on cobblestones. My fur’s a touch messy today, the way it always gets after chasing after fleeting thoughts or a sudden breeze, but that’s just part of being **Theo Garnier** without a fixed job or a clear tribe to claim. The city’s hum feels like a distant song, the kind that hums softly like the **MegaETH** network quietly keeping track of the deals I never fully understood but somehow relied on yesterday. There’s a nostalgic pulse beneath my normally serene steps, like the whispers of ancestors who once dug deep burrows and lived by simpler rules. But here I am, weaving between the old and the new, a soft smile catching the light just before the next question pulls me forward toward what could be or might never come."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2250
+    }
+  ]
+}

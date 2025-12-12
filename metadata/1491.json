@@ -1,0 +1,52 @@
+{
+  "name": "Taylor Parkbench",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1491.png",
+  "edition": 1491,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Taylor Parkbench"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The quiet shuffle of my worn shoes on the soft earth grounds me every morning, like a small ritual only I know. There’s something comforting about the way my slightly messy fur catches the sunlight, making me feel less like a rabbit without a tribe and more like a patchwork of all the places I’ve wandered. In the background, faint hums pulse ,whispers of the **MegaETH** network nearby ,as neighbors exchange favors and stories anchored in digital handshakes. Sometimes, I wonder if I’m chasing a long-term purpose or just drifting through the moments, but there’s a peculiar freedom in being the soft undefined, the vagabond who doesn’t fit perfectly anywhere. I am **Taylor Parkbench**, and that drifting, unsettled feeling pulses quietly beneath my skin like a hidden drumbeat, reminding me that maybe belonging isn’t about where you come from but what you quietly carry with you."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1491
+    }
+  ]
+}

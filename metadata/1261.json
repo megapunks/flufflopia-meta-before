@@ -1,0 +1,52 @@
+{
+  "name": "Sami Snowridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1261.png",
+  "edition": 1261,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Phantom-Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sami Snowridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the sunlight filters through the soft green leaves feels like a small invitation to slow down, even if my paws twitch with restless energy. Curled up in my worn-out scarf, I trace patterns on the cracked wooden bench, thinking about the days my ancestors spent hopping through wild meadows, free without a care or a clock to chase. Now, even though I don’t belong to any **tribe**, drifting like a breeze across the fields of **Flufflopia**, I’ve found my rhythm working odd jobs that let me wander where I want, when I want. My dull brown eyes reflect a mix of contentment and curiosity as I plan my next venture, half wishing the distant hum of the **MegaETH** network would pull me closer to something big, but knowing that for now, this quiet freedom suits me fine."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1261
+    }
+  ]
+}

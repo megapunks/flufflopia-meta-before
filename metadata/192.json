@@ -1,0 +1,52 @@
+{
+  "name": "Sahil Ghatwalker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/192.png",
+  "edition": 192,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Tiger's Eye- Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Punk Angle"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sahil Ghatwalker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the sunlight hits my slightly messy fur makes me feel almost like the long-gone wanderers my ancestors whispered about, those who roamed before things got tangled in wires and screens. I’m known around here as **Sahil Ghatwalker**, but my close friends call me **Fuzzfoot**, a nickname that’s stuck mostly because of the way I hop along with these worn-out shoes patched from a dozen quiet adventures. There’s no fixed path for me, no tribe to claim, and I like it that way ,free to drift between pockets of city life where the hum of the **MegaETH** network pulses softly beneath every trade and promise. Sometimes I wonder if the scattered coins of $MEGA I earn are enough to stitch together a future or just another story to tell beneath the fading light. But in moments like this, with the smell of fresh clover and the world still turning, I know wandering suits me better than any label ever could."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 192
+    }
+  ]
+}

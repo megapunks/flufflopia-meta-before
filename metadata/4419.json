@@ -1,0 +1,52 @@
+{
+  "name": "Orion Voidwalker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4419.png",
+  "edition": 4419,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Orion Voidwalker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Trying to blend into the soft hum of Flufflopia isn’t as easy when your fur feels a little too tousled and your eyes a little more curious than the next rabbit’s. I catch myself fiddling with the frayed cuffs of my jacket, thinking maybe it’s the subtle reminder of my years spent chasing data shadows across the **MegaETH** network that makes me feel out of place here. Orion Voidwalker, they call me when they want something done or when I’m just passing by ,the name always sounding a bit more official than the loose, wandering life I lead. Sometimes I wonder if my ancestors, who knew the open wilds better than any code, would see this digital chase I’m on as progress or just another kind of cage. Still, the shine in my slightly messy fur gleams under Flufflopia’s neon glow, and that small spark keeps me chasing whatever comes next."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4419
+    }
+  ]
+}

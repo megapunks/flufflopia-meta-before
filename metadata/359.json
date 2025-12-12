@@ -1,0 +1,52 @@
+{
+  "name": "Priya Petaltrail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/359.png",
+  "edition": 359,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Priya Petaltrail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filtered through the loose strands of my messy brown fur, warming the tips of my ears just right as I padded carefully along the winding path. The townsfolk in **Flufflopia** always said my eyes held the kind of green that reminded them of fresh clover right after rain, though I never thought much about how that made me feel. What I do think about is how my lack of a clear tribe or steady job leaves this little spark of curiosity and a pinch of restless hope in chest each morning. Sometimes, I catch myself wondering if honoring the echoes of old family trails means carving a new way, or just chasing dreams others never dared name. Payments for favors float through the **MegaETH** network quietly, small gestures exchanged while I debate if today’s journey might bring me closer to finding where I truly belong."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 359
+    }
+  ]
+}

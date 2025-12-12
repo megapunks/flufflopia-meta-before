@@ -1,0 +1,52 @@
+{
+  "name": "Miko Shrineleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4603.png",
+  "edition": 4603,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Gothic Girl - Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Arch"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Miko Shrineleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Cold wind tangled through the tousled fur around my ears as I dug into another pocket of the city for forgotten treasures. There’s something about these quiet, sprawling corners where the hum of the **MegaETH** network dims, letting the old roots beneath my soft paws thrum against the concrete. I’m **Miko Shrineleaf**, a rabbit whose coat could pass for dusty caramel in this fading light, drifting without a fixed job but tied to moments and chances instead. Some days I wonder if my ancestors, tucked deep in whispered tales, ever imagined a world where a bridge between the past and this fluttering present runs on something as fleeting as $MEGA tokens. Still, that patchy sleeve from that thrift store and these big, restless eyes hold me here, somewhere between the old lore and the streets I call home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4603
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Sahil Rainstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/483.png",
+  "edition": 483,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Cappuccino-Playboy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Blocky Short"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sahil Rainstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft twitch of my whiskers catches the scent of damp earth mixed with wildflowers ,another sign the winds of **Flufflopia** are shifting toward spring. Wearing my faded cloak, which the old tales call the “rain-veil” for its gentle shimmer in rainy light, I trace the paths once wandered by my ancestors, even if no tribe claims me now. Streets buzz softly beneath my paws, their cobblestones alive with stories, some whispered through the glow of a distant **MegaETH** node ,a subtle hum beneath city life. I’ve never stayed long enough to be more than a shadow here, no fixed job or tale that lasts, but that’s the rhythm I like, a pulse between roots and the sky. Sometimes, I wonder if that unsettled stir inside is the call of a heritage not marked by flags or banners but by quiet steps and the earthly scent of rain."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 483
+    }
+  ]
+}

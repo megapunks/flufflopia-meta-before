@@ -1,0 +1,52 @@
+{
+  "name": "Robin Peakwhisk",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3606.png",
+  "edition": 3606,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Gothic Girl - Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Aqua Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Arch"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Peakwhisk"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft twitch of my long ears barely masks the hum of thoughts crowding my mind beneath this patch of sky. My slightly messy fur catches stray petals from the windy bloom season, and I wonder if my loose scarf, dyed in the faded colors of a forgotten meadow, ever truly conceals the restless heart of **Robin Peakwhisk**. It’s odd how a rabbit without tribe or ties can still feel the whisper of old roots, like distant thunder rumbling beneath a calm lake. Chasing scattered coins of **ETH** sometimes feels like hopping between raindrops, but there’s a strange joy in it ,a messy dance of chance and choice that would make the legendary **MegaPunks** grin. Life is a little wild here, in a place with no fixed path, yet somehow I am grounded in the unspoken rhythm of these flickering moments."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3606
+    }
+  ]
+}

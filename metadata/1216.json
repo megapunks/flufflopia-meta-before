@@ -1,0 +1,52 @@
+{
+  "name": "Noah Streetstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1216.png",
+  "edition": 1216,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Noah Streetstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of my slightly messy fur catches the afternoon light as I hop along, lost in thoughts that tangle like the wild grass beneath my paws. There’s something about this quiet moment in **Flufflopia** that makes the world feel small and big all at once, like my own personal pocket of calm amid the constant buzz of the **MegaETH** network humming softly in the background. I don’t have a fixed job, which means some days are full of little chances, and others feel like long waiting games. People sometimes ask if I’m drifting, but honestly, I like the freedom. Being **Noah Streetstep** means carrying a bit of the past with me ,the stories of distant relatives who fixed paths and built homes ,but mostly, it means figuring out my own way forward, one gentle hop at a time. The way my hazel eyes catch every shadow and shimmer keeps me grounded, even when the future feels like one big unknown trail."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1216
+    }
+  ]
+}

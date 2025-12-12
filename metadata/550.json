@@ -1,0 +1,52 @@
+{
+  "name": "Ira Saffronleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/550.png",
+  "edition": 550,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "ROUGE Lady- Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Warm Sharp Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ira Saffronleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight sneaking through the leaves casts tiny shadows on my soft, slightly messy fur while I wander, restless again, through the tangled paths of **Flufflopia**. It’s strange to feel this twitch in my nose, a craving for something undefined, as if my ancestors’ roots ,quiet and careful though they were ,still nudge me to explore beyond. Nobody pins me down with a tribe or job, but I’m **Ira Saffronleaf**, and that unknown freedom feels like both a blessing and a silent challenge. Sometimes I wonder if the stories about the old **MegaETH** network’s digital mazes hinted at a deeper puzzle for wanderers like me, but today, the forest whispers softly and the earth smells like promise. My wide eyes settle on the rustling bushes, curious and ready, because even without a set path, that’s my kind of adventure."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 550
+    }
+  ]
+}

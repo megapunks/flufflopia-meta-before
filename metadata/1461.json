@@ -1,0 +1,52 @@
+{
+  "name": "Brook Tunnelwhisk",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1461.png",
+  "edition": 1461,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Brook Tunnelwhisk"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the sunlight caught the hint of copper in my slightly messy fur reminded me why the old Flufflopians once called this look \"dawn-touched whiskers.\" I often find myself wandering near the big maple, watching how the soft breeze teases the leaves while I figure out what to do next ,no fixed job keeps my paws busy long enough, but the endless possibilities keep me curious. I’m **Brook Tunnelwhisk**, known around here less for anything solid and more for the restless hum that moves through this quiet world. Sometimes I feel like a whisper caught between the old stories my ancestors left behind and the subtle clicks of the **MegaETH** network buzzing softly in the background, remembering every small trade and promise long after I forget them. It’s a strange comfort, knowing some things hold steady when even I can’t decide where home truly is today."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1461
+    }
+  ]
+}

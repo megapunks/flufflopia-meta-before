@@ -1,0 +1,52 @@
+{
+  "name": "Emma Crosswalk",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1559.png",
+  "edition": 1559,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Marinie Quinn- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Vintage Beauty"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Joker"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Emma Crosswalk"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight barely peeking through the fluttering leaves always makes me pause, one paw mid-step, like the world is holding its breath just for a second. I brush a stray strand of fur from my burgundy-tinted ears and wonder if I’m really meant to keep drifting through days without a fixed purpose, or if there’s some quiet calling I’m ignoring. In this messy, softly lit moment, I’m Emma Crosswalk, not a part of any tribe but always feeling the tug of ancestral footsteps behind me, even though I never asked for them to guide my path. The worn cuffs of my jacket rub against my wrist, reminders that the city breathes through the hum of the **MegaETH** network, and every small trade or swap whispers the pulse of the world I’m trying to fit into. Sometimes I think about how close I am to finding a rhythm that feels like home, but today, I’m just a curious rabbit with a restless heart, waiting for the next gentle nudge to set me on my way."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1559
+    }
+  ]
+}

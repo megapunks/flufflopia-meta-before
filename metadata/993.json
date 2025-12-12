@@ -1,0 +1,52 @@
+{
+  "name": "Dana Nilewatcher",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/993.png",
+  "edition": 993,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Dana Nilewatcher"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch myself staring too long at my reflection in a puddle, wondering if the loose strands of fur around my ears make me look more like my ancestors who roamed wild trails, or just like another city wanderer with a forgotten past. Scruffy and a bit rumpled, my fur tells stories of me running errands between shadowy corners of **Flufflopia** and those spontaneous hops into hidden gardens that remind me there’s more to this world than busy streets. I’m **Dana Nilewatcher**, known around here not for holding a steady job but for my knack in hearing and remembering little secrets whispered through the wind or spilled over a café table. Sometimes I think about the times when a $MEGA token in your paw could mean freedom or a new start, but still, I prefer living in this softly tangled space  , where every crooked smile or shared glance feels like something real."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 993
+    }
+  ]
+}

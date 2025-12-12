@@ -1,0 +1,52 @@
+{
+  "name": "Sami Chaletwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1933.png",
+  "edition": 1933,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sami Chaletwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun hits my slightly messy fur just right, making me feel like I’m wearing every one of the soft grey strands as a badge of time spent wandering rather than settling. Sometimes I catch myself staring at the blurred horizon, wondering how much of my past still clings beneath the twitch of my nose or the way I hold my paws. There’s no clear tribe I belong to in **Flufflopia**, but maybe that’s the point  , being **Sami Chaletwhisker** means carving out a place by following your own paths, not someone else’s trail. My days are a mix of whatever jobs the wind drifts my way, sometimes scrambling through the **MegaETH** network for a lucky break, other times trusting the old instinct that pulled my ancestors through tougher forests. It’s strange knowing the legacy and having no map for it, but there’s a thrill in that, too ,like I’m holding a little spark of something bigger, just daring it to glow."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1933
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Sergei Icepaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3125.png",
+  "edition": 3125,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Gothic Girl - Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Arch"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sergei Icepaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Counting the rhythm of my paws against the cracked pavement, I chase the fading light across **Flufflopia**. My fur’s gotten a little scruffy lately, a subtle nod to restless nights and the slow hum of the **MegaETH** network pulsing unseen beneath the streets. I’m **Sergei Icepaw**, and calling myself a jack-of-all-trades feels right; no fixed job ties me down, though some days that freedom feels like a maze with no exit. The way the city glimmers through my tired blue eyes makes me wonder about those long-gone ancestors who probably never imagined a world where shadows could be measured in $MEGA and quiet favors traded without a word.\n\nSometimes, when the wind slips under my worn jacket, I can almost hear the echoes of a different life ,one simpler, cleaner, where the sun warmed the crops and stories didn’t depend on screens or distant chains. But here in **Flufflopia**, I’m carving my own story, patchy and bright, a little lost but always moving forward. The soft rumble of digital deals floating past is a strange comfort, a constant reminder that even without a tribe, I belong to this flowing, flickering moment of possibility."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3125
+    }
+  ]
+}

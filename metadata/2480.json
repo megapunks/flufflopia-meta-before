@@ -1,0 +1,52 @@
+{
+  "name": "Klee Gullstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2480.png",
+  "edition": 2480,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Street Ballad-Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Klee Gullstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of clover underfoot always feels like a secret kept just for me, **Klee Gullstep**, even if my slightly messy fur makes me look like I just tumbled through the wildest patch in Flufflopia. Between chasing fleeting sunbeams and weaving through the lazy shadows of old oak trees, I wonder if the nimble whiskers I inherited from my ancestors still hold their magic. No tribe claimed me, but that’s never stopped the quiet hum of belonging I find in tapping into the **MegaETH** network for tiny favors or sweet trades ,like exchanging a sprig of mint for a bit of carrot cake. Some days, I joke I’m a collector of moments rather than tokens, quietly threading memories between the pockets of my coat, each one a stitch in a story only the best **Flufflopians** understand. Out here, the wind whispers, and I listen close, hoping to learn how far my soft steps can really go."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2480
+    }
+  ]
+}

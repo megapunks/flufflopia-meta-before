@@ -1,0 +1,52 @@
+{
+  "name": "Nova Hullrunner",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/612.png",
+  "edition": 612,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nova Hullrunner"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft twitch of my whiskers caught the first light sneaking in between leaves, and I felt that familiar restless spark in my chest. Out here, far enough from the tangled underbrush but not quite lost, I could almost hear the pulse of **Flufflopia**’s unseen heartbeat, like the quiet hum of the **MegaETH** network threading through the air around me. Sometimes, I catch myself wondering if my ancestors, those long-gone burrowers, ever felt this same electric mix of calm and chaos beneath their paws. Wearing my slightly frayed jacket, the one I pulled on with no real plan this morning, I navigate the world as a drifting spirit ,no tribe, no fixed roots, just the endless shuffle of trying to find where I fit. Nova Hullrunner, they call me ,sometimes a name feels stranger than a past, but it’s mine, even if the future still feels like a patchwork of half-forgotten trails.\n\nThe morning dew clings to the tuft of fur behind my ear as I watch small tendrils of mist rise from the meadow, wondering if today I’ll stumble upon a little luck or lose it again to the whims of fate folks claim the **MegaPunks** once tamed. Life here doesn’t offer many guarantees, and maybe that’s why I wear my uncertainty like a second skin ,soft, a little frayed, but ever-warm. Maybe one day the pieces will settle, or maybe they won’t, but for now, I’m just running forward, paws stretched and eyes bright, chasing a horizon that feels just within reach."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 612
+    }
+  ]
+}

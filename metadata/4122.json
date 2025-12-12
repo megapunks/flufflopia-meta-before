@@ -1,0 +1,52 @@
+{
+  "name": "Iris Hullrunner",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4122.png",
+  "edition": 4122,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Iris Hullrunner"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft fuzz of my ears twitched as the light shifted through the branches, painting golden speckles across my weathered paws. Sometimes I wonder if my slightly slanted eyes carry more of the past than I admit, a quiet echo of a life I don’t quite belong to anymore. Floating between moments, feeling neither here nor there, maybe that’s just what it means to be **Iris Hullrunner** ,a rabbit without a tribe, drifting through **Flufflopia** with no fixed job to anchor the soul. My patchy fur, a little messy from yesterday’s wanderings, reminds me I’m still alive, still curious. Payments and favors float around us on the **MegaETH** network, easy and invisible, like the hum of a distant river nobody needs to shout over. Life is simple and tangled all at once, a long-term lesson in patience and pleasure."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4122
+    }
+  ]
+}

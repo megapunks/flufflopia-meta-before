@@ -1,0 +1,52 @@
+{
+  "name": "Theo Morel",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2271.png",
+  "edition": 2271,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Theo Morel"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft weight of my slightly messy fur feels like a quiet rebellion some days, like when I’m sitting alone by the riverbank, watching how the sunset turns the water a dreamy orange. Those moments remind me I’m not stuck in one place, even if I haven’t settled on a clear path in **Flufflopia** yet. Sometimes I catch my reflection in the water and spot my eyes ,small, thoughtful, quietly curious ,and wonder about what legacy my ancestors left behind before everything blurred into this softly changing present. I’m **Theo Morel**, wandering without a fixed job but carrying a mix of old courage and new hope that maybe my next step will feel like home.\n\nThe world shifts fast. The other day, I overheard chatter about this **MegaETH** network and how someone traded a rare token called **$MEGA** that sounds almost like a myth from the past but runs today's markets. I’m no expert, but I feel this unspoken pull, caught between the comfort of simpler days and the electric buzz of a digital future. It’s funny how even without a tribe, I find rhythms to keep me steady ,patience when the winds blow unpredictable, and the quiet pride of making sense of a messy, wide-open life."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2271
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Paul Lapointe",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2030.png",
+  "edition": 2030,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Paul Lapointe"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Thoughts bounce like sunlight through the leaves as I pull my slightly messy fur back, thinking how it’s often said in **Flufflopia** that a rabbit with my kind of fluttering whiskers carries the breeze of old forest spirits. The day slips by with no fixed plan, which suits **Paul Lapointe** just fine ,there’s something freeing about not belonging to any tribe or title, even if the itch of ancient tales sometimes whispers during quiet moments. I wear my soft, worn-out shoes the way a poet wears a promise, unpolished but full of paths yet wandered. Some chatter about the latest buzz on the **MegaETH** network while I carve out my own rhythm, chasing shadows instead of coins, though a sly glance at $MEGA tokens occasionally dances in my mind, as if tempting a rabbit who’s always been more soft dreamer than sharp trader."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2030
+    }
+  ]
+}

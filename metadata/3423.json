@@ -1,0 +1,52 @@
+{
+  "name": "Ming Pagodaburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3423.png",
+  "edition": 3423,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ming Pagodaburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft sway of my ears catches the breeze just right, making me wonder if the stories of my ancestors, who once nimbly navigated wild meadows, echo through this gentle rustling. Sometimes, when I'm digging through faded patterns of the dirt in search of forgotten roots, I feel the quiet tension between the past and the now settle deep inside. Living in **Flufflopia** without a tribe feels like floating in a sea of stories told by everyone yet none at once. My slightly messy grey fur blends easily into the overcast sky, a small reminder that I’m just another part of the crowd trying to find a place to belong. Juggling odd jobs that pay barely enough in **ETH** to keep my burrow warm, I sometimes dream of spinning my own tales across the **MegaETH** network, hoping someone out there might stumble upon them and smile. Tonight, though, the city lights flicker on slower than usual. Maybe it’s a sign that even in a world wired for instant connection, some things ,like finding yourself ,still take time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3423
+    }
+  ]
+}

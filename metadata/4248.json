@@ -1,0 +1,52 @@
+{
+  "name": "Yara Evergreen",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4248.png",
+  "edition": 4248,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Lipstick Rose-Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dream Lady"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Sad Curve"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Yara Evergreen"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Soft shadows of twilight brush across my whiskers while I fidget with the little charm tied to my braided fur, a relic from the old days when ancestors roamed beneath sprawling oaks. This charm, worn like a secret handshake among Flufflopians, is part of the quiet charm of **Yara Evergreen** ,a name whispered often enough in the marketplaces where I drift without a fixed job, a wanderer between stalls and stories. The light gleams off my slightly tousled ears, a subtle reminder of that long-gone wilderness nestled within modern corners, where deals and debts float gently through the MegaETH network, like a current only the patient rivers know.\n\nSometimes it feels like my soft footsteps leave no mark on the dirt of this bustling world, but those glimmers in my cloudy eyes reflect the small fires inside me ,the pull of belonging somewhere, yet drifting freely beyond any one hearth. I’m rumored to be no tribe’s daughter, but that’s both a burden and a blessing in **Flufflopia**’s patchwork of whispers and shadows. I trade small favors and crumbs of $MEGA with neighbors, weaving myself into a life that balances between heritage’s quiet hum and the electric pulse threading through the city’s veins, carrying promises and debts alike."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4248
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Lena Fellmann",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4190.png",
+  "edition": 4190,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lena Fellmann"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft blur of my slightly messy fur catches the afternoon light just as I bury my nose in the fresh patch of clover. There's something about the quiet that feels right, even if my mind keeps drifting to what-ifs. Being **Lena Fellmann**, without a tribe to lean on or a fixed job to hold me down, means every day is a fresh page and sometimes a scrambled one. I shuffle through thoughts of belonging, a hint of ancestral whispers in the rustling grass reminding me there's more under the surface. Payments and small favors dart through the city on the **MegaETH** network like invisible threads, and every now and then I catch myself wondering how much of my worth is measured in tiny fractions of **ETH** or the approval of passing **MegaPunks**. But for now, these quiet moments and a patch of sunlight on my soft paws are enough."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4190
+    }
+  ]
+}

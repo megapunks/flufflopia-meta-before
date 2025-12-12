@@ -1,0 +1,52 @@
+{
+  "name": "Ke Pagodaburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3660.png",
+  "edition": 3660,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ke Pagodaburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "When the morning light filters through the cracked window of my tiny burrow, I catch a glimpse of the slightly messy fur above my ears and wonder if today will be like any other in **Flufflopia**. It’s funny how I, **Ke Pagodaburrow**, drift through without a fixed title or tribe ,it’s both freeing and confusing. Sometimes I imagine the long ears of my ancestors twitching nervously at the thought of my uncertain path, but I stretch them wide anyway, hoping to catch the scent of opportunity. There’s talk in the air about small trades and favors recorded quietly on the **MegaETH** network, like invisible trails only a handful of us follow with care. I wear old shoes with cracked soles, perfect for hopping in and out of the city’s hum. At times, I think of the **MegaPunks**, those daring souls who gambled and changed this place, and wonder if a little of their courage might rub off on me someday. But for now, I’m just a soft shadow weaving through the streets, chasing whatever flutter of luck the day decides to drop."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3660
+    }
+  ]
+}

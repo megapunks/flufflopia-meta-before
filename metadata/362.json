@@ -1,0 +1,52 @@
+{
+  "name": "Savita Lanternhop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/362.png",
+  "edition": 362,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Manga Girl"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Savita Lanternhop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fiddling with a loose thread on my faded blue scarf, I watch a merchant scan a tiny code on his counter, the soft hum of the **MegaETH** network running underneath the city’s chatter. It’s one of those quiet moments when the world feels both wide and sharply close  , the weight of a long lineage of Lanternhops flickering somewhere behind me, like the soft glow of ancestral lanterns in forgotten burrows. I’m just **Savita Lanternhop**, not bound to any tribe, no fixed job painting my days in colors yet, but always hopping through with a curious kind of hope. The messy sleeves of my shirt and the tired dust on my boots remind me that I’m somewhere between passing seasons, trying to make sense of that quiet itch inside that both grounds me and pushes me forward. Some days it’s the soft sunlight in these bustling streets, other days it’s the tick of the tiny transactions in $MEGA that remind me how small and connected we all really are."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 362
+    }
+  ]
+}

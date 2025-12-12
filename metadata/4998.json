@@ -1,0 +1,52 @@
+{
+  "name": "Kim Fuchsler",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4998.png",
+  "edition": 4998,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Street Ballad-Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kim Fuchsler"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Feel the sun warm my slightly messy fur as I hop through the fields just outside **Flufflopia**, thoughts tangled between the quiet life I’ve carved out and the faint echo of my ancestors who once thrived in bustling warrens far from here. Sometimes I catch my reflection in a puddle and wonder if my soft, worn-out jacket carries any of that old wildness or if it only masks the gentle, uncertain part of me. Making a living without a fixed job means every day is a bit of a gamble, which feels oddly comforting ,like the way **MegaPunks** shaped this world, mixing boldness with luck, something I try to channel even when I'm just gathering roots or trading small favors for a few shiny coins of **ETH**. It’s a simple rhythm, but each step is mine, stitched with quiet confidence and a hope that the next patch of sunlight might lead me somewhere new."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4998
+    }
+  ]
+}

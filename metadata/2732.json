@@ -1,0 +1,52 @@
+{
+  "name": "Rae Reefwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2732.png",
+  "edition": 2732,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Chili-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rae Reefwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of leaves mingled with the faint hum of the **MegaETH** network in the distance, a gentle reminder that the world never truly stops spinning here in **Flufflopia**. Somehow my slightly messy fur, which the older rabbits call \"whispers of wildwind,\" always seems at odds with my quiet attempts to keep things together. Sometimes I wonder if this effortless disarray is a small rebellion against the neat histories whispered about my ancestors ,rabbits who knew the value of rooted tradition. Yet, I drift through my days untethered, chasing small joys and bits of **ETH** to keep pancakes on the table, with no clan or tribe to call my own. There’s a strange freedom in this vagabond life, yet a quiet tug at my heartstrings ,a soft undefined ache that keeps me both a part of and apart from the bustling paths of my fellow flufffolk."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2732
+    }
+  ]
+}

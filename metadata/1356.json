@@ -1,0 +1,52 @@
+{
+  "name": "Sam Parkbench",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1356.png",
+  "edition": 1356,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Rich Kid-PlayBoy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Long Curve"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sam Parkbench"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The wind tosses the loose strands of my grey fur as I settle onto the worn bench near the old willow tree, the one that’s been around longer than any of us in **Flufflopia** can remember. I trace the faded carvings on the wood with my paw and think about how many stories this spot has gathered. Most days I drift through whatever job I can find, never quite sticking to one role, but somehow that suits me just fine. Being **Sam Parkbench** means embracing the in-between ,neither city mouse nor meadow hopper, just a rabbit who’s curious about everything but tied to nothing permanent. There’s a quiet hum from a distant data node, a subtle reminder of the **MegaETH** network weaving its way into all our lives, even if my feet still feel more at home in the dirt than on the glowing trails. Sometimes I wonder if my ancestors, who whispered of far-off roots and ancient runs, would understand this mix of old instincts and new tech. For now, I just watch the clouds and let the breeze carry the day away."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1356
+    }
+  ]
+}

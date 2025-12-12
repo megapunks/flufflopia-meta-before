@@ -1,0 +1,52 @@
+{
+  "name": "Rho Starboard",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4005.png",
+  "edition": 4005,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rho Starboard"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft flick of my ears catches a breeze that smells like sunflower seeds and warm earth, just like the meadows my ancestors once roamed, long before bustling cities grew. Wearing my slightly rumpled jacket and those quirky round glasses that never quite sit straight, I’m often lost in thought about the next curious thing to chase or the quiet corners of **Flufflopia** where I can hide from the noise. Sometimes I wonder if my restless paws belong in a city or a field, but then I remember the tiny digital pulse of the **MegaETH** network beneath the world ,how little acts sent through it ripple out like whispers, a reminder I’m part of something bigger, even without a tribe to claim. I’m **Rho Starboard**, forever drifting with the day, collecting small moments, and learning the art of being softly undefined in a world always rushing past."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4005
+    }
+  ]
+}

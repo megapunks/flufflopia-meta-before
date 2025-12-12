@@ -1,0 +1,52 @@
+{
+  "name": "Mira Pearltrail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2541.png",
+  "edition": 2541,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Starborn-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Manga Girl"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mira Pearltrail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Some mornings the soft tint of my whiskers feels like a quiet reminder of where I come from, though the world I hop through isn’t the patchwork of fields my ancestors knew. Wearing this faded blue jacket, a little too big and full of stains from city life, I often find myself caught between chasing the wind of the present and honoring the roots running deep beneath my paws. It’s funny how being part of **Flufflopia** means juggling loose jobs and flitting through side gigs, never quite tied down, yet all too aware that chasing stability feels like trying to catch a breeze. People assume I’m content with my wandering hours, but inside, as **Mira Pearltrail**, there’s a restless softness that whispers of something more ,a path not yet found, a place where the past and future might finally feel like home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2541
+    }
+  ]
+}

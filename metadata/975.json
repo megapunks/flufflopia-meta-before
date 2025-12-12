@@ -1,0 +1,52 @@
+{
+  "name": "Lina Palmshade",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/975.png",
+  "edition": 975,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Marinie Quinn- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Joker"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lina Palmshade"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft scratch of my paws on the cobblestones feels oddly grounding, especially when the sun catches my cinnamon-brown fur just right, casting a warm glow that reminds me of lazy afternoons back in **Flufflopia**. The edges of my worn jacket flap lightly as I tug the sleeves over hands that still tremble a bit with those old-rooted nerves  , the kind that come from knowing I’m neither tied to a tribe nor pinned down by a particular job. Sometimes I catch myself wondering if my ancestors, the great wanderers whispered about in the old tales, nudged me along this path. At the market, payments buzz quietly through the **MegaETH** network, a hum beneath the chatter and the haggling, as familiar as the twitch of my nose or the faint flicker in my soft eyes. I might not have a fixed role in the bustle of this city, but in these small connections, I find a rhythm all my own."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 975
+    }
+  ]
+}

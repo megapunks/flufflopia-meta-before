@@ -1,0 +1,52 @@
+{
+  "name": "Yuki Rainstreet",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4800.png",
+  "edition": 4800,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Marinie Quinn- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Joker"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Yuki Rainstreet"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft shine of my gray fur catches the mid-morning light, but my messy whiskers betray how little I paused to groom today. Shuffling through a stack of digital receipts from selling flower bundles in the town square, I catch myself wondering if these small trades on the **MegaETH** network might someday add up to something steady. Life as **Yuki Rainstreet** feels like balancing on a tightrope ,no fixed job, just the subtle hum of change everywhere. I’m not from any particular tribe, though sometimes I wonder if the wild spirit of my ancestors tugs at me when I’m out hopping through the fields, chasing the wind and some sense of belonging I haven’t quite found. The flutter of a paper crane bookmark in my jacket pocket reminds me gently that even without a clear path, every little flutter forward is its own kind of story."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4800
+    }
+  ]
+}

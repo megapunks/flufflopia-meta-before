@@ -1,0 +1,52 @@
+{
+  "name": "Orion Nightport",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1889.png",
+  "edition": 1889,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Orion Nightport"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Curled up in the patch of light spilling through the twisted branches, whiskers twitching with the faintest breeze, the weight of the day’s uncertainty lightens for a moment. Navigating Flufflopia without a tribe sometimes feels like hopping through a maze with no clear exit, but **Orion Nightport** finds comfort in the small freedom this brings ,each alley and hill a blank page to scribble on. Tonight the soft blue of my coat catches that gentle city glow; neighbors joke I wear the “Midnight Fluff,” a look whispered in old stories passed down from the burrows of my ancestors. Working no fixed job means I’m patched into the everyday rhythm rather than tied to any one role, like a lone thread in the broader tale woven tight by the vast **MegaETH** network. It remembers all our little moves, the deals struck with a wink and a few $MEGA tokens, even when my heart’s still piecing together what belonging truly means."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1889
+    }
+  ]
+}

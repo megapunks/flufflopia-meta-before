@@ -1,0 +1,52 @@
+{
+  "name": "Robin Cloudridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2201.png",
+  "edition": 2201,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Cloudridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filters through the leaves, catching the faint curve of my whiskers and the slight rumple in my fur that old Flufflopian tricksters call the \"breezy puff.\" It’s a relief to settle down for a moment, especially since wandering around with no fixed job in **Flufflopia** means every day feels like chasing shadows beneath the star-dappled canopy. I was tangled up in my thoughts again, wondering if the stories my ancestors whispered about the first explorers of this land still mattered when all I want is a simple hop through the meadows. My bright eyes caught the shimmer of my worn leather satchel, a bit out of place maybe, but it carries all my little treasures and hopes, just like the legends say. In a world twitching with stories of cryptic networks like the **MegaETH** chain, it’s strange to feel both rooted and restless, but that’s where I thrive ,just a soft wanderer named **Robin Cloudridge**, chasing what tomorrow might bring."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2201
+    }
+  ]
+}

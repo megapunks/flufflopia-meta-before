@@ -1,0 +1,52 @@
+{
+  "name": "Cai Jadeleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3484.png",
+  "edition": 3484,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Cai Jadeleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filters through the thin weave of my worn jacket, the tired brown fur at my ears catching the light just right as I crouch near the underbrush. It’s funny how being a wanderer in **Flufflopia** means you carry pieces of every path you’ve crossed, but no place feels like truly home. Sometimes I wonder if my long lineage of quiet leaf-gatherers would approve of this uncertain drift ,no tribe behind me now, just the soft pulse of the **MegaETH** network humming somewhere beneath the roots. My amber eyes dart to a flash of movement; in this no-fixed-job life, every quiet moment balancing on a bramble has its own reward. Maybe tonight I’ll find a new story to stitch into my patchwork days or a friend who understands that sometimes, being untethered means you carry the whole world inside your heart."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3484
+    }
+  ]
+}

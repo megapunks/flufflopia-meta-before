@@ -1,0 +1,52 @@
+{
+  "name": "Rex Signalflare",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4198.png",
+  "edition": 4198,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rex Signalflare"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sunlight hit my mottled cloak just right today, shimmering in that way the old Flufflopian weavers called “whispered moonbeams.” Sometimes I catch myself wondering if the faint cracks in my fur reflect more than just age ,maybe echoes from ancestors who hopped through greener fields than these. The world shifts fast around me, a crowd chasing after fleeting dreams and flashing tokens like the elusive **$MEGA** everyone talks about, but none of that really sticks. I’m just **Rex Signalflare**, the odd wanderer with eyes like storm clouds and a knack for slipping between cracks in the city’s rhythm. There’s no fixed role waiting for me, no grand hall to claim, though I sometimes wonder if I’m searching for something closer to roots than freedom. A part of me still feels the tug, the quiet pulse from some ancient burrow where stories clung like dew, even if my paws roam the restless streets today."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4198
+    }
+  ]
+}

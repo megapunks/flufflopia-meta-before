@@ -1,0 +1,52 @@
+{
+  "name": "Mina Shinytail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4727.png",
+  "edition": 4727,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mina Shinytail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch my reflection in a puddle and wonder if these curious amber eyes and my slightly ruffled fur make me look more like a city wanderer than a simple rabbit trying to figure things out. Nobody’s really pinned me down to a tribe or a job here in **Flufflopia**, which works fine most days, but sometimes I wish there was a label that fit the restless stirring beneath my soft footsteps. Between chasing odd jobs and dreaming of the freedom tied to a few elusive **$MEGA** tokens I’ve been watching, I’m learning to balance a quiet hope for something bigger with the comfort of my small, uneven patch of the city. The thrum of **MegaETH** buzzing faintly on the air feels like a whisper from a future I haven’t quite caught yet, but maybe that’s the point ,to keep moving, keep searching without ever getting too settled."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4727
+    }
+  ]
+}

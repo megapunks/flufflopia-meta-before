@@ -1,0 +1,52 @@
+{
+  "name": "Meera Dustroad",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/518.png",
+  "edition": 518,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Voidrunner-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Meera Dustroad"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The morning light catches the subtle russet tint in my fur, a little reminder that my ancestors once thrived chasing the sun across wild meadows far from here. Today, though, I’m just **Meera Dustroad**, watching the shimmer of dust settle over my worn boots as I shuffle through the cluttered market stalls, neither hurried nor settled. No fixed job holds me down, but small favors exchanged with a nod and a few fractions of $MEGA earned through the quiet pulse of the **MegaETH** network keep me afloat. Listening to chatter, mixing in with the hum around me, I tap my fingertips on my scarf, wondering if anywhere yet holds the kind of belonging I’m searching for ,something soft, elusive, like the feeling that someday a story might root itself in this restless soul."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 518
+    }
+  ]
+}

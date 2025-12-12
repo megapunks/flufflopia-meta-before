@@ -1,0 +1,52 @@
+{
+  "name": "Chloé Duval",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2205.png",
+  "edition": 2205,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Chloé Duval"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the late afternoon sun hits the soft brown fur on my ears makes me pause for a second, wonder if anyone’s watching me with these bright, curious eyes of mine. It’s funny being **Chloé Duval**, a rabbit with no fixed job in Flufflopia, always drifting between small gigs and quiet moments. The city hums faintly from the hilltop where I like to sit, tangled in the faint remnants of my grandmother’s stories about wild ancestors who’d never stop running or dreaming. I tug lightly at the oversized sweater I found at a market stall last month, thinking maybe this unplanned life suits me better than any neat plan would. Sometimes, when I let myself think ahead, I can almost feel the playful nudge of the **MegaPunks'** spirit, reminding me that luck often sides with the bold even when you’re just a rabbit figuring out which patch of clover to call home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2205
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Sable Modulebun",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4224.png",
+  "edition": 4224,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Phantom-Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sable Modulebun"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight caught the faint twitch of my whiskers just as I dashed past the market stalls of **Flufflopia**, my favorite patch of the city where everything smells like fresh carrots and old stories. Being called **Sable the Quick** wasn’t just a playful jab at the streak of dark fur that shadows one side of my face, it was the badge I’d earned after a dozen scrambles and near-misses with the hovering drones zipping between traders. Without a fixed job, days flow strangely, but today I traded a few fractions of **$MEGA** for a worn postcard from the old rabbit burrows where my ancestors once lived. It’s funny how the stories stick, even when the world spins into this glossy future woven quietly by the **MegaETH** network, shaping the little favors and debts we tally with shy grins and hopeful eyes. My feet may carry me all over the city, but my heart still hops where the wild green meets the pulse of our glowing nights."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4224
+    }
+  ]
+}

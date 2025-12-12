@@ -1,0 +1,52 @@
+{
+  "name": "Rhea Modulebun",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3994.png",
+  "edition": 3994,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dream Lady"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rhea Modulebun"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft tangle of my fur sometimes sticks out in little tufts after a restless night, but it’s part of how the day begins here in **Flufflopia**. I tug at the tiny, faded scarf a raccoon friend once gave me, wondering if I’ll ever fit neatly into a single role or tribe. Nobody’s quite sure what to call a rabbit who drifts between jobs, chasing odd hobbies and small pleasures with as much heart as a hunter on an ancient trail. Sometimes I think about the stories whispered by my ancestors, about paths chosen long ago and the weight they carried. But me, **Rhea Modulebun**, I’m more interested in how the sunlight gleams in my eyes as I hop across dew-wet fields, and how the quiet hum of the distant **MegaETH** network feels like a song for a future that’s still unwritten."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3994
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Greta Alpenpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4242.png",
+  "edition": 4242,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Greta Alpenpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the sunlight hits my slightly messy fur makes me think about how much I’ve drifted from the old paths my ancestors once knew, even if my footsteps are softer and less certain. Around here in the quiet meadows of **Flufflopia**, I wander without a fixed title, just a rabbit with no tribe, no binding roots except the ones I decide to grow each day. Sometimes I trade small favors for a bit of **ETH** or the odd piece of tech powered through the **MegaETH** network, just enough to keep my little world spinning without tying me down. Most days my green eyes are fixated on the horizon, searching for something more ,a warm burrow or an unexpected adventure that might remind me who I truly am beneath this soft, uncertain exterior."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4242
+    }
+  ]
+}

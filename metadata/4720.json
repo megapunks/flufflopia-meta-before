@@ -1,0 +1,52 @@
+{
+  "name": "Yuki Towerlight",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4720.png",
+  "edition": 4720,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Yuki Towerlight"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight trickled through the soft fuzz of the willow leaves, forcing me to squint my pale gray eyes just a bit. Wearing my favorite patchy scarf, a little relic passed down from an ancestor known for chasing moonbeams, I felt anchored in this swirling Flufflopian world. Each twitch of my whiskers whispered stories of old, but the rhythm of modern life with its steady pulses through the **MegaETH** network keeps me gently tethered to today ,especially when barter and small favors flow in neat exchanges of $MEGA tokens. Sometimes I wonder if my wandering paws belong anywhere, but as **Yuki Towerlight** without a settled tribe or fixed job, drifting is as much a part of my nature as the soft brush of fur against the cool morning breeze. Flufflopia is a patchwork of moments and feelings, and I’m just stitching together my own quiet pattern."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4720
+    }
+  ]
+}

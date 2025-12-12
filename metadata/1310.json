@@ -1,0 +1,52 @@
+{
+  "name": "Miles Riverview",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1310.png",
+  "edition": 1310,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Voidrunner-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Miles Riverview"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The faint brush of wind tangled through my slightly messy fur as I stared down the riverbank, wondering what kind of mischief the day might coax out of me. They call me **Miles “Ripple” Riverview**, a name earned not from any legendary exploit but my habit of tracing every twist in the water with more curiosity than caution. In this quiet little nook of **Flufflopia**, where the sprawling green meets shimmering streams, I find myself split between wandering and settling. My amber eyes catch the glint of a screen buried in the grass ,someone here must be mining **ETH** again, hunched under their worn coat like it’s some kind of treasure map. Though the digital pulse hums faintly in the background, I keep my paws firmly on the earth, reminding myself that true flow comes from feeling the soil, not the byte. Sometimes, I wonder if the distant thumps of **$MEGA** chatter are the echoes of my ancestors whispering through the rushes, urging me to find balance between my restless heart and where I finally choose to call home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1310
+    }
+  ]
+}

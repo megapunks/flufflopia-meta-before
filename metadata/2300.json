@@ -1,0 +1,52 @@
+{
+  "name": "Jeanne Lambert",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2300.png",
+  "edition": 2300,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jeanne Lambert"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds drift lazily above while I dig my paws into the soft earth, half lost in a daydream about long summer afternoons. The tips of my ears, flecked with a subtle silver like the old tales say my ancestors carried, twitch as a breeze carries a faint hint of clover from the nearby meadow. I often catch myself wondering how life might feel if I had a steady role, but right now, being a restless soul in **Flufflopia** suits me fine. My slightly rumpled fur and the remnants of a dried leaf stuck to my whiskers probably make me look like I just rolled out of bed, but that’s just me taking the world as it comes. Sometimes, I think about the quiet promises people settle through the **MegaETH** network  , small favors, tiny loans  , weaving trust into everyday life like invisible threads. It’s funny to be part of something so connected while still feeling like I’m hopping my own path. **Jeanne Lambert** is a name I’m learning to stand behind, even when I feel like a puff of wind always on the move."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2300
+    }
+  ]
+}

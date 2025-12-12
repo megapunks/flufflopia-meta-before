@@ -1,0 +1,52 @@
+{
+  "name": "Rania Oasisstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1013.png",
+  "edition": 1013,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rania Oasisstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft tangle of my fur usually hides the scrapes I gather sneaking through Flufflopia’s tangled grass, but today my pink-tipped ears caught something new ,a faint hum beneath the earth like whispered secrets from my ancestors who ran these fields before me. Even though I don’t belong to any tribe, the rhythm of those old stories pulses quietly in my veins, pulling me toward paths I’ve never walked. Sometimes I wonder if drifting without a fixed role makes me feel lighter or just more alone in a world buzzing with meaning and tokens, like the invisible ETH that moves faster here than the wind on an open plain. Wearing my favorite faded jacket, a little too big and as messy as my thoughts, I step lightly, knowing that whatever the future holds, **Rania Oasisstep** will always chase the horizon with a soft, unspoken hope keeping pace."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1013
+    }
+  ]
+}

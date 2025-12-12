@@ -1,0 +1,52 @@
+{
+  "name": "Freya Northwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/184.png",
+  "edition": 184,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Winter's Tale-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dream Lady"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Classic Edge"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Freya Northwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Soft sunlight filters through the window, catching in the slightly messy fur that wraps around my ears as I fumble with the old satchel that’s seen better days. The quiet hum of the **MegaETH** network pulses somewhere beneath the surface of this town’s everyday rhythm, a reminder that nothing here truly stops ,even when I’m just lounging around, chasing some elusive mood. Being **Freya Northwind**, a rabbit without any tribe or pinned identity, means the world expects me to settle but I’m stubborn. I like drifting, like the wind they named me after, tying my past and present into something soft but uncatchable. My green eyes flick toward the worn-out sketches I keep tucked inside, a messy reminder that even if my place is undefined, I’m constantly shaping it with every little hop and breath I take. Sometimes that makes me wonder if my ancestors, who once dug burrows and lived firmly rooted, would laugh at my restless heart ,or maybe they’d nod and understand that the world changes and so do we."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 184
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Aoi Towerlight",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4588.png",
+  "edition": 4588,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dream Lady"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Aoi Towerlight"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun warmed the tips of my ears while I fiddled with the frayed cuff of my old jacket, a little too big and definitely a hand-me-down from some forgotten corner of **Flufflopia**. Sometimes I wonder if my messy fur and round glasses make me look more rabbit or just a clumsy dreamer who’s still figuring out where she fits. Days like this, when the soft hum of the **MegaETH** network buzzed faintly through the air, I’d think about the stories my ancestors might have told ,rabbits with more certainty, more roads traveled. But here I am, **Aoi Towerlight**, someone with no fixed tribe or label, just a heart quietly scribbling new lines into the makeshift map of my days. Maybe the future ticks to a rhythm of its own, and maybe being softly undefined is exactly how I’m meant to roam."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4588
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Lumi Moonflake",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/864.png",
+  "edition": 864,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Starborn-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lumi Moonflake"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft shimmer of moonlight catches the whiskers peeking out from beneath a slightly ragged blue scarf, making me think about how much I’ve wandered since leaving the quiet burrows behind. Sometimes I fancy myself **Lumi Moonflake**, the wanderer with the faint sprinkle of frost in her fur, yet everyone around here calls me **Frostwhisk** for the way I dart like a breeze through Flufflopia’s cozy thickets. I don’t have a fixed job, more like an unpredictable string of odd adventures ,sometimes trading stories or little treasures gathered from forgotten corners. The old tales about the bold **MegaPunks** remind me that making your own luck is an art, not just a gamble. Tonight, as I rest under a quilt of twinkling stars, the tug between my restless feet and the pull to belong settles just enough for a rare, sweet peace."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 864
+    }
+  ]
+}

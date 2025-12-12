@@ -1,0 +1,52 @@
+{
+  "name": "Jamie Blockhopper",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1545.png",
+  "edition": 1545,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sailor Fuko girl- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "No Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jamie Blockhopper"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That flicker of sunlight through the dandelion leaves always gets me thinking about the old days, even though I’m far from any den tied to the **Blockhopper** line. My slightly messy fur catches the light just so, earning me the nickname “Sunrumpled” among the few friends who know my soft edges. It’s funny how someone like me drifts without a tribe or fixed job in **Flufflopia**, always chasing the next hint of a breeze or a new tale spun around digital campfires. Sometimes I wonder if my ancestors hopped across endless meadows under starlit skies, trading stories much like the subtle votes and small favors stitched quietly along the **MegaETH** network today. It’s a bit like a long-term melody I hum along to, soft and yours if you listen close enough."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1545
+    }
+  ]
+}

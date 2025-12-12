@@ -1,0 +1,52 @@
+{
+  "name": "Aya Palmshade",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1032.png",
+  "edition": 1032,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Chili-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Aya Palmshade"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sticky morning dew clings to the soft, slightly messy fur around my ears as I watch the sunlight stretch across the meadows of **Flufflopia**. Sometimes I catch myself wondering if my restless spirit is part of some distant lineage, an echo from ancestors who never settled long enough to call any patch of land home. No tribe claims me, but the freedom feels like both a blessing and a weight. Being Aya Palmshade means chasing moments from one sunup to the next without the grounding of a single role or title, just the quiet hope that whatever I crave next will find me before I’ve hopped too far off course. My wide, amber eyes miss little, catching flickers of the **MegaETH** network’s chatter in the wind ,an odd pulse beneath the peaceful rustle of grass ,that tether me subtly to a world that's shifting even beneath these ancient leaves."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1032
+    }
+  ]
+}

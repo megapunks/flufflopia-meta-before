@@ -1,0 +1,52 @@
+{
+  "name": "Sami Snowridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3038.png",
+  "edition": 3038,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sami Snowridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft twitch of my whiskers blends into the quiet rustle of the leaves as I nibble cautiously on the edge of a clover patch, the afternoon light catching just right on the snow-dust tips of my fur ,that subtle shimmer that the old Flufflopian elders call “moon-sift sheen.” Sometimes I wonder if my quiet wanderings through the woods, under the ghostly echo of ancestral trails, are more about finding where I belong than just filling my belly. The streets of **Flufflopia** have a way of pulling me back, though, where the buzz of small trades and whispers of **MegaETH** flutter like tiny moths around the market stalls. Without a tribe to anchor me, every pawstep is a story of seeking, of becoming. The worn patch on my ear always draws curious looks, a scar from a reckless bout with chance that even the legends of the **MegaPunks** would nod to with a grin. Out here, between shadow and sun, the only certainty is the soft beat of my own heart and the quiet hope that the next shaking leaf might carry a new beginning."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3038
+    }
+  ]
+}

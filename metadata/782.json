@@ -1,0 +1,52 @@
+{
+  "name": "Lian Frosttail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/782.png",
+  "edition": 782,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lian Frosttail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft shimmer of my gray fur caught the fading light while I waited near the cracked stone fence, watching shadows stretch over the empty fields of **Flufflopia**. It always feels strange to wander without a set plan; no fixed job to lean into, just the quiet hum of the open air and my restless paws. Some days, I wonder if those twitching whiskers of mine carry whispers from ancestors who raced free among wild clovers long before any city sprang up. The smooth weight of a small glowing chip in my pocket reminds me that even a rogue like me has to dance lightly on the edges of the **MegaETH** network, where whispers of **$MEGA** tokens drift like wind. Still, none of that dulls the sharp edge of curiosity that keeps me chasing something uncertain beyond the well-trodden paths."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 782
+    }
+  ]
+}

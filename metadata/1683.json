@@ -1,0 +1,52 @@
+{
+  "name": "Ruby Billboardtail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1683.png",
+  "edition": 1683,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ruby Billboardtail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight barely catches the sparkle in my amber eyes when I stare at the tangled garden behind my small burrow. Sometimes I wonder if my scattered thoughts mirror the wild growth of those tangled vines ,never quite sure whether I’m cultivating something beautiful or just a mess. People often say my fluffy gray fur looks like I’ve just rolled out of a thunderstorm, which suits me fine since I don’t stick around long enough to get tame. Life in **Flufflopia** suits a wanderer like me, a soft soul without a fixed role, except maybe the unofficial title of “collector of moments.” I’ve never tied myself to a tribe or a rigid job, though the whispers of ancient rabbit kin sometimes flutter through my dreams, reminding me we were once planters and storytellers of the land. Last week, I snagged a small cache of $MEGA tokens on the side, nothing fancy, but it makes me feel like maybe I’ve got a stake in this ever-spinning world, proof that even a restless rabbit can find a spark of security out here."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1683
+    }
+  ]
+}

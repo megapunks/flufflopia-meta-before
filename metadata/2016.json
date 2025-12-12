@@ -1,0 +1,52 @@
+{
+  "name": "Dominique Garnier",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2016.png",
+  "edition": 2016,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sailor Fuko girl- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Dominique Garnier"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The afternoon sun lit up the worn patch of grass where I sat, my slightly crooked glasses catching the light just right. Thoughts about that elusive freelance gig drifted through my mind, something that could finally give me a steady rhythm instead of the usual scatter. Sometimes I wonder if forgetting my roots in the old family burrow was a mistake, but the quiet freedom of wandering through **Flufflopia** without the burden of a tribe feels right for **Dominique Garnier**. My fur is a little tousled from the breeze, a small rebellion against the order I never quite embraced. Every now and then, I check the price of **ETH** or glance at the latest drop of **MegaPunks**, a faint link to this fast-moving digital world that feels both foreign and familiar. For now, the soft hum of the city blends with my own restless energy, and I’m exactly where I need to be."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2016
+    }
+  ]
+}

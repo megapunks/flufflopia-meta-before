@@ -1,0 +1,52 @@
+{
+  "name": "Hina Shrineleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4461.png",
+  "edition": 4461,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Hina Shrineleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight trickled softly through the leaves, painting gentle patterns on the slightly messy fur that framed my face. Sometimes I catch my reflection in a quiet pond and wonder if my eyes, the kind you’d call unremarkable in **Flufflopia**, carry the stories of all those long-gone ancestors who knew these woods before anyone thought about the shiny allure of the **MegaETH** network. I wander without a fixed job, making up my days as I go, weaving in bits of adventure and quiet moments. There’s a peculiar comfort in not having a set path, though it leaves me wondering if I’m drifting too far from the roots I never really knew. Still, I like being **Hina Shrineleaf**, a creature of soft edges and shy smiles, navigating the tangle of old tales and whispering futures in a world spinning awfully fast."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4461
+    }
+  ]
+}

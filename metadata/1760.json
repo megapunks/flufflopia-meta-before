@@ -1,0 +1,52 @@
+{
+  "name": "Sila Foxridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1760.png",
+  "edition": 1760,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Vintage Beauty"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sila Foxridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Flicking the loose tuft of fur from my ear, I watched the tiny flicker of sunlight dance on the cobblestones just outside my little nook in the forest outskirts. Somehow, **Sila Foxridge**, with her soft, slightly messy fur and eyes that always seem to be searching for something just beyond reach, always ends up caught between wanting to run wild and the strange pull toward tender routines, like recording tiny payments of **ETH** earned from odd jobs that feel more like passing favors than work. The old whispers of my ancestors echo in my bones, but lately, the hum of the **MegaETH** network has become a comforting rhythm, a quiet promise that even if I forget my place for a moment, the world still knows me. Maybe that’s how I keep finding myself here again ,somewhere between the stories I’m still figuring out and the rabbits who nod when I say I’m \"just trying to be\"."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1760
+    }
+  ]
+}

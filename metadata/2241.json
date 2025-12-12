@@ -1,0 +1,52 @@
+{
+  "name": "Chloé Fontaine",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2241.png",
+  "edition": 2241,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Chloé Fontaine"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft morning light catches the pale cream of my fur, streaked with tiny smudges that no amount of grooming can quite erase. My name is **Chloé Fontaine**, though lately I’ve been feeling more like a wanderer without a tribe or a plan in **Flufflopia**. I shuffle through the quiet streets in an old jacket too big for me, sleeves dragging just enough to remind me that I’m still figuring out how to fit into a world buzzing quietly on the **MegaETH** network. Sometimes I wonder if my ancestors felt this way ,torn between who they were and who they needed to be. For now, I’m just chasing small moments of peace, a little patch of clover to call my own, knowing the city hums with secrets I might never fully grasp."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2241
+    }
+  ]
+}

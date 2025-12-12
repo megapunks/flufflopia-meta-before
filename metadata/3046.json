@@ -1,0 +1,52 @@
+{
+  "name": "Irina Silentpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3046.png",
+  "edition": 3046,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Manga Girl"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Irina Silentpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of grass underpaw reminds me why I didn’t trade my worn leather satchel for anything flashier, even on the bustling streets of **Flufflopia**. My eyes, a muted hazel that tends to catch the dimmest light, drift up to watch a flicker of pixelated art blinking on a nearby screen ,part of the city’s endless stream of **MegaETH** transactions I barely understand but somehow rely on to get by. I’m **Irina Silentpaw**, a rabbit with no fixed job and a lifetime of chasing small moments, usually between nibbles of clover or quiet scribbles in a notebook that’s as frayed as my fur at the edges. Maybe I carry a little too much from old stories ,whispers of ancestors who bled for roots and rhythm ,but today, all I feel is the gentle weight of being exactly where I am, a soft echo of past and present, tangled up in the slow pulse of the city’s heartbeat."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3046
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Alexei Silentpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2881.png",
+  "edition": 2881,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Alexei Silentpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The quick twitch of my whiskers and the way my ears catch the faintest rustle remind me why they call me **\"Softshade\"** in the **Flufflopia outskirts**. The sunlight flickers on my silvery gray fur, but somehow those moments of brightness always feel like too much noise in my quiet world. I wander without a fixed path, chasing shadows and snippets of old tales whispered by my ancestors, who once thrived under open skies much different from this patchy forest floor. Sometimes, while navigating the tangled roots, I sketch out plans to gather my tokens of **ETH**. They’re little vaults of freedom, bits and pieces that might one day anchor a life less fugitive, a life where I’m not just the nameless rabbit slipping through cracks. Even without a tribe, I’m tethered to these small hopes, to the pulse of **MegaETH’s** hum underfoot, a secret heartbeat beneath the ancient woods where all my stories begin."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2881
+    }
+  ]
+}

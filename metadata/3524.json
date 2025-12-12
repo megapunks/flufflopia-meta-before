@@ -1,0 +1,52 @@
+{
+  "name": "Xiu Wallhop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3524.png",
+  "edition": 3524,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "ROUGE Lady- Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Warm Sharp Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Xiu Wallhop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft twitch of my nose caught a flutter of wind carrying the scent of wild thyme from the edge of Flufflopia’s meadow ,a subtle reminder that not all of the world’s noise touches the quiet corners where I find myself. Sometimes, when the sun dips just right, my slightly tousled fur shimmers golden like the old stories say a brave Wallhop’s should, though I don’t claim that kind of legacy. I wander without title or tribe, just a rabbit with a curiosity as wide as the fields, and a heart that wonders if the rustling leaves hold secrets from the MegaETH whispers woven between our small village lights. People say my eyes hold a “cloud’s sly glimmer,” a phrase I like because it reminds me everything visible is just a hint of bigger things unseen. I don’t search for fixed work or a name carved in stone but for moments that feel stitched in soft threads, moments that let me hop free from the weight of unspoken expectations, even if just for a while."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3524
+    }
+  ]
+}

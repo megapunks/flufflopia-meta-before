@@ -1,0 +1,52 @@
+{
+  "name": "Céleste Lapointe",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2103.png",
+  "edition": 2103,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sailor Fuko girl- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Céleste Lapointe"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft twitch of my whiskers catches the scent of rain just beyond the horizon, and I know it’s only a matter of moments before the skies open over **Flufflopia**. Sitting here with my paws stained from the garden soil, I wonder how my life as **Céleste Lapointe** turned from chasing shadows in the meadow to chasing tiny coins in the wild heights of the **MegaETH** network. My fur is never perfectly neat, a little tousled from the wind and long days spent wandering the fields, but my eyes sparkle with the quiet excitement of someone who’s slowly figuring out where she belongs. Sometimes I think about those whispered tales from my ancestors, how they once hopped freely without a care, and how my restless heart keeps weaving those old rhythms with the pulse of this new digital age. It’s a strange balance living softly between worlds, but it suits me just fine."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2103
+    }
+  ]
+}

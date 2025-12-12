@@ -1,0 +1,52 @@
+{
+  "name": "Charlie Lepin",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1949.png",
+  "edition": 1949,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Charlie Lepin"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Caught between the soft glow of twilight and the whispering breezes of long-lost fields, **Charlie Lepin** always wonders if his messy brown fur and those bright, curious eyes are a nod to some wild ancestors who once ruled the open plains. They call me **\"Button Blink\"** around here, partly because of how my left ear twitches when I get nervous, and maybe because I’m always blinking out of sync with everyone else. Life without a set job means I drift like the clouds over **Flufflopia**, chasing after odd gigs and little adventures, but sometimes I feel like I’m missing some grand purpose ,especially when I watch the tech-savvy pups brag about their **MegaETH** ventures, talking tokens like $MEGA like it’s magic. Still, I take pride in calling this soft world mine, ears perked for the next thrill or secret that will spark my restless heart."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1949
+    }
+  ]
+}

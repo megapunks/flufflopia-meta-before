@@ -1,0 +1,52 @@
+{
+  "name": "Robin Valleyflop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4403.png",
+  "edition": 4403,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Pale Fairy-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Faint Marks"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Valleyflop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft weight of the morning dew clings faintly to the tips of my ears as I hop through the tangled grass, the smell of fresh earth reminding me how far I’ve wandered from the crowded burrows of **Flufflopia**. There’s something comforting in the wild chaos out here, even if my slightly messy fur doesn’t exactly fit the polished image most expect from a native. I’m **Robin Valleyflop**, a rabbit drifting between no fixed job and countless small adventures, always chasing moments more than plans. Sometimes I wonder if the long-ago roots of my ancestors, who knew every hidden twist of the forest, envy my freedom or worry I’m drifting too far from where I belong. The days hum with quiet exchanges over the **MegaETH** network, little bits of **ETH** flowing through our lives like invisible streams, while whispers of legendary **MegaPunks** remind me that a lucky roll can change everything. Still, I’d rather bet on the wild unpredictable rhythm of my own paws pounding the earth than any digital promise."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4403
+    }
+  ]
+}

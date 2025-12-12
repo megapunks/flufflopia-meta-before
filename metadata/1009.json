@@ -1,0 +1,52 @@
+{
+  "name": "Dana Oasisstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1009.png",
+  "edition": 1009,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "No Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Dana Oasisstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "There’s a quiet thrill in the way sunlight dapples through the tall grass, painting soft stripes on my fur, the color of fresh earth and rain-kissed bark. Moving through this wild stretch feels like stepping into a story my ancestors whispered on the wind, though I don’t belong to any tribe or tradition. Sometimes I wonder if that makes me a drifter or a pioneer, but the freedom to wander without a fixed path is its own kind of belonging. In the pockets of calm, I fold back my ears just so ,a little flutter they call the \"Oasis whisper,\" a playful nod in **Flufflopia** for those who live between worlds. I’m **Dana Oasisstep**, and while a steady job isn’t part of my rhythm, I wear my identity like a loose scarf in the breeze, always ready for the next shift in the tracks ahead. The days when the **MegaETH** network hums softly in the background, reminding us all how the future is still mine to make, I feel like anything’s possible."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1009
+    }
+  ]
+}

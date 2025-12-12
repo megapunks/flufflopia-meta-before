@@ -1,0 +1,52 @@
+{
+  "name": "Vera Icepaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3040.png",
+  "edition": 3040,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sailor Fuko girl- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Manga Girl"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Vera Icepaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the morning sun catches my pale blue eyes always reminds me why they call me **Vera Icepaw** out here in Flufflopia. My fur has that vaguely crusty sparkle, so someone once joked and dubbed me **“Frostbite”**, a name I wear with a smirk. The day started tangled in thoughts about whether drifting without a fixed job is freedom or just plain uncertainty, but the rustle of the grass and the hum of soft trades weaving through the **MegaETH** network kept my spirits grounded. Sometimes I wonder if my ancestors, those sturdy rabbits with hard roots elsewhere, would have imagined I'd wander so lightly, dancing between odd jobs and quiet favors, paid in fractions of **$MEGA** that come and go like a breeze. Still, this life suits me ,no tribe to tie me down, just stitched together moments of connection that feel a bit like home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3040
+    }
+  ]
+}

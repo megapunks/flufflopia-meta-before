@@ -1,0 +1,52 @@
+{
+  "name": "Dylan Signalfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1502.png",
+  "edition": 1502,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Voidrunner-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Dylan Signalfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The faded patch on my shoulder still reminds me of the time I tried fixing the old signal tower when everyone else said it was too risky. I wear that scuffed spot like a badge of stubborn pride, even if my fur is usually a tangled mess from running through the tangled underbrush of Flufflopia’s wild edges. Sometimes I catch my reflection in a puddle or a shiny token on a merchant’s table and think about how different the world is for a rabbit with no tribe, no roots to call home. The city’s pulse hums softly in the background, its quiet rhythm carried by the **MegaETH** network that even the shyest whisper uses to move promises and support underground. I’m told the old signalfurs had a clever saying about me ,something about a \"signal lost but never forgotten.\" Maybe that’s my truth, trying to carve out a place where tradition clashes with my drifting kind of freedom. Every day I chase the flicker of connection while wondering if it’s the missing piece or just another illusion spun by the city’s ever-turning gears."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1502
+    }
+  ]
+}

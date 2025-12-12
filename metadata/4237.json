@@ -1,0 +1,52 @@
+{
+  "name": "Pixel Starboard",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4237.png",
+  "edition": 4237,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Gothic Girl - Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Arch"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Pixel Starboard"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The gentle rustle of the leaves outside never fails to pull me back from my tangled thoughts, though lately those thoughts have been more restless than usual. There’s a quiet charm to my worn jacket, frayed just enough to show the long walks and uneven skies of a life with no fixed job, but a spark of something curious always running alongside. Every time I catch a glimpse in the cracked mirror, I find myself tracing the faint shimmer in my eyes, a subtle nod to the stories my distant ancestors might have whispered beneath starlit Flufflopia skies. The world spins fast with talk of **MegaPunks** and the ever-buzzing **MegaETH** network, but for a soft soul like me, Pixel Starboard, the real treasure lies in moments when simplicity and chance meet, memories seeded and fluttering like the first soft bloom of spring."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4237
+    }
+  ]
+}

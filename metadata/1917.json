@@ -1,0 +1,52 @@
+{
+  "name": "Sacha Garnier",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1917.png",
+  "edition": 1917,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Pale Fairy-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Faint Marks"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sacha Garnier"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the weight of the day feels heavier on my paws than usual, especially when my slightly messy fur gets tangled in the breeze of the unknown. Wandering through the underbrush of my thoughts, I think about how life in **Flufflopia** isn’t quite about fitting into a tribe or holding a fixed job. I’m **Sacha Garnier**, no label nailed onto me but plenty of stories tucked behind these eyes, searching for a place that doesn’t lean too hard on tradition or expectation. Playing around with small contracts on the **MegaETH** network with my worn laptop is one way I keep the world interesting  , though my heart still wonders about the rhythms my ancestors might have heard beneath these soft, trembling leaves. The other day, I caught a glimmer of sunlight on my whiskers just so, and it reminded me that even in uncertainty, there’s something quietly steady about just being."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1917
+    }
+  ]
+}

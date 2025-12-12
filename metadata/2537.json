@@ -1,0 +1,52 @@
+{
+  "name": "Lian Winterfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2537.png",
+  "edition": 2537,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lian Winterfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The wind tangled with my slightly messy fur as I settled between the wildflowers, watching the flutter of leaves above. Sometimes I catch my reflection in a quiet pond and wonder if the soft shimmer of my pale eyes carries traces of something older, a hint of a lineage that didn’t really belong to **Lian Winterfur**, the wanderer without a tribe or a fixed role. I don’t have a steady job, just a knack for finding the little treasures of this world or a story worth telling. The city’s buzz never quite pulled me in the same way some of the hustle-minded talk about **Flufflopia**’s latest crypto craze. I toy briefly with the idea of investing a bit of **ETH**, but those calls for \"quick fortune\" feel distant, not quite my rhythm. Instead, I lean back and listen to the soft thump of my own heartbeat, feeling a quiet, playful confidence in just being here, no titles needed."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2537
+    }
+  ]
+}

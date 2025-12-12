@@ -1,0 +1,52 @@
+{
+  "name": "Zhen Silktrail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3912.png",
+  "edition": 3912,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Zhen Silktrail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Waking up with a tangle of fur tickling my nose is a familiar kind of morning ,for a rabbit like me, **Zhen Silktrail**, who drifts through Flufflopia with no job to claim or tribe to bind me. The soft, worn patches on my ears remind me of the long travel back from the edges of the city, where echoes of my ancestors, more grounded in routines and rituals, can still be felt like a faint breeze through the tall grass. I prefer the freedom of today, chasing small chances and odd little tasks for a bit of ETH here or there, all quietly woven into the flow of this world’s **MegaETH** network. Sometimes I catch my reflection in a window, hair slightly messy but eyes bright and moving fast, and think maybe my own story’s threads are just beginning to unravel."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3912
+    }
+  ]
+}

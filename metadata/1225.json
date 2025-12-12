@@ -1,0 +1,52 @@
+{
+  "name": "Quinn Parkbench",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1225.png",
+  "edition": 1225,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Quinn Parkbench"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way sunlight bounces off my slightly tousled fur always reminds me of how uneven life in **Flufflopia** can be, even when you’re just a rabbit like me, **Quinn Parkbench**, without a fixed job or tribe to call home. Some days, I peek through the hazel haze of my eyes and wonder if I’m running in circles chasing some long-term dream or if I’m just a soft, undefined blur in the bigger hustle of this world. The city noises blend in with the distant hum of the **MegaETH** network, which feels so alien and yet oddly part of the air we breathe here. Sometimes, I imagine my ancestors, the ones who named their paths in the grass and stars, watching me from stories untold, probably shaking their heads at how tangled my modern life feels, with all the digital coins and tokens floating around like invisible carrots. But honestly, I kind of like it that way ,lost in the quiet chaos, with a bit of hope tangled up in the messy patches of the day."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1225
+    }
+  ]
+}

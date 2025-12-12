@@ -1,0 +1,52 @@
+{
+  "name": "Haru Towerlight",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4885.png",
+  "edition": 4885,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Haru Towerlight"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The slip of sunlight catching on my pale, brushed-back fur always makes me pause, as if the day is asking for a little hopeful attention. Out here in **Flufflopia**, where nothing ever seems quite permanent and I don’t stick to any one job for long, that fleeting calm feels like a rare gift. I’m **Haru Towerlight**, the one who drifts between odd gigs and quiet moments, never quite anchored but always watching, especially when the chatter turns to the strange new projects set up on the **MegaETH** network ,some of those tokens like **$MEGA** make the whole city buzz more than the usual hop and thump. Sometimes I wonder if my ancestors, who were said to have settled these soft lands, felt as untethered as I do now, caught between the pull of past footsteps and the uncertain paths ahead. It’s that gentle tension that colors every choice I make, even when I’m just picking at a patch of clover or catching a few notes from the street performers nearby."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4885
+    }
+  ]
+}

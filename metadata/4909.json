@@ -1,0 +1,52 @@
+{
+  "name": "Kiko Arcadewhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4909.png",
+  "edition": 4909,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Manga Girl"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kiko Arcadewhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Cold noses and splattered mud never quite bothered me the way the gray clouds do when they cling too long over **Flufflopia**. My fur, a little tousled from the day's wandering, has more than once caught small twigs and leaves, proof of my habit to lose myself down forgotten paths. Sometimes I wonder if the restless stirring inside me is a whisper from an old tribe that never quite fit, a hint in blood and bone that I’m made for more than just flitting from patch to patch. Today felt quieter, slower, with only the faint buzz of transactions on the **MegaETH** network reminding me that even the wildest of us plug into something bigger, something humming just beneath the surface. I’m **Kiko Arcadewhisker**, with eyes sharp enough to spot the tiniest shrew hiding under a log but often caught chasing a daydream instead. The truth is, having no fixed job lets me pass time on my own terms, but some nights, I catch myself wondering if someone out there knows the real shape of how I move through the world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4909
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Sami Peakwhisk",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4106.png",
+  "edition": 4106,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sami Peakwhisk"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch the sunlight catching just right on my whiskers, making them look a bit gold, as if I inherited that from some distant ancestor chasing dawns long before. Wearing my threadbare jacket that barely fits over my soft, slightly messy fur, I wander through the tangled meadows, dodging the usual hustle of Flufflopia’s bustling paths. Most days drift by without much purpose since I don’t belong to any tribe or official role, but that’s exactly what makes wandering sweet. I’m **Sami Peakwhisk**, drifting on my own current, with no fixed job but always chasing that light feeling of freedom. Sometimes I dream about connecting with the pulse of the **MegaETH** network, just to see how the world hums beyond these grassy fields, but for now the simple thrill of a good hop and a cool breeze is enough."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4106
+    }
+  ]
+}

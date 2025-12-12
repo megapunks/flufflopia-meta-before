@@ -1,0 +1,52 @@
+{
+  "name": "Nabil Pyramidstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/926.png",
+  "edition": 926,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nabil Pyramidstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight flickers through the leaves, dusting my thick, coppery fur with golden highlights. Out here in **Flufflopia**, where the air smells like pine and fresh dirt, the day feels endless and full of quiet promise, but inside, I wrestle with feeling like a wanderer without a proper path. They call me **Nabil Pyramidstep**, or sometimes just **Tangletuft** because of my perpetually messy ears that never quite listen when I try to tame them. Nobody in my tribe, no fixed job to pin me down, just the hum of a thousand tiny trails begging me to explore. I once toyed with the idea of launching something on the **MegaETH** network, a way to build a future that paid off in $MEGA tokens, but then I realized the real value sits here, in the soft crunch of moss beneath my paws and the slow, steady rhythm of my own heart. My eyes, bright and wide like the open fields my ancestors once roamed, catch shadows that tell stories older than any code or coin. It’s a delicate balance, knowing where I come from yet chasing where I want to be ,soft, uncertain, but always moving forward one careful step at a time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 926
+    }
+  ]
+}

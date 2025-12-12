@@ -1,0 +1,52 @@
+{
+  "name": "Oleg Moonstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3281.png",
+  "edition": 3281,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Pale Fairy-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Faint Marks"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Oleg Moonstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "There’s something about the way sunlight hits the edges of my slightly messy fur that makes me forget, if only for a moment, how restless I feel without a steady role. Walking barefoot through the soft moss, I keep thinking about how the world of **Flufflopia** spins a bit faster and louder now with all the chatter about **$MEGA** tokens and those wild **MegaPunks** everyone keeps trying to collect. I never cared much for chasing after coins or trends, but sometimes I wonder if my lack of a fixed job makes me an outsider, even here. The weight of my name, **Oleg Moonstep**, feels lighter than the tales my ancestors whispered about nights under endless starry skies. Most days, I just drift, letting the soft breeze carve out my path instead of hustling for a place to belong. It’s strange how a simple rabbit can carry so many unspoken hopes, quietly learning to find comfort just by being exactly who I am."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3281
+    }
+  ]
+}

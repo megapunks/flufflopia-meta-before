@@ -1,0 +1,52 @@
+{
+  "name": "Sven Driftleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2662.png",
+  "edition": 2662,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Starborn-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sven Driftleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That moment right before the sun blooms over the horizon, when everything feels like it's waiting to happen, is my favorite part of the day. The slight roughness of my fur catches the morning chill, reminding me I’m not some polished city-bunny. I’m **Sven Driftleaf**, with no tribe to tether me, roaming through lives in search of something that fills the quiet spaces in between. My clothes might be a bit worn, but they suit the easy, wandering rhythm I’ve made my own. Sometimes I wonder what my ancestors would make of this loose and drifting life - no fixed tribe or role to cling to, just me and whatever the day brings. Trading little favors for a handful of **ETH** here, a laugh or two there, I’m weaving a patchwork story that feels all mine. Some say I should settle, pick a city, a tribe, a title, but the truth is I like the unpredictability. It keeps my green eyes sharp and my spirit softer than the grass beneath my paws."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2662
+    }
+  ]
+}

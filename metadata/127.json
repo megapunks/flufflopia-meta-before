@@ -1,0 +1,52 @@
+{
+  "name": "Anke Hasenberg",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/127.png",
+  "edition": 127,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Anke Hasenberg"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the morning light hits my loose, slightly messy fur always makes me feel like I’m half-dreaming, caught somewhere between the quiet woods my ancestors once roamed and the vibrant pulse of the **MegaETH** network humming softly through **Anke Hasenberg’s** day. I often stare out, my simple jacket a little worn at the sleeves, thinking about the small exchanges carried on that digital web, how $MEGA slips from paw to paw like a secret handshake in the shadows. No fixed job ties me down, which means I drift through days with soft curiosity and a readiness to fold into whatever rhythm Flufflopia tosses my way. The eyes I catch in the mirror usually reflect more questions than answers, but maybe that’s what keeps me moving ,always wondering if somewhere in the noise, I’ll find a thread back to something solid, something mine."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 127
+    }
+  ]
+}

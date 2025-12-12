@@ -1,0 +1,52 @@
+{
+  "name": "An Jadeleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3928.png",
+  "edition": 3928,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "An Jadeleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Half of my whiskers still warm from the morning dew, I was already plotting to nab the juiciest patch of clover before the sun got too high. Around here, they call me **An Jadeleaf**, but sometimes I answer to **Fuzzy Foot**, a nickname earned from my slightly messy fur and the way I can disappear into the underbrush without a sound. Life in Flufflopia is a curious blend of freedom and restlessness, with no fixed job to pin me down, though that’s just how I like it. I’ve often wondered if this restless spirit echoes some forgotten tale from my ancestors ,wise rabbits who knew the dance of shadows and light long before the nets of **MegaETH** began weaving our world tighter.\n\nOn days like this, I’m reminded of how the old timers talk about those early **MegaPunks** ,bold explorers who stirred the pot of chance and value, making the forest glitter with stories and possibility. As I twitch my long ears, the faint scent of wild mint and a nearby campfire mingle, grounding me in the present, even as my thoughts drift. The dappled sunlight catches the emerald in my eyes just right, making it hard to decide whether I’m chasing the future or simply savoring the soft pulse of the moment."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3928
+    }
+  ]
+}

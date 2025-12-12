@@ -1,0 +1,52 @@
+{
+  "name": "Ren Towerlight",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4625.png",
+  "edition": 4625,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Starborn-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ren Towerlight"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That soft rustle in the grass makes me pause, eyes narrowing under the faint glow of twilight. Nobody told me being **Ren Towerlight** would mean tiptoeing through memories all the time ,memories of ancestors who hopped through vast wilds, not these crowded, humming streets. My fur's a bit messy today from the long walk, and my favorite faded jacket has a few scuffs, reminders of a city that feels both too loud and oddly full of quiet moments. I don’t quite belong to any tribe, but that’s okay; I float through Flufflopia’s patchwork communities like a whisper, a soft undefined shape among the sharp edges. Between odd jobs and tiny exchanges paid out in $MEGA, this city and the faint digital pulses of **MegaETH** keep me tethered enough to dream ,though sometimes I wonder if all these little networked nods will ever replace the warmth of a shared burrow."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4625
+    }
+  ]
+}

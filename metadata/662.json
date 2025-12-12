@@ -1,0 +1,52 @@
+{
+  "name": "Aya Dunehopper",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/662.png",
+  "edition": 662,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "The Dude-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "High Arch Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Aya Dunehopper"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filters through the tall, whispering grasses, casting dancing shadows on my fur that looks a little tousled from the morning’s adventures. Being **Aya Dunehopper** in the quiet corners of **Flufflopia** means carrying the soft weight of stories untold ,my lips twitch with a half-smile because everyone says my eyes hold the cautious gleam of those who remember the old legends, even if I never belonged to a formal tribe. Sometimes I wonder if the long hops of my ancestors are really just echoes under my paws, or if I’m simply weaving my own path without a map. The snug fit of my well-worn satchel, tied in a knot the elders call “the keeper’s loop,” reminds me I’m part of something bigger ,a network of friends who deal in whispers of **ETH** and dreams minted as rare as the elusive **$MEGA** tokens. It’s a curious dance, this life in Flufflopia, between the past’s quiet pull and the bright pulse of now."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 662
+    }
+  ]
+}

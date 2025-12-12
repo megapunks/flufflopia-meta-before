@@ -1,0 +1,52 @@
+{
+  "name": "Rui Jadeleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3428.png",
+  "edition": 3428,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rui Jadeleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The breeze tangled softly in my slightly messy fur as I leaned against the rough bark of an old willow, the sun dipping low enough to paint golden streaks across my green eyes. Lately, I’ve been drifting through days with no fixed job, no clear tribe to claim me, just the quiet hum of the **MegaETH** network in the background whenever I check for a small favor or a tiny bit of **ETH** to keep things running. Sometimes I catch myself wondering if my ancestors, who once thrived with purpose, would recognize this aimless soft spirit I’ve become, or if they’d laugh at how I wander Flufflopia with nothing but my wits and a worn scarf. There’s something freeing in the unknown, though tension curls quietly beneath my ease ,between the pull of past meaning and the strange joy of carving out my own path here."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3428
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Lily Riverview",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1743.png",
+  "edition": 1743,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dream Lady"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lily Riverview"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fingers twitch around the frayed edges of my hood, a relic from a neighbor who calls it the “whisper weave,” said to carry the soft secrets of old Flufflopia winds. The tangle of my fur, unruly as ever, matches the restless hum inside me. Sometimes that quiet shimmer in my amber eyes makes me wonder what trails my ancestors might have hopped through, before everything settled into this gentle, spineless rhythm of the now. I wander with no fixed job, though I’m well known enough to trade small favors or stories for a fraction of **ETH** in the town square, tucked just right between the clatter of the baker’s cart and the digital buzz of silent transactions on the **MegaETH** network. The funny part is knowing this rabbit, **Lily Riverview**, floats free, but never truly untethered from the old tales whispered by the winds and the warmth of each trusting gaze."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1743
+    }
+  ]
+}

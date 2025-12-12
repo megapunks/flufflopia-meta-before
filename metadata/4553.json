@@ -1,0 +1,52 @@
+{
+  "name": "Yuki Moonlantern",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4553.png",
+  "edition": 4553,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Yuki Moonlantern"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft flicker of the lantern light always calms the jittery parts of my mind, especially after chasing through tangled brambles or dodging the latest rainstorm in **Flufflopia**. These nights, with my slightly rumpled fur and those clear, curious eyes, I feel like I’m chasing shadows of ancestors who hopped through moonlit fields long before me. Sometimes I wonder if my restless spirit belongs to a tribe I never found or if it’s just the quiet hum of the **MegaETH** network that keeps whispering about histories written in codes and coins. No fixed job means I wander more than most, but it also means I gather stories and small tokens here and there, a few fractions of $MEGA traded for my latest curious finds. It’s funny how the world feels soft around the edges, but I carry a sharp, shimmering hope inside that maybe one day, these footsteps will stitch me into a story worth remembering."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4553
+    }
+  ]
+}

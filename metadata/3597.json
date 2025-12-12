@@ -1,0 +1,52 @@
+{
+  "name": "Hua Jadeleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3597.png",
+  "edition": 3597,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Hua Jadeleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The cool breeze fluffs my slightly messy fur as I watch golden sunlight scatter over the wild grass outside my small hut. Being **Hua Jadeleaf**, a soft-spoken wanderer without any fixed tribe, sometimes feels like walking a tightrope between belonging and freedom. I carry the quiet hum of my ancestors in my bones, but my thoughts are mostly tangled up with the next scattered jobs that keep me afloat. Today, my amber eyes linger a little longer on the distant shimmer of the **MegaETH** network’s ripple across the horizon, a reminder that even a rabbit like me can chase a spark of chance or luck in this ever-shifting world. Life in the edges of Flufflopia smooths out my restless edges, and though I’m not part of a tribe, I’m connected to something bigger  , just enough to keep dreaming."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3597
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "An Marketflop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3727.png",
+  "edition": 3727,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Starborn-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Aqua Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "An Marketflop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The light snoozes through my slightly messy fur as I curl up on the edge of an old wooden crate, waiting for the market to stir. The mornings in **Flufflopia** are never quite quiet, even for someone like me who drifts between gigs without a proper job. Sometimes I wonder if my ancestors ever imagined a world where deals got sealed in a blink over the **MegaETH** network, and here I am, just trying to keep my paws warm and my thoughts straight. My pale hazel eyes trace the line of bustling stalls, where coins jingle softly and stories float like dandelion fluff. The people here might not know my name, but **An Marketflop** keeps the rhythm of small trades and quiet exchanges alive, caught somewhere between yesterday’s traditions and tomorrow’s digital hum."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3727
+    }
+  ]
+}

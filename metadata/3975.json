@@ -1,0 +1,52 @@
+{
+  "name": "Jax Starboard",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3975.png",
+  "edition": 3975,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jax Starboard"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Tugging the edge of my tattered sweater feels almost like a secret handshake here in **Flufflopia** ,they call it the \"whisper of the meadow breeze,\" a little nod to those who understand the quiet stories in worn threads. Every patch I’ve stitched on carries some half-forgotten moment, something my ancestors might’ve chased beneath the lilac skies. My eyes, muted moss-green with a flicker of restless light, often catch the shimmer of the **MegaETH** network’s glint, reminding me that even without a fixed path, there’s a wild pulse of connection all around us. People say the soft glint in my gaze is like finding a rare **$MEGA** token hidden in plain sight ,unexpected but worth holding onto. I weave through the day without a fixed job, but my heart runs the code of curious wanderers, always syncing between old roots and new dreams."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3975
+    }
+  ]
+}

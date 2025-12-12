@@ -1,0 +1,52 @@
+{
+  "name": "Zen Comettail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2099.png",
+  "edition": 2099,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Aqua Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Zen Comettail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Whiskers twitching under the soft glow of Flufflopia’s twilight, the tangled tuft of fur atop my head always seems to catch stray petals drifting down from the blossom trees. Sometimes I wonder if my slightly messy fur is a sign, like an old whisper from those distant ancestors who once claimed the open fields beyond the city. Maybe that’s why I drift through the streets with no fixed job, just riding the gentle currents of the day, sniffing out small wonders others miss. They call this look \"cloud-carried fluff,\" and it suits me, the way my eyes catch every shimmer of the everyday magic hovering just beneath the surface.\n\nThe quiet hum of the **MegaETH** network pulses beneath the city’s rhythm, a steady beat like a heartbeat uniting scattered stories across Flufflopia. I’m Zen Comettail, just another soft soul in this maze of streets, weaving my little moments into the city’s ever-changing tapestry. I hold no tribe, no banner, just the quiet comfort that comes from watching how even the smallest pawsteps leave echoes in the world. Somewhere between a fleeting shadow and a fleeting sigh, I trace new stories, wondering how much of my past still hums beneath the delicate layers of now."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2099
+    }
+  ]
+}

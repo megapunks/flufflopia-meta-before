@@ -1,0 +1,52 @@
+{
+  "name": "Beta Hullrunner",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4534.png",
+  "edition": 4534,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Beta Hullrunner"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of my slightly messy fur catches the breeze as I hop along the mossy banks, my eyes catching the shimmer of the **MegaETH** network’s faint glow beneath the reeds. Sometimes it feels like carrying the weight of generations on my shoulders, even though I have no tribe to claim or tradition to guide me, just the endless hum of unknown city pulses far beyond Flufflopia’s tangled glades. I call it my quiet rebellion, dressing with a splash of wild colors and that old scarf passed down from some forgotten ancestor ,locals say it’s the \"Dawn Whisper,\" a sign of curiosity and restless paws. Though my path is not fixed, chasing crumbs of coded mysteries here and there, I hold tight to the hope that one day this scattered life will stitch itself into a story worth telling, one fold at a time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4534
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Oskar Waldpfote",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/6.png",
+  "edition": 6,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Street Ballad-Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Oskar Waldpfote"
+    },
+    {
+      "trait_type": "Story",
+      "value": "There’s a certain comfort in the way the early light filters through the tangled branches outside my little nook, casting shadows on my slightly messy fur and the faded jacket I found at a market stall once. Every morning in **Flufflopia** feels like a reset button, even if my day never quite script itself the same way twice. I might still be figuring out what to do with myself ,no fixed job keeps me wandering ,but there’s pride in that freedom. Somewhere deep inside, I trace the steps of distant kin who thrived on certainty and order. That legacy hums quietly while I navigate this softer, unpredictable life, a balance I keep tucked beneath my restless heart. The gentle buzz of the **MegaETH** network lights up whispers from the digital world, tempting me with new puzzles, like the sudden rise of $MEGA tokens or the quirky charm of **MegaPunks**, though I’m still learning whether those bits belong more to the past or my own tomorrow."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 6
+    }
+  ]
+}

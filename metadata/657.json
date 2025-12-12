@@ -1,0 +1,52 @@
+{
+  "name": "Dalia Dateburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/657.png",
+  "edition": 657,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Pale Fairy-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Faint Marks"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Dalia Dateburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way sunlight filters through the dappled leaves makes me forget for a moment just how tangled my thoughts feel. **Dalia Dateburrow**, they call me around here, just another soft outsider slipping between moments without a real home or tribe to claim. My fur has always been a little messy, probably because I’m too busy chasing after whatever odd job drifts my way to bother with daily grooming. Sometimes I catch myself wondering about the long line of ancestors who probably had a steadier place in the world, while I’m just trying to figure out how to keep my feet on the ground in **Flufflopia**’s ever-shifting hustle. It’s funny how I ended up tangled in this mix of old and new, especially when I peek at my worn leather satchel and think about that time I accidentally mined a tiny handful of **ETH** while fiddling with some forgotten tech owned by a group of **MegaPunks** collectors. Everything here buzzes with possibility, even if I never quite feel settled."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 657
+    }
+  ]
+}

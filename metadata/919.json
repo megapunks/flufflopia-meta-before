@@ -1,0 +1,52 @@
+{
+  "name": "Sami Evergreen",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/919.png",
+  "edition": 919,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Winter's Tale-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Classic Edge"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sami Evergreen"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Softly tangled tufts of fur catch the morning light as I sink into the rhythm of another restless day in Flufflopia. The quiet hum of the **MegaETH** network echoes in my mind while I wander through tangled fields, my thoughts flickering between chasing quick bursts of inspiration and the calm pull of memory. Some days, being **Sami Evergreen** means feeling the itch of no fixed job beneath my paws, but it’s the freedom to explore that keeps my amber eyes bright, even when the world feels a little out of sync. Flashes of my ancestors’ steady paws in the soil remind me I’m part of a gentle, unknown story stretching far beyond my soft fur and scattered hops ,an unspoken history that both grounds and unsettles me."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 919
+    }
+  ]
+}

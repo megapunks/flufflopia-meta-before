@@ -1,0 +1,52 @@
+{
+  "name": "Axel Signalflare",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4095.png",
+  "edition": 4095,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Street Ballad-Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Axel Signalflare"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun slipped just below the horizon as I traced the uneven stitches on my faded vest, the one old enough to carry whispers of my chaotic wanderings through Flufflopia’s dusty paths. Sometimes I imagine the ancestors of **Axel Signalflare** watching me from the shadows of time, shaking their heads at how I choose to drift without a settled name or tribe, but still somehow leave trails that hum like faint signals in the wind. My big eyes, the kind folks here call “twilight mirrors,” catch every glimmer from distant farms and marketplaces where the hum of the **MegaETH** network softly threads promises through small debts and daily exchanges. Call it luck or reckless charm, but every time I pick up a few fractions of $MEGA, I like to think the old **MegaPunks** are still smiling somewhere, throwing dice in my favor just when I need it most."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4095
+    }
+  ]
+}

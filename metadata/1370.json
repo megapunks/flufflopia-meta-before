@@ -1,0 +1,52 @@
+{
+  "name": "Quinn Signalfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1370.png",
+  "edition": 1370,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Quinn Signalfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Staring at my slightly messy white fur in the cracked mirror, I wonder how much of the restless energy in my eyes is inherited from my ancestors who once roamed the wilds beyond **Flufflopia**. There’s a bit of nervous excitement too, that buzz you get when you’re wandering around without a fixed plan, like today when I found an old flyer tucked under a rock about some underground art show. I’m **Quinn Signalfur**, and drifting between odd jobs comes with the territory when you don’t fit neatly into any one tribe. The soft gray scarf I borrowed from a friend today doesn’t just keep the chill off my neck but feels like a small armor against this bustling city's unpredictable pace. Sometimes I catch myself scrolling the **MegaETH** network, imagining a future where a token like **$MEGA** might turn my aimless curiosity into something more solid, but for now, I’m just chasing the next chance to put a splash of color into my life."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1370
+    }
+  ]
+}

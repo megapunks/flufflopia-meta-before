@@ -1,0 +1,52 @@
+{
+  "name": "Miko Alleyecho",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4591.png",
+  "edition": 4591,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Miko Alleyecho"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Every time the sun paints long shadows across the meadow, I find myself tangled up in thoughts about belonging and freedom. I’m **Miko Alleyecho**, not tied to any particular tribe or routine, just drifting through the soft grass and quiet woods, my slightly tousled fur catching the breeze as if it’s carried stories from some ancient root far beneath the soil. People tend to classify me as a dreamer, even though I juggle odd jobs just to scrape by. My hazel eyes catch the glitter of **Flufflopia’s** distant city gleaming beneath the clouds, where tech like the **MegaETH** network hums quietly in the background, the world spinning faster than any rabbit’s heart should.\n\nSome days, that patch of city light feels like a promise, a place where maybe I could finally ground the loose ends of a life without fixed purpose. Other days, the wildness inside me pulls back to the fields, reminding me of stories whispered by ancestors who never settled long-term in one place. I don’t wear shiny gear or earbuds like most urban rabbits; just a simple, worn scarf and my natural curiosity. Balancing the restless urge to wander with a small hope for connection keeps me moving ,and sometimes, when the breeze is just right, I catch myself smiling, realizing there’s beauty in the in-between."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4591
+    }
+  ]
+}

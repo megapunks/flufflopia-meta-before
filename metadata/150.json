@@ -1,0 +1,52 @@
+{
+  "name": "Kavya Petaltrail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/150.png",
+  "edition": 150,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Tiger's Eye- Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Punk Angle"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kavya Petaltrail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Even with my fur still slightly ruffled from a midday nap, I catch my reflection in the glass and smile at the soft, swirling flecks of amber that call to mind Flufflopia’s golden twilight. They say my eyes shimmer with the old forest’s whisper, a quiet nod to the wild roots my ancestors once marveled beneath. As **Kavya Petaltrail**, roaming without a fixed job feels just right ,no rush, no schedules, just moments shaped like gentle petals drifting on a stream. Sometimes I imagine trading a few spare **ETH** tokens for a neat little garden patch, but mostly, I’m chasing whatever catches my heart’s little flutter today. It’s said in our circles that those of us without a tribe carry a special kind of soft freedom, like a leaf on the wind, and honestly, I wouldn’t have it any other way."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 150
+    }
+  ]
+}

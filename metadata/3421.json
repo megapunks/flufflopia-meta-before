@@ -1,0 +1,52 @@
+{
+  "name": "Greta Bergpfote",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3421.png",
+  "edition": 3421,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Gothic Girl - Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Arch"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Greta Bergpfote"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filters through the mottled leaves above, casting uneven patches on my fur, a little tousled today thanks to chasing after some particularly spry dandelion seeds. Some friends call me **Greta “Twinkletoes” Bergpfote** because of the way I hop around without ever seeming to touch the ground too hard. This lightness feels like a little rebellion against the slow, methodical pace my ancestors once lived by, who burrowed deep and lived quietly underground. The world’s changed a lot since then, especially with the rise of **Flufflopia’s** bustling meadows where every creature seems to have their own quirky hustle. Sometimes I dream about dipping my paws into the digital mysteries shared among the grass blades, like those whispers about the **MegaETH** network and shiny $MEGA tokens, even if those bits of tech feel as distant as their old-time tales. Being a rabbit without a fixed job, I bounce through each day with curious eyes ,bright blue, some say ,and a heart that’s just a little restless chasing whatever comes next."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3421
+    }
+  ]
+}

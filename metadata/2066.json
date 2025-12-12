@@ -1,0 +1,52 @@
+{
+  "name": "Arne Stormburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2066.png",
+  "edition": 2066,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Arne Stormburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The wind tugged at the slightly messy fur around my ears as I crouched in the tall grass, watching the distant shapes of passing critters with half-closing eyes. It’s funny how being a wanderer, with no steady tribe or job to call my own, makes every day feel like a soft breeze of chance in **Flufflopia**. I’m **Arne Stormburrow**, always a bit adrift but never quite lost, and today the gentle hum of the **MegaETH** network buzzed faintly in the background, somewhere between the rustling leaves and the occasional snap of a twig. It’s like the city’s heartbeat hidden in the air, moving favors and small tokens of trust, a quiet reminder that even without a fixed role, I’m part of something bigger. My amber eyes flicked toward the horizon, thinking about ancestors who might have made their mark on the earth but probably never dreamed of such invisible threads holding us together. Sometimes it feels like I’m stitching moments into a long-term patchwork, finding my place one soft step at a time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2066
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+    "name": "Pascal Yara",
+    "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+    "image": "REPLACE_ME/8.png",
+    "edition": 8,
+    "attributes": [
+      {
+        "trait_type": "Background",
+        "value": "Fluffzerland"
+      },
+      {
+        "trait_type": "Tribe",
+        "value": "Kaze-Samurai"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Elegance"
+      },
+      {
+        "trait_type": "Skin",
+        "value": "Mable"
+      },
+      {
+        "trait_type": "Eyeball",
+        "value": "Dark Blue Eye"
+      },
+      {
+        "trait_type": "Eyeliner",
+        "value": "Deep Eye"
+      },
+      {
+        "trait_type": "Eyebrow",
+        "value": "No Brows"
+      },
+      {
+        "trait_type": "Accessory",
+        "value": "Pearl"
+      },
+      {
+        "trait_type": "Name",
+        "value": "Pascal Yara"
+      },
+      {
+        "trait_type": "Story",
+        "value": "Sunlight sifted through the leaves, casting dappled shadows on my fur, which was just a shade darker than pure white—a little uneven from digging holes in the garden this morning. I caught my gaze in a puddle and thought about how different life felt since I stepped away from any fixed job, trading the familiar rhythms of daily work for the unpredictable buzz of chasing small gigs around **Flufflopia**. It’s funny, because even though I bounce through days with no ties, sometimes I miss the steady hum of routine from my ancestors, the steady farmers of old. Still, with no tribe to call my own, it feels like I’m writing my own rules. Running errands, helping out, and sometimes slipping a few fractions of **$MEGA** in exchanges—those small trusted transfers over the **MegaETH** network make everything tick under the surface like the quiet beat of a heart. Every day feels like a question: what next? But that’s the thrill for **Rico Flitzler**, always a little restless, always looking ahead with those sharp eyes bright for the next small adventure or the quiet moment in between."
+      },
+    {
+      "trait_type": "Token ID",
+      "value": 8
+    }
+  ]
+}

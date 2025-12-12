@@ -1,0 +1,52 @@
+{
+  "name": "Echo ZeroG-flop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4056.png",
+  "edition": 4056,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Echo ZeroG-flop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the sunlight hits my fur makes it look like I’m cloaked in tiny stars, just the kind of shimmer the old tales from **Flufflopia** whispered about ,something they called \"moon-dusted fluff.\" Sometimes, I catch my reflection and wonder if I’m just a soft dream lost in the midday haze or something more. There’s a restless hum inside, like I’m always between worlds, not quite tethered to any tribe, no fixed job tying me down ,but that’s the weight of being **Echo ZeroG-flop**, a rabbit who floats between moments and possibilities. The worn patches on my jacket are badges of errant adventures, scars of curious quests on and off the dusty trails where the histories breathed. Nearby, a gentle buzz flows through the quiet air, hints of **MegaETH** network activity, like distant voices stitching silent promises across the horizon. I’m not sure what legacy I’m meant to carry, but for now, I keep hopping forward, chasing shadows and the soft glow of something just beyond reach."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4056
+    }
+  ]
+}

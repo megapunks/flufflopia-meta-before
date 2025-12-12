@@ -1,0 +1,52 @@
+{
+  "name": "Mico Waveburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2530.png",
+  "edition": 2530,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mico Waveburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Eyes still dusted with the early-morning glow, I traced the whorls of my slightly ragged fur ,the kind they call “cloud-drift fluff” here in **Flufflopia**, a nod to the soft chaos that mirrors our wild hearts. The fields beyond felt like a page unwritten, calling to the part of me that drifts between careful roots and restless hops. They say the old rabbits of my lineage could read the wind’s whispers, but I wonder if I’m just chasing echoes or carving out a new tune.\n\nEvery few moons, I hustle a handful of $MEGA tokens for a fresh sprig or a patch of warmth. No fixed job pins me down; I’m simply **Mico Waveburrow**, the wanderer with a messy fur-flap that locals joke about, saying it’s like a flag of stories yet told. Somewhere deep inside twitches the pull of belonging, but for now, I’m just me, folding the past and present quietly like a soft, living scroll. The **MegaETH network** hums in the background, a silent witness to every hop and heartbeat, keeping the tale secure even when my own thoughts scatter like leaves on a breeze."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2530
+    }
+  ]
+}

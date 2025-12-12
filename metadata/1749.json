@@ -1,0 +1,52 @@
+{
+  "name": "Ren Auroraflop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1749.png",
+  "edition": 1749,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Chili-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ren Auroraflop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the quiet crunch of leaves underfoot feels louder than the chatter in my head. My name is **Ren Auroraflop**, and my fur's a bit tousled today, probably from chasing impossible daydreams rather than rabbits or carrots. There’s no tribe that claims me, no fixed job to pin me down, but that’s how I like it ,floating through Flufflopia with a sort of gentle aimlessness, like a leaf caught in a breeze that remembers ancient winds but doesn’t cling to them. The faint glow in my eyes sometimes catches the soft screen of a device humming with **MegaETH** transactions nearby, reminders that real life here still hums quietly beneath the fluff. It’s a strange blend ,roots I never really knew and a future I’m still waking up to, both tangled up under the curve of my twitching nose."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1749
+    }
+  ]
+}

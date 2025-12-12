@@ -1,0 +1,52 @@
+{
+  "name": "Rui Harborwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3634.png",
+  "edition": 3634,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rui Harborwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight fractures through the leaves, casting a dappled pattern over my softly tousled fur, which the old folks in **Flufflopia** call my \"whispered storm\" look ,a name I secretly like because it captures how I often feel inside: a quiet chaos. I’m **Rui Harborwind**, without a tribe or a fixed job, drifting between odd jobs and the occasional favor while I try to sketch out more than just the maps people use to navigate our patchwork world. There’s a flicker of restlessness in me, the kind that doesn’t settle even when you’re carrying the light breeze in your emerald eyes. Sometimes I wonder if my ancestors ever felt this tethered to nowhere yet pulling towards everything. Yesterday I traded a few fractions of **$MEGA** for a handwoven scarf, an echo of my grandmother’s craft, reminding me that even with no declared tribe, threads of belonging might still be woven in, if only quietly. Someone joked that the **MegaETH** network remembers better than we ever could, and maybe that’s the kind of long-term security a wanderer like me can lean on."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3634
+    }
+  ]
+}

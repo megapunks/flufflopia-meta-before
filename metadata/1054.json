@@ -1,0 +1,52 @@
+{
+  "name": "Laila Desertwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1054.png",
+  "edition": 1054,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Laila Desertwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That moment when the sun hits just right, making my tawny fur flicker like flame, always pulls me back to those old tales of my ancestors roaming the wild dunes beyond **Flufflopia**. The soft glow of my fabric dress, woven with tiny golden threads ,what the elders call the \"Desert’s Whisper\" ,feels alive when I weave through the market stalls. No fixed job means my days float like clouds, sometimes filled with whimsical trades or small favors exchanged through the quiet hum of the **MegaETH** network. I catch myself wondering if being untethered makes me freer or if it just stirs a slow ache of belonging nowhere beyond these drifting feet. My eyes, a shade of hazel that often spark laughter, hold a mix of that restless hunger and the gentle hope I carry inside. Some say every rabbit in **Flufflopia** wears their wandering spirit like a crown, but for me, the real treasure is finding those fleeting moments where I am both the desert storm and its calm after."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1054
+    }
+  ]
+}

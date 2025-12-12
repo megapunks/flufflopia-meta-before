@@ -1,0 +1,52 @@
+{
+  "name": "Sasha Birchfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2910.png",
+  "edition": 2910,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Phantom-Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "No Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sasha Birchfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rumble of late morning chatter drifts through the open window as I tug my faded green scarf a little tighter around my neck, brushing a stray tuft of russet fur from my face. Being **Sasha Birchfur**, sometimes nicknamed **Rusty Whiskers** by the few friends who know me well, means enjoying the little unpredictables in everyday life, like a surprise rain shower or spotting a shiny new $MEGA token pop up on my wallet just when I need it. With no fixed job anchoring me down, I drift through the day at my own pace, always chasing something new, a fresh inspiration or that spark from the ancient stories my ancestors whispered beneath starry skies. Some days the quiet moments alone with my thoughts feel like a deep underground burrow, comforting but confining. Living here, navigating the gentle chaos of a life untethered yet full of possibilities, sometimes tugs at me ,but in Flufflopia, even a soft heart can wear the world quietly tough."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2910
+    }
+  ]
+}

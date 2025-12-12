@@ -1,0 +1,52 @@
+{
+  "name": "Sami Summitbun",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4295.png",
+  "edition": 4295,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Cappuccino-Playboy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Blocky Short"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sami Summitbun"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun warmed my slightly messy fur as I nibbled on a clover patch, imagining the soft hum of the **MegaETH** network carrying tiny promises between distant friends. I’m Sami Summitbun, and some days I wonder if the quiet life suits me or if I should chase a fixed path instead of this wandering one without a tribe or a job to call my own. My big brown eyes reflect that restless sparkle, the kind my ancestors might have seen as they settled in a world ruled by rhythm and routine. But I prefer the freedom, even if it means counting the few fractions of $MEGA that trickle in from tidbits shared by old acquaintances. It’s a delicate balance ,holding on to that flutter of belonging while savoring the unpredictable breeze of what comes next."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4295
+    }
+  ]
+}

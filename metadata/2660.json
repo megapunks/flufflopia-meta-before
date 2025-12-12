@@ -1,0 +1,52 @@
+{
+  "name": "Mika Seafoamtail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2660.png",
+  "edition": 2660,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mika Seafoamtail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds scattered the sunlight unevenly across the dusty path where I wandered, my fur catching stray rays in a way that made me look like I’d been dusted with flour. The world of **Flufflopia** moves fast enough for a rabbit without a fixed job to feel its rush keenly. No grand tribe claims me, but carrying the slight curl of my whiskers, I sometimes imagine the ancient rhythm of rabbit ancestors threading through my veins, pushing me toward paths less trodden. I tugged a loose thread from my worn sweater, the faded blue matching my eyes, and laughed quietly at how someone like **Mika Seafoamtail** could drift through the day with neither root nor role, yet somehow still feel anchored in small moments like this. Maybe it's the soft pull of the **MegaETH** network humming somewhere in the background, hinting that even wanderers can find a future knitted into the digital hum of this world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2660
+    }
+  ]
+}

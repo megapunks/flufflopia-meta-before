@@ -1,0 +1,52 @@
+{
+  "name": "Pixel Starboard",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4115.png",
+  "edition": 4115,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sailor Fuko girl- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Pixel Starboard"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Leaves crunch beneath my paws as I wander the outskirts of **Flufflopia**, where the city’s glow fades into soft shadows. The sunlight catches my slightly messy fur, a little reminder that I’m no glossy showstopper, just a rabbit figuring things out without a fixed path. Sometimes I wonder if the distant tales from the warren my ancestors once knew echo in my restless heart or if it's just me, chasing tiny mysteries that only the soft rustle of leaves can answer. Being **Pixel Starboard** in this big world means juggling moments of quiet and bursts of curiosity, with no tribe to rely on but a silent sense of freedom I’ve wrapped around me like the loose scarf I always wear.\n\nMost days, I drift through the bustling fluffs and fluffettes, eyes catching the playful glints of token traders chatting about **ETH** or some rare **MegaPunks** art somebody nabbed last night. It’s strange how the whole crypto buzz edges into our lives like a distant murmur, far from the rhythms I grew up with but still oddly grounding. Walking back through the city lights, the weight of no fixed job but endless possibilities sits light on my shoulders, reminding me that maybe my story doesn’t need a map, just a heartbeat steady enough to keep moving forward."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4115
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Halo Nightport",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4011.png",
+  "edition": 4011,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Halo Nightport"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft scruff around my ears still catches the morning light just right, even after a restless night spent twisting through thoughts that never seem to settle. Sometimes I wonder what it'd be like to have a fixed path, but being **Halo Nightport**, a wanderer in **Flufflopia**, I’ve grown used to the uneven rhythm of days with no set job. The way my paws shuffle through the dirt trails echoes a promise I quietly keep to myself ,the small hope of finding something solid to hold on to, something more than just drifting on the breeze. With eyes tinged faintly like dusk, I feel a pull toward the stories whispered by old roots beneath the ground, reminders that my ancestors never stayed in one burrow for long either. Sometimes the rhythm of **MegaETH** transactions flickers in the back of my mind, a digital current threading through our quiet world, hinting that change always hums beneath calm surfaces. It’s funny, knowing both the old and the new tug at me, and all I can do is keep moving forward, a bit unsure, but never lost."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4011
+    }
+  ]
+}

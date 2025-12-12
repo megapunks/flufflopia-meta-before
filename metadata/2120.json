@@ -1,0 +1,52 @@
+{
+  "name": "Luc Marceau",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2120.png",
+  "edition": 2120,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kira Kira- Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Luc Marceau"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds skimming over the grassy knoll make me think about how different life is now from the old tales my great-grandfather used to tell, those stories of burrows deep beneath the ancient oaks. My slightly crooked ears twitch as the wind cools the afternoon, and I adjust the frayed scarf I keep wrapped around my neck. Being **Luc Marceau**, a rabbit without a tribe in Flufflopia, means I’m free to wander and work odd jobs wherever I find my footing. I’m not bound to any one patch of earth, but that restless freedom sometimes feels like a quiet tug between belonging and drifting. The coins jingling in my pocket are just a few fractions of $MEGA earned here and there, digital trades on the **MegaETH** network that keep Flufflopia humming gently in the background, a pulse I barely even think about anymore. There’s a certain charm to roaming unclaimed paths, but some days, I catch myself wondering if that old tribal rhythm still calls beneath my soft fur."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2120
+    }
+  ]
+}

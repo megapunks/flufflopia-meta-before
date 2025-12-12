@@ -1,0 +1,52 @@
+{
+  "name": "Kiran Rickshawtail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/580.png",
+  "edition": 580,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kiran Rickshawtail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fur tousled from chasing the spring breeze across the meadow, I pull my worn jacket tighter and wonder if today’s luck will be any different. Being **Kiran Rickshawtail** means never quite settling into one role, just drifting from one little job to the next in this tangled world of Flufflopia. My amber eyes catch the faint shimmer of a distant screen buzzing with MegaETH whispers ,reminders that even here, in my quiet corner, the city's pulse never truly stops. Sometimes I feel the weight of my ancestors in my twitching nose and restless feet, like a soft call I can’t quite follow, but for now, I keep moving forward, hoping the next turn brings something worth holding onto."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 580
+    }
+  ]
+}

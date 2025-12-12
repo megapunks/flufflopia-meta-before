@@ -1,0 +1,52 @@
+{
+  "name": "Robin Creekfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4323.png",
+  "edition": 4323,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Street Ballad-Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Creekfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Wandering through the dappled shadows of Flufflopia's ancient oaks, the soft twitch of my whiskers blends with the rustling leaves, a quiet rhythm older than the tales my ancestors whispered on chilly nights. The faint gleam in my eyes, a curious shade folks call “sky-gleam,” often invites smiles or glances, as if I carry a spark from those old woodlands deep inside me. Without a fixed job, the world feels wide and free, though sometimes the pull between chasing fleeting shadows and seeking something steady gnaws at me quietly. Everyone knows **Robin Creekfur** for this gentle restlessness tucked beneath my cinnamon-colored fur, which the elders say is “like dawn’s first ember.” Often, I find myself tracing the edges of the **MegaETH** network, seeing how the dance of tokens like **$MEGA** might weave into Flufflopia’s slow heartbeat, but for now, the open fields and whispering winds hold the deepest song of home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4323
+    }
+  ]
+}

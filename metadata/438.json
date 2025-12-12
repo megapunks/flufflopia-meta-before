@@ -1,0 +1,52 @@
+{
+  "name": "Neel Riverjump",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/438.png",
+  "edition": 438,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Voidrunner-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Neel Riverjump"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes when the sun turns the meadow gold, I catch myself staring at the tips of my slightly messy fur and wondering how it got this way ,untamed like my steps through the tall grass. In **Flufflopia**, where no rabbit sticks to one calling, being **Neel Riverjump** means drifting between moments, never quite settled but always curious. I don’t belong to any tribe, and maybe that’s the charm or the ache ,no legacy driving me simply my own soft choices. Today, I found an old coin tangled in the roots below a willow, a faint shimmer from the edge that whispered stories of ancestors whose paths wove into the distant streams I dream about when the breeze carries a quiet hum from the **MegaETH** network far beyond our hills. What feels like wandering might just be the way I find home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 438
+    }
+  ]
+}

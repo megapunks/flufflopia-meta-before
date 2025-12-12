@@ -1,0 +1,52 @@
+{
+  "name": "Mira Riverjump",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/484.png",
+  "edition": 484,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mira Riverjump"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight flickers on the slight waves by the riverbank where I, **Mira Riverjump**, sit tangled in my own thoughts. It's funny how my soft, dusty grey fur often gets dusty from chasing small adventures through the wild grasses, yet something inside me craves more than just empty wanderings. There's a quiet pull toward remembering the rhythm my ancestors once felt, a subtle echo that wakes with every breeze. Even if I drift through life with no fixed role, no tribe to call my own, I carry my story with me gently, stitched in the way my amber eyes catch the light or how I skim the surface of daily joys. The hum of the **MegaETH** network is never far, whispering about small trades and promises in the air that feels like home now, even when nostalgia tugs at the edges of my soft heart.\n\nSometimes I catch myself wondering if those daring **MegaPunks** would see the same freedom I do ,a life without walls or scripts, just the pulse of the present and the quiet hopes I stack like stones beside the river. I wear my light brown jacket with a little hole at the sleeve from a long-ago scuffle; it’s my unofficial badge of living without certainty but with plenty of charm. Being untied, just a rabbit among endless possibilities, is part of the dance that keeps me moving, leaping over doubts and into whatever comes next. Maybe that’s enough. Maybe that’s exactly who I’m meant to be."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 484
+    }
+  ]
+}

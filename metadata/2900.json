@@ -1,0 +1,52 @@
+{
+  "name": "Ren Northwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2900.png",
+  "edition": 2900,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ren Northwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun filtered softly through the fluttering leaves, casting warm patches on my worn jacket and the faintly chipped wooden sign I carry around. Sometimes I wonder if my slightly crooked whisker twitch betrays the restless adventure spirit simmering beneath my otherwise easygoing exterior. Out here in the quiet fields of **Flufflopia**, time feels slower, but the stories swirling in my mind race ahead like the old trails my ancestors once raced to protect. I’m just **Ren Northwind**, a wanderer without a tribe or steady job, but the way my eyes catch glimmers of the morning dew makes me feel part of something bigger. The world hums quietly, even with those whispers about the **MegaETH** network and shiny **$MEGA** tokens ,things I don’t fully understand but know will shape tomorrow’s fields in ways I can’t predict. Maybe that’s okay; for now, I’ll keep my soft paws steady and keep chasing the horizon that’s always just out of reach."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2900
+    }
+  ]
+}

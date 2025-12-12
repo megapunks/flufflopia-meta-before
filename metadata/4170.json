@@ -1,0 +1,52 @@
+{
+  "name": "Vega Orbitwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4170.png",
+  "edition": 4170,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Vega Orbitwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes my fur catches the wind just right, and someone calls it my \"dance of moonlight threads,\" a nod to the old Flufflopian tales whispered by ancestors who believed rabbits carried the stars in their steps. Being **Vega Orbitwhisker**, I float through quiet meadows and bustling market corners without a fixed role, but the world seems to recognize a little spark in me ,maybe because I gaze up at the flickering network of **MegaETH** nodes that hum beneath our feet, stitching the city’s heart. My slightly scruffy ears twitch when I think about how hard it is to stay untethered in a place that wants you to settle, trade $MEGA for a name and a title. Yet, here I am, savoring the gentle chaos of unmarked paths and soft shadows that shape who I really am."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4170
+    }
+  ]
+}

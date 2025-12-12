@@ -1,0 +1,52 @@
+{
+  "name": "Elin Northwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/437.png",
+  "edition": 437,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Street Ballad-Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Elin Northwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft weight of the worn knit scarf around my neck reminds me of chilly mornings spent wandering through the fields just beyond **Flufflopia**, where the wind carries echoes of ancestors who never quite settled. My coat is a little rumpled from the day’s travels but still holds a hint of the sky’s fading blue. It’s funny how being a rabbit without a fixed job leaves so much room for wondering what comes next, even when the rustle of leaves underfoot and the warm glow of the sunset feel like they could stretch forever. Sometimes I think about how our small deals and quiet support all thread through the **MegaETH** network like invisible roots, keeping the community alive even when it feels like I’m just following my own scattered path. **Elin Northwind** is just a soft name on a loose map, but these gentle moments keep me tied to something bigger, even if I’m not sure exactly what that is yet."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 437
+    }
+  ]
+}

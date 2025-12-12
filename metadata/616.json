@@ -1,0 +1,52 @@
+{
+  "name": "Rohan Rickshawtail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/616.png",
+  "edition": 616,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rohan Rickshawtail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "There’s something about the way my whiskers twitch in the crisp morning air that reminds me I’m still just a rabbit at heart, even if my days are filled with navigating the colorful chaos of Flufflopia’s winding paths. The sun casts a soft glow on my slightly messy fur, golden like the old tales of my ancestors who once roamed wild fields without care. I’m **Rohan Rickshawtail**, drifting without a fixed job but rich in stories no one else scrambles to tell. Today, my worn leather satchel, a little frayed at the edges, feels heavier than usual with dreams and small worries ,it’s the quiet weight of wondering if I’m chasing the right carrots in this city of endless turns. Occasionally, folks mention the buzzing talk of the **MegaETH** network, as if some invisible thread weaves through our lives, but I only nod, keeping my paws firmly on the ground and my gaze on the next patch of clover, the next small hope growing wild and free."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 616
+    }
+  ]
+}

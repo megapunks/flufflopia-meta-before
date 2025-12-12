@@ -1,0 +1,52 @@
+{
+  "name": "Drift Astropad",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4843.png",
+  "edition": 4843,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Drift Astropad"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft weight of twilight kisses the edges of my worn jacket as I watch the sky blur into shades of lavender, feeling the quiet hum of the **MegaETH** network syncing nearby. My fur, tangled just enough to remind me it’s real, brushes against my worn satchel stuffed with scattered doodles and faded maps of imagined adventures. The name **Drift Astropad** feels a bit like a mask sometimes, soft and undefined like the no-fixed-job life I wander through ,never quite settled, but always curious. Most days I trade stories with passing travelers who joke about the old rabbit clans from dusty scrolls, tales I barely remember but carry in the back of my mind like a secret pulse beneath the casual rhythm of this floating city. It’s strange how all that history weaves quietly into the now, even if my path never truly ties me back to a tribe or a home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4843
+    }
+  ]
+}

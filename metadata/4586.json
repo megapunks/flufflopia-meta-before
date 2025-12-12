@@ -1,0 +1,52 @@
+{
+  "name": "Yori Subwaybun",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4586.png",
+  "edition": 4586,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Winter's Tale-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Classic Edge"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Yori Subwaybun"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds shifted as I nibbled on a patch of clover, my pale grey fur catching dappled sunlight that danced around my twitching whiskers. It’s funny how a simple moment in the field can turn tangled thoughts into clear little paths. No tribe claims me, no titles or badges to wear at the city gates, yet I’m still **Yori Subwaybun**, a soft wanderer with a restless heart. I like to imagine my ancestors once thumped through wild woods, but me, I drift between quiet spaces and buzzing street corners, letting the subtle hum of the **MegaETH** network blend into my day. Someone might call it a city, but I just see it as the noisy nest where I float from one small gig to the next, hoping to stack a bit of **$MEGA** here and there without losing the spark of freedom that makes me feel alive. Sometimes I wonder if I’m meant for more or if being unanchored is the real home I never realized I needed."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4586
+    }
+  ]
+}

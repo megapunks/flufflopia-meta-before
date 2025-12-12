@@ -1,0 +1,52 @@
+{
+  "name": "Kiran Ghatwalker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/269.png",
+  "edition": 269,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sailor Fuko girl- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kiran Ghatwalker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fingers twitching with the urge to scratch an itch no one else can see, I shuffle through the morning haze, ears twitching like faint signals from a distant past. Being **Kiran Ghatwalker** means balancing a coat of soft, slightly messy fur with a mind that drifts between now and the whispers of our ancestors ,those who knew the trails before the age of **MegaETH** quiet payments and digital bustle. I don't belong to any tribe, but that casual freedom sometimes weighs heavier than any badge. The cracked leather satchel slung over one shoulder holds today's quiet treasures, odd little favors traded for a few fractions of **ETH** or a smile. Sometimes, I wonder if the soft thrum of the network in the background is what keeps me tethered as I roam, a rabbit caught between worlds, always searching for a place where the past and present fold softly together."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 269
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Xia Marketflop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3824.png",
+  "edition": 3824,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "The Dude-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "High Arch Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Xia Marketflop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun spilled golden light across the cluttered windowsill where I sat, flicking a loose thread on my worn jacket. That jacket, with its slightly messy fur patch sewn over a hole, was a quiet reminder of mornings spent chasing fleeting chances in **Flufflopia**’s bustling outskirts. Sometimes I wonder if the restless twitch of my whiskers carries echoes of a past I never knew, like whispers of those long-gone wanderers who braved uncharted fields. Walking through crowds that revolve around the latest excitement on **MegaETH**, I feel a little out of sync while still somehow part of it all. I don’t have a fixed job or a clear tribe, but those wandering days bring a freedom and a strange kind of hope, even if I’m only just learning what to do with it."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3824
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Aiden Riverview",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1630.png",
+  "edition": 1630,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Aiden Riverview"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the soft rustle of leaves feels louder than a hundred cheers when I’m out here, alone with my thoughts. My slightly tousled fur, which the old Flufflopian saying calls “the wind’s whisper,” always catches tiny glimpses of sunlight in just the right way, making me feel like I’m part of a secret story the woods have been telling for centuries. Being **Aiden Riverview** means carrying a quiet ease through the day, even when I’m unsure where the next moment will take me without a fixed path or job to anchor my pace. That uncertainty hums softly beneath everything I do, though I take pride in how the little digital coins of **$MEGA** and the hidden nods of the **MegaETH** network ripple behind all the small favors and exchanges I make, like invisible links binding the soft heart of the city’s pulse to mine. Sometimes I wonder what my ancestors would say about this life that slips like gentle water through paws that refuse to choose just one stream."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1630
+    }
+  ]
+}

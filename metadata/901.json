@@ -1,0 +1,52 @@
+{
+  "name": "Elin Stormburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/901.png",
+  "edition": 901,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Elin Stormburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft brush of the twilight breeze against my slightly tousled fur always makes me feel like I'm caught between worlds ,part of the quiet rhythms of **Flufflopia**, yet always drifting with a restless heart. Sometimes I catch my reflection in the river's shimmer and wonder if these wide, curious eyes still carry a whisper of the wild courage my ancestors once had. No tribe claims me, no fixed job defines me ,I’m simply **Elin Stormburrow**, a softly wandering soul who thrives on chance and quiet moments. Most days, I follow the gentle pulse of the **MegaETH** network humming softly beneath the city’s surface, where small gestures of trust flow faster than the river currents, knitting unseen connections that give Flufflopia its gentle magic. The phrase elders call the look in my eyes captures it perfectly: “gleam of the soft moon’s first whisper,” a delicate light for a life lived between the dust of past legends and the soft glow of now."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 901
+    }
+  ]
+}

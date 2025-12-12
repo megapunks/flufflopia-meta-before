@@ -1,0 +1,52 @@
+{
+  "name": "Elsa Whitesummit",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2903.png",
+  "edition": 2903,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Elsa Whitesummit"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of my slightly messy fur feels oddly comforting on a cool morning as I trace the winding paths of **Flufflopia**, where no two days ever really repeat. I’m not tied down to any job or tribe, drifting more like a cloud than a rabbit with a plan, yet there’s a quiet joy in that freedom. Sometimes I wonder if my ancestors, who once thrived on careful routines in the dense woods, would think I’m wasting time or just learning a new kind of rhythm. My pale eyes catch glimmers of sunlight dancing through the leaves, reminding me life’s too short to worry about fitting in. Every now and then, a tiny transaction hums through the **MegaETH** network, something small I sent to a friend for a late-night cup of carrot tea. It’s these little threads connecting me to others that make this loose, floating path feel like home for **Elsa Whitesummit** ,a rabbit without chains but full of quiet promise."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2903
+    }
+  ]
+}

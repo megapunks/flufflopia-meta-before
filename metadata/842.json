@@ -1,0 +1,52 @@
+{
+  "name": "Reem Lotuswhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/842.png",
+  "edition": 842,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Reem Lotuswhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That moment when the breeze teases my silver fur and I catch a flash of my reflection in the bubbling brook always feels like a secret nod from my ancestors, even though I never claimed a tribe. Somewhere deep inside, the quiet pride of **Reem Lotuswhisker** stirs, brushing against my soft, slightly patched-up cloak stitched in the old Flufflopian way ,what the elders called \"woven whispers,\" like stories carried on gentle winds. Each day I wander this sprawling world without a fixed job, trading little favors and rare herbs for a few fractions of **ETH** that barely keep me hopping. Sometimes the weight of belonging nowhere but everywhere presses on me, yet I remind myself that this freedom carries its own kind of magic ,the kind encrypted in the endless hum of **MegaETH**, silently recording my little legacies, so even if I forget, the world won’t."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 842
+    }
+  ]
+}

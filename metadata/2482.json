@@ -1,0 +1,52 @@
+{
+  "name": "Anja Northwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2482.png",
+  "edition": 2482,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Voidrunner-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Anja Northwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft fur on my ears fluffs up whenever a breeze from the north sneaks through the cracks of my little wooden nook. It’s funny how those small shivers make me think about where I came from, even though **Anja Northwind** has no real tribe to claim, no definite place to call home. Sometimes I feel like a wanderer caught between the past and whatever tomorrow might bring. Today, the light caught just right on my keen eyes, and I spotted a few drifting bits of dust that might have been overlooked by anyone not paying attention, but they reminded me of the tiny trails life leaves behind ,like faint traces on the **MegaETH** network passing through the city unseen. I don’t have a fixed job, no daily grind anchoring me, so I move with the day, cushioned by the soft grey fur I often smooth back with my hands, feeling that quiet blend of freedom and the subtle ache of missing something undefined. This gap between who I am and where I’m going is no tribe line or city wall ,it’s something softer, more fluid, like the threads woven invisibly beneath the surface of every place I pass through."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2482
+    }
+  ]
+}

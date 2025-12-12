@@ -1,0 +1,52 @@
+{
+  "name": "Noor Goldenfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/840.png",
+  "edition": 840,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Noor Goldenfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The warm sunlight catches in my soft ears, making my golden fur glow like a whisper of an old legend from Flufflopia’s dawn. Sometimes I catch myself wondering if the spirits of our ancestors look down on us, curious how a wanderer without a tribe like me fits into this bustling meadow. Most days, I am just **Noor Goldenfur**, wandering through the thicket with a small satchel full of wildflowers and a few tokens earned through strange jobs  , the whispered dealings on the **MegaETH** network still strange but fascinating to a simple soul like mine. My eyes, sharp and fluttering like a moth’s in the twilight, watch the horizon. I’ve heard the elders speak of the “Sunbeam Spirit,” a phrase folk use in Flufflopia to describe someone who carries a quiet, stubborn light inside regardless of the shadows ,maybe that’s me, always chasing that glow even when home feels like a question rather than a place."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 840
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Léa Lambert",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2319.png",
+  "edition": 2319,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Starborn-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Manga Girl"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Léa Lambert"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun felt warm through my soft, slightly messy fur as I crossed the creek near the old oak tree. My eyes caught the shimmer of water, and for a second I forgot I was **Léa Lambert**, a wanderer without a fixed home in this sprawling, ever-changing land. People talk about roots and tribes, but I’m more like a leaf blown by the breeze ,free yet anchored by memories. Sometimes I think about ancestors who probably settled in places like the edges of **Flufflopia** long before things here buzzed with the quiet hum of **MegaETH** transactions and the curious legends of the **MegaPunks**. It’s a strange comfort knowing those digital pioneers helped shape this world between grass blades and data streams. My favorite worn jacket, just a little too big for my frame, keeps me warm and grounded while I figure out what comes next ,without any promises but plenty of hopes."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2319
+    }
+  ]
+}

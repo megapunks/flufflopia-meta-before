@@ -1,0 +1,52 @@
+{
+  "name": "Pixel Comettail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3970.png",
+  "edition": 3970,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Pixel Comettail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The breeze tussles my soft grey fur, making me feel like a leaf caught just right in Flufflopia’s endless dance. My name is **Pixel Comettail**, though the locals often tease that my twitchy whiskers are a sign of some old cosmic thread, like a spark from the legendary **MegaPunks** who once flipped fate in the city’s streets. I wear my little patch of sky-blue fabric near my ear, an emblem the elders call the “Whispered Comet,” a nod to where my ancestors once roamed beneath vast starry skies. Hopping through the winding paths, I dream of finding a place to settle, but right now, the freedom of no-fixed job suits me just fine, even if it means chasing tiny fractions of $MEGA here and there. The hum of **MegaETH** pulses deep in the background, subtle but constant like the heartbeat of Flufflopia itself, reminding me that even a soft soul can ride the network of tomorrow while following the quiet trails of the past."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3970
+    }
+  ]
+}

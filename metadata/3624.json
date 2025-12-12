@@ -1,0 +1,52 @@
+{
+  "name": "Jie Dragonstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3624.png",
+  "edition": 3624,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jie Dragonstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rumble of the city felt familiar beneath my paws even as my mind wandered. Between the slight messiness of my fur and the careful way I patched up this worn jacket, there’s a quiet kind of resilience that’s become part of **Jie Dragonstep**. Not having a fixed job means mornings stretch long with possibility but evenings sometimes stretch lonelier. Flufflopia’s pace is slow, though, like an old dance I never quite mastered but keep trying anyway. I remember whispers from the past, about distant kin who moved with certainty, but me ,I’m more a piece flowing through the currents of this place, hoping to find a rhythm of my own. Today, I caught wind of a small café that accepts payment in a few fractions of **ETH**, which feels like a strange but welcome nod to this digital dance everyone tacitly joins. It’s silly to think about ancestors when the next meal is so immediate, but maybe that’s the trick ,building little bridges from then to now, one soft step at a time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3624
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Akira Arcadewhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4758.png",
+  "edition": 4758,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Chili-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Akira Arcadewhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes when the rain taps softly on the window, I find myself staring at the worn collar of my coat, feeling the weight of days spent chasing odd jobs across the quiet fields of **Flufflopia**. My fur is a little messy today, probably from running through thickets that refuse to give way, but it hides the tiredness I’d rather not show. There’s an odd comfort in knowing how the world hums behind the scenes ,like the quiet pulse of the **MegaETH** network that subtly threads through every small deal or kindly favor I trade, even if I’m just a rabbit without a permanent role. I’ve never claimed a tribe, which sometimes makes me feel untethered, but also free ,almost like I’m a whisper drifting between histories, carrying a flicker of something old and hopeful in my soft, uncertain heart."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4758
+    }
+  ]
+}

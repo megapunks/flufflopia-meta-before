@@ -1,0 +1,52 @@
+{
+  "name": "Éloise Marceau",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1808.png",
+  "edition": 1808,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Rich Kid-PlayBoy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Long Curve"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Éloise Marceau"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the sun hit my fuzzy ears today made me stop and appreciate the small things in **Flufflopia**, even if I don’t have a clear path like others. My name’s **Éloise Marceau**, and most days I drift between jobs, never quite tied down but always curious. The soft brown of my fur is a little messy, like the thoughts bouncing in my head when I wonder if my ancestors hopped somewhere grander or just jumped along like me. Sometimes I feel like an outsider without a tribe, but there’s comfort in that too ,no borders on where I can go or who I can be. I heard once that some old **MegaPunks** founders might have smiled at someone like me, a gambler with no fixed role, ready to flip the cards when life demands. Maybe tomorrow I’ll find myself rooted somewhere, or maybe just another step down the tangled path of being unapologetically uncertain."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1808
+    }
+  ]
+}

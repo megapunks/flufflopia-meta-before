@@ -1,0 +1,52 @@
+{
+  "name": "Yuri Snowburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3191.png",
+  "edition": 3191,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Yuri Snowburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Dirt under my paws and a crooked leaf caught in the tuft of my left ear remind me just how rushed mornings can get when you don’t have a fixed job like the rest of the bunnies in **Flufflopia**. I’m **Yuri Snowburrow**, and juggling small gigs around the meadow feels more like chasing shadows than earning a steady carrot stash. My grey fur is a little messier than usual after yesterday’s rain, but somehow those messy bits make me feel less like I’m losing something from my past and more like I’m shaping something new for myself. I often wonder if the ancestors who once lived in deep tunnels felt this same mix of uncertainty and hope while skimming the edges of their worlds. When I finally tune out the chatter of the crowded market, a small message pops up on my old pebble device  , some talk about a new project on the **MegaETH** network. Maybe tomorrow I’ll give that a try. For now, the soft breeze and the sun on my back are all the company I need."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3191
+    }
+  ]
+}

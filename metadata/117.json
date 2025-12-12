@@ -1,0 +1,52 @@
+{
+  "name": "Robin Waldpfote",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/117.png",
+  "edition": 117,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Waldpfote"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filters softly through the leaves as I sit by the creek, my slightly messy fur catching the warmth while my bright eyes scan the shifting ripples. Being **Robin Waldpfote**, without a fixed tribe or job, means my days drift between small tasks and quiet moments, like this one. There’s a gentle pull in me though, a tug where roots of an unspoken past brush against the present; sometimes I wonder if those old stories ever managed to flow through the veins of this world as naturally as the **MegaETH** network pulses beneath our feet. I’ve learned that even without a clear place, the small kindnesses paid in tiny fractions of **ETH** can weave threads of life just as strong as any ancient kinship.\n\nI tug my simple cloth jacket tighter around my shoulders; it’s a bit worn but carries the marks of long walks and open skies. No grand titles or flashy tokens define me here, just my own quiet rhythm. There is a softness to this drifting, an untethered freedom that feels both like a gift and a challenge. When the evening shadows stretch longer, I’ll follow the cool breeze back toward the glowing points of the nearby village, where stories hum and soft laughter brushes the air like a shared secret. Sometimes, being not quite attached lets me see the small wonders others might overlook ,after all, life in **Flufflopia** is as much about the gentle moments as the loud adventures."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 117
+    }
+  ]
+}

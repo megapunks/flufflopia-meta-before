@@ -1,0 +1,52 @@
+{
+  "name": "Mira Glacierstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2418.png",
+  "edition": 2418,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Manga Girl"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mira Glacierstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Wiggling my nose at the soft breeze, I felt the familiar tangle of mismatched thoughts brewing in my mind. The fur along my ears, often called the \"silver whispers\" in **Flufflopia**, caught the light just right today, reminding me of old tales spun by ancestors long forgotten. I wasn’t rooted to a tribe, which made gatherings feel both freeing and lonely at once. My reflection in the puddle was a little scruffy but earnest, like someone who’d wandered far enough without a map. As **Mira Glacierstep**, I’d found that no fixed job suited the courage I carried ,a wanderer’s heart fueled by stories whispered through the leaves and the soft crackle of **MegaETH** transactions some called the lifeblood of our glimmering city’s new pulse. Still, some days the weight of not belonging felt heavier than the softest moonlight carpeted beneath my feet. Yet the promise of discovering somewhere I truly fit kept my paws moving across the quiet, shimmering dawn."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2418
+    }
+  ]
+}

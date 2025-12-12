@@ -1,0 +1,52 @@
+{
+  "name": "Alex Rivière",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2304.png",
+  "edition": 2304,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Marinie Quinn- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Joker"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Alex Rivière"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds drift slowly past the faded blue scarf around my neck while my paws dig into the soft earth beneath the orchard’s oldest tree. The fur on my ears is a bit tousled from the breeze, but those quiet moments make me feel rooted, unlike the restless pace of the bustling markets where whispers of the **MegaETH** network can be heard in every hushed transaction. It’s strange how the world flips between ancient rhythms and this pulse of modern promises. Though I don’t belong to a tribe, sometimes I catch myself wondering about the long-term legacy I’m weaving with each hop and pause. I’ve got no fixed job and no grand title, just the small freedom of figuring it all out under dappled sunlight, surrounded by the mix of fluttering leaves and soft footsteps that feel like a secret song of **Alex Rivière** moving through Flufflopia’s ever-shifting tale."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2304
+    }
+  ]
+}

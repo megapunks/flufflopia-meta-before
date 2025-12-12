@@ -1,0 +1,52 @@
+{
+  "name": "Hua Harborwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3469.png",
+  "edition": 3469,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Chili-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Hua Harborwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The wind tangled through the soft patch of fur behind my ears as I squinted at the faint outlines of distant hills beyond the meadow. Sometimes I catch myself wondering if any of my ancestors ever imagined a day when they'd rely on a few fractions of **ETH** to trade stories or borrow an extra radish seed. It’s funny how life shifts ,one minute you’re just a wanderer with no fixed place to call home like me, **Hua Harborwind**, and the next you’re part of a quiet rhythm that hums with the subtle pulse of the **MegaETH** network beneath our paws. I’m no expert racer or trader; really, I just drift from one little job to another, trying to keep my worn boots clean and my hop steady. But there’s comfort in knowing that even if the world changes far too fast, this gentle life in Flufflopia, with its soft grass beneath and endless sky above, always grounds me somehow."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3469
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Ira Rickshawtail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/304.png",
+  "edition": 304,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Pale Fairy-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Vintage Beauty"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Faint Marks"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ira Rickshawtail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight caught on the pale tuft of fur at the tip of **Ira Rickshawtail**’s ear as they watched the gentle swirl of leaves in the breeze. The messy patch of fur along their neck always made them feel a bit untamed, like a drifter in **Flufflopia** who never quite settled into a single role. Some days they’d hop around markets, trading odd bits for a few fractions of $MEGA, other days just sitting quietly by the mossy banks and imagining what it was like for their ancestors ,those who didn’t need the faint hum of the **MegaETH** network to connect or pay for things. Life felt like a soft tug between chasing something steady and savoring the restless freedom that came with no fixed job, and even in the simplest moments, that both-and was everything."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 304
+    }
+  ]
+}

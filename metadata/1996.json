@@ -1,0 +1,52 @@
+{
+  "name": "Charlie Bonnet",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1996.png",
+  "edition": 1996,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Voidrunner-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Charlie Bonnet"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rumble of the **MegaETH** network humming through my old wooden radio feels oddly comforting when the wind stirs the edges of my worn-out jacket. My thick, slightly tousled fur around my ears has caught bits of grass from today’s wandering, a little reminder that I’m still connected to the quiet rhythm of the fields I once dreamt about. I’ve never belonged to a tribe, and maybe that’s what gives me this restless edge ,I’m the kind of rabbit who drifts from one gig to another, carrying just enough $MEGA in my pocket to feel like I’m part of something bigger without ever losing myself. My soft paws like these and untethered spirit probably make me the odd one out in any tight knit crowd, but honestly, I like it that way. **Charlie Bonnet** is not chasing badges or titles, just the flicker of something genuine in a world that sometimes feels too polished to be real."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1996
+    }
+  ]
+}

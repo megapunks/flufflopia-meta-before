@@ -1,0 +1,52 @@
+{
+  "name": "Elsa Pinejump",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/28.png",
+  "edition": 28,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kira Kira- Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Elsa Pinejump"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft patch of moss beneath my paws is nearly as comforting as the cozy, slightly worn jacket I picked up in a quiet corner of **Flufflopia**, where even the smallest things seem to hum with the pulse of the **MegaETH** network. Sometimes I catch myself watching the way sunlight dances off my scruffy, slightly messy fur and wonder if my ancestors ever imagined this kind of day ,so free and yet tangled up in new rhythms and mysteries. Between hopping from one odd job to the next, I find the quiet moments almost sacred, like tiny pockets of time stitched carefully into the chaos of living without a fixed role. It’s strange how both the uncertainty and the endless little wonders of the city keep me going ,the heartbeat of **Elsa Pinejump** like a gentle drum beneath the noise."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 28
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Quinn Crosswalk",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1429.png",
+  "edition": 1429,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Lipstick Rose-Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dream Lady"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Sad Curve"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Quinn Crosswalk"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds drift lazily above, casting soft shadows on the worn cuffs of my jacket. There’s something grounding about the way my slightly messy fur peeks out, a quiet reminder that I’m still me, even if the streets of **Flufflopia** keep shifting beneath my paws. I clutch a crumpled flyer for that unusual little gig I found last week ,nothing fixed, nothing fancy, but enough to keep my head above water while the ever-whispering **MegaETH** network hums unnoticed in the background. People think not having a stable job makes me restless, but really it’s this gentle tug of **finding my place** without a name or past to lean on that keeps my heart beating faster. Every now and then, the old stories from my ancestors flicker through my mind, like an echo I’m not sure I want to follow or forget. For now, I’m just Quinn Crosswalk, navigating small moments and soft dreams in a city that never stops moving."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1429
+    }
+  ]
+}

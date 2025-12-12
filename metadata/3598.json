@@ -1,0 +1,52 @@
+{
+  "name": "An Bridgewhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3598.png",
+  "edition": 3598,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "An Bridgewhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That itch between my ears never quite goes away, no matter how many times I smooth down the slightly messy fur or tuck a stray strand behind my ear. The day drifts by with the soft hum of the **MegaETH** network buzzing quietly in the background, reminding me that though I wander without a fixed path, the city around me pulses with endless possibilities. Sometimes, I catch my reflection and wonder if there’s a hint of something old in my gaze, a whisper from generations past, even if my tribe was never written down. Walking through the vibrant streets of **Flufflopia**, I wear my loose, comfy clothes like a second skin, moving easily among strangers and friends alike, trading small smiles for moments of quiet peace. It’s funny how the freedom of not having a title can sometimes feel like a heavier weight than any crown, but in those small pauses, I find bits of myself scattered like petals in the wind."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3598
+    }
+  ]
+}

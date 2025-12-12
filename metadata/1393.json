@@ -1,0 +1,52 @@
+{
+  "name": "Arne Foxridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1393.png",
+  "edition": 1393,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Arne Foxridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The chill of early morning nudges the edges of my ears as I shuffle through the dew-soaked grass, the soft brown of my fur blending just enough to make hiding feel natural. No fixed job means my days fold into one another without sharp edges, which suits **Arne Foxridge** just fine. Sometimes I wonder about the distant calls of my ancestors, tucked deep in my veins, but I prefer to think about today. The sun lifts slowly over the horizon, casting long shadows where I keep my small stash of shiny bits earned through odd jobs around town. Quiet moments like these make me feel part of something steady, little streams of **ETH** payments weaving through the background like a gentle hum alongside the rustling leaves. My green eyes catch the flicker of the network lights, and for a moment, even this wandering rabbit feels touched by something bigger than himself."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1393
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Alex Parkbench",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1260.png",
+  "edition": 1260,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Tiger's Eye- Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Punk Angle"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Alex Parkbench"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Eyes half-hidden beneath a floppy, well-worn hat that the streets of Flufflopia jokingly call \"cloud-wrangler’s crown,\" the day feels sticky and slow. Sometimes the soft chaos of the city makes the quiet part of me ,a part even **Alex Parkbench** barely understands ,wish for a simpler rhythm. Wandering through narrow alleys where the clinking sound of tiny $MEGA transactions floats on the air, I imagine my ancestors hopping wild and free, calling no place home, no tribe but the wind itself. The gentle rustle of leaves and distant hum of the **MegaETH** network remind me that even here, in the soft blur of city bustle and forgotten footsteps, connection weaves through everything, pulling at me like a gentle tug aimed toward something just out of sight."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1260
+    }
+  ]
+}

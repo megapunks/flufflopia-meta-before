@@ -1,0 +1,52 @@
+{
+  "name": "Ilka Winterfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/987.png",
+  "edition": 987,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sailor Fuko girl- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ilka Winterfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fingers twitching like the twitchiest twitch in all of Flufflopia, **Ilka Winterfur** watches the soft shimmer of the trading board flicker once again with a tick of **ETH** prices. No fixed job means waking up to a world that never quite asks for the same thing twice. Her fur, still slyly tousled from last night's moonlight run, catches the glow just right, earning her a wink from the streetwise old bunnies who say she wears the “silver dawn’s whisper”  , a phrase from their ancestors that means a soft rebel with a restless heart. Not belonging to any tribe, **Ilka** walks the edges of this bustling rhythm, moving through city crowds that pulse to the quiet hum of the **MegaETH** network, where deals and dreams exchange hands faster than you can blink. Beneath her fluttering coat hides a curious truth, a subtle echo from the warren beyond memories ,sometimes it feels like she carries stories others forgot, tucked into the folds of her being like a secret waiting for the right moment to unravel."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 987
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Leo Crosswalk",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1234.png",
+  "edition": 1234,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Marinie Quinn- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Joker"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Leo Crosswalk"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Warm sunlight filtered through the clumsy branches overhead while my slightly messy fur pricked with the breeze. Always drifting from one odd job to the next, life hasn’t pinned me down ,**Leo Crosswalk** is more a name on a worn-out cap than a fixed story. Sometimes I wonder if that restless shuffle is my way of honoring a past I barely know, something older than the dusty micro-tales of Flufflopia. There’s this strange comfort in walking the invisible lines between places and people, as if the **MegaETH** network itself hums quietly beneath my paws, moving favors and small bits of $MEGA that keep today’s uncertainties from becoming tomorrow’s regrets. My eyes catch a flash of the sky as I pause, thinking maybe a soft wanderer like me always carries a flicker of somewhere lost and something new waiting to bloom."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1234
+    }
+  ]
+}

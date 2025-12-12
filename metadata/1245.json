@@ -1,0 +1,52 @@
+{
+  "name": "Skye Alleyburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1245.png",
+  "edition": 1245,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Skye Alleyburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft twitch of my whiskers against the chilly morning air reminds me why the legend of the Moonlit Burrowers from old Flufflopia always felt like a whisper from another life. I wasn’t born into a tribe, but sometimes I catch a flicker of that wild, free spirit in my own paws as I hop through the dew-soaked clover. My slightly tousled fur gleams golden in the dawn, almost like the “Sun-Kissed Strands” the elders used to call the marks of luck. The city feels too busy sometimes, especially when I’m wandering without a fixed path or purpose, a soft outsider trying to find a rhythm between the bustling burrows. I’ve heard tales of **Skye Alleyburrow**, who dances on the edge of both worlds ,neither fully settled nor quite lost. And maybe that’s me. The faint hum of the **MegaETH** network buzzing quietly inside my ear-tag hints at futures and fortunes I’m only beginning to chase. But for now, it’s the simple warmth of green fields underfoot and the promise of open skies that keeps a quiet thump in my chest, keeping me softly tethered to this strange, beautiful land I call home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1245
+    }
+  ]
+}

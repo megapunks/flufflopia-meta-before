@@ -1,0 +1,52 @@
+{
+  "name": "Noor Northwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/888.png",
+  "edition": 888,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "No Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Noor Northwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight spills through the crack in my little patch of clover, catching in the soft curve of my fuzzy ears and the hint of grey that’s started to show in my fur. Sometimes I wonder if wandering without a fixed path makes me restless, but being **Noor Northwind**, a bit of a nomad even in the quiet corners of Flufflopia, means I find beauty everywhere. My fur has that lived-in look ,like I’ve been chasing a breeze or a story all day ,and my bright eyes always seem to be searching for something new or forgotten. I’m not tied to any tribe or trade, just drifting lightly through this world where the quiet hum of the **MegaETH** network pulses beneath our paws ,it’s like the heartbeat of the city, even if I’m too soft a presence to really shape it.\n\nMost days I hop through fields and marketplaces, sometimes helping out with a chore or sharing a tale for a few fractions of $MEGA, though money’s never been my main worth. My thoughts drift back to the ancient rhythms of my ancestors, those silent whispers carried on the wind, reminding me that even without a fixed home or name to claim, I can be enough just by being here. In a place so connected yet so vast, I carry my small patch of wild freedom like a treasure, content to be the wandering **soft spirit of Flufflopia** rather than a figure carved in stone."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 888
+    }
+  ]
+}

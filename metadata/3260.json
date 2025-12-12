@@ -1,0 +1,52 @@
+{
+  "name": "Sasha Glacierwhisk",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3260.png",
+  "edition": 3260,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Marinie Quinn- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Joker"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sasha Glacierwhisk"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The chill in the air always makes me tug my worn denim jacket a little tighter around my shoulders, even though the soft cream fur peeking out around my ears is good insulation on its own. Walking through the wildflower fields near the edge of **Flufflopia** feels like tracing memories I never fully lived but somehow carry inside me ,ghosts of ancestors with strong paws and braver hearts. Sometimes I wonder if my indecisive nature comes from having no tribe to anchor me, no stories passed down just for me. Being **Sasha Glacierwhisk**, with no fixed job to define every day, means I’m free to roam but always just a little restless. Yesterday I caught a glimpse of a handful of **MegaPunks** trading in the market square; they said the buzz around the **MegaETH** network might finally pull me into something steadier, but for now, I like knowing my path twists and turns like a loose thread in this endless, soft world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3260
+    }
+  ]
+}

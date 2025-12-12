@@ -1,0 +1,52 @@
+{
+  "name": "Tavi Glacierstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1987.png",
+  "edition": 1987,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Tavi Glacierstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes when the wind brushes my slightly messy fur, I think about how different life could have been if I stayed tied to any one spot, any one familiar tribe. But drifting through Flufflopia without a tribe, I’ve learned to dance with uncertainty and welcome it as part of my every day. Tavi Glacierstep, that’s what they call me around here, and I guess I’ve earned the name from the way my feet barely touch the ground when I move through the grass. The way my eyes catch the sun’s rays reminds me that even without a clear path, I’m still seeing more than many do. Someone once mentioned the **MegaETH** network when we talked about ways to connect beyond our little world, but for me, it’s more about the stories I carry from past and present than any coin or token. No fixed job or role ties me down, so I take pride in weaving together moments stitched from bits of wherever I’ve been, feeling both the weight and freedom of a soft undefined existence."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1987
+    }
+  ]
+}

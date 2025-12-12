@@ -1,0 +1,52 @@
+{
+  "name": "Jamal Desertwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/855.png",
+  "edition": 855,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Cappuccino-Playboy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Blocky Short"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jamal Desertwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight catches on my slightly messy fur as I watch the bustling market around me, pockets jingling with a few fractions of **ETH** ,just enough to snag a sweet carrot or two. Life without a fixed job suits me fine, though sometimes the quiet nights bring a flicker of something older, a faint echo of distant ancestors who knew tribes and tales I only glimpse in dreams. Around my neck, a loose scarf I've worn since wandering into **Flufflopia** reminds me I’m more than just a wanderer; I’m **Jamal Desertwind**, a soft soul trying to carve out a space in the world, one small moment at a time. The gentle hum of the **MegaETH** network swirls through streets like the breeze, quietly threading connections between strangers and friends alike, while I gather courage to build my own story from the soft edges of untethered days."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 855
+    }
+  ]
+}

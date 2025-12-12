@@ -1,0 +1,52 @@
+{
+  "name": "Kiran Festivalear",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/479.png",
+  "edition": 479,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kiran Festivalear"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft twitch of my nose blends with the quiet rustle of the grass beneath my paws as I watch the sun sink behind the trees. Somehow, the worn edges of my favorite scarf remind me of all the tentative steps I’ve taken since arriving in **Flufflopia**, a place where no tribe claims me, but every shadow feels like a thread in a complex web of possibilities. Being **Kiran Festivalear** means juggling that strange freedom without any guaranteed role or fixed path, but lately, I’ve been finding comfort in small routines even if my fur looks a bit tousled from too many restless nights. There’s a subtle hum in the air from the **MegaETH** network nearby, some invisible pulse of the future ,sometimes it distracts me, other times it feels like a silent promise that the world around me, just like me, is still figuring itself out."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 479
+    }
+  ]
+}

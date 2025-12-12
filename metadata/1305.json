@@ -1,0 +1,52 @@
+{
+  "name": "Mia Crosswalk",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1305.png",
+  "edition": 1305,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mia Crosswalk"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft twitch of my whiskers catches the breeze carrying scents from the farthest burrows of **Flufflopia**, reminding me how much this patchwork world is stitched through with quiet adventures. My faded wildflower tunic flutters like a flag of old dreams as I weave through the winding paths, feeling like a humble wanderer with no fixed place but everywhere at once. There’s a certain spark ,the way my jade-green eyes catch the sun ,that the elders used to call “the glimmer of forgotten roots,” like something echoing from a past that felt both distant and oddly close. Today, my thoughts drift to the strange hum of the **MegaETH** network streaming softly from the village hub, mixing with the chatter of coins called $MEGA that others trade with a wink and a secret smile. It’s funny how these tokens don’t just jingle in pockets but echo the hopes of every nomad dreamer like me, wandering between the known and the imagined. Somehow, in this dance of dust and digital glow, I keep tracing a thread of belonging that’s as light as the soft flutter of my lightly tousled fur, still carrying an ancient pulse beneath the surface."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1305
+    }
+  ]
+}

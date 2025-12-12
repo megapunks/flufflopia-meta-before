@@ -1,0 +1,52 @@
+{
+  "name": "Zhi Dragonstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3725.png",
+  "edition": 3725,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "The Dude-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "High Arch Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Zhi Dragonstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the world feels like a carousel spinning just fast enough to blur everything around me except the soft tufts of my fur and the glint from my scratched blue eyes. Being **Zhi Dragonstep** means I’m never quite tied down  , a pathfinder without a fixed job, wandering Flufflopia’s meadows with paws that know the secret rhythm of forgotten trails. People say my slightly messy fur is like a “whispered breeze through wild clover,” old Flufflopian folklore trying to capture how restless souls like me look. I imagine the ancestors who danced under starlit skies, curious if they felt this same pull between the stories they carried and the stories they wanted to live. Sometimes, when the air hums softly, I check my old **$MEGA** coin in my satchel, a quiet reminder that progress and past can meet in unexpected pockets of the world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3725
+    }
+  ]
+}

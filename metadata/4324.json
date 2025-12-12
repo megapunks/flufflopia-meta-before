@@ -1,0 +1,52 @@
+{
+  "name": "Sami Evergreen",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4324.png",
+  "edition": 4324,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Tiger's Eye- Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Punk Angle"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sami Evergreen"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch my reflection in the creek and barely recognize the soft brown fuzz around my ears or the way my eyes squint when the sun hits just right. Not like the old tales of my ancestors, those fast-footed rabbits of the wild forests, but still part of that running line. Living in **Flufflopia**, I drift between small gigs, never really tied down, which suits me just fine. The city buzzes quietly with the hum of the **MegaETH** network beneath us, moving tiny pieces of **ETH** for everyday things ,like when I traded a few carrots for a new scarf last week. Some days I wonder if I’m just a blip in all this, but then I pull on that scarf and feel rooted in this soft chaos, just Sami Evergreen trying to make sense of what home really means."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4324
+    }
+  ]
+}

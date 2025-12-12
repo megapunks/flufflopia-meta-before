@@ -1,0 +1,52 @@
+{
+  "name": "Kiran Lanternhop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/342.png",
+  "edition": 342,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kiran Lanternhop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch my reflection in the village pond and remember why my fur always looks a bit tousled, like the soft winds whipping through **Flufflopia** just after dawn. It’s not laziness, but an unconscious nod to the old tales of the Lanternhoppers, where ancestors were said to dance with fireflies beneath shadowed meadows. I wear that unruly fur like a badge ,part comfort, part rebellion against the neat masks others expect from someone like **Kiran Lanternhop**, the wandering hopscotch poet with no fixed job but a heart full of stories. My eyes, an odd glint of amber, sometimes shimmer with the quiet hope of earning a few **$MEGA** coins, enough to keep the lights flickering in my tiny burrow. Even if I’m untethered to any tribe or trade, I carry a bit of that ancient spark, lighting up paths where none seem to lead, reminding me I belong in this endless flutter of Flufflopia’s mysterious dawn."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 342
+    }
+  ]
+}

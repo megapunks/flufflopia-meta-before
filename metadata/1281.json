@@ -1,0 +1,52 @@
+{
+  "name": "Rowan Taxi-ear",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1281.png",
+  "edition": 1281,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rowan Taxi-ear"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The fur around my ears still carries a hint of last night's dew, a reminder that even in **Flufflopia**, mornings can surprise you. It’s been easy to drift through days without a solid plan, bouncing between one small odd job and the next, watching my slightly messy fur catch the soft sunlight. Some days, I wonder if I’m just a wanderer without a tribe, or if my easygoing heart hides a deeper need for belonging. The city whispers stories of those who found roots in ancient clans, but I’ve carved out my own path, guided by the flicker of the **MegaETH** network glowing faintly on my cracked, secondhand watch. The digital pulse mixed with the breeze reminds me that even a rabbit like me can keep hopping forward, no matter where the trail leads."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1281
+    }
+  ]
+}

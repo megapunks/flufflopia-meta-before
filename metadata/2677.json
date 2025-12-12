@@ -1,0 +1,52 @@
+{
+  "name": "Elin Driftleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2677.png",
+  "edition": 2677,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Elin Driftleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunbeams skip across my fur, cozy but a little tousled from the night’s dreaming. This soft glow always reminds me of the old days when my ancestors hopped wider fields beyond **Flufflopia** ,a whispered heritage I’m never quite sure I claim but always feel tracing through my paws. Living without a fixed job means mornings like this are all about small games: watching how the light catches in my amber eyes or how the chill of early air nips at my whiskers, making me wonder what the market’s doing. Sometimes I think of the **MegaETH** network humming quietly around town, a secure hum beneath every trade and favor; it’s strange to feel this connection even as someone who drifts without a label or tribe. The patchy freckles on my nose and a slightly crumpled red scarf keep me grounded, reminders that I choose to be part of this stream and not the steady bank. It’s not about belonging for me exactly, but about finding that small flutter of warmth no matter where the currents pull."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2677
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Yasmin Pyramidstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/687.png",
+  "edition": 687,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Chili-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Yasmin Pyramidstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That green scarf always caught someone's eye, especially when the sunlight hit just right and brought out the flecks of amber in my fur. They call me **Yasmin Pyramidstep**, but today I’m feeling more like **Whisker Wisp**, a nickname that stuck after I once hopped clumsily through a patch of wildflowers and got tangled in every petal. There’s something comforting in these little mishaps, grounding me in a world that often feels too fast, even with the quiet hum of the **MegaETH** network weaving through everyday chatter. Without it, life here would lose its steady pulse, like missing the beat of a familiar drum. I don’t belong to any tribe or hold a fixed job ,my days flow like the soft breeze that ruffles my slightly messy fur, carrying the distant echoes of ancestors who once claimed broader lands but left me to find my own small spaces. Sometimes I wonder if I’ll ever settle, but for now, the freedom of being unanchored means I can explore without limits and savor moments invisible to those too busy chasing coins or tokens like $MEGA."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 687
+    }
+  ]
+}

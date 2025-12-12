@@ -1,0 +1,52 @@
+{
+  "name": "Alex Signalfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1180.png",
+  "edition": 1180,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Alex Signalfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That moment when the soft sun warms your fur just right, and the slight breeze tangles your ears enough to remind you you’re alive feels almost like magic. Somehow, **Alex Signalfur** is just trying to keep pace with a world that spins faster than my slightly messy fur can settle. Flicking glimmers of green from my eyes, I watch silent ripples in the pond, thinking about how my days lack one solid purpose ,no fixed job to hang onto, just the rhythm of wandering thoughts and small errands through **Flufflopia**’s gentle hills. My paws itch for a plan sometimes, though the freedom carries a soft kind of loneliness beneath it. There’s tales my ancestors whispered ,brave rabbits with paths and missions, unlike this fuzzy nomad. The distant hum of the **MegaETH network** often drifts through the quiet, a reminder that luck and timing can change everything. It’s enough to keep my heart twitching with hope while the world keeps turning, as unpredictable as me."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1180
+    }
+  ]
+}

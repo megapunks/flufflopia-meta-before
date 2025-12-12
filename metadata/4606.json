@@ -1,0 +1,52 @@
+{
+  "name": "Kim Kleegrund",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4606.png",
+  "edition": 4606,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Phantom-Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kim Kleegrund"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the sunlight filters through the trees makes my ears twitch before I even hear the leaves rustle. There’s a certain calm in wandering without a map or purpose, though sometimes I wonder if my scattered thoughts echo the jumble of my fur, always a little messy after a day in the fields. Being **Kim Kleegrund**, with no tribe to tether me, means I’m used to skimming the edges of things ,no fixed job to shape my hours, just the quiet freedom of choosing where to hop next. It’s a bittersweet rhythm, since sometimes the old stories from my ancestors ripple beneath the surface, like distant echoes I can barely trace but somehow can feel in my bones. I caught a stray favor today ,just a few fractions of **ETH** for helping a neighbor reroute their data stream through the **MegaETH** network ,tiny bits that keep the world humming low and steady without fuss. It’s enough to remind me I’m part of something bigger, even when the horizon feels vast and uncertain."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4606
+    }
+  ]
+}

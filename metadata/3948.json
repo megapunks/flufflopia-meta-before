@@ -1,0 +1,52 @@
+{
+  "name": "Pixel Voidwalker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3948.png",
+  "edition": 3948,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Chili-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Pixel Voidwalker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Soft light filters through the leaves outside as I fiddle with the worn collar of my loose shirt, feeling the faint weight of old dust caught in the fabric. Nobody calls me by a tribe or title here ,it’s just **Pixel Voidwalker**, a name I’ve carried through more unsteady days than steady ones. I don’t have a fixed job, which some might see as freedom but sometimes feels more like drifting without direction. Watching the glow of a tiny screen, I’m reminded that even in the quiet corners of our world, promises get settled quietly on the **MegaETH** network, nudging small favors and unpaid debts into balance. My fur is usually a bit messy from long walks and late nights, the kind of look that doesn’t really mind what anyone else thinks. Sometimes I wonder if the ancestors who roamed wild lands ever felt this same restless pull ,a longing for something more, even without knowing what it was exactly."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3948
+    }
+  ]
+}

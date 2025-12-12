@@ -1,0 +1,52 @@
+{
+  "name": "Klee Shellpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2585.png",
+  "edition": 2585,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sailor Fuko girl- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Klee Shellpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That moment when your long ears catch the evening breeze just right, and the soft glow of the fading sun throws golden highlights on my slightly messy fur makes me smile. Here in **Flufflopia**, where nobody sticks to one role for too long, I keep drifting between odd jobs and daydreams, never quite settling. They call me **Klee Shellpaw**, though I’m not tied to any tribe, and maybe that’s why I sometimes feel like a leaf floating through a story written before me. I snagged a cracked old satchel at a market yesterday, worn leather soft from who knows how many hands; it’s the kind of thing that fits perfectly with my mismatched clothes, shaped more by comfort than style. Sometimes I think about my ancestors, those distant rabbits who probably never imagined this world of flickering screens and quiet digital currencies like **ETH** humming through invisible webs. It’s a strange comfort knowing that even if I wander, the network’s constant pulse is a subtle reminder that I’m connected to something bigger, even when the path feels uncertain."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2585
+    }
+  ]
+}

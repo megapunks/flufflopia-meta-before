@@ -1,0 +1,52 @@
+{
+  "name": "Noor Icewhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1832.png",
+  "edition": 1832,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Noor Icewhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fur still a little tousled from a nap, I squint against the afternoon sun sneaking through the leaves. Sometimes I catch myself wondering if my slightly crooked ear was a sign, some stubborn echo from my ancestors who roamed differently, free and wild, before settling quietly here. Without a fixed job, my days drift between small odd jobs and long walks, chasing quiet moments that most in **Flufflopia** seem too busy to notice. I keep a loose scarf around my neck, the color faint but comforting, like a thread connecting me back to the one time I dabbled amid the **MegaETH** network just for kicks. It didn’t pay much, but watching the digital flows was oddly peaceful for a rabbit with no tribe and no set path. Sometimes I feel like I’m balancing on the edge of something bigger and softer, a world where being undefined isn’t a flaw but a small adventure waiting to unfold beneath the big leafy sky."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1832
+    }
+  ]
+}

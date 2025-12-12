@@ -1,0 +1,52 @@
+{
+  "name": "Mila Seegras",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/120.png",
+  "edition": 120,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mila Seegras"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of leaves underfoot and the faint hum of the **MegaETH** network weaving through the city felt oddly comforting today, even though my fur was scruffy from a restless night. Sometimes it’s hard to tell if I’m more rabbit or just a tangled blur of nerves trying to find a place without a name or a tribe to call my own. My eyes catch the glint of the afternoon sun, reflecting in a worn pendant ,a little keepsake from when I was younger, reminding me of roots I never quite knew but feel in my bones. Balancing the uncertainty of my days with the strange thrill of chasing small gigs here and there, I step lightly, knowing every small exchange of $MEGA adds a little fuel to this slow-growing story I’m writing as **Mila Seegras**. The world might spin fast, but there’s something steady in wandering like this, without a fixed job or a tribe, just me and the quiet pulse of the city around me."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 120
+    }
+  ]
+}

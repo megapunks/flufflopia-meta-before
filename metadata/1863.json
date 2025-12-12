@@ -1,0 +1,52 @@
+{
+  "name": "Noémie Marceau",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1863.png",
+  "edition": 1863,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Manga Girl"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Noémie Marceau"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The feel of my slightly tousled fur brushing against the cool morning breeze is the only comfort in this bustling world. There’s something quietly rebellious about darting through the markets of **Flufflopia**, where every stall hums with chatter about daily trades and dreams tall enough to outjump me. Sometimes I wonder if the old stories from my ancestors who once roamed wider fields echo beneath the neon lights, but I’ve learned to keep my paws firmly planted here. Small jobs come and go; no one pins a title on me, and maybe that’s the freedom I crave. Yet tonight, after a brief chat about a few fractions of **ETH** moving quietly through the **MegaETH** network, I realize the unresolved tug of belonging has a soft but persistent rhythm in my chest. **Noémie Marceau**, just a face in the crowd, but with eyes wide enough to catch every secret the city offers."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1863
+    }
+  ]
+}

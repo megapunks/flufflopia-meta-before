@@ -1,0 +1,52 @@
+{
+  "name": "Jay Billboardtail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1718.png",
+  "edition": 1718,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jay Billboardtail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds drift lazily above as I chase an old dream that never quite stops nudging me ,being more than just a wanderer in **Flufflopia**. The patch-browned fur on my ears might look like I’ve been through a few scrapes, but it’s really just the souvenirs from all those random jobs and odd favors I’ve taken on, trying to catch the pulse of something bigger. Some days, I feel like a ghost in the crowd, but then a spark flickers, maybe when the wind shifts just right over the soft hills where I grew up, hinting at an unspoken connection to my nameless ancestors who probably didn’t care for chains or ledgers either.  \n\nThe city buzzes with talk of the **MegaETH** network spinning new chances like a well-oiled wheel, and though I don’t have a fixed job like the high-flying traders or the slick coders, I know the folk nodding to the echoes of **MegaPunks** understand what it means to roll the dice on luck and grit. I’m Jay Billboardtail, a soft shadow with a restless heart tattooed in the worn lines of my face, and maybe one day I’ll carve out a space where all my restless buzzing and quiet hopes can settle into something real. Until then, these eyes stay wide, watching the flicker of city lights and distant stars, trying to catch a sign."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1718
+    }
+  ]
+}

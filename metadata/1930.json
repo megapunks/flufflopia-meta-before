@@ -1,0 +1,52 @@
+{
+  "name": "Julien Chevalier",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1930.png",
+  "edition": 1930,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "ROUGE Lady- Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Warm Sharp Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Julien Chevalier"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun’s warmth on my fur is the only thing steady in a day that feels like it’s folding in on itself. Staring out from the edge of the meadow, I fiddle with the worn strap of my satchel, the one that’s seen more abandoned nests than I care to count. I’m **Julien Chevalier**, no fixed job, no ties to any tribe, just this restless pull to figure out what comes next beyond the usual carrot chasing. Sometimes, I imagine my ancestors’ shadows flickering behind me, the tales they left in the earth beneath my paws, but here in the heart of **Flufflopia**, it’s about carving your path without any maps. People nod politely when I mention dabbling in the art of trading on the **MegaETH** network, though I rarely let that world pull me in too deep; the $MEGA tokens are just tiny sparks in the quiet rhythm of my days. The soft brown blush in my fur catches the light like it’s trying to remind me I’m alive, tucked in a world that often feels too big for one rabbit without a tribe."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1930
+    }
+  ]
+}

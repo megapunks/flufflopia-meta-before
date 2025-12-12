@@ -1,0 +1,52 @@
+{
+  "name": "Zhi Marketflop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3509.png",
+  "edition": 3509,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Cappuccino-Playboy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Blocky Short"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Zhi Marketflop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun glints off my slightly crooked spectacles as I fiddle with the frayed edge of my worn jacket, wondering if today’s luck will be better than yesterday’s. In **Flufflopia**, where most souls bounce with certainty and clear purpose, I float in the middle of everything without quite landing anywhere. I’m **Zhi Marketflop**, one of those rare rabbits whose fur has that lazy, windblown look ,like I just woke up under the open sky, not from a neatly piled nest. People say I drift through jobs, but maybe it’s just that I’m chasing something nobody quite names, a feeling I inherited from ancestors who roamed far beyond this soft patch of earth. Sometimes I trade a little bit of **ETH** for a chance to sit on the edge of town and watch the colors shift, reminding me that being undefined has its own strange kind of comfort."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3509
+    }
+  ]
+}

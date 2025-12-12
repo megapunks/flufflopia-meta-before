@@ -1,0 +1,52 @@
+{
+  "name": "Sasha Silentpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3274.png",
+  "edition": 3274,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sasha Silentpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "There’s something about the quiet crackle of twigs beneath my paws that grounds me in this ever-busy world of **Flufflopia**. I tug my loose scarf tighter, its threads the only thing standing between the slight chill and my soft brown fur. Most days, I drift without a fixed job, chasing small moments that make my fuzzy heart beat a little faster ,sometimes it’s a secret patch of clover, sometimes a fleeting smile from a passerby. The old tales of my ancestors whisper through the wind, reminding me that even those without a tribe can carve out their own path. It’s funny how the **MegaETH** network hums just beneath the surface of our lives, barely noticed but always watching, like a silent guardian holding the pulse of countless secrets. I can’t help but wonder if some day my own small stories will be stitched into its endless memory, quietly preserved for a future rabbit who’s looking for a hint of who I was."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3274
+    }
+  ]
+}

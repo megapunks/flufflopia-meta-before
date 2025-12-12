@@ -1,0 +1,52 @@
+{
+  "name": "Kiran Dustroad",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/148.png",
+  "edition": 148,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Gothic Girl - Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Arch"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kiran Dustroad"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Soft shadows stretch across my worn leather jacket as the sun sinks low; the slightly messy patch of fur above my twitching ears always gets a little wild by evening. Walking these dusty paths, it’s strange how the quiet hum of the **MegaETH** network buzzes underfoot ,almost like an echo from a past that wasn’t mine. Out here, I’m just **Kiran Dustroad**, no tribe to claim me, no fixed job to box me in. Sometimes I wonder if my ancestors hopped these lands with steady purpose, but I prefer drifting, letting the breeze carry me wherever the next open field or friendly tavern waits. The streets might fill with chatter about the newest $MEGA drops or a fresh batch of **MegaPunks**, but I keep my eyes on the sky and my feet on the dirt, always ready for whatever this lonesome world throws my way."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 148
+    }
+  ]
+}

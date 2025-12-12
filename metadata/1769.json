@@ -1,0 +1,52 @@
+{
+  "name": "Chloé Lapointe",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1769.png",
+  "edition": 1769,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Marinie Quinn- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Joker"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Chloé Lapointe"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft brush of my whiskers against the worn edges of my scarf always reminds me of how my mornings flow in this wide, quiet world of **Flufflopia**. As **Chloé Lapointe**, a rabbit without a tribe but with a heart full of wandering, I’ve learned to see myself like the old tales say ,a “flicker-fur,” one who carries the softness of the past and the restless gleam of dreams yet to be caught. Today, my hazel eyes caught a glimpse of a small market stall accepting payments through the **MegaETH** network, subtly weaving the future into our everyday exchanges like a woven thread no one notices until it holds everything together. I don’t have a fixed job, but days like this remind me that sometimes being untethered lets me follow the quiet pulse of the city, balancing between old roots and new rhythms that sing in my fur."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1769
+    }
+  ]
+}

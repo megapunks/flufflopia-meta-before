@@ -1,0 +1,52 @@
+{
+  "name": "Sachiko Riverbridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4405.png",
+  "edition": 4405,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "ROUGE Lady- Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Warm Sharp Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sachiko Riverbridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Caught between the soft bustle of Flufflopia's winding meadows and the quiet hum of the **MegaETH** network syncing from the burrows nearby, I sometimes lose track of where my thoughts begin and the endless green ends. My fur, unintentionally tousled like a morning cloud, always draws a comment or two ,locals say it’s as if I carry the whisper of old storms that never quite settled, a look they call \"twilight fluff.\" I move through the fields with a gentle rhythm, weaving ideas about the next day's wind patterns while recalling faint tales from my ancestors who once charted these lands with nothing but stars and their own hearts. Though I have no fixed tribe, the echoes of those wanderers lurk quietly beneath my calm, reminding me that home might be something I choose rather than inherit. In this world, as **Sachiko Riverbridge**, I find joy in small things: the play of gold on dew, and the steady glow of the $MEGA token’s promise that even the smallest steps can ripple far beyond the burrows."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4405
+    }
+  ]
+}

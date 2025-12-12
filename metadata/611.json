@@ -1,0 +1,52 @@
+{
+  "name": "Ishaan Rainstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/611.png",
+  "edition": 611,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ishaan Rainstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The quiet weight of a worn leather satchel rests against my side, a familiar companion during long wanderings through the glades. The dull gray of my fur blends softly with the underbrush, but the faint twitch of my ears betrays every flutter in the breeze. Sometimes I catch myself dreaming about distant days when my ancestors might have bounded fearlessly across open meadows, yet here in **Flufflopia**, the rhythm feels different. Without a tribe to bind me, the soft steps I take feel both free and a bit untethered. The bustling community trusts the subtle hum of the **MegaETH** network to keep things flowing ,payments, whispers of trade, or other quiet deals. Every day brings new chance meetings and new small hopes, like the gentle twitch of a nose alert to the scent of fresh clover ahead. In this world of shifting connections, I navigate with cautious optimism, carving out a path defined more by curiosity than by roots."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 611
+    }
+  ]
+}

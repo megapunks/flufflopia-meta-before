@@ -1,0 +1,52 @@
+{
+  "name": "Misha Caveflop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3399.png",
+  "edition": 3399,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Street Ballad-Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Misha Caveflop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Staring at the soft, worn strands of fur tangled in my paws, a quiet ache wraps around me. Sometimes the world feels like it’s rushing past with too much noise for ears that prefer gentle whispers. That’s when I, **Misha Caveflop**, slow down ,letting the faint shimmer of the **MegaETH network** tick through the quiet air like a secret melody only I can hear. There’s no tribe claiming me, no steady job anchoring my days, just the soft sway of feeling out my place in a world that expects bolder leaps. My ragged little scarf, a nod to past stories I barely remember, wraps around my neck more often than not, like a soft hull of comfort for the restless thoughts I carry. In these quiet moments, I’m a rabbit who isn’t quite sure where the next patch of sunlight will land, but somehow that’s enough ,for now ,to keep hopping, just a little longer."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3399
+    }
+  ]
+}

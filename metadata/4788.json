@@ -1,0 +1,52 @@
+{
+  "name": "Haru Hilltemple",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4788.png",
+  "edition": 4788,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sailor Fuko girl- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Haru Hilltemple"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft shimmer of sunset caught in the tips of my slightly messy fur made me pause near the forgotten hollow tree where I often think about the old tales of Flufflopia. **Haru Hilltemple** might not have a steady tribe or a fixed job, but there’s something freeing about that ,like being a loose thread in the great weave of our soft lands. My worn boot, patched up more times than I can count, has carried me through the tangled underbrush and quiet meadows where whispers of ancient ancestors still echo. Sometimes, I imagine myself a distant cousin of those legendary **MegaPunks**, whose bold steps shifted the whole rhythm of our world, even if I only hop along my own path. There’s this strange tug between wanting to settle down and chasing the next curious breeze, but today, I’m happy with the simple promise of the road ahead and the soft comfort of the evening light in my golden eyes."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4788
+    }
+  ]
+}

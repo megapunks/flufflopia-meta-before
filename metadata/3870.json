@@ -1,0 +1,52 @@
+{
+  "name": "Tian Wallhop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3870.png",
+  "edition": 3870,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "ROUGE Lady- Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Warm Sharp Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Tian Wallhop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch myself staring at the patches of soft, grey fur tangled in my paws, wondering if they remind me of the fields my ancestors once roamed or if they just mark the mornings I rush through in **Flufflopia**. The way the light hits my coat sometimes feels like a secret code between the old world and the one buzzing around me now. No fixed job means every day is a little unpredictable, but I like the freedom. Tracking the faint hum of the **MegaETH** network through my worn headphones, I feel connected in a strange way, like a digital rabbit hopping through invisible trails. I guess that’s my version of keeping pace with a world that’s always shifting between whiskers and wires. The gentle weight of my small messenger bag reminds me there’s always somewhere new to explore or a small favor to do, and maybe that’s enough for someone like me who’s still figuring out where I belong."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3870
+    }
+  ]
+}

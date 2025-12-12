@@ -1,0 +1,52 @@
+{
+  "name": "Echo Voidwalker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2987.png",
+  "edition": 2987,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Echo Voidwalker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Some days, the soft patch of moss beneath my paws feels like the entire world, and other days, it reminds me I’m still searching for a patch that fits just right. With my slightly messy fur and these timid amber eyes, I might look like I’m tied to no place at all, but **Echo Voidwalker** remembers the whispers of ancestors who roamed far beyond the meadows. I bounce between small tasks, never claiming a fixed job, because the charm of **Flufflopia’s** winding paths always promises a different story. The hum of the **MegaETH** network nudges curiosity in the background, though my heart isn’t quite set on the ever-shifting digital breeze just yet.\n\nSometimes, I catch myself wondering what it would mean to settle, to plant my feet more firmly than my shadow. It’s complicated because the quiet urge inside me flickers between belonging somewhere and keeping space to wander. Yet, even in moments when uncertainty cups my chest, there’s a soft thrill that comes from knowing each new encounter or patch of sunlight might rewrite what I thought I needed. Maybe that’s the real gift of being a rabbit with no tribe, weaving my own path in **Flufflopia’s** tangled weave."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2987
+    }
+  ]
+}

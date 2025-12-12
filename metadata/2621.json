@@ -1,0 +1,52 @@
+{
+  "name": "Neo Pearltrail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2621.png",
+  "edition": 2621,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Neo Pearltrail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Feeling the rough texture of my slightly messy fur beneath the worn fabric of my jacket, I traced the faint shine of my pale, thoughtful eyes catching the last bits of daylight. The street hummed quietly around **Neo Pearltrail**, a wanderer without a fixed tribe or label, navigating the soft edges of Flufflopia’s quieter corners. Sometimes I imagine those ancient whispers of my ancestors, how they might have found meaning in each paw step. Today, my pockets held a few fractions of **ETH** from a small favor done, enough for a late-night snack but more valuable as a reminder that even without a loud name or role, I belong to this tangled web, where even the smallest actions get a quiet nod from the **MegaETH** network. It’s a strange comfort, knowing something remembers… even if I prefer the gentle chases and the peaceful turns my day takes more than the echoes of any past or promise."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2621
+    }
+  ]
+}

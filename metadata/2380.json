@@ -1,0 +1,52 @@
+{
+  "name": "Klee Pearltrail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2380.png",
+  "edition": 2380,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Klee Pearltrail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That faint twitch of my whiskers always gets me thinking, especially when the soft twilight creeps over **Flufflopia**’s meadows. My fur, ruffled just enough to catch the breeze, feels like the town’s own whispered secret ,a little like those old songs about the wild trails my ancestors once skittered through. I don’t have a fixed job, but hopping between odd tasks keeps my paws busy and my thoughts light. Sometimes I imagine the **MegaPunks** out there, boldly reshaping our patchwork world just as I try to reshape a day’s dull routine with a jump or a dash. The glow of the **MegaETH** network hums quietly beneath it all, like a trusted heartbeat keeping small debts and tiny favors spinning smoothly. I’m just Klee Pearltrail, the story yet unwritten but always hoping to be worth telling."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2380
+    }
+  ]
+}

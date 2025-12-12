@@ -1,0 +1,52 @@
+{
+  "name": "Ivana Silentpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2950.png",
+  "edition": 2950,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Marinie Quinn- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Joker"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ivana Silentpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Soft patches of morning light sift through the leafy branches as I hop quietly along my usual path, the edges of my fur tipped with just a hint of mud from last night’s rain. Being **Ivana Silentpaw** means finding moments like this, where the world feels slow enough for me to notice the small wonders around me  , like how the dew clings to spiderwebs before vanishing into the warm air. Without a fixed job, my days stretch out uncertain yet free, and sometimes I wonder if my lack of roots bothers me more than I admit. The distant hum of data flowing through the **MegaETH** network is barely noticeable here but it reminds me that even in this soft solitude, I’m part of a wider tapestry, a fleeting click in a web of promises and debts traced in digital shadows. Maybe my ancestors would’ve been unsettled by a life so untethered, but here in Flufflopia, being softly undefined is exactly where I belong."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2950
+    }
+  ]
+}

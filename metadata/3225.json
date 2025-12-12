@@ -1,0 +1,52 @@
+{
+  "name": "Katya Icepaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3225.png",
+  "edition": 3225,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "TheGuy-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Manga Girl"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Slate Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Katya Icepaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft whisper of frost crunching beneath my paws feels oddly like a message from my ancestors, even though I wander far from their quiet burrows. My ears catch the chill breeze carrying scents of wild mint and distant woods beyond **Flufflopia**, where the world still hums in stories older than any ledger or tale told over glowing screens. Sometimes I wonder if the slightly rumpled edge of my cozy scarf ,the one everyone calls a “frost kiss wrap” here ,hides more than warmth: maybe a spark of the restless spirit stitched into my bones. Days fold into nights while I drift between small gigs, never quite holding a fixed role, but always dancing with the soft promise of a new path. Once, a kind soul slipped me a bit of **ETH** for a sketch of a daydream tucked beneath a café awning; moments like those make the buzz of the **MegaETH** network feel less like wires and more like threads stitching strangers together, invisibly but surely. **Katya Icepaw** may have no tribe to call home, but this pulsing, humming city teaches me that belonging can be spun from shared pauses and laughter, no matter where the paws wander."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3225
+    }
+  ]
+}

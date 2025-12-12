@@ -1,0 +1,52 @@
+{
+  "name": "Charlie Rivière",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2083.png",
+  "edition": 2083,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Marinie Quinn- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Joker"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Charlie Rivière"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Eyes a little foggy from last night’s chase through the dew-drenched meadows, the soft scrape of my lightly tousled fur against clover still echoes in my ears. Out here in **Flufflopia**, everything moves with a sort of gentle rhythm, the kind that hums softly beneath the chatter about **MegaETH** and the latest flutter of $MEGA coins flickering through the village market. Some say my look ,one ear tip curling just so ,is “whispered wind,” an old phrase from the forgotten lopes of my ancestors, though I’m hardly tied to any single tribe or road. I drift between moments without fixed purpose, more of a flit and flutter than a steady heart, but in this patch of sky and earth, that’s just as valuable as any name. Between the patches of light and shadow, there’s magic in the in-between."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2083
+    }
+  ]
+}

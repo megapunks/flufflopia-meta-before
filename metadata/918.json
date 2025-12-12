@@ -1,0 +1,52 @@
+{
+  "name": "Dalia Lotuswhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/918.png",
+  "edition": 918,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Street Ballad-Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Dalia Lotuswhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fluffy moonlight catches in the wispy edges of my pale fur, making me look like I’m wearing the legendary “Silktrail Glow” the elders in **Flufflopia** talk about when the night is just right. The stars blink above like the watchful eyes of those ancient ancestors who once danced beneath the same sky, whispering tales of brave whispers and endless fields. Tonight, my thoughts scatter like bright petals in the wind, torn between the simplicity of hopping from one clover patch to the next and the curiosity that nags me about this strange new thing they call **MegaETH**. I don’t hold a fixed job, which sometimes means feeling untethered but also free ,like I’m the tail of a comet, always following where the sky nudges me next. Sometimes I wonder if my spirit will find its tribe among the sunlit meadows or in the quiet hum of the nodes beyond the rolling hills. Whatever happens, I’ll follow the pulse of this wild, wondrous world with my bright eyes wide open and my whiskers twitching for the next adventure."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 918
+    }
+  ]
+}

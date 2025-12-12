@@ -1,0 +1,52 @@
+{
+  "name": "Kabir Lanternhop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/504.png",
+  "edition": 504,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Tiger's Eye- Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Punk Angle"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kabir Lanternhop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun slipped low behind the tangled briar patches, and I squinted against the fading light, pulling my threadbare jacket tighter. This worn coat has seen plenty of long days wandering through Flufflopia’s dappled woods, but it still feels like a shield when the evening chill kicks in. When my amber eyes catch the slightest glimmer, I often think about those old tales whispered among the few in the **Kabir Lanternhop** line, about ancestors who carved paths through wild terrain with nothing but grit and a soft heart. Nothing fixed ties me down like most others have, and that freedom sometimes feels like both a gift and a quiet ache. Somewhere between watching the sun dip and chasing shadows, I wonder how much of who I am lives in those stories versus what I’ll write with my own two paws today. Life might be a little messy and uncertain, but there’s something comforting about making one small hop at a time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 504
+    }
+  ]
+}

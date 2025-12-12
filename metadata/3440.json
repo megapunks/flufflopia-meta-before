@@ -1,0 +1,52 @@
+{
+  "name": "Lin Cloudtail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3440.png",
+  "edition": 3440,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lin Cloudtail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The breeze tugged gently at the soft, slightly messy fur around my ears as I crouched behind the tall grass, eyeing the distant shimmer of the marketplace. Sometimes I wonder if my restless paws ever really belonged anywhere, but here in **Flufflopia**, drifting between jobs and whispers of old family tales, I find little anchor. Today, the muted hum of the **MegaETH** network felt like a pulse beneath the chatter ,small trades in $MEGA moving quietly while I plotted my next move. It felt oddly grounding, unlike the wild stories of distant cousins who worked the woods like kings; I lack their certainty but have my own kind of freedom. The small scar brushing my left whisker is a reminder of those stolen moments chasing dreams that never quite settle. Somehow, that’s enough for **Lin Cloudtail**, wandering soul without a tribe but with plenty of heart."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3440
+    }
+  ]
+}

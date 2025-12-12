@@ -1,0 +1,52 @@
+{
+  "name": "Arya Templeburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/282.png",
+  "edition": 282,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Arya Templeburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the morning light plays off my slightly messy fur reminds me why they call me **Fluffflash** ,a nickname earned from more spontaneous dashes than planned errands in this quiet corner of **Flufflopia**. Somehow, even without a tribe or a fixed job, life bubbles with those tiny wild adventures that stick in memory longer than any steady paycheck could. The sharp glint in my eyes seems to echo some ancient rhythm, like whispers from ancestors who trusted the soft ground beneath their paws without seeking too far ahead. Every so often, a new whisper finds me tinkering with the **MegaETH** network, curious about how this thread of digital magic might weave into my loose, wandering days. The balance between legacy and freedom keeps my heart twitching ,an odd harmony that makes me, **Arya Templeburrow**, both tethered and untamed in a world full of surprises."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 282
+    }
+  ]
+}

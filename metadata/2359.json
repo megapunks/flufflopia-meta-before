@@ -1,0 +1,52 @@
+{
+  "name": "Mika Boatleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2359.png",
+  "edition": 2359,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mika Boatleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Late afternoons in **Flufflopia** come with that soft, golden glow filtering through the slightly messy fur on my ears, making me pause and realize how small moments feel heavier here. The chill in the breeze always reminds me I’m neither tied to any tribe nor bound by a fixed path ,just **Mika Boatleaf** navigating a city that hums quietly beneath the vast, cryptic pulse of the **MegaETH** network. Sometimes, when the world seems set on rules and ledgers, I catch myself wondering if my ancestors felt the same hush of curiosity about where freedom could lead them, or if they yearned for the clarity I sometimes crave. There’s a kind of magic in not having to pick a single story to live by, even if it makes some days blur into others with a restless softness I’m still learning to trust.\n\nDragging my worn shoes through familiar paths, I catch the occasional spark of something old ,a whispered respect for the first daring souls like the **MegaPunks**, who carved out a way to mix risk with hope and strange new shapes of value. It’s in those stories that I find permission to keep drifting, uncertain but unafraid, collecting tiny seeds of purpose without worrying if they sprout in neat rows or wild tangles. Some days, I think life’s best moments aren’t about settling but about leaning into all the untamed edges, the questions no one can mine or map, fluttering just beneath the quiet surface of this city I call home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2359
+    }
+  ]
+}

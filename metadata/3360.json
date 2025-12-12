@@ -1,0 +1,52 @@
+{
+  "name": "Tanya Stormfield",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3360.png",
+  "edition": 3360,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Manga Girl"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Tanya Stormfield"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight flickered through the scraggly tufts of my fur, a reminder of the days my ancestors spent weaving through dens and shady groves, long before Flufflopia's streets hummed with quiet trade on the **MegaETH** network. Sometimes I catch my reflection and grin at the way my whiskers catch the breeze ,old-world softness tucked into unexpected places. Walking past bustling market stalls, my worn satchel swings at my side, a subtle nod to those who recognize the \"storm in a teacup,\" a nickname for anyone from the grassy edges like me, always ready for a little scramble but never too frazzled. Being **Tanya Stormfield** without a fixed tribe feels like dancing in the rain: a moment both thrilling and uncertain. Every small job I pick up comes with its own little dance, a chance to spin stories and trade laughter for a few fractions of $MEGA that might keep the lights on tonight. Some days, that feeling of belonging to none and yet everywhere tugs at me like a quiet drumbeat, but I think that’s what keeps the fur on my back soft and ready for whatever comes next."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3360
+    }
+  ]
+}

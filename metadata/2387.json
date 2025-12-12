@@ -1,0 +1,52 @@
+{
+  "name": "Nova Nightport",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2387.png",
+  "edition": 2387,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nova Nightport"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The cool breeze tangled in my slightly messy fur as I hopped through the wildflower meadow just outside **Flufflopia**, the city that feels equal parts home and mystery. Sometimes I catch myself staring too long at the sky, where shades of twilight mirror the purple in my eyes ,those same eyes that have known the quiet tug of wandering between who I am now and the whispered echoes of ancestors long past. Without a tribe to call my own, I drift, no fixed job tying me down, but with a strange comfort found in small trades and favors recorded silently on the **MegaETH** network; it’s like the city’s memory, a soft promise that even if I forget, it won’t. Today, I was letting thoughts swirl like the loose strand of hair brushing my cheek, wondering if it’s better to be linked forever or to chase the freedom of simply being **Nova Nightport**, a rabbit who belongs everywhere and nowhere all at once."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2387
+    }
+  ]
+}

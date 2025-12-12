@@ -1,0 +1,52 @@
+{
+  "name": "Charlie Lerose",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1985.png",
+  "edition": 1985,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Charlie Lerose"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun was already slipping behind a tangle of wildflowers when I caught my reflection in a dusty mirror left leaning against the wall of my little nook. My slightly messy fur didn’t care much for neatness, just like me. The soft pink of my ears was the only bright note against the faded blue jacket I’d thrown on this morning. Out here in **Flufflopia**, where nobody’s watching too hard, it’s easy to forget what clan or city your ancestors might have dug their burrows in long before the **MegaETH** network started humming underfoot. Being **Charlie Lerose**, a rabbit with no fixed tribe, means I’m a bit of a cloud drifting through the daily giggles and groans of the city’s hustle. I don’t have a solid job, but I’ve got a knack for small favors, quick smiles, and trading stories that sometimes pay off in shiny $MEGA tokens or just a warm invite somewhere new. Sometimes I wonder if the restless part of me, always itching for the next turn down a quiet path, is an echo from long ago, but today felt like just right enough to chase that thought away."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1985
+    }
+  ]
+}

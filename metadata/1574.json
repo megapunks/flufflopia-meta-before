@@ -1,0 +1,52 @@
+{
+  "name": "Inga Icewhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1574.png",
+  "edition": 1574,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Inga Icewhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The frost nibbles a little sharper today, but it doesn’t bother **Inga Icewhisker** much. My fur’s always been a bit unkempt, the way it sticks out at odd angles like the tail of an old winter coat, and it keeps me comfortable enough walking without a plan. Sometimes, I wonder if my lack of a **fixed job** is my own rebellion or a quiet surrender. Watching the soft glimmer on the snow remind me of my ancestors who once traversed endless fields, long before the **MegaETH** network stitched our little world together with invisible threads. I’m not running from that past ,I just prefer the slow rhythm of the now, hopping between café tables settling a debt or two in **ETH**, and chasing the flicker of a thought I haven’t caught yet. It’s an odd freedom, feeling both tethered and untamed in a place that’s always whispering about futures I may or may not want to chase."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1574
+    }
+  ]
+}

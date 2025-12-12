@@ -1,0 +1,52 @@
+{
+  "name": "Robin Trailhopper",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/258.png",
+  "edition": 258,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Chili-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Trailhopper"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The weight of the day’s quiet tension settled in my soft paws as I nibbled on a wild carrot, sunlight filtering just right through the fluttering leaves above. My fur was a little dusted with the usual forest grime, head bent low like some forgotten whisper of the past, but my eyes stayed sharp, scanning for those small, bright signs of life in the underbrush. No fixed job means some days here in **Flufflopia** are slow enough to forget the buzz of the **MegaETH** network ticking quietly in the background ,trustworthy and always there like a reliable old friend, though I never really needed much besides a moment’s peace and the thrill of a new path to hop down next.\n\nSometimes, I wonder if my ancestors ever imagined a world like this, where trust isn’t just passed down through wary glances but recorded in bits and blocks beyond any one mind’s reach. There’s no tribe to call my own, but that doesn’t mean I’m unwelcome. People here are curious about a rabbit who wanders without a map, a soft shadow feeling out the edges of the day. I catch myself imagining what stories the old trees would tell if they could talk about a rabbit with just enough wanderlust to keep close to the ground but always ready to leap into the unknown. **Robin Trailhopper**, that’s me ,an easy name for an easy pace, wrapped in the kind of thoughtful quiet most miss when they rush past."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 258
+    }
+  ]
+}

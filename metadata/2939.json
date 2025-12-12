@@ -1,0 +1,52 @@
+{
+  "name": "Sasha Glacierwhisk",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2939.png",
+  "edition": 2939,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sasha Glacierwhisk"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That twitch in my whiskers always kicks in when the morning light catches my soft, mottled grey fur just right. It’s that quiet moment before the bustle where I, **Sasha Glacierwhisk**, consider which alley or patch of wild clover to claim for the day. Life here is a meandering thread, no fixed job tying me down, just the rhythm of paws on cobblestones and the subtle exchanges traced gently over the **MegaETH** network, like whispers of trust between neighbors. Sometimes I wonder if my ancestors felt this same free-stirred longing ,ready to hop into new crests of change but still carrying the old trails in their fur. My light blue eyes, often catching the glint of passing **ETH** deals or a hidden smile, remind me that I’m tethered to this patch of world not by roots but by the soft, shifting bonds I choose every day."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2939
+    }
+  ]
+}

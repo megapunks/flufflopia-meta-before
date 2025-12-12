@@ -1,0 +1,52 @@
+{
+  "name": "Kiran Rickshawtail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/364.png",
+  "edition": 364,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "No Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kiran Rickshawtail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Soft whiskers twitching in the cool breeze, the old patch of clover feels like a small victory to **Kiran Rickshawtail**. It’s one of those rare corners in **Flufflopia** where the sun paints the grass golden enough to catch the shine in their slightly messy fur, the kind locals call “dawn-butter fluff,” something whispered to bring good luck on long days. No fixed job means a wandering heart, but there’s a gentle pride in that freedom, even when the quiet hum of the **MegaETH** network buzzes faintly beneath the city’s floorboards, a pulse threading through everyday trades and whispered bargains. Kiran wonders if their ancestors ,those shadows fading into stories ,felt the same tug between root and roam, as they watch a small insect dance through the dew, a reminder that belonging isn’t always a place, but a feeling you carry lightly along the trail."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 364
+    }
+  ]
+}

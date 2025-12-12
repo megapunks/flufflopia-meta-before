@@ -1,0 +1,52 @@
+{
+  "name": "Aya Nilewatcher",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/998.png",
+  "edition": 998,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Gothic Girl - Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Arch"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Aya Nilewatcher"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds drift lazily across the pale sky as my orange-tipped ears catch the faint rustle of winds through the tall grasses. There’s a certain kind of freedom in having no fixed tribe, nothing to tie me down except the soft sway of this uncertain life. Sometimes I wonder if the ancient whispers of my ancestors still flicker through these fields, urging me to trust the unseen paths more. My ragged scarf, the one the old folks in **Flufflopia** call my \"tailwind token,\" flaps like a small flag of independence as I hop along. People say those who roam without a home gather stories, not possessions, and maybe that’s what keeps me chasing the horizon. Whether I’m chasing a loose **ETH** trade or just the next shimmering moment of quiet, I carry the soft glow of yesterday’s courage  , something the **MegaPunks** once danced with boldly, a fire I try to keep alive in my own small way."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 998
+    }
+  ]
+}

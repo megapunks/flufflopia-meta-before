@@ -1,0 +1,52 @@
+{
+  "name": "Kale Frosttail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1347.png",
+  "edition": 1347,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Phantom-Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kale Frosttail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filtered softly through the half-raised shutters, casting warm stripes across my fur, which tends to get a little tousled by the morning breeze. Waking up in the quiet corners of **Flufflopia** is always a bit of a jolt between the daydreams and the soft hum of activity starting to swell. Lately, without a fixed job, I’ve been floating between odd gigs, scribbling small notes and ideas on scraps to get by, always cautious about spending my few pennies in **ETH** but still curious about how these tiny gestures get recorded on the **MegaETH** network. There’s a gentle itch in me, somewhere under the soft fur and easy smile, questioning if wandering means freedom or if it’s just a quiet loneliness, like my ancestors once felt venturing beyond safe burrows. Even without a tribe, I carry a kind of invisible thread tying me here, weaving my story quietly into the fabric of **Flufflopia**."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1347
+    }
+  ]
+}

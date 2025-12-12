@@ -1,0 +1,52 @@
+{
+  "name": "Yara Trailhopper",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4319.png",
+  "edition": 4319,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Gothic Girl - Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Arch"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Yara Trailhopper"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of grass underfoot almost drowns out the buzz of the distant city, but my restless paws can’t stay still any longer. The way the sunlight catches on my slightly messy fur makes me wonder if today’s the day to finally settle on what to do next. Being **Yara Trailhopper** means a lot of things ,mostly figuring out where I fit without a fixed path to follow, not quite tied to any tribe, forever floating on the outskirts of tradition and routine. Sometimes I imagine my ancestors hopping through endless fields, living life simple and clear, but here in the hum and pulse of the world, decisions buzz around me like whispers carried on the wind of the **MegaETH** network’s quiet hum. I found some odd jobs here and there, a few bits of $MEGA chattered between paw prints, but it’s the feeling of just moving forward, chasing new horizons, that keeps me going. Maybe tomorrow I’ll plant a flag or maybe just chase another breeze. Either way, being a wanderer feels right ,like I’m stitching my own tapestry from soft threads of uncertain dreams."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4319
+    }
+  ]
+}

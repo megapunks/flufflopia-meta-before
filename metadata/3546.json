@@ -1,0 +1,52 @@
+{
+  "name": "Shan Skylinebun",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3546.png",
+  "edition": 3546,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Vintage Beauty"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Shan Skylinebun"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight grazed the edges of my ears, catching the soft, almost careless tufts of fur that never quite obeyed my attempts to tame them. Every morning, I, **Shan Skylinebun**, find myself caught between the quiet simplicity of hopping grasslands and the unpredictable pulse of the **MegaETH** network buzzing softly on my handheld. No fixed job keeps me tied down ,some days I’m a guide, other days just a storyteller, weaving dreams of old days when bold **MegaPunks** shaped how we think about chance and value. That ancient rhythm still hums in my veins, even if my life flows with a gentler tide. \n\nPeople often say my pale eyes reflect the soft gray mist that rolls in from distant fields, and maybe that’s true. But inside me is a restless itch, a soft undefined yearning to find some solid ground without losing touch with the freedom that made me who I am. In the quiet, between hops and code, I wonder if I’m building a home from stories or chasing shadows of a past that feels different with every dawn."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3546
+    }
+  ]
+}

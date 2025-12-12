@@ -1,0 +1,52 @@
+{
+  "name": "Arne Winterfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2244.png",
+  "edition": 2244,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Rich Kid-PlayBoy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Long Curve"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Arne Winterfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch my reflection in a shop window and blink at how scruffy my fur looks, especially the patch above my left eye where it’s always a little tousled. It’s funny how this soft, unassuming exterior belongs to **Arne Winterfur**, a rabbit who drifts through daydreams as much as through the bustling paths of Flufflopia. None of the tribes claim me, and maybe that’s the point ,the freedom to wander without a pack. I’ll settle for the simple rhythm of wandering the city streets, sometimes pausing to watch others trade whispers about an elusive $MEGA token or marveling at the odd glitch in the **MegaETH** network that keeps us all guessing. The past whispers through my bones, reminding me of a lineage that once bonded tightly with the earth and seasons, but now I’m more caught up in chasing sunsets than traditions. If you asked me what ties me here, it’s probably the faint shimmer in my paws and the quiet hope I carry beneath my soft, messy fur."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2244
+    }
+  ]
+}

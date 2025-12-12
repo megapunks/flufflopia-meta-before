@@ -1,0 +1,52 @@
+{
+  "name": "Ilya Icepaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3005.png",
+  "edition": 3005,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "The Dude-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "High Arch Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ilya Icepaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Staring out from the mossy banks where the wind tugs light across the water, I sometimes think about what my fur looked like in my grandmother’s stories ,thick and glossy like the bark of old trees, not a little messy as it is now from running through thistles. It’s funny how being **Ilya Icepaw**, with no fixed job or tribe, means my days shift like clouds. One morning I’m trading scraps for spices near the edge of the city, the next I’m tuning into whispers about the mysterious **$MEGA** tokens floating through the rumor mills of Flufflopia. That blend of old roots and new tales feels like the quiet pulse beneath my twitching whiskers. There’s always a little itch to belong somewhere, yet freedom tastes sweeter, even if the world is a little less tidy for it."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3005
+    }
+  ]
+}

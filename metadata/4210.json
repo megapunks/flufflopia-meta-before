@@ -1,0 +1,52 @@
+{
+  "name": "Orbit Comettail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4210.png",
+  "edition": 4210,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Orbit Comettail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Every twitch of my vivid, comet-like tail pulls a little more attention than I probably want, but the truth is I don’t mind. In the soft glow of twilight, the colors seem to ripple just like they did in the old tales of Flufflopia’s star-farers, those brave ancestors who traced the skies with patterns like my own. Sometimes I catch myself wondering if my messy fur and those shimmering, whisper-quiet steps are a kind of signature from them. Out here without a fixed tribe or title, I’m known simply as **Orbit Comettail**, a name that feels just playful enough for the wandering life I lead. The rhythm of the nearby market hums softly, infused with the faint click of $MEGA tokens passing hands ,reminders that even here, in a world so vast and curious, the legacy of the **MegaPunks** pulses like some secret heartbeat beneath chaos. I live by impulse and quiet confidence, a soft undefined spirit tracing arcs through my world, hoping to find a place or a purpose that truly sticks, much like the glow in my eyes that always seems to be chasing the next dawn."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4210
+    }
+  ]
+}

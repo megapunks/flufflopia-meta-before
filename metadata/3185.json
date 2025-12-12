@@ -1,0 +1,52 @@
+{
+  "name": "Sasha Pineburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3185.png",
+  "edition": 3185,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sasha Pineburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fur rumpled from a morning scramble through thorny briars, there’s something quietly thrilling about waking up with no fixed plans and a head full of sideways thoughts. Every twitch of my whiskers seems to echo the restless spirit of **Sasha Pineburrow**, a rabbit who’s never quite settled into one role or place. I wear my slightly crooked glasses more out of habit than necessity, proof that not everything in **Flufflopia** needs to be perfect to feel like home. Today, maybe I’ll visit the old tree where my ancestors supposedly hid, even though I guess I’m far from their cautious ways. Between sips of bitter root tea and the distant hum of the **MegaETH** network blinking on my worn device, there’s a strange comfort in knowing that some part of me drifts in and out of histories, futures, and the small moments that make this soft wild world mine."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3185
+    }
+  ]
+}

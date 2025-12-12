@@ -1,0 +1,52 @@
+{
+  "name": "Ren Foxridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1015.png",
+  "edition": 1015,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Marinie Quinn- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Joker"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ren Foxridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That scrape of rough canvas against my fur always reminds me to slow down, even when the city buzzes too fast around me. The strands of my slightly messy brown fur catch the late afternoon light just right, making me squint more than usual. Being **Ren Foxridge**, with no fixed job or solid tribe, means my days drift like loose leaves. Sometimes I wonder what my ancestors would think if they saw me, a rabbit hopping through the digital hum of **MegaETH**, where every tiny favor or trade uses a bit of **ETH** as quietly as the rustle of grass. My pockets rarely hold much but a worn ticket to a local night market or a cracked phone screen from trying to track down the elusive **$MEGA** giveaway. It’s not the life of a hero or a leader, but it’s mine, blending soft moments of solitude with the constant pulse of this open world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1015
+    }
+  ]
+}

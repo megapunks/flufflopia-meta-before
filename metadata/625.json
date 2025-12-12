@@ -1,0 +1,52 @@
+{
+  "name": "Riya Templeburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/625.png",
+  "edition": 625,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Riya Templeburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Soft sunlight slipped through the cracks of the old wooden fence, warming my slightly messy fur as I paused mid-hop. There’s something oddly comforting about the way morning settles over **Flufflopia**, even when my mind jolts me awake with that restless feeling only a rabbit with no fixed job can know. I traced the edges of my daydreams back to the stories my grandparents whispered about ancient burrows and tradition, though I’m more tangled up in this new world where the glowing screens of the **MegaETH** network hum quietly in the distance. Those tiny $MEGA tokens sometimes feel like another language, but they mean something too. For now, I’m just **Riya Templeburrow**, a wanderer with clear hazel eyes watching a city that never quite fits my fur, but maybe that’s alright."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 625
+    }
+  ]
+}

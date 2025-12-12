@@ -1,0 +1,52 @@
+{
+  "name": "Zen Nightport",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3955.png",
+  "edition": 3955,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Street Ballad-Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Zen Nightport"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch myself fiddling with the worn leather strap of my bag, wondering if my soft, slightly messy fur betrays the restless spirit beneath. Living without a fixed job in **Flufflopia** means the world keeps spinning around me, full of little chances and small risks, especially when I glance at the quiet ledger of transactions flowing silently through the **MegaETH** network. They say I’m a dreamer, Zen Nightport, a rabbit who drifts more than sticks, but I think of it as free-floating, a kind of freedom rooted in past hopes my ancestors barely whispered about. The soft hum of the city’s heartbeat, paired with the faint glint of orange around my eyes from too many dusk wanderings, reminds me that some days are for staying still while others call for a leap. It might be a small life, but it’s mine, full of short-term tries and long-term questions, sailing quietly on fur and chance."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3955
+    }
+  ]
+}

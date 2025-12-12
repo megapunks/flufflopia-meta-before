@@ -1,0 +1,52 @@
+{
+  "name": "Camille Lepin",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1811.png",
+  "edition": 1811,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sailor Fuko girl- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Camille Lepin"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Waking up with a slight rumple in my soft chestnut fur, I traced my paws over the little notebook where I scrawl fragments of ideas and half-dreams. Sometimes I wonder if this loose collection of scribbles is enough to mark me as **Camille Lepin**, a rabbit who drifted away from any tribe but never truly from the old stories whispered under starlight. My large ears twitch in rhythm with the faint hum of transactions quietly streaming through the **MegaETH** network, a pulse beneath the everyday chatter of the markets and festivals. Without a fixed job or a clear path, I float between moments, hoping each small step will stitch me closer to something real. There’s comfort in the messiness of my faded scarf, a simple thing that reminds me I belong somewhere, even if I’m still figuring out where exactly in this wide, wild land of Flufflopia."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1811
+    }
+  ]
+}

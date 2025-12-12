@@ -1,0 +1,52 @@
+{
+  "name": "Misha Moonstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2959.png",
+  "edition": 2959,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Misha Moonstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The rut in the forest floor is still damp from last night's rain, and the leaves stick to my paws as I hop quietly, eyes sharp with that soft gleam of curiosity only a wanderer like **Misha Moonstep** can have. I’m not tied to any tribe or long-held tradition, which sometimes feels like drifting without a solid place to call home, but then again, it means I get to carve my own path through Flufflopia’s tangled woods and open meadows. My fur is a bit messy today, probably from chasing some unwelcome breeze, but it feels right, carried by the quiet pulse of the world around me. Sometimes I catch myself thinking about the old tales my ancestors whispered, how they danced under the silver moon before the hum of the **MegaETH** network found its way to Flufflopia’s edges ,technology creeping softly into a wild world that still whispers of freedom. For now, this no-fixed-job life suits me, a balance between the soft pull of wild roots and the bright, digital hum that promises a different kind of adventure."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2959
+    }
+  ]
+}

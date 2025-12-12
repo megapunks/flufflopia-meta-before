@@ -1,0 +1,52 @@
+{
+  "name": "Robin Frostmeadow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/11.png",
+  "edition": 11,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Frostmeadow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "There’s something about watching the sunset from the tips of the frosted meadows that makes me feel like the old stories whispered by my ancestors were more than just fables. Sometimes, when the sky blurs into shades of pink and orange, I catch myself flicking my slightly messy fur behind my ears and thinking about what it means to be **Robin Frostmeadow**, a wanderer without a tribe in this patchwork world. I’ve been called **“Snowtip”** by a few friends who noticed the tiny pale streaks around my eyes, like winter trails left by restless paws. No fixed job ties me down, but every day I stumble across little chances ,cryptic whispers about the **MegaETH** network or the odd $MEGA token tossing sparks in the markets ,that hint at a future faster than hopping through the tall grass. Maybe my scattered past and unrooted steps teach me to lean into the unknown without flinching. After all, even a soft soul can crunch the frost beneath its boots and still find a trail worth chasing."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 11
+    }
+  ]
+}

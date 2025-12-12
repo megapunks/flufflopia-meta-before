@@ -1,0 +1,52 @@
+{
+  "name": "Devi Templeburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/444.png",
+  "edition": 444,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Phantom-Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "No Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Devi Templeburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight sifted through the leaves just right, casting a warm glow on my slightly messy fur and making my pale eyes squint a little. Sometimes I wonder what life would’ve been like if I’d stayed with my old family traditions instead of drifting around without a settled tribe, but then I’d remember how cramped those burrows felt compared to the open spaces where I now hop. There’s a quiet buzz about the **MegaETH** network, like a soft current beneath everything in Flufflopia, making it easy to patch together a few fractions of **$MEGA** for whatever odd jobs come my way. The name’s **Devi Templeburrow**, and while I don’t stick to one role, I carry my little personal freedom like a soft cloak, even if that means sometimes feeling like I’m running just ahead of something I can’t quite catch."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 444
+    }
+  ]
+}

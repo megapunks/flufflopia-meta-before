@@ -1,0 +1,52 @@
+{
+  "name": "Yuki Metropaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4705.png",
+  "edition": 4705,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Yuki Metropaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sunlight sifted through the leafy canopy above, casting playful shadows on the tip of my twitching nose. Fluff in my fur wasn’t just a sign of a long day spent bounding around; it was part of how I roll ,messy, unpolished, a little wild. Nobody in **Flufflopia** quite fits a neat box, not me either, even if sometimes I wonder what it’d be like to settle in one role or call somewhere home. My name’s **Yuki Metropaw**, drifting more than rooted, and if you ask about my origins, I’ll just say some old tales from burrows past taught me to keep moving, keep watching, keep feeling. The odd job here, a favor there, all funded quietly by whispers of $MEGA shares exchanged over the **MegaETH** network ,hardly a fortune but enough to keep my paws soft and my spirits easy. Sometimes, I catch my reflection in a still pond and wonder if this soft, undefined life is mine, or just a beautiful pause before something more permanent finds me."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4705
+    }
+  ]
+}

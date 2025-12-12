@@ -1,0 +1,52 @@
+{
+  "name": "Eira Glacierstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/277.png",
+  "edition": 277,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Winter's Tale-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Classic Edge"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Eira Glacierstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The icy shimmer of my pale fur catches the morning light just right, making it look like I’ve been dusted with frost even though I’m miles away from the last glacier. Most days I wander through **Flufflopia**, no set schedule, just the rhythm of my own paws on the soft moss and the way the breeze plays through the silver strands of my fur. I sometimes catch myself thinking about ancestors who probably scampered across frozen fields instead of these lush groves, wondering if they’d be surprised to know their quiet descendant now considers the sprawling marketplace her home, not the tundra. Navigating a world fueled by the slow hum of the **MegaETH** network and the occasional $MEGA token exchange feels strange, but it’s part of my puzzle now. The bright spark in my gray eyes comes less from pixels or coins and more from the little moments ,a shared smile with a fellow Flufflopian or the way the city’s warmth softens my thoughts about where I truly belong."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 277
+    }
+  ]
+}

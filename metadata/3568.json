@@ -1,0 +1,52 @@
+{
+  "name": "An Pagodaburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3568.png",
+  "edition": 3568,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "An Pagodaburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the sunlight hits my soft, cream-colored fur always reminds me how different life is from those old tales passed down about my ancestors’ wild days. In **Flufflopia**, change happens fast, but I still find comfort in small moments, like hopping past crunchy autumn leaves and thinking about what to do next. I’m no expert or hero, just **An Pagodaburrow**, wandering with no fixed job, chasing whatever feels right. My pale pink eyes catch the shimmer of the **MegaETH** network ticker on a nearby screen, a reminder that even luck and risk have their rhythms, shared by the daring **MegaPunks** who turned them into something more than just games. Somehow, that gives me hope this unsettled feeling might change into something better by sunset."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3568
+    }
+  ]
+}

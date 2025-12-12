@@ -1,0 +1,52 @@
+{
+  "name": "Lumi Icewhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2682.png",
+  "edition": 2682,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Voidrunner-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lumi Icewhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds draped low over the frostbitten fields, and I could feel the chill tease the tips of my slightly messy, snow-gray fur as I hopped cautiously over frozen puddles. In this quiet moment, the stillness of **Flufflopia** crept into my bones more than the cold ever could. No fixed job keeps me grounded, but being a soft-hearted wanderer suits **Lumi Icewhisker** just fine ,sometimes I wonder if my ancestors peeled carrots in larger tribes or if I’m the first to drift free like this. My pale blue eyes scanned the horizon beneath a worn scarf, the dim glow of the **MegaETH** network humming faintly in the distance. It’s funny how something so vast can gently thread through our daily lives without shouting, just settling small promises and debts between friends as if by magic. Even without roots holding me down, the warm weight of possibility makes the long shadows feel less lonely."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2682
+    }
+  ]
+}

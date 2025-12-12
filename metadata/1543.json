@@ -1,0 +1,52 @@
+{
+  "name": "Zoey Neonwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1543.png",
+  "edition": 1543,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Chili-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Zoey Neonwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the morning sunlight catches the soft fluff around my ears always feels like a little secret shared between me and the world. My slightly messy fur doesn’t exactly scream “organized,” and honestly, that’s part of why I like wandering without fixed plans. Sometimes I imagine my ancestors, those swift-footed runaways from forests long gone, glancing over my shoulder as I hop through the quiet paths of **Flufflopia**. There’s a restless hum inside me ,like I’m searching for something untethered, even though I don’t have a clear destination or tribe to call home. When I sit by the old stone wall, scrolling through small $MEGA transactions on my cracked holo-plate, I smile at how seamlessly the **MegaETH** network threads into our daily lives, almost like the pulse I don’t always notice but can’t live without. At heart, I’m just **Zoey Neonwhisker**, a soft-souled rabbit with a touch of wanderlust and a quiet hope that somewhere out there, belonging might find me."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1543
+    }
+  ]
+}

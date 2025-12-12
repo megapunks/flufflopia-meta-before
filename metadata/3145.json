@@ -1,0 +1,52 @@
+{
+  "name": "Boris Moonstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3145.png",
+  "edition": 3145,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Boris Moonstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "I can still feel the soft autumn breeze ruffling my fur as I sat on the edge of the old wooden dock, watching ripples spread across the pond. It’s funny how my slightly crooked whiskers catch the sunlight just right, making me look a bit more mischievous than I really am. Sometimes, when the wind hums through the reeds, I imagine my ancestors hopping through the wild meadows of long ago, their paws barely sinking into the earth. Even though I don’t have a tribe, **Boris Moonstep** carries a little of that wildness inside, a quiet restlessness that keeps me wandering from one day to the next without a map or fixed job. Around here, the chatter of the **MegaETH** network is as common as birdsong, and while I don’t dabble much in the tech world, I like knowing the city's heartbeat pulses through those invisible threads. Life in **Flufflopia** might be soft and gentle on the surface, but my patchy fur and my wandering mind tell a story that’s a little rougher around the edges."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3145
+    }
+  ]
+}

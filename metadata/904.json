@@ -1,0 +1,52 @@
+{
+  "name": "Ali Dunehopper",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/904.png",
+  "edition": 904,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ali Dunehopper"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That moment when your ears twitch from a distant breeze, and every twitch pulls you back to those quiet nights under the stars with my old folks. Growing up in **Flufflopia** didn’t mean everything was soft or easy. Between the tangled brambles and sometimes too-quick shadows, I figured out that my worn paws and slightly messy fur were just part of the package, a badge for running where few dared. As **Ali Dunehopper**, I've never held a fixed job, more of a wanderer with a knack for hopping into the right spot at the right time. Some days, when the breeze carries whispers about this new thing called the **MegaETH** network, I wonder if my ancestors would chuckle or shake their heads at how I try to keep afloat with the few $MEGA tokens I snagged. It’s funny, feeling caught between that old-world patience and this fast, buzzing world, but it’s home, and I’m still finding my rhythm here."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 904
+    }
+  ]
+}

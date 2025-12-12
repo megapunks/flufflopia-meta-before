@@ -1,0 +1,52 @@
+{
+  "name": "Elin Foxridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2945.png",
+  "edition": 2945,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "ROUGE Lady- Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Warm Sharp Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Elin Foxridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filters softly through the leaves, dusting my speckled brown fur with lazy warmth. Sometimes I catch my reflection in the creek ,those quiet, thoughtful eyes staring back remind me that life in **Flufflopia** is about small moments, not rushing. Without a fixed job, my days drift between nibbling wild clover and watching others prepare for their long-term plans. There’s a gentle tug inside me, balancing the calm now against whispers of what my ancestors might have done when dawn broke over the hills. I keep a worn satchel slung loosely, a tiny nod to my restless heart and the hopeful stranger I might meet next. Even if the buzzing world of the **MegaETH** network flickers quietly in the background, something about this place and me feels just right."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2945
+    }
+  ]
+}

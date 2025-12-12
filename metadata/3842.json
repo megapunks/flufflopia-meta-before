@@ -1,0 +1,52 @@
+{
+  "name": "An Dragonstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3842.png",
+  "edition": 3842,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "The Dude-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "High Arch Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "An Dragonstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That moment when my big ears catch a whisper on the wind that no one else hears feels strangely like a gift and a curse. Living here in **Flufflopia**, hopping from one little adventure to the next, there's always something new tugging at my curious spirit. I often wonder if my slightly scruffy fur and that one crooked whisker give away some hint of my quiet longing ,not just for the next carrot patch but for a place where I truly belong. Though I drift without a tribe, I carry a trace of ancient wanderers in my steps, and even if I don’t have a fixed job, the rhythm of **An Dragonstep’s** life is woven with soft, deliberate pauses and the ever-present pull of the unknown. Sometimes, tapping into the **MegaETH** network for a quick nod from the digital world makes me smile, but it’s the earthy reality of these green fields and twitching noses around me that keeps my heart steady."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3842
+    }
+  ]
+}

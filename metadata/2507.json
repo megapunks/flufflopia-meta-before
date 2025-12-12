@@ -1,0 +1,52 @@
+{
+  "name": "Mara Waveburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2507.png",
+  "edition": 2507,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Chili-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mara Waveburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Waking up with the soft sun on my whiskers, I catch a glimpse of the faded blue scarf tangled in my slightly messy fur. It’s an old thing, but it reminds me of simpler days when I thought a steady job would anchor me down. Instead, I’m **Mara Waveburrow**, drifting through the fields of **Flufflopia** without a fixed place to settle. Some might call it restless, but I like the freedom ,the way the breeze pushes me forward, a little uncertain yet hopeful. My big eyes, the color of wild clover, often reflect that strange mix of wanderlust and quiet loneliness that comes with leaving the family burrow behind. Sometimes, when I watch the crypto streams flicker on a borrowed tablet, I think about how the **MegaPunks** shaped this world with their playful gambles. Maybe one day I’ll find my place in those stories, or at least earn enough $ETH to fix this scarf properly. For now, I’m content hopping between moments, chasing a feeling rather than a plan."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2507
+    }
+  ]
+}

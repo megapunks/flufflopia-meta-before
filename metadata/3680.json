@@ -1,0 +1,52 @@
+{
+  "name": "Robin Alpenpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3680.png",
+  "edition": 3680,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Alpenpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of the leaves outside matches the tremble in my paws as I think about how this worn scarf barely hides the faint dirt smudges from today’s wandering. There’s something about the way my eyes, a gentle mix of warm brown and flecks of green, catch the fading light that reminds me of stories my ancestors told ,those endless nights under starlit skies, untethered and free. Though I have no tribe to call home, drifting through Flufflopia’s open fields has me dreaming of roots and rhythms I’ve never quite claimed. Somehow, the constant hum of the **MegaETH** network in the distance feels like a heartbeat I’m slowly learning to follow, even if my path wanders away from tradition.\n\nI find comfort in the unpredictability of my days, moving through the quiet hum of small exchanges, maybe a few fractions of $MEGA changing hands here and there as neighbors share stories or meals. There’s no fixed job pinning me down, but the world around me, alive with whispers of old **MegaPunks** daring to reshape everything, keeps me curious and hopeful. Maybe, like them, I’ll carve out a place where freedom and memory dance together, where soft steps and lingering glances tell their own kind of story. For now, the evening breeze brushes past, and I’m just Robin Alpenpaw, feeling every little pulse of the present, wrapped in the comfort of somewhere in-between."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3680
+    }
+  ]
+}

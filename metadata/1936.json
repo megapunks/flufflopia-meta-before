@@ -1,0 +1,52 @@
+{
+  "name": "Sabine Fluffeau",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1936.png",
+  "edition": 1936,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Rich Kid-PlayBoy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Long Curve"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sabine Fluffeau"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft sunlight sifted through the patchy clouds as I tugged at the loose thread on my worn jacket, wondering how many small adventures it had shared with me across **Flufflopia**. My fur, often a little messy no matter how I tried, seemed to hold stories too ,some tangled in the past when my ancestors thrived on simple burrows beneath whispering clover fields. These days, I drift without a fixed job, hopping between odd tasks and fleeting friendships, sometimes collecting a few fractions of $MEGA to patch things together. It’s a curious balance, being **Sabine Fluffeau**, caught somewhere between the nostalgia of distant roots and the bright, buzzing hum of everyday life that flows quietly on the **MegaETH** network all around us. Each day feels like chasing a whispered promise, soft and elusive, yet strangely full of possibility."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1936
+    }
+  ]
+}

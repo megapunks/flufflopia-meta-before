@@ -1,0 +1,52 @@
+{
+  "name": "Bo Lanternstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3543.png",
+  "edition": 3543,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Bo Lanternstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft blur of my slightly messy fur catches the afternoon sun, making me wonder if I should finally tame this unruly patch above my ears. It’s the kind of day where wandering feels right, no particular place calling louder than the last. In all the quiet moments between hopping about and the hum of the distant city’s chatter, I’m reminded of **Bo Lanternstep**, the rabbit who’s never quite tied down ,no fixed job to drag me down, just the gentle buzz of the **MegaETH** network threading through everyday life like a barely-there melody. Sometimes I catch myself thinking about the trails my ancestors once followed, but these days I’m just trying to find a path that feels like mine, balanced somewhere between restless paws and a warm, steady heart. The delicate shine in my eyes tells stories I’m not always ready to share, but those gentle hues? They carry a quiet hope for something simple, something true."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3543
+    }
+  ]
+}

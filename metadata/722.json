@@ -1,0 +1,52 @@
+{
+  "name": "Omar Goldenfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/722.png",
+  "edition": 722,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Omar Goldenfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The light catch on the slight tuft of fur above my ear makes me think about how long it’s been since I’ve sat still enough to notice the little things. Days in **Flufflopia** tend to blur together when you don’t have a fixed path, but the soft warmth in my amber eyes reminds me who I am: **Omar Goldenfur**, a wanderer without a map. Sometimes I wonder if my ancestors ever felt this restless or if their long-term plans were etched more clearly in stone. There’s a quiet beauty in not knowing exactly what’s next, but the pull to find a place, a role, a group is always there, like a distant hum from the stories passed down to me. Lately, the world’s changing fast ,some friends talk about staking coins on the **MegaETH** network, dreaming about $MEGA tokens growing like gardens in spring ,but I’m still just trying to learn how to plant my own roots without losing that spark of freedom. My fur is a bit messy from a breeze that keeps nudging me forward, and really, isn’t that all life is ,a series of gentle pushes, making us ask where the sun falls next?"
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 722
+    }
+  ]
+}

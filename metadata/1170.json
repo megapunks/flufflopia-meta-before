@@ -1,0 +1,52 @@
+{
+  "name": "Riko Whitesummit",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1170.png",
+  "edition": 1170,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Voidrunner-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Riko Whitesummit"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Curling my worn blue scarf tighter against the chill, I find myself drawn to the quiet edges of the meadow where the light filters softly through the leaves. There’s something grounding about how my slightly messy fur catches the afternoon sun, a small comfort in a world that always feels a bit too loud. Being **Riko Whitesummit** means carrying a gentle restlessness, like my ancestors did before me when the mountains whispered of long journeys. Without a tribe or a fixed role, I drift between moments, my thoughts weaving like the delicate threads of the **MegaETH** network few understand but many rely on, just like the hidden roots beneath my feet. It’s funny how belonging can be both a place and a feeling you chase, yet somehow all I need is the wind, the dirt, and the sharp sparkle of my own quiet resolve."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1170
+    }
+  ]
+}

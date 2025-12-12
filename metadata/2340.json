@@ -1,0 +1,52 @@
+{
+  "name": "Lani Tidehopper",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2340.png",
+  "edition": 2340,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Pale Fairy-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Faint Marks"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lani Tidehopper"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight flickers through the leaves as I fiddle with the soft gray scarf looped around my neck, a little keepsake called the “Tide’s Whisper” here in **Flufflopia**. It’s funny how something so simple can feel like a thread tying me to both the rolling waves outside town and the whispers of my ancestors, even if I don’t have a tribe to call my own. Every now and then, my thoughts drift to what it means to float between worlds ,neither rooted nor adrift ,a feeling I’ve come to know as **Lani Tidehopper**, the wanderer without a patch or label.\n\nThe city hums quietly with its own rhythms, a place where tiny digital gestures on the **MegaETH** network create ripples of kindness and connection, like a secret tide running beneath the streets. I often imagine those little signals as shimmering trails of saltwater carried from faraway shores, reminders that even the softest rabbit can leave a mark. My eyes catch the glint of a small, worn coin in my paw, a fragment of $MEGA passed down from a friend who believes I’ll find my own current to ride someday. Until then, I hop along, chasing stories hidden in the sand and sky."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2340
+    }
+  ]
+}

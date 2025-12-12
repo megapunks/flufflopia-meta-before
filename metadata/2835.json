@@ -1,0 +1,52 @@
+{
+  "name": "Alexei Frostcliff",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2835.png",
+  "edition": 2835,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Phantom-Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Alexei Frostcliff"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun slipping behind the mossy knolls always catches my whiskers just right, making me pause to appreciate how soft the light feels on this old fur of mine. I might not have a fixed job or a bustling burrow in the heart of **Flufflopia**, but that’s never stopped **Alexei Frostcliff** from wandering the winds, lost in thoughts about what was and what could be. My eyes, a quiet shade that holds a flicker of the distant ice lands my ancestors whispered about, scan the horizon for signs of something new ,maybe a fresh patch of clover or a mention of the latest chatter around the **$MEGA** token. Nights like this remind me that I’m part of a bigger rhythm, one that moves between the simple joys of daily hops and the quiet pull of a tribal past I carry softly inside."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2835
+    }
+  ]
+}

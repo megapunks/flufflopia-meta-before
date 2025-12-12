@@ -1,0 +1,52 @@
+{
+  "name": "Lyra Dockstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/410.png",
+  "edition": 410,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lyra Dockstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That quiet twitch of my whiskers always sets me thinking ,how many ancestors, wandering bracken fields, ever imagined a world weaving the hum of the **MegaETH** network like threads in a dream? Sometimes my mottled gray fur feels like a tapestry itself, soft and unpolished, the kind old Flufflopian storytellers call “shadow-dappled dusk.” I wandered today without a fixed job, which suits me fine, drifting through the market while my emerald eyes caught the shimmer of coin and smile, a few fractions of **$MEGA** exchanging hands with the ease of spring rain. Being **Lyra Dockstep** means carrying that restless pulse, the balance of past and present swirling quietly inside. I’m no tribe’s keeper, but the city’s rhythm courses through me, and sometimes I wonder if a long-lost beat still echoes beneath this soft, beat-up scarf I wear like a secret."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 410
+    }
+  ]
+}

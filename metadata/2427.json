@@ -1,0 +1,52 @@
+{
+  "name": "Riza Coconutfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2427.png",
+  "edition": 2427,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Riza Coconutfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft swirl of my slightly messy fur catches the breeze as I hop along the flower-strewn path, the vibrant scent making the edges of my day feel just a bit lighter. Sometimes it feels strange being **Riza Coconutfur**, a rabbit with no fixed home or tribe, drifting through the wide open fields of **Flufflopia** without the usual ties that chain others down. My eyes, a thoughtful shade of green, watch the sky change colors as I quietly muse over what my ancestors might have thought of this nomadic life, free yet a little untethered. I spent the morning coding a small project on the **MegaETH** network, barely making enough **ETH** to cover my needs, but it’s the thrill of the unknown that keeps me going, not the tokens. There’s something oddly comforting about walking this path alone yet feeling connected, a soft paradox that fits me better than any snug burrow ever could."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2427
+    }
+  ]
+}

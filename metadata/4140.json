@@ -1,0 +1,52 @@
+{
+  "name": "Kira Hasenberg",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4140.png",
+  "edition": 4140,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kira Hasenberg"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight slipped through the leaves just right, catching the soft curve of a scar on my left ear  , a souvenir from a springtime scuffle long past, and the reason why my small circle calls me **“Scrappy Kira.”** I was tracing the edge of the creek outside **Flufflopia**, fingertips brushing the cool water. No fixed job ties me down here, which is both liberating and lonely sometimes. The old stories my ancestors passed down still whisper in the wind, urging me to find roots somewhere strong. But for now, I chase small moments like this, drifting between jobs and odd gigs paid in bits of **ETH** through the gentle rhythms of **MegaETH**. It’s a peculiar freedom ,like the twitch of my whiskers when I’m unsure whether to run or stay curious. As long as my fur stays a little messy and my eyes hold that wild gleam, I’ll keep wandering Flufflopia’s corners, letting the city’s soft pulse guide me."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4140
+    }
+  ]
+}

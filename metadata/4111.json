@@ -1,0 +1,52 @@
+{
+  "name": "Cyra Nebulapaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4111.png",
+  "edition": 4111,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Cyra Nebulapaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Leaves crunch under paws as sunlight filters through Flufflopia’s wispy canopy, painting dappled gold over fur that’s just a bit too long and tangled to be called neat. Sometimes, the way my ears catch the soft breeze reminds me of old tales whispered by wandering winds, stories my ancestors would have nuzzled around to hear. Being **Cyra Nebulapaw** means drifting between moments with no fixed purpose, but there’s a quiet joy in that ,like I’m the living echo of the soft rustle before dawn, a gentle ripple in the pulse of this world. The faded token hanging from my neck is called a “lull-shard,” a tiny Flufflopian charm meant to calm restless hearts, though mine dances ill at ease whenever the MegaETH network hums faintly beneath the city’s quiet streets. The tales of **MegaPunks**, the legendary risk-takers who stitched together the neighborhoods from daring bets and fair luck, remind me to trust the unpredictable rhythm that keeps me moving forward. Sometimes, I wonder if my untamed fluff and wandering steps carry a trace of those brave souls, or if I’m just a shadow chasing light in a world that keeps unfolding in soft surprises."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4111
+    }
+  ]
+}

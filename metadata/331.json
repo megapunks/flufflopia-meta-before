@@ -1,0 +1,52 @@
+{
+  "name": "Sami Chaletwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/331.png",
+  "edition": 331,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sami Chaletwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "There’s something about the way my slightly messy fur catches the afternoon light that always makes me feel like **Sami Chaletwhisker**, not just some wanderer in Flufflopia. People call me **Patchwork**, a nod to the random specks painted across my ears and cheeks, like a badge of the countless lanes I’ve roamed without a fixed path. Sometimes, when I stare into my green eyes ,bright but a little wary ,I remember snippets of my ancestors, their long, quiet days under ancient oaks, a world away from the buzzing chaos of a city powered by the **MegaETH** network and the endless chatter about **$MEGA** tokens. I’m no fixer of cranes or a baker of giant carrot pies but a soft soul who drifts, caught somewhere between the hum of digital deals and the smell of fresh clover patches, longing to root myself somewhere real."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 331
+    }
+  ]
+}

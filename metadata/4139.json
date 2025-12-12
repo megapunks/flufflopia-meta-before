@@ -1,0 +1,52 @@
+{
+  "name": "Sasha Bunreich",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4139.png",
+  "edition": 4139,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Voidrunner-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sasha Bunreich"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds drift low over the soft fur of my ears, each one a reminder of how the wind always carries whispers from the old tales of Flufflopia's wild meadows. The sky feels like a gentle cloak, just right for someone like me, **Sasha Bunreich**, who never quite settled into any one role or tribe, drifting instead with curiosity and a quietly growing stack of tales. My eyes catch that fleeting sparkle distant enough to look like a **MegaPunk’s** glint, a playful nod from the new world that mingles with these ancient roots, but my feet are firmly tangled in wild clover and dreams untethered. Tonight, the soft glow from the nearby lanterns reflects on my lightly tousled skin ,what the elders might call \"moonspill,\" a sign the spirit of the night watches over us in its own sly way. Flufflopia’s charm lies not just in the rolling fields or honey-sweet air but in the stories we don't say aloud, the unspoken bond between the past I don’t own and the life I’m still stitching together, one quiet step at a time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4139
+    }
+  ]
+}

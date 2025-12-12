@@ -1,0 +1,52 @@
+{
+  "name": "Kim Seegras",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3755.png",
+  "edition": 3755,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kim Seegras"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun slipped low behind the cottonwood trees, warming my ears just right as I nibbled on some wild clover in the meadow. The fur around my cheeks is still a little tousled, probably from yesterday’s careless tumble through the berry bushes. It’s funny how the soft, messy look feels like me without trying too hard. Out here, with nothing pinning me down, my thoughts wander between the quiet pulse of **Flufflopia** and the restless stir inside ,a feeling of being pulled two ways, between the simple, gentle days I've carved out and some deeper, unnamed longing from my forgotten roots. I don’t have a tribe or a steady gig, though sometimes I imagine what it’d be like to hold onto something solid. But for now, I’m Kim Seegras, just a soft shadow moving through the grass, slow and free enough to watch the light change and wonder if the wildflowers remember the old stories my ancestors once whispered. The world hums quietly around me, almost like the faint buzz of the **MegaETH** network in the background, something distant but present, reminding me that even a wanderer in Flufflopia is woven into the larger story."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3755
+    }
+  ]
+}

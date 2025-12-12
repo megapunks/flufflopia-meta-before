@@ -1,0 +1,52 @@
+{
+  "name": "Mira Frosttail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2907.png",
+  "edition": 2907,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mira Frosttail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft morning light spills through the cracked window while I carefully untangle the slightly messy tufts of fur behind my ears. It’s a bit of a habit ,I guess even in **Flufflopia**, a rabbit like me can’t escape the little rituals that keep the day grounded. Slipping into my faded jacket feels like wrapping up in a story I’ve worn a thousand times, one that holds traces of wanderings with no fixed destination. Sometimes I wonder if the rhythm of my life, shifting and untethered, reflects the nomads my ancestors whispered about long ago. There’s no neighborhood or tribe that claims me, but being **Mira Frosttail** means I carry the spirit of somewhere between here and everywhere, delicate yet unyielding. A tiny notification blinks ,a friend’s message about a new project building on the **MegaETH** network ,and I smile, thinking maybe this restless pace is where new stories begin."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2907
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Diya Templeburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/237.png",
+  "edition": 237,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Diya Templeburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That soft tangle of fur by my ears never seems to stay tidy no matter how many times I brush it. Sometimes I catch my reflection in puddles here in Flufflopia, blinking my big brown eyes, wondering how I ended up with no fixed tribe or job while everyone else seems to have their path mapped out. Being **Diya Templeburrow**, a rabbit who drifts between small gigs and quiet moments, feels like carrying a gentle secret from my ancestors who once tunneled deeply beneath our forests. I like to think my wandering spirit is a kind of freedom, even if it means I’m often the one watching from the edge during the bolder celebrations. Tonight, I’m leaning against a weathered fence post, trying to decipher the glow from the nearby **MegaETH** network humming softly through the air. It’s strange how this techy pulse feels both distant and inviting, like some hidden thread connecting my present to possibilities I’ve yet to chase."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 237
+    }
+  ]
+}

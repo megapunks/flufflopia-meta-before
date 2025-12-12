@@ -1,0 +1,52 @@
+{
+  "name": "Quill Nightport",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1111.png",
+  "edition": 1111,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Aqua Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Quill Nightport"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way sunlight hits the fluff around my ears makes me wonder if I’ll ever fully shake the feeling of being caught between the quiet woods my ancestors knew and the buzz of **Flufflopia**’s lively streets. My fur’s a little tousled from running errands, and that old leather satchel slung over my shoulder is practically bursting with scraps of ideas and sketches. People say I’m a bit all over the place, but that suits **Quill Nightport** just fine. Some days, I imagine weaving those faded woodland stories into the digital hum of the **MegaETH** network, maybe even trading a few $MEGA tokens I've been quietly hoarding to get enough for a little place of my own. The city is loud and fast, but I like to think there’s room for a soft soul who doesn’t quite belong anywhere  , someone who’s still learning how to be all of them at once."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1111
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Riley Billboardtail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1497.png",
+  "edition": 1497,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Riley Billboardtail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch my reflection and wonder how the soft brown blur in the mirror became **Riley Billboardtail**, the wandering spirit of Flufflopia. My fur’s a little tousled from running through clover patches but those bright eyes don’t miss a thing, especially not the way the city pulses with quiet energy. Without a fixed job, I float between odd gigs and small joys, trading stories with the post-rabbits or helping out at the annual carrot sprint, though part of me still hears whispers from an ancient tribe I never knew, like a faint melody in my bones. I’m no master trader, but I keep an eye on the **$MEGA** token trends, thinking maybe one day the network’s quirks will unearth something useful for those of us who hop around without a plan. Life isn’t neat here, and neither am I, but somehow that’s exactly how I like it."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1497
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Brook Signalfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1396.png",
+  "edition": 1396,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Brook Signalfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Every morning, I catch my reflection in the wobbly market stall mirror, noticing the way my soft, patchy white fur fights a losing battle against the wind. The subtle green tint in my eyes always surprises me a little; it’s less common around here in **Flufflopia**, where most rabbits have warmer colors, but it feels like a nod from some distant ancestor I’ve never met. I don’t have a steady job, which means my days drift by like the light breezes threading through these fields, but somehow that’s part of my rhythm. Life’s quieter this way, unpredictable yet oddly comforting. Sometimes, when I’m trading small favors or storytelling for a few fractions of **ETH**, the buzz of the **MegaETH** network hums gently in the background as a reminder that even this loose, wandering life plays a part in Flufflopia’s pulse. It’s not about chasing something concrete. It’s about feeling grounded in my own way, imperfect fur and all."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1396
+    }
+  ]
+}

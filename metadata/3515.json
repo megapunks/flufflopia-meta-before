@@ -1,0 +1,52 @@
+{
+  "name": "Jie Dragonstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3515.png",
+  "edition": 3515,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Voidrunner-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jie Dragonstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way my fur catches the light in the early morning, soft and a little tousled from last night’s restless dreaming, makes me wonder how much of **Jie Dragonstep** is still the same rabbit who once felt the weight of generations behind their every twitch. I’m not part of any tribe, no fixed place to call home, but sometimes that freedom can feel like a loose thread in a finely woven sweater. Wandering through the quiet fields, I think about how the old rhythms of my ancestors mingle with the new pulse of the world  , small favors flowing through the **MegaETH** network like underground roots, unseen but nourishing. I’m still finding my way, figuring out if I’m the soft-footed traveler or the kind who leaves footprints worth following, all while clutching this peculiar mix of past whispers and present dreams."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3515
+    }
+  ]
+}

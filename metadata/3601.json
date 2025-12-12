@@ -1,0 +1,52 @@
+{
+  "name": "Tian Skylinebun",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3601.png",
+  "edition": 3601,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Tian Skylinebun"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way my ears catch the soft rustle of silk scarves in town always reminds me that no job anchors me firmly, even if my slightly tousled silver fur suggests a long line of storytellers before me. Floating through the lanes of **Flufflopia**, I feel that curious tug between the quiet tales of my ancestors and the vibrant now, where a quick tap on my holo-pad can shift a few fractions of $MEGA as smoothly as a breeze shifts the willow branches. Some days, balancing the old soul inside me with the loose spirit outside means feeling like a whisper caught between two worlds, a truth only **Tian Skylinebun** understands in this ever-changing dance. They say ears like mine are “moonlit sails” among the tribe of vagabond dreamers, a nod to the secret roads and winding paths I trace without ever quite settling."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3601
+    }
+  ]
+}

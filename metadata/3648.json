@@ -1,0 +1,52 @@
+{
+  "name": "An Lanternstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3648.png",
+  "edition": 3648,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Winter's Tale-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Classic Edge"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "An Lanternstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of leaves underfoot tickles my paws while I wander through Flufflopia’s quiet meadows, the sunlight making my slightly tousled fur seem almost golden-bronze today. Sometimes I catch myself tracing the rhythm of my slow steps, wondering if the wild spirit that once danced through my ancestors' runs still flickers inside me. The little pendant I always wear, nicknamed \"Moonbeam’s Whisper\" by old traders for its faint silver gleam in fading light, feels heavier these days ,not from weight but from unspoken stories it carries. I’m **An Lanternstep**, a wanderer by nature, bound to no tribe or trade yet softly tethered to this ever-shifting world. The whispers of **MegaETH** flow below like an unseen tide, making little pauses in life easier when I need a few fractions of $MEGA or a favor known only to inner circles. I like to think that whatever path I settle on, Flufflopia’s gentle pulse will always hum beneath my feet, a steady hum in the background of my quiet, restless heart."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3648
+    }
+  ]
+}

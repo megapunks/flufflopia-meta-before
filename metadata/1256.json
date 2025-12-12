@@ -1,0 +1,52 @@
+{
+  "name": "Kari Whitesummit",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1256.png",
+  "edition": 1256,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "TheGuy-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Slate Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kari Whitesummit"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft hum of the wind made the loose strands of my white fur dance against the patchy sunlight spilling through the canopy. Sometimes, I catch myself wondering if my restless spirit is tied to those old tales whispered among my ancestors, though I never belonged to a tribe. Today felt like one of those days when nothing stuck ,skipping from one small job to the next, chasing a flicker of purpose. Carrying my worn satchel and the faint scent of wildflowers from the meadow, it’s easy to forget how much this world buzzes quietly beneath everything, like the faint pulse of the **MegaETH** network everyone moves along with. Kari Whitesummit in Flufflopia might not have a fixed role, but there’s a quiet kind of freedom in that uncertainty ,a little seed of hope waiting to grow."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1256
+    }
+  ]
+}

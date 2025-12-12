@@ -1,0 +1,52 @@
+{
+  "name": "Talia Whitesummit",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/378.png",
+  "edition": 378,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Talia Whitesummit"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Wind teased the edges of my slightly messy fur as I crouched beneath the shady boughs, thinking about the strange quiet that settled over the day. No fixed job means days like this could wander anywhere, and for **Talia Whitesummit**, that sometimes meant sitting still long enough to hear the pulses beneath the earth. My amber eyes caught the flicker of a distant signal ,something about the **MegaETH** network buzzing just on the edge of my thoughts, a reminder that even in a place without true cities or tribes, connections thrummed invisibly. It’s funny how the past ,ancestors who moved with the seasons ,meets this flickering digital heartbeat; I carry neither burden nor legacy except the soft conflict of being here and now, a rabbit learning what it means to belong somewhere without a proper place at all."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 378
+    }
+  ]
+}

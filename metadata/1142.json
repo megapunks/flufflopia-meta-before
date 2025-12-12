@@ -1,0 +1,52 @@
+{
+  "name": "Reem Palmshade",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1142.png",
+  "edition": 1142,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "TheGuy-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Slate Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Reem Palmshade"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Shifting the worn strap of my satchel, I watch the golden light slip past the treetops where I’ve spent most afternoons poking around for forgotten bits of cloth or shiny buttons. These small treasures remind me of quiet days in **Flufflopia**, though I never quite felt tied to any one group, always floating like a cloud through the whispers of what my ancestors might have known long ago. My soft fur is a bit patchy today, evidence of an impromptu dash across the meadow that left me tangled in thorns, but every scrape tells a story about being **Reem Palmshade**, someone with no fixed job yet plenty of small adventures to fill a lifetime. The faint glow of the **MegaETH** network humming somewhere beyond the hills sometimes calls me to think about something bigger, but I guess I prefer the simple pulse of the earth beneath my paws for now."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1142
+    }
+  ]
+}

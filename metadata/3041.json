@@ -1,0 +1,52 @@
+{
+  "name": "Nina Stormfield",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3041.png",
+  "edition": 3041,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nina Stormfield"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes my soft grey fur still picks up dust from the alleyways after chasing the morning light through **Flufflopia**’s narrow passages. The way my ears catch every faint rustle makes me feel sharp, like I haven’t quite lost touch with those old wild instincts that belonged to my ancestors. Wearing this slightly oversized jacket that’s been patched up more times than I can count, I blend into crowds while trying to find a way to earn a little **ETH** on the side. People often mistake me for someone with a fixed job, but honestly, I’m still chasing what it means to be free here. The shimmer in my amber eyes hides the quiet hope of finally staking a claim somewhere that feels like mine, without losing the restless part of me."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3041
+    }
+  ]
+}

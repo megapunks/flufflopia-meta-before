@@ -1,0 +1,52 @@
+{
+  "name": "Kari Foxridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/630.png",
+  "edition": 630,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kari Foxridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight catches the soft rustle of fur when I dart between the wildflowers, my worn scarf trailing like a whisper behind me. It’s funny how being a bit of a nomad in **Flufflopia** means your identity folds like petals ,sometimes exposed, sometimes tucked away. I, **Kari Foxridge**, never claim a fixed role, but every hop carries echoes of ancient paths, even if my paws wander free from those old tribal grounds. My deep amber eyes catch glimmers of the new world ,a digital buzz flowing quietly beneath the meadow's hush, where whispers of **ETH** and secret tokens mingle with the soft breeze. Some say my coat, a bit tousled and sun-kissed, looks like the “dawn’s first cloak,” a nod to old lore about those who bring new light without a map.\n\nThe challenge isn’t just the chase of the next horizon but also knowing that the stories etched into my ancestors' soil are seeds beneath this fast-shifting turf. I wear my uncertainty like a rite of passage, letting it ripple on the surface while I listen for tomorrow’s breath, that spark flickering between the physical and the coded pulse of this land. Maybe someday I’ll settle ,or maybe I won’t. For now, these steps belong solely to the restless heart of a rabbit who found freedom in the spaces between tradition and the digital chase known only to a few in this wild, bright world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 630
+    }
+  ]
+}

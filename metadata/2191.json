@@ -1,0 +1,52 @@
+{
+  "name": "Victor Fontaine",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2191.png",
+  "edition": 2191,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Chili-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Victor Fontaine"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun caught just right on the tips of my slightly messy fur, reminding me how my reflection has always felt a little off from what my ancestors might expect, but here in **Flufflopia**, that’s just part of being **Victor Fontaine**. I spent the morning juggling odd jobs, pockets jingling with a few fractions of **$MEGA** that ease my day but never quite buy peace of mind. There’s a quiet thrill in watching the loose threads of this city weave together, like how the old tales whisper through the streets, blending with the hum of the **MegaETH** network where votes and favors pass like secret notes. Some days I wonder if I’ll ever settle, but the charm of the unknown keeps my paws moving with the same restless confidence that the **MegaPunks** once had when they built this place from the ground up. Maybe that’s all a rabbit like me needs, a bit of history in one ear and a dash of wild hope in the other."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2191
+    }
+  ]
+}

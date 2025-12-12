@@ -1,0 +1,52 @@
+{
+  "name": "Maksim Moonstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3240.png",
+  "edition": 3240,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Gothic Girl - Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Arch"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Maksim Moonstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The hum of the city drifts through the cracked window as I tug my worn jacket a little tighter, the fabric barely keeping out the evening chill. My fur, a little tousled from a restless nap, catches the fading light just right, making me wonder if anyone else notices the way shadows play across my whiskers. Walking the thin line between nowhere and everywhere, **Maksim Moonstep** has no fixed path these days. Trading favors and small tokens here and there, I rely more on the flicker of the **MegaETH** network than old family stories passed down through forgotten burrows. Sometimes I catch myself dreaming about a tribe I never belonged to, a home stitched into my bones but too distant to reach, and maybe that’s why wandering suits me ,it’s the only way to keep feeling whole."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3240
+    }
+  ]
+}

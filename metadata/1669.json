@@ -1,0 +1,52 @@
+{
+  "name": "Soren Icewhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1669.png",
+  "edition": 1669,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Soren Icewhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Whiskers twitching under the soft glow of Flufflopia’s twin moons, the thought strikes again ,why does my patchy silver fur remind me of the old tales my ancestors whispered around flickering lanterns? **Soren Icewhisker**, some say, carries the spirit of the wandering moon rabbits, though I’ve never felt tied to any tribe or settled path. These days, I drift between odd jobs and quiet moments chasing sparks in the air, like those subtle glimmers traded quietly on the **MegaETH** network ,fleeting but full of promise. My slightly tousled fur and that faint glimmer in my eyes earn a chuckle or two from locals who call it the “star-swirl gaze,” a playful nod to the legends ,and maybe a hint that I’m still searching for my place beyond the stories."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1669
+    }
+  ]
+}

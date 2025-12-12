@@ -1,0 +1,52 @@
+{
+  "name": "Arya Riverjump",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/632.png",
+  "edition": 632,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Arya Riverjump"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filters through the floating petals around me, warming the tips of my soft brown fur just right. The way my long ears twitch at every faint sound has become a sort of rhythm to my day here in **Flufflopia**, where nothing ever feels quite predictable. Sometimes I wonder if falling between no tribe and no fixed job means I’m missing out or just carving a different kind of path ,one that’s quieter but no less meaningful. My pale eyes catch a shimmer from the far edge of town where someone just completed a transaction on the **MegaETH** network, silent and smooth, like a whispered promise in the wind. Even if my ancestors long ago ran alongside endless fields, I’m learning to jump in the present moment, soft paws steadying me inside this dizzy, modern maze."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 632
+    }
+  ]
+}

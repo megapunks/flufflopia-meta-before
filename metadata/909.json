@@ -1,0 +1,52 @@
+{
+  "name": "Nadia Desertwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/909.png",
+  "edition": 909,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "The Dude-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "High Arch Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nadia Desertwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The feel of the cracked sand underfoot always brings a flicker of my old dreams back, even though I’m rooted here in the bustling streets of **Gladehaven** now. My whiskers twitch as the evening breeze flirts with the loose strands of fur around my ears ,never perfectly neat, just like the way life scrolls through unexpected channels. I sometimes wonder if my ancestors, those wanderers of the endless **Flufflopian** dunes, ever imagined a rabbit like me trading tales about blockchain tech, or poking fun at the glitchy hype around new **MegaPunks** drops. I’m no tribe rabbit nor fixer of ancient traditions, just **Nadia Desertwind**, a soft soul tangled in city lights and whispers of $MEGA tokens ,trying to find a place where my quiet pace fits the rhythm of a cyber-whirling world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 909
+    }
+  ]
+}

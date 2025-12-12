@@ -1,0 +1,52 @@
+{
+  "name": "Lev Howlingwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3249.png",
+  "edition": 3249,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lev Howlingwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Catching the last warm rays on my back, I let my soft, somewhat tousled brown fur soak in a rare quiet moment. Even with no fixed job and no tribe to claim, wandering through the tangled grass of Flufflopia has its own rhythm, a steady pulse that keeps me grounded. Sometimes I catch myself tracing the faint lines of my ancestors’ journeys in the folds of my thoughts, wondering if they ever felt the same urge to just run free without a label pinned on their chest. These days, my bright, sharp eyes scan the horizon with hope, plotting small adventures that might just bring a little more meaning to this undefined life. The odd Mint pass I snagged on the **MegaETH** network doesn’t pay the bills, but it reminds me I’m part of something larger ,an invisible thread connecting all who dare to leap into the unknown, no matter how soft or scattered their path may seem. This is where I belong and nowhere else."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3249
+    }
+  ]
+}

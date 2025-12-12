@@ -1,0 +1,52 @@
+{
+  "name": "Nisha Saffronleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/240.png",
+  "edition": 240,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "ROUGE Lady- Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Manga Girl"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Warm Sharp Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nisha Saffronleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The tiny burn on my paw from the steam basket still tingled as I crouched behind a thicket, watching clouds gather above the quiet meadow. It’s not much, but being **Nisha Saffronleaf** means mornings like this are tiny rebellions against the usual humdrum of chasing crumbs and dodging city noise. My slightly messy fur always catches the light in the softest way; I think my eyes, a dusty shade of green, catch that too, wide and curious like the stories whispered by my ancestors in forgotten roots. I don’t have a fixed job or tribe, which makes some say I couldn’t settle if I tried. I suppose the truth is I like the freedom more than I like promises. Sometimes I wonder how much of my time has been quietly tracked on the **MegaETH** network by those small transactions floating like whispers beneath the noise. One day, that might matter, but today, it’s just me, the fading scents of wild carrots, and the slow turning of the world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 240
+    }
+  ]
+}

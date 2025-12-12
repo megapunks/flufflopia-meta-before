@@ -1,0 +1,52 @@
+{
+  "name": "Robin Alpenpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/38.png",
+  "edition": 38,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Alpenpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Thinking about how the soft shine of my brown eyes catches the late sun, I tug at the slightly frayed cuffs of my jacket, wondering if today’s small tasks will ever add up to something steadier. In **Flufflopia**, where every hop forward feels light but uncertain, it’s easy to get tangled in the way the past whispers through the tall grass ,my ancestors probably never imagined a rabbit like me chasing curious ideas without a tribe to call home. I sometimes find comfort in the quiet hum of the **MegaETH** network around me, knowing it keeps track of promises and deals no one else remembers. It’s funny how I, **Robin Alpenpaw**, floated into this rhythm without a fixed job or tight community, still searching for that feeling of belonging that might bloom someday, like soft moss on old stones."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 38
+    }
+  ]
+}

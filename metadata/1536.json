@@ -1,0 +1,52 @@
+{
+  "name": "Rowan Tunnelwhisk",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1536.png",
+  "edition": 1536,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rowan Tunnelwhisk"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Soft fur tangled with bits of mint leaves clinging like tiny trophies after a walk through the woods. Sometimes I catch my reflection and wonder if the faded green of my eyes is just from chasing too many daydreams or if it's something earned from the wild roots of my past. As **Rowan Tunnelwhisk**, a nameless drifter in the hum of the **MegaETH** stream, I don’t have a fixed stop or title, which is both my freedom and my quiet struggle ,to find where I belong and whether that belongs anywhere at all. The thin scarf around my neck, a humble patchwork of old and thrifted cloth, feels like armor against the endless possibility of nowhere, while stories of the **MegaPunks** remind me that maybe, luck and chance aren’t just random. One day, I’ll put down roots that don’t untangle so easily, but today, I’m just a soft shadow hopping through pockets of sunlight and softly glowing streets."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1536
+    }
+  ]
+}

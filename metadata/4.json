@@ -1,0 +1,52 @@
+{
+    "name": "Luc Coralie",
+    "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+    "image": "REPLACE_ME/4.png",
+    "edition": 4,
+    "attributes": [
+      {
+        "trait_type": "Background",
+        "value": "Parisse"
+      },
+      {
+        "trait_type": "Tribe",
+        "value": "Eagle's Heart- Boss"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Spiky Hair"
+      },
+      {
+        "trait_type": "Skin",
+        "value": "Amber"
+      },
+      {
+        "trait_type": "Eyeball",
+        "value": "Blue Eye"
+      },
+      {
+        "trait_type": "Eyeliner",
+        "value": "Smoky Eye"
+      },
+      {
+        "trait_type": "Eyebrow",
+        "value": "Bushy Soft"
+      },
+      {
+        "trait_type": "Accessory",
+        "value": "Three Row Earring"
+      },
+      {
+        "trait_type": "Name",
+        "value": "Luc Coralie"
+      },
+      {
+        "trait_type": "Story",
+        "value": "Sometimes it feels like the soft patch of moss where I rest my paws knows more about me than any rabbit ever would. The faded edges of my worn jacket, the slight tilt in my cloudy eyes, trace a quiet line between who I am today and what I might have been in another life. I’m **Oskar Dunkelwald**, just a wanderer with no firm tribe to call home, though sometimes I catch whispers of old forest tales my ancestors might have shared. Today, as I watch the slow drip of dew from leaf to leaf, I think about how the **MegaETH** network hums quietly beneath this world, stitching small favors and dreams together in a way even I can’t quite track, like the secret pulse beneath my own twitching whiskers. It’s strange, knowing there’s a wildness inside me that doesn’t always show in my soft fur or my hesitant step, but maybe that’s what makes me who I am—a soft soul with a restless heart, drifting through **Flufflopia** one gentle breath at a time."
+      },
+    {
+      "trait_type": "Token ID",
+      "value": 4
+    }
+  ]
+}

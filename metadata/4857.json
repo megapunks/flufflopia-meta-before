@@ -1,0 +1,52 @@
+{
+  "name": "Haru Lanternstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4857.png",
+  "edition": 4857,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Haru Lanternstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the soft shine in my eyes catches people off guard, like I’m holding onto a secret only the moon knows. Living without a fixed job lets me wander through the hustle of the city, weaving between the bright buzz and quiet corners where old stories whisper. The slight curl in my fur has become something of a trademark around here, though some say it hints at the restlessness buried deep in **Haru Lanternstep**. No tribe claims me, but I carry a patchwork of ancestors’ dreams and doubts, a mix that feels alive beneath my paws whenever the streetlights flicker on. The city’s pulse runs through my days, and sometimes I find myself plugging into the subtle hum of the **MegaETH** network just to feel a little grounded in this endless flow. Life’s never been straight, but it’s mine ,and I like how that feels."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4857
+    }
+  ]
+}

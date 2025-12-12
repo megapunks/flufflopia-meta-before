@@ -1,0 +1,52 @@
+{
+  "name": "Hao Cloudtail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3892.png",
+  "edition": 3892,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Hao Cloudtail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft weight of the worn leather pouch at my side feels like a secret handshake with the winding alleys of **Flufflopia**, where every corner hums with whispers of the **MegaETH** network, flowing unseen like a gentle river beneath the cobblestones. My fur might look a bit tousled from chasing loose petals in the breeze, but these cloud-gray eyes hold the quiet patience learned from stories my ancestors told about lands untouched by time. Without a fixed job to anchor me, I drift through days like a leaf caught between memories and the pulse of the city. Sometimes I wonder if my restlessness is a gift or a curse ,caught between the softness of belonging nowhere and the thrill of carving my own path, a trail only **Hao Cloudtail** could claim. When the sun tilts low, I often find myself imagining that even the boldest of the **MegaPunks** would smile if they knew how small steps can weave into legends."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3892
+    }
+  ]
+}

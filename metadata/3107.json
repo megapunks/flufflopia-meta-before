@@ -1,0 +1,52 @@
+{
+  "name": "Oleg Howlingwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3107.png",
+  "edition": 3107,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Oleg Howlingwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes, when the sun slips low over the fields, I catch myself staring out with those mismatched eyes, one a soft hazel and the other darker, a little reminder of where my family came from before **Flufflopia** was home. It’s not just the fur that’s a touch messier than most; it’s the way I carry a restless sort of hope, like I’m holding onto something from my ancestors without really knowing what it was. Daily, I wander through the patches of clover and dandelions with a scruffy satchel slung over my shoulder, trying not to think too hard about what I should be doing or where I belong. Being **Oleg Howlingwind** sometimes means living between worlds ,one paw in the wild tales passed down, the other in the hum of the modern, where the odd whisper of the **MegaETH** network fades through the air like a secret. It’s a strange kind of freedom, and I’m learning that maybe it’s enough to just keep moving forward."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3107
+    }
+  ]
+}

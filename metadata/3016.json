@@ -1,0 +1,52 @@
+{
+  "name": "Sasha Steepehopper",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3016.png",
+  "edition": 3016,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "The Dude-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "No Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "High Arch Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sasha Steepehopper"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of grass beneath my paws always brings me back to simpler times, even though I'm meant to be somewhere in between hopping from one odd gig to the next across **Flufflopia**. My slightly messy fur doesn’t exactly scream 'professional,' but it suits my life with no fixed job perfectly. Some days I catch myself staring at the flicker of the **MegaETH** network on my little pocket device, wondering if diving into the $MEGA tokens could finally give me that steady ground my ancestors talked about in their quiet stories. For now, I’m content leaping around, chasing tiny adventures and soaking up the softness of a world where the past lingers just under the surface of every green patch and rust-colored leaf. I guess even a soft-hearted rabbit like **Sasha Steepehopper** can learn to find freedom in uncertainty."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3016
+    }
+  ]
+}

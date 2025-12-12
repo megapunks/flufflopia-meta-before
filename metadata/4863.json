@@ -1,0 +1,52 @@
+{
+  "name": "Sora Towerlight",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4863.png",
+  "edition": 4863,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sora Towerlight"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That soft twitch in my whiskers comes from habit, not nerves, even if the world around me feels a bit too loud sometimes. The pale, dusty grey of my fur blends well with the quiet corners of **Flufflopia**, where I usually wander without a fixed purpose. I keep my old scarf loosely tied around my neck, a gentle nod to my roots, though no one here really knows where my ancestors hopped from. Sometimes I joke with myself that I’m just a rabbit with too many quiet thoughts and no real tribe to call home. When the sun dips low, casting long shadows through the tall clover and wildflowers, I like tracing the faint trails left by others on the **$MEGA** network. It’s a strange way to connect, but it helps me feel less alone in this soft, sprawling world that I now call mine. The shimmer in my hazel eyes is probably from squinting at some cryptic message online or just the daydreams that never quite leave me."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4863
+    }
+  ]
+}

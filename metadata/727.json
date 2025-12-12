@@ -1,0 +1,52 @@
+{
+  "name": "Ali Palmshade",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/727.png",
+  "edition": 727,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ali Palmshade"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the late afternoon sun filters through the fluttering leaves makes the small patch of wildflowers I found feel like a secret fortress just for me. Wearing my favorite faded green scarf that always seems to remind me of home, I trace my paw along the soft dirt, wondering if these tiny roots ever feel the tug of their ancestors whispering through the soil. Somehow, being **Ali Palmshade** without a fixed tribe feels lighter here, like the wind carries all the stories I never got told. Sometimes I imagine how the old tales of Flufflopia’s burrows would mingle with the quiet hum of the **MegaETH** network buzzing faintly in the background of my days ,payments and tiny favors moving invisibly, just like the underground streams I like to explore. It’s funny how those invisible currents shape this soft corner of the world, much like my own restless paws pushing me to wander further than most would dare."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 727
+    }
+  ]
+}

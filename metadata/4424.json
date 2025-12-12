@@ -1,0 +1,52 @@
+{
+  "name": "Mara Weidenfell",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4424.png",
+  "edition": 4424,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mara Weidenfell"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the wind tugs at my slightly messy fur as I sit by the creek, watching ripples chase each other like restless thoughts. Being **Mara Weidenfell** means balancing the quiet pull of the past with the restless chase of now. I don’t have a tribe, no fixed job to anchor me, just the small joy of knowing that a soft smile or a shared story can ripple outward like a pebble in Flufflopia’s endless streams. The way my amber eyes catch the late sun’s light reminds me that ancestors who once tread these paths quietly shaped the freedom I hold today. Occasionally, I dream about joining one of those bold **MegaPunks** experiments I’ve heard about ,where risk and luck shape futures on the **MegaETH** network ,yet for now, wandering feels just right, like a slow dance with a long-term hope tucked somewhere inside me."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4424
+    }
+  ]
+}

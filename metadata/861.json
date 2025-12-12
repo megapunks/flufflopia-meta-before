@@ -1,0 +1,52 @@
+{
+  "name": "Eirik Foxridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/861.png",
+  "edition": 861,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Starborn-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Eirik Foxridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch myself staring at the tangled tuft of fur behind my ear and wonder if it betrays a bit of the wildness my ancestors must have had, even if I'm just **Eirik Foxridge**, drifting through the quiet pockets of Flufflopia without any real title or tribe to lean on. The worn edges of my old jacket have seen better days, but they've got stories stitched into them, reminders of lazy afternoons hopping through clover fields and late nights watching the neon flicker of the **MegaETH** data streams hum in the distance. I’m no expert in any trade or craft, but there’s a soft pride in not belonging anywhere too neatly, in wandering with gentle certainty and just being me. The sparkle in my eyes feels less like a spark of rebellion and more like a quiet hope that, somewhere between past and present, there’s a space for someone who’s still figuring it out."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 861
+    }
+  ]
+}

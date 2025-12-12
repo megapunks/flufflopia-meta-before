@@ -1,0 +1,52 @@
+{
+  "name": "Tara Festivalear",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/617.png",
+  "edition": 617,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Tara Festivalear"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filtered through the tall grass, catching on the slight curl of my fur that earned me the nickname **“Twirly Tails”** among the few friends I've made. The soft breeze from the distant hills carried whispers of ancient trails my ancestors might have hopped long ago, though I’m just a wanderer with no fixed roots. I often find myself torn between wanting to settle and chasing the fleeting thrill of discovery, like watching those glimmers of $MEGA flicker in the market’s quiet hum, a pulse of hidden hopes on the **MegaETH** network. Even without a tribe, I carry the stories of those before me ,sometimes in my twitching nose or the way I tilt my head to listen to the city’s distant murmurs. Life feels like a delicate balance between the past’s weight and the pull of what’s just over the next hill, and maybe that’s why I never stay too long anywhere."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 617
+    }
+  ]
+}

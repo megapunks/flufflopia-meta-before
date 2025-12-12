@@ -1,0 +1,52 @@
+{
+  "name": "Ren Alleyecho",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4731.png",
+  "edition": 4731,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ren Alleyecho"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun warmed my ears as I hopped through the tangled meadow, fur a bit messy from yesterday’s rain, but I didn’t mind. Out here, far from the buzzing whispers of the **MegaETH** network back in **Flufflopia**, I could almost forget the weight of the city’s endless hum beneath my paws. Sometimes, when the quiet got too deep, I’d wonder if I was made for this soft, root-bound life or for something wild and unspoken like the old tales from my forgotten ancestors. The scrolls never called me by a tribe, just **Ren Alleyecho**, a wanderer with no fixed job but plenty of small tasks that paid in scraps of **ETH** and kindness. When I finally stop to nibble on a sweet patch of clover, I smile thinking about my loose path ,no long-term plan, just the freedom to listen to the wind and wonder what the next day might bring."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4731
+    }
+  ]
+}

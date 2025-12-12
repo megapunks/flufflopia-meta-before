@@ -1,0 +1,52 @@
+{
+  "name": "Rakesh Chaiwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/425.png",
+  "edition": 425,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Phantom-Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rakesh Chaiwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way my whiskers catch the late afternoon sun always makes me think about how different life is now from the old tales my ancestors whispered by firelight. Sometimes, the soft flicker of those stories feels miles away from the messy tangle of fur and last-minute shifts that mark my days in **Flufflopia**. I don’t have a fixed job, but wandering the neighborhoods with a light backpack and pockets full of small favors keeps me connected. My fur probably looks a bit disheveled, reflecting the scramble of someone who lives spontaneously rather than by schedule. It’s funny how the same paws that chased clover patches as a kid now trace the lines of vibrant graffiti near the blockchain kiosks where folks trade **$MEGA** quietly. I’m called **Rakesh Chaiwhisker**, a name that sticks with me like the faint aroma of spiced tea, reminding me that even without a clear tribe, there’s a thread of belonging woven through the everyday chaos. Sometimes, I hear stories about the bold **MegaPunks**, legends who shaped this world where luck and cleverness dance in the streets. Those tales give me a chuckle and a spark of hope, like a warm breeze pushing me toward whatever’s next."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 425
+    }
+  ]
+}

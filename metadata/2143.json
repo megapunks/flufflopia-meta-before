@@ -1,0 +1,52 @@
+{
+  "name": "Paul Morel",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2143.png",
+  "edition": 2143,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Paul Morel"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filtered through the broken leaves while I nibbled on a patch of clover, feeling the slight unevenness of my slightly messy fur warming in the light. Sometimes it’s odd being **Paul Morel**, a soft sort with no tribe or fixed job to anchor me, just the slow, easy rhythm of the day and the little choices that keep life afloat. I like to think my ancestors hopped through tougher fields, but here in this quiet moment, the biggest worry is whether to chase down the next bit of fresh green or settle for a rest under the broadleaf tree. The gentle hum of distant trades across the **MegaETH** network slips through the air like a secret thread connecting everyone’s little efforts. In times like this, the thought that those bold **MegaPunks** once shaped this world makes me smile quietly; maybe I’m just a small ripple in a much bigger, ongoing story."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2143
+    }
+  ]
+}

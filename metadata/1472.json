@@ -1,0 +1,52 @@
+{
+  "name": "Hailey Signalfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1472.png",
+  "edition": 1472,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Hailey Signalfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun was dipping low, casting a warm glow on the tips of my slightly messy fur and the soft, worn jacket I always wore when wandering the wild edges of Flufflopia. Sometimes I wonder if the restless energy in my amber eyes came from some distant ancestor who once sprinted across open fields, or if it’s just my own way of searching for a purpose. Without a tribe to call my own, drifting feels natural ,but that doesn’t mean I don’t crave belonging. Carrying a few coins in $MEGA feels like a small anchor, a nod to this modern world where even a wanderer like **Hailey Signalfur** can find a little rhythm and hope. The quiet hum of the **MegaETH** network buzzes faintly on my old comm device, reminding me that even in uncertainty, connection is possible."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1472
+    }
+  ]
+}

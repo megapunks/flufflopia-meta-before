@@ -1,0 +1,52 @@
+{
+  "name": "Fadi Starankh",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/881.png",
+  "edition": 881,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Cappuccino-Playboy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Blocky Short"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Fadi Starankh"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of my slightly messy fur brushes against the cool evening breeze as I watch the glow from distant transactions on the **MegaETH** network flicker through the gaps in tree branches. It’s strange how **Fadi Starankh** drifts without a clear tribe or fixed job, yet somehow stays anchored to this patch of earth with nothing but simple hopes and a scattered patch of fur for company. Stepping lightly through undergrowth, I wonder if my ancestors ever felt this kind of quiet tug between roots and restless paws, chasing fleeting credits of $MEGA or waiting for the next flicker that will carry a small, anonymous promise into the twilight. Life feels like a soft balance of waiting and wandering, caught somewhere between the legacy left in my blood and the uncertain path ahead in Flufflopia."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 881
+    }
+  ]
+}

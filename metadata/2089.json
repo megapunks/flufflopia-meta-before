@@ -1,0 +1,52 @@
+{
+  "name": "Vega Hullrunner",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2089.png",
+  "edition": 2089,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Manga Girl"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Vega Hullrunner"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds sifted through the tall grasses while my ears twitched with the memory of old Flufflopia tales whispered by the wind. My fur, slightly tousled from chasing daylight and shadow across the fields, felt like a soft badge of belonging to this endless wild. People say the shimmer in my amber eyes is like a “whisper of the dawn,” a phrase from my favorite storyteller that somehow binds past and present. Without a tribe to lean on, I've learned to trust the paths I carve myself, moving through the world with the quiet confidence of **Vega Hullrunner**, a wanderer not defined by city or clan. Sometimes I catch glimpses of the newer merge between the old forest rhythms and digital threads , like when I traded a glowing token of **$MEGA** under the low hum of the **MegaETH** network to snag a rare seed for tomorrow’s garden. It feels strange yet promising, a small bridge between the pulsing earth beneath my paws and the vast circuits humming beyond the sky."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2089
+    }
+  ]
+}

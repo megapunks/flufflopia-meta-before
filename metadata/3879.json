@@ -1,0 +1,52 @@
+{
+  "name": "Chen Lanternstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3879.png",
+  "edition": 3879,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Chen Lanternstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the sun hits my worn-out jacket makes the faded patch on my sleeve stand out, a quiet reminder of all those mornings chasing a fresh start rather than a set path. There’s a softness in my gaze that surprises people, especially when they first meet **Chen Lanternstep**, the rabbit who drifts without a tribe or fixed title in this sprawling little world. My paws sometimes tingle with the pull of long-ago tales whispered through my ancestors’ fur, but I’m tangled up more in the here and now, racing through dusty alleys and neon promises with a lightness only a restless heart can carry. Someone joked once about how the spirit of **MegaPunks** must still roll dice in my favor when luck strikes in the middle of nowhere. Maybe they were onto something. I live for those moments, even if my fur’s a little tousled at sunset and the future feels like a coin flip on the **MegaETH** network, unstable but full of quiet hope."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3879
+    }
+  ]
+}

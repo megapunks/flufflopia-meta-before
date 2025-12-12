@@ -1,0 +1,52 @@
+{
+  "name": "Jordan Streetstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1442.png",
+  "edition": 1442,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jordan Streetstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The smell of fresh clover always pulls me back, even when I’m wandering the tangled edges of the city. My fur is still a little messy from the brisk wind, and those soft ears twitch at every strange sound, but that’s just part of being **Jordan Streetstep** ,never quite pinned down to one place or one role. Sometimes I feel like my story is written more by the paths I choose than the tribe I left behind. Out here, the glow from the neon signs mixes with the old grass smells, and I run calculations in my head how I’ll trade a bit of **ETH** earned online for a patch of quiet later. Those wild tales from the **MegaPunks** about luck and new chances swirl around me in whispered legends, reminding me that even a wanderer like me belongs somehow in this colorful mess called Flufflopia."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1442
+    }
+  ]
+}

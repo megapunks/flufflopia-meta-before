@@ -1,0 +1,52 @@
+{
+  "name": "Yuki Hilltemple",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4741.png",
+  "edition": 4741,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Yuki Hilltemple"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Every morning, my soft gray fur catches the weak light slipping through the cracked barn roof, and I wonder how many other rabbits keep their paws as restless as mine. The air smells of fresh clover and a faint hint of MegaETH buzzing somewhere deep in the underbrush, like a secret code only a few of us remember. I am **Yuki Hilltemple**, drifting without a fixed job but holding tight to a quiet hope that somewhere beyond these tangled bushes lurks a better rhythm. People say my bright hazel eyes, rimmed with a bit of dust and long-lost wanderlust, tell stories of a past I never got to meet, an ancestor who carved paths through unmarked lands. I'm just a soft soul from nowhere and everywhere, still figuring out if my future is stitched more by chance or choice in this patchwork world of **Flufflopia**."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4741
+    }
+  ]
+}

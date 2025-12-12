@@ -1,0 +1,52 @@
+{
+  "name": "Selina Cloudridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4360.png",
+  "edition": 4360,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Winter's Tale-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Classic Edge"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Selina Cloudridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fluff in my fur catches golden late-afternoon light, and I trace shadows on the worn path behind the old wooden market stalls where I scavenged yesterday’s crumbs. Sometimes I wonder if those soft messy tufts around my ears give me away as one of those cloud-chasing vagabonds some whisper about in **Flufflopia**, though I prefer to think of myself as a humble wanderer without attachment, much like the breeze. There’s a quiet hum from the underside of the city where transactions flow invisibly through the **MegaETH** network, letting us share favors and small deals for just a bit of **$MEGA** without fuss or fanfare. I like to think my steps stitch a different kind of pattern through this world ,one that maybe honors the long-dusted paws of those who came before me yet belongs wholly to today. In moments like this, watching my slightly crooked whiskers twitch over a fresh clover leaf, I realize that being **Selina Cloudridge**, with no fixed tribe or title, is a kind of freedom drawn softly in clouds and sunspots."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4360
+    }
+  ]
+}

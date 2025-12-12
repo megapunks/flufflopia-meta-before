@@ -1,0 +1,52 @@
+{
+  "name": "Kiran Rickshawtail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/225.png",
+  "edition": 225,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kiran Rickshawtail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight catches in my slightly messy fur as I sit by the brook, thinking how odd it is to have no particular tribe anchoring me when others seem so sure of where they belong. The freedom of drifting through Flufflopia is both a gift and a puzzle. My eyes, the kind that usually match the drowsy haze of early mornings, watch the ripple of the water while my mind spins new ideas for the day. Nobody pins me down with a job or a label, but sometimes I wonder if this soft freedom will carry me, or if I’m just waiting for a place to call my own. Friends joke that if I ever had a title it’d be “wanderer” ,probably because I spend half my time chasing the latest gossip on the **MegaETH** network or daydreaming about those slick **MegaPunks** tokens I can’t quite figure out yet. Still, the quiet tug toward old stories, the legacy of the long-hop ancestors who built paths through the wild meadows, is there beneath the freedom, grounding me in ways I’m only beginning to feel."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 225
+    }
+  ]
+}

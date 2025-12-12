@@ -1,0 +1,52 @@
+{
+  "name": "Ali Sandpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1085.png",
+  "edition": 1085,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ali Sandpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filtered softly through the leaves, casting gentle shadows on the worn leather patch over my left ear ,a little relic from a childhood scrape that never quite healed straight. Sometimes people ask if the patch tells a story; I guess it does, but so do the faint lines around my twitching nose, reminders of all the cautious explorations through **Flufflopia**’s underbrush. Most days, I drift between odd jobs with no real plan. Being **Ali Sandpaw** means embracing uncertainty with the quiet hope that something meaningful will stick, like the way the wildflowers cling stubbornly after a hard rain. The streets here buzz with fresh talk about the **MegaETH** network and the odd rising buzz of the **$MEGA** tokens, but I find it hard to care much. The real treasure is the rhythm of daily hustle, scattered moments of kindness, and the stubborn feeling that, no matter what ancestors whispered under moonlight, the future belongs only to those ready to hop forward without looking back too long."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1085
+    }
+  ]
+}

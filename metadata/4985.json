@@ -1,0 +1,52 @@
+{
+  "name": "Aki Subwaybun",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4985.png",
+  "edition": 4985,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Aki Subwaybun"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft morning light caught the faint stripes of dirt dusted across my fur, proof of last night’s restless dreams turning into early adventures. I never planned to stick around one place for too long, not in **Flufflopia** where the breeze carries endless stories and the streets hum softly with whispers of those who came before. Carrying a worn satchel and a quietly ambitious heart, **Aki Subwaybun** often drifts between little gigs, never quite settling but always curious about the next corner or the wild idea behind the next chance.\n\nSometimes I wonder about the past tucked inside my bones, the distant echoes of a lineage more grounded than I’ll ever be, but right now I’m more tangled up in the rhythm of the city and the occasional thrill of chasing something new. There’s talk about the **MegaETH** network weaving through the underground, and while I don’t fully understand it, there’s a magnetic pull to the future that’s hard to resist. With my simple patchwork scarf and eyes that flicker with quiet mischief, I feel like a small but stubborn ripple in this flowing, unwritten story."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4985
+    }
+  ]
+}

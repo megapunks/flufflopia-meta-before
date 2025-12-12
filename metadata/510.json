@@ -1,0 +1,52 @@
+{
+  "name": "Zen Modulebun",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/510.png",
+  "edition": 510,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Zen Modulebun"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft messiness of my fur never quite matches the tidy image the world expects, but that's okay. Sometimes I catch my reflection in a puddle and just grin at those big, warm eyes of mine, knowing that **Zen Modulebun** isn’t about fitting in ,it’s about feeling out the flow of whatever comes next. Jumping from one odd gig to another in **Flufflopia** keeps things interesting, especially since no tribe claims me and no job defines me. I still carry a gentle whisper of those old clan stories in my bones, the kind that remind me how far I’ve wandered from roots that never quite held me tight. Sometimes, when the data stream hums low and the **MegaETH** network flickers in the distance, I imagine trading a little of my freedom for something steadier, but then I catch a scent on the breeze or spot another wild-eyed wanderer and remember why I chose this path instead."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 510
+    }
+  ]
+}

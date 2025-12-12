@@ -1,0 +1,52 @@
+{
+  "name": "Robin Cloudridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/356.png",
+  "edition": 356,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Cloudridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the soft rustle of my worn jacket sleeves reminds me of how the winds through the Echo Fields used to sweep away all certainty, whispering the stories of ancestors who never left their burrows. Even with my slightly messy fur and unkept whiskers, I carry the quiet pulse of those old days inside me. A simple wanderer without a proper tribe, I navigate the crowds of **Flufflopia** with light steps, a quiet nod here, a shared smile there. My eyes catch the glow of the city’s pulse where the **MegaETH** network hums invisibly beneath the chatter, making sure every small favor or handful of $MEGA flows fairly and remembered. Maybe it’s not grand, but for **Robin Cloudridge**, living untethered means every choice becomes my own, and every path a possible new story to weave."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 356
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Jori Stargaze",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1162.png",
+  "edition": 1162,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jori Stargaze"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sunlight caught in the soft dust clinging to my grey fur as I fiddled with the loose thread on my worn jacket, a little patch of comfort in this ever-shifting world. Days drift together here in **Flufflopia**, no fixed job tying me down, only the steady hum of life and the occasional buzz of the **MegaETH** network whispering promises of something bigger. Sometimes I catch myself wondering what it would have been like if I’d inherited a clear path or a tribe to answer to, but then I think about the freedom of wandering through the quiet corners with my faded scarf wrapped tight and my wide, curious eyes taking in everything. I’m just **Jori Stargaze**, no one’s legend yet, but maybe that’s enough  , softly untethered, with enough room to dream."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1162
+    }
+  ]
+}

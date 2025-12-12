@@ -1,0 +1,52 @@
+{
+  "name": "Daichi Lanternstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4633.png",
+  "edition": 4633,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "TheGuy-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Aqua Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Slate Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Daichi Lanternstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The first rays of sun caught on my slightly messy fur as I stalled at the edge of the thicket, watching clouds drift over Flufflopia’s soft green hills. My name’s **Daichi Lanternstep**, and wandering without a fixed job feels like a quiet rebellion against the pressure of settling down. Some days, the absence of a steady role makes my heart race with the thrill of endless options. Other times, it’s a tug of loneliness, reminding me of ancestors who lived by the rhythm of clearly marked purpose. I tuck my long ears under a worn, loose scarf that’s seen as many adventures as I have and listen to the distant hum of the **MegaETH** network buzzing through the leaves. It’s strange how the modern world creeps in while I chase simpler things ,fresh clover, warm earth, and the soft hope that maybe, some day, this uncertain path will light up with something more sure."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4633
+    }
+  ]
+}

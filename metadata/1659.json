@@ -1,0 +1,52 @@
+{
+  "name": "Miles Billboardtail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1659.png",
+  "edition": 1659,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Miles Billboardtail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The flicker of sunlight through the cracked window paints patches of gold on my slightly tousled fur, a reminder that everything feels warmer on days like this. Walking through the market with my worn leather satchel slung carelessly over one shoulder, I catch the faint scent of fresh clover and overhear whispers about the old legends of **MegaPunks**, those daring souls who once reshaped the rhythm of trade and chance. Sometimes I wonder if my life ,measured in small jobs, odd favors, and the hum of the **MegaETH** network beneath the town’s heartbeat ,is somehow connected to those stories, even if my feet keep wandering without a title or tribe. Every so often a stray glint from my round glasses catches the eye, and I think about how this soft, undefined path I’m on has roots deep in forgotten burrows, a quiet lineage that hums inside me when no one’s looking."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1659
+    }
+  ]
+}

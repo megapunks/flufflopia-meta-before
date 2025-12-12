@@ -1,0 +1,52 @@
+{
+  "name": "Orbit Starboard",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1181.png",
+  "edition": 1181,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Orbit Starboard"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds broke apart just enough to catch the shimmer on my worn boots, a little scuff here and there from chasing scruffy mice through the underbrush. There’s something strange about being **Orbit Starboard**, a soft-spoken wanderer with fur that fluffs unevenly, not quite fitting any tribe or guild in **Flufflopia**. I’m neither swift nor sly by the usual standards, but maybe that’s why I’m still here, drifting through days without a fixed job but with a quiet sense that I belong somewhere between the tall grass and the buzzing tech whispers of the **MegaETH** network humming beneath the coziest burrows. Sometimes I catch myself wondering if my ancestors raced these fields faster or dreamed of bigger things, yet I find comfort in the little pulse of new days ,especially when a trusted promise of a few fractions of $MEGA can come through when least expected, stitching life’s small cracks just tight enough to hop forward again."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1181
+    }
+  ]
+}

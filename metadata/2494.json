@@ -1,0 +1,52 @@
+{
+  "name": "Kiko Boatleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2494.png",
+  "edition": 2494,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Cappuccino-Playboy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Blocky Short"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kiko Boatleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds bruised the sky the moment I stepped outside, my soft ears twitching against the chill of Flufflopia’s restless winds. The worn collar around my neck, a gift from an old cryptographer friend, shimmers faintly, a reminder of the unseen web of the **MegaETH** network pulsing quietly beneath the city’s chaos. Sometimes I wonder if this tangled world of codes and whispers reflects the tangled strands of my own past ,neither tribe nor title, just **Kiko Boatleaf**, a wanderer wrapped in fur slightly tangled from too many sleepless nights. My amber eyes squint down the cobblestones lined with glowing lanterns that hum stories old as the elders say, “Only the drifters carry the night’s secrets in their twitching whiskers.” The thought makes me smile because maybe, just maybe, it’s true."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2494
+    }
+  ]
+}

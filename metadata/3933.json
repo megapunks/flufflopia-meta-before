@@ -1,0 +1,52 @@
+{
+  "name": "Xia Teaear",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3933.png",
+  "edition": 3933,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dream Lady"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Xia Teaear"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The silver tips of my fur catch the sunlight just right when I sit by the creek, tangled in thoughts about how to stretch the day into something meaningful. Sometimes, being a wanderer without a fixed role feels like drifting on a cloud in **Flufflopia**, where everyone else seems wrapped up in a tribe or chasing their next big leap. I’m **Xia Teaear**, just a rabbit with coffee-stained paws and a penchant for collecting quiet moments. The sparkle in my eyes, a shade softer than the stormy sky above, hides the tug of old stories whispered by ancestors, even if I never got a tribe to call home. Sometimes I imagine trading a few ETH for a digital trinket, something that feels like a tiny piece of belonging, but mostly I settle for the slow pulse of the creek and the soft hum of living right now."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3933
+    }
+  ]
+}

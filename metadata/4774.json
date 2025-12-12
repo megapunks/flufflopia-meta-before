@@ -1,0 +1,52 @@
+{
+  "name": "Nao Rainstreet",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4774.png",
+  "edition": 4774,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nao Rainstreet"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the morning sun slips through the leaves always catches me off guard, bathing my slightly messy brown fur in a warm, almost golden light. Working gigs here and there, never tied down to one place, I wander with soft paws through quiet corners of **Flufflopia**, chasing shadows fewer ever notice. Sometimes I pull on my worn-out jacket, the one with the frayed cuffs, and imagine my ancestors sitting by fires long ago, deciding what paths to take. I’m not of any tribe, just me ,**Nao Rainstreet**, a wanderer who knows the gentle weight of freedom but still feels the itch to belong somewhere, even if that place shifts like the shadows I chase. People talk about the **MegaETH** network like it’s this big unbreakable thread connecting us all, but I’m still figuring out how much I want to be caught up in anything that tight. Life’s quiet moments like these feel like the only real currency."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4774
+    }
+  ]
+}

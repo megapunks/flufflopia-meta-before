@@ -1,0 +1,52 @@
+{
+  "name": "Inga Foxridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1475.png",
+  "edition": 1475,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Marinie Quinn- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Joker"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Inga Foxridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Staring down at the sun-dappled patch of clover beneath my feet, I wonder if the soft tilt of my ears today reflects the mood better than words ever could. Being **Inga Foxridge** means balancing between the quiet, twitchy legacy of my lineage and the wild, rootless life I wander through now. My fur still holds that slight tousled messiness from this morning’s breeze, the kind you get from a long, aimless ramble rather than a planned route. The world moves fast around me, transactions and favors settling smoothly on the edge of the **MegaETH** network as if they’re nothing but whispers, but here I am caught in between: no tribe to anchor me, yet no desire to settle into one. Maybe the ancestors would frown on my drifting, yet I find a strange freedom in the uncertainty, like a leaf flickering on the breeze just before it finds its landing. In this uncertain pulse, I trace new paths with steps as soft as my clumsy smile, somewhere between who I was before and whatever might come next."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1475
+    }
+  ]
+}

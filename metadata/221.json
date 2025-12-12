@@ -1,0 +1,52 @@
+{
+  "name": "Kiran Moonpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/221.png",
+  "edition": 221,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Chili-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kiran Moonpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The wind tangled through the thin strands of my fur as I crouched by the old oak stump, my eyes glinting with a curious spark that earned me the nickname **“Twinklefoot”** among a few close friends. In this loose and roaming life of mine, where no tribe claims me and no job binds me down, I find odd jobs here and there while chasing shadows of stories the forest whispers. Sometimes, when dusk wraps around **Flufflopia**, I catch myself wondering if the legends left by my ancestors still pulse faintly beneath my paws or if I’m just a soft blur on a shifting map. The city’s buzz feels distant, like a heartbeat I once danced to but now only hear from far away, though it’s in the pulse of the **MegaETH** network that I again glimpse possibility, like finding a hidden path beneath familiar leaves. Wearing my slightly messy fur and a loose scarf snagged somewhere halfway between here and there, I am a wanderer and a dreamer, ready for whatever the next breeze carries."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 221
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Misha Moonstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3239.png",
+  "edition": 3239,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "ROUGE Lady- Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Warm Sharp Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Misha Moonstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the soft twitch of my nose feels like the only steady thing in this spinning world. My fur might look a little rumpled like I just rolled out of a cozy pile of leaves, but that’s just how **Misha Moonstep** likes it ,easygoing, not too polished, never bothered with shiny trimmings. The quiet hum of the **MegaETH** network pulses through each small trade or favor in Flufflopia, making it feel like the city breathes in unison with all of us. Some days I wonder if my restless paws and scattered thoughts come from some long-lost ancestors who raced wild across endless fields, or if it’s just me, chasing whatever little flutter of freedom comes next. Without a tribe or fixed job, I wander with no real map, but somehow that feels exactly right. The sky shifts from soft lavender to a deepening blue as I hop past familiar corners, feeling glad that in this nimble life of no-strings-attached, being a little soft and undefined is my kind of perfect."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3239
+    }
+  ]
+}

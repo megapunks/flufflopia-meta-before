@@ -1,0 +1,52 @@
+{
+  "name": "Robin Fellmann",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/31.png",
+  "edition": 31,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "No Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Fellmann"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the weight of the day tugs harder than expected, even when your fur stays neat enough to be called “moon-dappled,” a little phrase among us in **Flufflopia** that hints at those soft, silver streaks catching the light. I catch myself tracing old routes stitched in the soil like faint memories, wondering if my ancestors ever felt this restless, as I do slipping between jobs without a fixed name to pin on my chest. Being **Robin Fellmann**, a wanderer without a tribe, means the city greets me both as a familiar face and a mystery ,no one expects you to carry traditions, just to create your own rhythms. The hum of the **MegaETH** network buzzes quietly beneath my paws, a gentle reminder that even in my aimless days, the city’s heartbeat keeps me tethered, flowing with the rest of Flufflopia’s hopeful and fractured tales."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 31
+    }
+  ]
+}

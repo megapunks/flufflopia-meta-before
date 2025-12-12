@@ -1,0 +1,52 @@
+{
+  "name": "Sable Nightport",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4098.png",
+  "edition": 4098,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sable Nightport"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Cloudy eyes flicker with the kind of quiet wonder only a wanderer of Flufflopia can hold. Soft paws tug at the edges of a worn scarf, a tapestry of faded yarn that’s been through more city alleyways than many could name. They say the winds carry whispers of ancient fluffways, and sometimes I catch myself hoping my slightly tousled fur shines like those legends ,though instead it’s the kind you’d call a “shadow-sprout,” common among those who drift without tribe or anchor. Quietly navigating the pulse of the **MegaETH** network beneath our city's hum, I never knew where I belonged until I met a stranger whose smile wove the word **Sable Nightport** into their stories ,my own name, carried with a curiosity that made the invisible threads between past and future hum in my chest. Being a rabbit without a fixed role, I find life’s rhythm in fleeting moments, trading small tokens of **ETH** to keep the night lit just long enough for one more dream."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4098
+    }
+  ]
+}

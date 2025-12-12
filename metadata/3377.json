@@ -1,0 +1,52 @@
+{
+  "name": "Misha Frostcliff",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3377.png",
+  "edition": 3377,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Misha Frostcliff"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Crunching fallen leaves beneath my paws wakes a quiet thrill that has nothing to do with the chill in the air. The faint shimmer of ice crystals tangled in my fur reminds me why the elders call my kind the **Frostcliff Wanderers**, whispered legends of Flufflopia who dance between warmth and cold. Some mornings I feel pulled between the steady life I could settle into and the restless tug of endless paths. My soft grey fur is a little messy today, looking like I just tumbled out of the wind, which fits because I’m always chasing the next odd job around the market or an invite to the newest art tavern where the light bounces off the old **MegaETH** screens. There’s something crisp in the air that holds a promise, or maybe it’s just my hope trying to be louder than the slow rhythms of this moment. Either way, flitting through the crowd, I feel alive ,caught between the myths of ancestral adventure and the bright, buzzing now."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3377
+    }
+  ]
+}

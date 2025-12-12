@@ -1,0 +1,52 @@
+{
+  "name": "Arya Templeburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/439.png",
+  "edition": 439,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "No Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Arya Templeburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft twitch of my nose can't hide how distracted I am, thinking about the next handful of clover I want to snag before dusk. The sunlight makes my grey fur look more like the dusty soil I was born in, a small reminder that even without a tribe, my roots in **Flufflopia** run deep. Sometimes I wonder if I should find a fixed job or just keep drifting, but then a simple glance at the worn patch on my paw tells the tale of days spent following whims and chasing tiny adventures. Payments come and go quietly through the **MegaETH** network, like a breeze that no one notices unless they're listening closely, and I’m fine with that because it means I can keep my freedom with just a bit of $MEGA here and there. **Arya Templeburrow** might not have a fancy title, but in a world that’s always changing, staying soft, a bit lost, and a bit hopeful feels just right."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 439
+    }
+  ]
+}

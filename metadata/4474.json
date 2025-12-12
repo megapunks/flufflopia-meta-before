@@ -1,0 +1,52 @@
+{
+  "name": "Oskar Silberohr",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4474.png",
+  "edition": 4474,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Oskar Silberohr"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds skim past in soft strokes while I tug at the faded collar of this old jacket, a relic from some forgotten market stall in the heart of Flufflopia. The worn tips of my ears twitch with every whisper of wind, reminding me that even without a tribe, even with no fixed job to claim, **Oskar Silberohr** carries traces of wild ancestors who once ran through endless fields. People sometimes tease me about my “whisper-fur” ,the way my slightly tousled coat seems to catch every breeze like it’s weaving stories into the fabric of the day. I wander the quiet alleys where light filters in patches, thinking about the balance between who I am and who this city wants me to be. Payments hum quietly somewhere nearby, part of this invisible pulse that is the **MegaETH** network, and I catch myself wondering if I’ll ever find a place solid enough to call home, or if I’m destined to drift like a shadow in the afternoon sun."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4474
+    }
+  ]
+}

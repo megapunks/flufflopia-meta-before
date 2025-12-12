@@ -1,0 +1,52 @@
+{
+  "name": "Nova Voidwalker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/854.png",
+  "edition": 854,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nova Voidwalker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds grazing the tops of the oaks always remind me how far I’ve wandered from anything like a tribe. There’s a quiet in the air that feels like a soft pull toward something ancient, a whisper from those who roamed Flufflopia’s wild edges long before I stitched together the few threads of my own story. With my slightly messy fur catching that restless wind, I often pass through alleys where faded **MegaPunks** graffiti hints at a time when risk and chance painted the city brighter. Nobody’s watching me build my small fortunes here or there; the gentle buzz of the **MegaETH** network hums unseen behind every quiet trade I make. Floating somewhere between nowhere and everywhere, **Nova Voidwalker** just tries to keep moving, trusting that life without fixed roles or roots has its own rhythm and meaning."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 854
+    }
+  ]
+}

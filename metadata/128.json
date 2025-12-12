@@ -1,0 +1,52 @@
+{
+  "name": "Luisa Bergpfote",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/128.png",
+  "edition": 128,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Luisa Bergpfote"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sunlight warmed the soft curve of my whiskers as I traced the faded patterns on my old scarf, a keepsake from when my ancestors roamed the wild meadows far beyond the edges of **Flufflopia**. Something about this city, with its buzzing **MegaETH** network humming quietly beneath the cobblestones, felt both thrilling and oddly disconnected from those stories of long ago. I’m Luisa Bergpfote, and between chasing the elusive shadows cast by daybreak and slipping into the digital pulse around me, I never quite settle into a single role ,no fixed job for me, just moments stitched together like patches on this worn fabric. My big, uneven ears twitch, catching whispers about **$MEGA** coins flipping in some far corner, but my heart stays tangled in simpler things: soft grass underfoot and the echo of a name I’m still learning to carry with pride."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 128
+    }
+  ]
+}

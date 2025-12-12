@@ -1,0 +1,52 @@
+{
+  "name": "Lian Snowpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/726.png",
+  "edition": 726,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "The Dude-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "High Arch Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lian Snowpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Patchy sunlight drifts through the half-open window, catching the faint silver streaks in my otherwise soft brown fur. Today feels a little heavier than most, as if the ancestral whisper of great runners from generations past is nudging me forward, asking if I’m ready to keep pace. It’s funny how I, **Lian Snowpaw**, without any tribe to chase or follow, still carry that quiet pulse under my ribs. Sneakers scuffed from skipping between gardens and the hum of the **MegaETH** network buzzing in the background remind me there’s always a new path to explore or a small favor to swap for a few slices of rich carrot cake. No fixed job tethers me down, but this freedom sometimes makes the silence of the evening stretch longer than I like, stirring the soft longing to belong somewhere, someone beyond the dust trails of my wandering feet."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 726
+    }
+  ]
+}

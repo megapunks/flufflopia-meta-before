@@ -1,0 +1,52 @@
+{
+  "name": "Zoey Crosswalk",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1248.png",
+  "edition": 1248,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Lipstick Rose-Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Sad Curve"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Zoey Crosswalk"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That moment when you realize your favorite patch of clover is just a little too far to hop to without a breath ,you pause, ears twitching, feeling the sun warming the soft fur along my neck. Some days, being **Zoey Crosswalk** feels like balancing on the edge of a breeze, this quiet rhythm of small adventures with no fixed plan anywhere near as loud as the distant hum of the **MegaETH** network weaving invisible threads through Flufflopia. The way my slightly messy fur catches the late afternoon light reminds me of stories Grandma once told about ancestors who roamed wild fields, bold and free. I don’t have a tribe or a title to cling to, but maybe that’s the point ,just a rabbit with a patchwork life, hopping from one gentle moment to the next, carrying a quiet hope stitched into every step and hop."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1248
+    }
+  ]
+}

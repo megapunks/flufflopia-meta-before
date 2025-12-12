@@ -1,0 +1,52 @@
+{
+  "name": "Aria Radiantcore",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2989.png",
+  "edition": 2989,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Aria Radiantcore"
+    },
+    {
+      "trait_type": "Story",
+      "value": "A soft breeze ruffles the tips of my fur as I settle on the sun-warmed stones of the quiet park, watching curious shadows chase one another beneath the fluttering leaves. The way the light hits my whiskers reminds me of mornings in **Flufflopia**, the gentle place that shaped my earliest memories, even though I’ve never truly belonged to any one tribe or city. My eyes, a calm shade of amber that often catch reflections of the sky, flicker with a restless hope  , maybe today I’ll find something new to ignite my long-term dreams, something to lift me beyond the soft haze of in-between jobs and idle afternoons. People whisper stories of the **MegaPunks**, the bold founders who spun risk and luck into legends on the **MegaETH** network, and sometimes I wonder if their spark could flicker in me too. For now, though, I’m just **Aria Radiantcore**, a wanderer with slightly messy fur and quiet ambitions, chasing possibility beneath open skies."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2989
+    }
+  ]
+}

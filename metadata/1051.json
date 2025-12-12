@@ -1,0 +1,52 @@
+{
+  "name": "Ali Sandpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1051.png",
+  "edition": 1051,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Phantom-Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ali Sandpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes, when the wind fluffs through my slightly messy fur, I imagine what my ancestors might have done in a world less tangled than this one. Out here in **Flufflopia**, life never sticks to a set path and neither do I. One morning I’m chasing the glitter of sunlight through the trees, the next I’m fiddling with code and dreaming about the day I can finally catch enough **ETH** to upgrade my gear. Even though I don’t belong to any particular tribe, I carry a quiet pride for being **Ali Sandpaw**, a rabbit who lets the day unfold without tight plans. The sparkle in my eyes matches the soft thrill of unpredictability and the gentle hum of the **MegaETH** network, weaving through the city like a secret pulse only a few of us notice."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1051
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Sol Iontrail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3761.png",
+  "edition": 3761,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sol Iontrail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the light catches the slight curl of my ears makes me pause, even if just for a moment, watching dust motes drift in the amber glow. That softness is part of me, though it always feels strange when folks around here expect a tidy, sharp-edged rabbit. Out here in the open, even with my slightly messy fur and clumsy paws, I feel most like **Sol Iontrail**, not some careful creature tethered to a tribe or title. Without a fixed job or legacy to answer to, I drift through days mostly untied, collecting small moments ,like a shy trader waiting for a quiet shift on the **MegaETH** network to settle a tiny promise. Somewhere deep down, I sense the distant rhythm of ancestors who shaped chance and trust long before the **MegaPunks** ever danced through the cities, but today is about feeling these soft, simple breaths, just being a rabbit who takes the world one pawstep at a time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3761
+    }
+  ]
+}

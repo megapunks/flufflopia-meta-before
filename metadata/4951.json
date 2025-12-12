@@ -1,0 +1,52 @@
+{
+  "name": "Risa Riverbridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4951.png",
+  "edition": 4951,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Risa Riverbridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes it feels like my patchy, slightly messy fur is a map of every corner I’ve ever napped in, though I’m not sure those spots tell anyone else much. Chasing small odd jobs here and there, I wander through the soft rhythms of **Flufflopia**, never quite tied down but always caught in the gentle pull of something missing. I’m not bound to any tribe, which makes me a little restless when night falls and the quiet hum of the **MegaETH** network underneath the city hints at histories and connections older than I care to admit. Still, even in my aimlessness, I’ve learned to treasure the tiny deals of a few fractions of **ETH** that keep my spirit afloat and remind me I’m part of something woven quietly through the city’s heart. **Risa Riverbridge** might not have a fixed job or a fixed place, but the pulse of the streets and the glow from passing tails give me enough to believe I’m exactly where I’m meant to be."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4951
+    }
+  ]
+}

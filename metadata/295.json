@@ -1,0 +1,52 @@
+{
+  "name": "Robin Meadowstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/295.png",
+  "edition": 295,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Voidrunner-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Meadowstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Dusk always has me wondering if my patchy grey fur somehow mirrors the twilight sky of **Flufflopia**, where the soft light makes everything feel a little less certain. There’s this restless itch beneath my paws, maybe from not belonging to any tribe like the others or maybe just the way the wind shifts unpredictable stories through the grasses. The way my whiskers twitch when I think about trading some rare roots for a few fractions of **$MEGA** feels both thrilling and oddly far away, like ancestral echoes hinting I should be somewhere, doing something bigger. I’m **Robin Meadowstep**, flitting through the quiet moments of a day without fixed plans, often losing myself in the soft shuffle of leaves, wondering if my next step is the one that really counts."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 295
+    }
+  ]
+}

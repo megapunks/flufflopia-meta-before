@@ -1,0 +1,52 @@
+{
+  "name": "Mico Tidehopper",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2533.png",
+  "edition": 2533,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "ROUGE Lady- Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Warm Sharp Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mico Tidehopper"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sun slipping behind the tall marsh grasses, I find myself tangled in the soft chaos of my own thoughts, paws brushing aside the last clump of dirt from a half-forgotten burrow. The little scarf my grandma called a \"whispering weave\" flutters loosely around my neck, a charming mess of colors that somehow mirrors this city’s wild, unspoken spirit ,**Flufflopia**. Being **Mico Tidehopper** means more than just bouncing from one patch of clover to the next; it’s about carrying a quiet hunger for stories my ancestors whispered beneath moonlit skies, even though my feet don’t wander those old trails anymore. I sometimes wonder if my shifting days without a fixed job are the footprints of those who came before me or just the uncertain rhythm of someone who’s still finding their way between dreams and dawns. Today, like any other, I chase not the coins of **ETH** nor the rarest **$MEGA** tokens, but the small, vivid moments that make all this patchwork life feel like home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2533
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Klee Seafoamtail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2453.png",
+  "edition": 2453,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Klee Seafoamtail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds drift beyond the soft blue of my fur, just like the tides that shape my thoughts in this quiet moment. Being **Klee Seafoamtail**, a wanderer of Flufflopia’s gentle meadows, I often imagine my ancestors paddling through long-forgotten streams, their spirit flowing in the rhythm of my heartbeat. The way the wind tussles my whiskers reminds me of an old saying around here: “Eyes like drifting fog, steps like whispered foam.” It suits me, especially now, as I watch the faint gleam of the **MegaETH** network pulse quietly beneath our day-to-day bustle, linking dreams that hover just out of sight. Life rarely hands a solid anchor, and while I don’t carry a fixed tribe or craft, I embrace the freedom to chase soft horizons and small moments of warmth, as timeless as the waters flowing through my name."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2453
+    }
+  ]
+}

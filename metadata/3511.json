@@ -1,0 +1,52 @@
+{
+  "name": "Jax ZeroG-flop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3511.png",
+  "edition": 3511,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jax ZeroG-flop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Cold wind tugged playfully at my slightly messy fur as I huddled on the worn wooden bench near the sketchy market stalls of the **MegaETH network hub**. Nobody really knew where I’d come from---no tribe, no roots to point at when the sun set---but here in the city, I made do, hopping between odd jobs and the quiet hum of transactions carried in faint digital ripples. They called me **Jax ZeroG-flop**, not because I was some master of the skies, but because gravity and routine both felt optional in my world. Those messy amber eyes, often catching the glow of glowing screens or stray city lights, watched the ebb and flow of strangers caught up in their routines ,maybe just like me, trying to carve small pockets of peace in the chaos. Sometimes I wondered if my ancestors had looked up at stars the same way, counting hopes instead of coins, even if today the currency was just a few fractions of **$MEGA** on an app nobody ever really explained."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3511
+    }
+  ]
+}

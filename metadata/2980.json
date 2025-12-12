@@ -1,0 +1,52 @@
+{
+  "name": "Nadya Stormfield",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2980.png",
+  "edition": 2980,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nadya Stormfield"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight always sneaks through the cracks in my worn cloak just like it did for my ancestors long ago, whispering secrets only a wanderer like **Nadya Stormfield** can catch. There’s a rhythm in my footsteps as I trace the quiet paths, lightly dusted with petals that seem to glow under Flufflopia’s soft twilight. My grey eyes catch the shimmer of a forgotten **$MEGA** token buried beneath the leaves, a tiny nod from the **MegaETH** network that even a rabbit with no fixed job can find a small treasure tucked away. Sometimes, my slight tuft of fuzzy fur feels like a badge, a little symbol the locals call the “Whisper of the Wind,” hinting at the restless spirit inside me, always searching yet quietly rooted in the world I roam."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2980
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Sami Lakeview",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4286.png",
+  "edition": 4286,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sami Lakeview"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch myself staring out over the pond, ears twitching at the soft rustle of leaves, wondering if my slightly messy fur and those scrappy clothes make me blend in enough. Growing up a bit untethered in **Flufflopia** left me with this itch for something more, though no fixed job ever quite stuck. I’m Sami Lakeview, and while I don’t belong to a tribe, I carry quiet threads of some long-gone kin in the back of my mind. Nights get lonely without a purpose, but every now and then I dip into the odd crypto chat, hearing whispers about the **$MEGA** token floating around and making waves on the **MegaETH** network. It feels like a new kind of wild out here, kind of exciting and confusing all at once ,like the future really might stretch out farther from these soft paws than I ever imagined."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4286
+    }
+  ]
+}

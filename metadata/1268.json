@@ -1,0 +1,52 @@
+{
+  "name": "Mason Highrise",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1268.png",
+  "edition": 1268,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Chili-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mason Highrise"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Watching the soft glow of sunset paint the fields, I tug the worn scarf tighter around my neck ,a little frayed now, but it’s the signature of a true **Flufflopian wanderer**. The whisper of my slightly messy fur catches the breeze, reminding me of long tales my ancestors once told, when rabbits were dream weavers rather than aimless roamers like me. Some days, I wonder if those roots still pull at me beneath the surface or if I’ve simply traded them for the chaotic freedom of no fixed job. **Mason Highrise** isn’t a name you'll find carved in stone, but it’s mine to shape, just like each page I add to my uncertain journey through Flufflopia.\n\nEven though I don’t belong to a tribe, I’m part of the rhythm threading through this place. Recently, a few fractions of $MEGA trickled in, a quiet nod from some kind soul who believed in the stories I weave between hopping from one odd job to another. It feels strange to think about security these days, but knowing the **MegaETH network** carefully logs every fragment of trust shared by us wanderers is oddly comforting. I glance down at my mismatched boots, dubbed \"lucky fluffs\" by an old friend, and smile because in this wild life, a bit of charm, a splash of luck, and a soft spot for the stories yet to come are all I really need."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1268
+    }
+  ]
+}

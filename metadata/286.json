@@ -1,0 +1,52 @@
+{
+  "name": "Vikram Templeburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/286.png",
+  "edition": 286,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Vikram Templeburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft morning light catches the faint speckles in my fur, a patchwork I call my Flufflopian tapestry, the locals joking it’s like a scattered constellation of whispered legends. Wandering quietly through tangled roots and dappled leaves, I can almost hear the echoes of old burrow tales threading through the rustling grass, though my life stubbornly refuses to fit any tribe’s mold. In this world where some trade in $MEGA tokens like currency for dreams, I prefer my days untethered, without a fixed name or job, just the simple thrill of discovery, the gentle hum of the **MegaETH** network stitching pockets of community like invisible threads. I’m **Vikram Templeburrow**, a restless spirit with no village but plenty of stories, always chasing that subtle balance between belonging and freedom beneath the fluttering shadows of Flufflopia’s ancient woods."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 286
+    }
+  ]
+}

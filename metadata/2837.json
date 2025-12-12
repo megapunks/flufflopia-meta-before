@@ -1,0 +1,52 @@
+{
+  "name": "Sasha Icepaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2837.png",
+  "edition": 2837,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sasha Icepaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The patch of frost still clings to the edge of the burrow where I sat, watching the sun stretch across Flufflopia’s wild meadows. My fur, a messy mix of snowflakes and dirt, always makes the elder hares chuckle ,they say I’m wearing the “winter’s last sigh,” a proud badge for a restless soul like me. Not tied to any tribe, I drift like the soft clouds above, chasing shadows and whispers, finding bits of peace while wrestling with the urge to belong somewhere solid. Some days, my gaze flickers with the night-blue spark of curiosity that’s born from stories of old ,tales where ancestors balanced nature’s harshness with the glow of the **MegaETH** network, trading secrets and tokens under starlit skies. I’m Sasha Icepaw, the softly wandering, a gentle presence in Flufflopia’s untamed world, knowing that every step traced in the soft earth might be a dance between past roots and a free, uncertain tomorrow."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2837
+    }
+  ]
+}

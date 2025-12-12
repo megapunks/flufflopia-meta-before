@@ -1,0 +1,52 @@
+{
+  "name": "Aki Moonlantern",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4769.png",
+  "edition": 4769,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sailor Fuko girl- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Aki Moonlantern"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The quiet flutter of my worn jeans as I scuff through the soft earth is oddly comforting, like a reminder that no matter how tangled my fur feels at the end of a long day, I’m still grounded here in **Flufflopia**. Sometimes I catch my reflection in puddles, those wide curious eyes and the slightly crooked ear my grandpaw once joked about, as if I carried a secret inherited bit of wild in me. I don’t have a fixed job or a settled role like some do, but drifting between odds and ends keeps my days interesting, like chasing the next ripple on the **MegaETH** network ,sometimes wild, sometimes steady, always full of possibility. There’s a soft thrill in not knowing where the next hop lands, but also a quiet wish tucked inside that maybe someday, I’ll find where I truly belong without the need to keep skipping."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4769
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Devi Templeburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/297.png",
+  "edition": 297,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "No Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Devi Templeburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Thoughts spun like leaves in the wind when I caught my reflection in the cracked shop window, my **soft fur** a little ruffled from yesterday’s rain. Devi Templeburrow, they say, with eyes too curious to settle and paws too restless for one spot. Somehow, the slight sheen on my whiskers still held the faint echo of those long-ago ancestors who first hopped across wild fields, even if I now drift without a tribe, wandering through the lanes where the quiet hum of the **MegaETH** network weaves through whispered deals and small favors. The day slipped away chasing forgotten scents and odd jobs, weaving me through crowds that never quite saw the threads I carry inside, the soft longing for belonging tangled with the thrill of freedom."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 297
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Alva Snowpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/78.png",
+  "edition": 78,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Rich Kid-PlayBoy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Long Curve"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Alva Snowpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun slipped low behind the tall grasses, casting a soft glow over the patchwork of wildflowers I’d gathered, their colors muddy against my usual pale fur with its faint snow-dusted specks. Days like this remind me why I wander ,never tied down, just chasing small moments between clouds. Being **Alva Snowpaw** means more than a name; it’s the quiet tug of restless paws and a mind half-lost in dreams. Sometimes I imagine the rhythm of ancestors, racing through snowdrifts far from here, though my world now hums softly with the distant chatter of **MegaETH**, where whispers of support float through the air like invisible trails on the breeze. No fixed job calls me, just the gentle pull of the unknown, and the thrill of finding my own way in a world that never stays still."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 78
+    }
+  ]
+}

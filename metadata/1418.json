@@ -1,0 +1,52 @@
+{
+  "name": "Jordan Alleyburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1418.png",
+  "edition": 1418,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Cappuccino-Playboy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Blocky Short"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jordan Alleyburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of my slightly messy fur catches the morning breeze as I hop along the winding paths of **Flufflopia**, chasing the sun like it owes me a secret. Sometimes my whiskers prickle with thoughts of where I belong, though I have no tribe to call my own. There’s a curious weight in being neither here nor there, not quite part of a pack but never fully alone. The worn strap of my little satchel, a gift from an old friend, always reminds me of the quiet trust flowing unseen through our city’s veins ,something the elders call \"the silver thread of **MegaETH**,\" binding promises with gentle clicks and pulses. It’s funny how I catch strangers glancing at my uneven eyes, calling me “half-moon glimmer” in fond whispers, a nod to some lost moonlit ancestors whose shadows still stretch behind my thoughts. Maybe one day I’ll find a place to rest the restless bits of me, but for now the winding roads and whispered legends keep me balanced between a story half-told and the next adventure waiting just over the hill."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1418
+    }
+  ]
+}

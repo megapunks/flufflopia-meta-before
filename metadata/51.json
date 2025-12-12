@@ -1,0 +1,52 @@
+{
+  "name": "Lia Weidenfell",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/51.png",
+  "edition": 51,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sailor Fuko girl- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lia Weidenfell"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The light catch in my slightly messy fur makes the green in my eyes pop more than usual, but it’s nothing compared to the sparkle of the world around me. Sometimes I wonder if the calm certainty of the **MegaETH** network has seeped into my bones, the way it holds the city’s stories and small promises with such steady patience. It’s funny because I don’t belong to any tribe or set role ,just wandering through, juggling odd jobs and fleeting moments of quiet. My name is **Lia Weidenfell**, though, and that feels like enough to carry the weight of my stories, both settled and unsettled. Some days I feel the pulse of every soft pawstep I’ve ever taken, and on others, I catch a whisper of the ancestors who might have hopped these fields long ago, urging me forward even when I’m not quite sure where onward leads."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 51
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Rohan Dustroad",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/449.png",
+  "edition": 449,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rohan Dustroad"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Tangled in thoughts, the faded bandana tucked loosely around my neck felt like a quiet nod to my restless past. Drifted far from where I started, and somehow the slight roughness of my fur, still a bit scruffy from months on the road, keeps reminding me there’s no fixed place I quite belong to ,just the open dust and the horizon that pulls me forward. Some say **Rohan Dustroad** can’t settle down, but maybe the pulse of the world on the **MegaETH** network keeps me tethered in a different way, streaming life’s moments one block at a time. It’s funny how the city I was born near, the one that thrived on old legends and quiet secrets, feels distant now, yet it leaves this subtle ache that flavors my every step, even as I chase whatever’s next."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 449
+    }
+  ]
+}

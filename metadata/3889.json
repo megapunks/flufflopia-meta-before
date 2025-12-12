@@ -1,0 +1,52 @@
+{
+  "name": "De Marketflop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3889.png",
+  "edition": 3889,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "De Marketflop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight spilled warm and lazy over the café patio where I settled in, my worn jacket just loose enough around my slender arms to remind me I wasn’t built for heavy layers. When folks ask why I look a little scattered, with these thoughtful eyes that sometimes wander too far, I tell them that **De Marketflop** just can’t help wondering about the tangled years before me, the slow-shuffle days of soft paws that stayed close to the earth. The buzz of the city hums in my fur, and somewhere deep down, I’m a soft, undefined creature in this knit of busy lives. Today I watched tiny transactions blink across the screen, small bits of **ETH** flipping quietly as if the whole neighborhood’s heartbeat was synced to the invisible pulse of **MegaETH**. There’s no fixed job chaining me down, which is both a gift and a riddle I’m still trying to solve, but I guess that’s just me ,an aimless hop through daylight, trying to find what sticks."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3889
+    }
+  ]
+}

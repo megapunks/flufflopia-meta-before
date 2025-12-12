@@ -1,0 +1,52 @@
+{
+  "name": "Sadie Taxi-ear",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1337.png",
+  "edition": 1337,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sadie Taxi-ear"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft twitch of my ears catches every whisper of the city, yet right now, my thoughts hum quieter than the usual bustle. Those glassy, dew-drop eyes of mine, often called \"morning dew windows\" by old Flufflopians, seem to see more than just the cobbled streets and fluttering leaf pennants. I’m **Sadie Taxi-ear**, drifting without a fixed job or story, a seam of comfort and question stitches pulled tight inside me. Sometimes, I wonder if the dusty trails in my ancestors’ tales meant anything beyond chasing carrots and cloudy horizons. The past feels like a faded cloak I tuck under my thrifted jacket, worn soft and oddly heavy. Today, as I count little bits of **ETH** earned from small favors, I smile to myself, knowing even the smoothest **MegaETH** ledger can’t capture the quiet thrill of a sky painted with dusk and possibilities."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1337
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Niko Coldstream",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2798.png",
+  "edition": 2798,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Street Ballad-Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Niko Coldstream"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the weight of a day rests not on what I do but on who I am beneath it all. My slightly messy gray fur catches stray sunlight, tugging memories from when my ancestors hopped wild and free long before I stumbled into this tangled world of contracts and casual deals. Sitting by the cracked stone wall in this corner of **Flufflopia**, I watch the quiet hum of the **MegaETH** network pulse through storefront screens nearby, a gentle reminder that even in this no-fixed-job life, I’m part of something vast and moving. The light catches my eyes, a soft hazel flicker, and I wonder if they see the hesitance I keep hidden, or the hope that one day this wandering might feel less like drifting and more like belonging. **Niko Coldstream** doesn’t need a title when the city breathes stories in every corner, but sometimes having no tribe feels like chasing shadows in broad daylight."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2798
+    }
+  ]
+}

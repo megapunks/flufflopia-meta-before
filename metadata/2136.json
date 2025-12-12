@@ -1,0 +1,52 @@
+{
+  "name": "Maël Duval",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2136.png",
+  "edition": 2136,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Cappuccino-Playboy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Blocky Short"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Maël Duval"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fingers twitching in the soft dirt, I watch a lone leaf spiral down from a gnarled branch, its edges trembling like the stories my ancestors might have told around a fire long ago. **Maël Duval** doesn’t own much but carries a quiet hope with me, tucked beneath the loose cuffs of my faded jacket and the restless gleam in my tired eyes. Days stretch slow when you drift without a fixed tribe or job, though the faint hum of the **MegaETH** network pulses through the city like a forgotten heartbeat, reminding me there’s still a world wired for connection ,even if I’m not plugged into its mainframe. Sometimes I catch myself imagining what life could look like with a single purpose, or maybe just one small moment where everything falls into place. For now, I’m just a rabbit with slightly messy fur, chasing stray dreams down forgotten alleys."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2136
+    }
+  ]
+}

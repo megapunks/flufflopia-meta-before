@@ -1,0 +1,52 @@
+{
+  "name": "Logan Parkbench",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1264.png",
+  "edition": 1264,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Logan Parkbench"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rumble of the **MegaETH** network whirring through town feels like a quiet pulse beneath my twitching whiskers as I stare out at the horizon from my favorite spot on the cracked parkbench. My fur is a bit messy this morning, certainly nothing like the sharp, sleek tails of those old Flufflopian legends passed down in whispered tales, but it’s honest and mine. Sometimes I wonder if chasing no fixed job means I’m just a wandering shade of the past, a little too untethered for this fast-moving world where everyone’s counting $MEGA like treasure. Still, the way the sun hits my faded blue jacket reminds me that freedom has its own kind of wealth, even if it’s paid in small favors and quiet moments. It’s a little wild, a little soft, but this is me ,**Logan Parkbench**, just a rabbit carving out his space without a tribe or title, and oddly enough, I quite like it."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1264
+    }
+  ]
+}

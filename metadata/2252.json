@@ -1,0 +1,52 @@
+{
+  "name": "Robin Stonecliff",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2252.png",
+  "edition": 2252,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Winter's Tale-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Aqua Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Classic Edge"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Stonecliff"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filters through the thin fabric of my worn jacket, warming the slightly messy fur around my ears while I trace invisible patterns in the dirt with a twitch of my paws. It's funny how the city’s pulse feels different when you don’t belong to any tribe ,no long-standing clan traditions to lean on, just the small, steady rhythm of daily scurries and quiet moments. With eyes a little too sharp for a simple wanderer, **Robin Stonecliff** watches other rabbits hustle about, their chatter occasionally blending with the quiet hum of the **MegaETH** network running in the background like a ghostly heartbeat beneath the streets. Sometimes I wonder about the ancestors who knew the land more than the screens we now rely on, but those days feel like distant echoes compared to the clumsy, hopeful steps I try to take today. Maybe belonging isn’t a title or a crowd, maybe it’s just this ,feeling steady inside the restless seams of the city that never quite feels like home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2252
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Timo Bergpfote",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3337.png",
+  "edition": 3337,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Chili-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Timo Bergpfote"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of leaves was the only sound accompanying the slow shuffle of paws through the wildflowers. Sometimes, I catch my reflection in the creek and wonder if it’s really the same rabbit who once dreamt of grand adventures beyond the meadows. With **my slightly tousled fur** and the ever-curious glint in my eyes, it’s easy to forget those back then were the days I wasn’t tied to anything. Now, wandering without a fixed job, I’m more of a free spirit, carrying stories from the old tales of **Flufflopia**, though I never belong to any tribe or title that could cage me. The world feels wide open yet somehow smaller when whispers about the **MegaETH network** float around. I don’t really chase after those shiny coins, but I keep an ear out ,you never know when a little digital spark might light a new path. For now, I’m just Timo Bergpfote, a rabbit content with taking life one soft step at a time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3337
+    }
+  ]
+}

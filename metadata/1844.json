@@ -1,0 +1,52 @@
+{
+  "name": "Sabine Chevalier",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1844.png",
+  "edition": 1844,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sabine Chevalier"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That worn patch of fur behind my ear always makes me smile. It’s a little rough, like the days spent digging through forgotten market stalls in **Flufflopia** where I try to find odd jobs and tiny treasures to keep the lights on. No fixed job suits me, though, and I guess that’s part of the charm ,or the challenge ,of being **Sabine Chevalier**, the rabbit who drifts rather than settles. Sometimes I wonder about my ancestors, the ones who probably had a more rigid path, burrowed deep in tradition, while I’m here weaving through a world where quiet deals get sealed in $MEGA and promises float on the **MegaETH** network without a handshake. It’s cozy and a bit wild all at once. I tuck my slightly messy fur behind my ear again and laugh softly at the thought ,maybe being untethered is just my own kind of home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1844
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Sora Moonlantern",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4876.png",
+  "edition": 4876,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sora Moonlantern"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Cold morning air brushing through the thin, long fur along my neck always reminds me how much I miss the wild rhythms of my ancestors, even if I choose a softer, quieter life here in **Flufflopia**. Sometimes, as I watch the muted light catch the faint blue tint in my eyes, I wonder if I’m too gentle for this world, drifting between many fleeting gigs because nothing quite fits right. But then the subtle hum of the **MegaETH** network carrying quiet promises of support and community makes me feel less alone, weaving me into the peaceful pulse of this place. I may not have a grand title or tribe to claim, but walking these peaceful paths with slightly messy fur and hopeful steps, I’ve carved out a small corner where **Sora Moonlantern** belongs."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4876
+    }
+  ]
+}

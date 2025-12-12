@@ -1,0 +1,52 @@
+{
+  "name": "Greta Bunreich",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4559.png",
+  "edition": 4559,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Greta Bunreich"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun peeked through the tangled branches as I twirled my slightly crooked whisker, thinking how my dull gray fur never quite matched the bright patches I catch on old portraits from my ancestors. Back in **Flufflopia**, where the leaves crunch beneath my feet like whispers from past generations, everyone calls this the \"woven light\" look ,a sign your soul’s been through storms yet still dances in the sun. Sometimes, when I’m wandering the mossy trails, I feel the tug of a tribe I never chose, buzzing in the corners of my mind like the hum of the old **MegaETH** network beneath the roots. Being **Greta Bunreich**, a modest gatherer without a fixed role, means I find joy in the little things ,the soft shimmer of dew on a clover, the unexpected jangle of a coin or two in my pocket, the way the world feels wide but strangely familiar all at once."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4559
+    }
+  ]
+}

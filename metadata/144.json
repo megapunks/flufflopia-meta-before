@@ -1,0 +1,52 @@
+{
+  "name": "Ren Glacierstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/144.png",
+  "edition": 144,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Voidrunner-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ren Glacierstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fur still a bit tousled from last night’s restless dreams, those moments when the chill of **Flufflopia** seeps deep and makes you question whether wandering aimlessly is really freedom or just running away. The pale blue eyes in the mirror hardly match the warmth I want to feel inside, but that’s just how **Ren Glacierstep** rolls, never quite tethered to one place or plan. Some days I pretend I’m part of a bustling city, hustling for a no-fixed job gig, hoping the fleeting chances are as real as the old tales my ancestors whispered about the long white plains they called home. The glow from a quiet **MegaETH** node at the corner café pulls me from my hesitation, like a small promise that maybe, just maybe, the next hop might be the one where I finally land."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 144
+    }
+  ]
+}

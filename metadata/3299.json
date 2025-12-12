@@ -1,0 +1,52 @@
+{
+  "name": "Yuri Steepehopper",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3299.png",
+  "edition": 3299,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Aqua Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Yuri Steepehopper"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch my reflection in puddles after the rain and wonder if the slick, brown eyes staring back belong to the **rabbit they call Yuri Steepehopper**. My fur’s a little tousled today, probably from jumping through hedges more than necessary. Folks around here joke I’m the **“Hopscotch Hopper,”** a name I wear like a badge, clumsy but kind. The truth is, drifting without a fixed job makes me feel like I’m skimming the surface of Flufflopia’s stories rather than burrowing deep into one. Still, there’s a spark when I think about the old whispers of my distant kin, swift and brave explorers who raced winds, even if now I mostly chase simple carrots or trade cheeky smiles for coins.\n\nEvery day’s a toss of chance, like those color-shifting $MEGA coins buzzing around us, always promising more than a quick hop can snag. Maybe it’s the luck of the **MegaPunks** that holds our world together while I try to figure out where I fit in it all. Sometimes that uncertainty feels heavy, but then a breeze curls through and I’m reminded there’s magic in a soft step forward, even if you don’t know where your feet will land."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3299
+    }
+  ]
+}

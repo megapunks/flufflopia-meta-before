@@ -1,0 +1,52 @@
+{
+  "name": "Mona Dunkelwald",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3997.png",
+  "edition": 3997,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sailor Fuko girl- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mona Dunkelwald"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Feet softly tucked beneath me, I watch the golden shimmer of a worn coin slip through a friendly paw ,just a few fractions of **ETH**, but enough to keep the cozy nook lit till dawn. The soft gleam in my hazel eyes reflects the gentle pulse of **Flufflopia**’s quiet market rhythms, where every exchange hums along the **MegaETH** network as naturally as a breeze stirring the meadow grass. My fur, though lightly tousled from a day exploring forgotten trails, catches whispers of the old stories my ancestors once told, tales of swift shadows and moonlit escapes. People often call my apron the “dawn’s hiding place” because of its soft, warm folds that seem to cradle secrets. Even with no fixed job tying me down, this rhythm of small trades and smiles feels like belonging ,like writing my own rhythm in the ever-turning story of this city."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3997
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Yani Stormreef",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2402.png",
+  "edition": 2402,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Chili-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Yani Stormreef"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight leaks through the loosely stitched creases of my worn jacket, a piece I swiped from an old market stand here in **Flufflopia**. My paws twitch at the collar, a little tangle of soft fur peeking out like a whisper from the past. It’s funny how this city wraps around you ,both a promise and a puzzle. Sometimes I imagine my ancestors watching over me, their stories humming beneath the clatter of my days without a fixed path to follow. \"Like a loose tail in the wind,\" they say here when someone can’t be pinned down, a pretty okay description of how I feel. Carrying the name **Yani Stormreef**, I drift between moments of quiet reflection and bursts of restless energy, carving out life with nothing but the soft hope that some day the right plug on the **MegaETH** network will open a door meant just for me. The city’s rhythm syncs with my heartbeat, uncertain but strangely alive."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2402
+    }
+  ]
+}

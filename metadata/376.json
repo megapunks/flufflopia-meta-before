@@ -1,0 +1,52 @@
+{
+  "name": "Ravi Spicefur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/376.png",
+  "edition": 376,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ravi Spicefur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way sunlight filters through the leaves always makes me slow down, even when my thoughts are spinning too fast. My soft, patchy fur sometimes catches stray twigs as I dart between bushes, reminding me I don’t quite fit any neat category, no tribe to call my own. I’m **Ravi Spicefur**, just a rabbit trying to figure out what comes next without a fixed job holding me down. Sometimes I wonder if my ancestors, who thrived deep in the wild meadows, ever felt this restless. The hum of the **MegaETH** network runs quietly through town like distant thunder  , a reminder that even in this bustling place, luck and connection can shift everything. Maybe it’s that pulse from the past, or the edge in my amber eyes, but I keep hoping for a crack in the routine where something new can sneak in."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 376
+    }
+  ]
+}

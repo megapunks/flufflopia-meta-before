@@ -1,0 +1,52 @@
+{
+  "name": "Tanya Pineburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2850.png",
+  "edition": 2850,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Tanya Pineburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Cold dew clung to the grass beneath my feet while the morning light painted soft gold streaks across my slightly messy fur. The old tales of my ancestors whispered through the folded leaves, reminding me that even a wanderer like **Tanya Pineburrow** carries unseen roots. Nobody in **Flufflopia** calls my patchwork scarf just a scarf; they say it’s woven with “whispered breezes,” a gentle nod to the stories I carry without words. I like how the delicate green in my eyes reflects the wild fields ,an endless space where no job ties me down, no tribe defines me. Still, sometimes the quiet hum of the **MegaETH** network, weaving through the air like a slow river, makes me wonder if all these small trades and whispers will ever leave a mark deeper than footprints in soft soil. For now, I drift between moments, a softly undefined presence dancing through the pulse of this ever-living place."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2850
+    }
+  ]
+}

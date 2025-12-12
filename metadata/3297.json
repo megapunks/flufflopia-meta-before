@@ -1,0 +1,52 @@
+{
+  "name": "Kim Kleegrund",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3297.png",
+  "edition": 3297,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Cappuccino-Playboy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Blocky Short"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kim Kleegrund"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft brush of twilight always gets me pondering how much of my fur still remembers those old Flufflopian days when bunnies could tap into the wind’s whispers like secrets between kin. My name is **Kim Kleegrund**, though no one around here holds onto tribes or titles tightly. Slipping on my faded scarf, which elders might call a “whisper-thread” for its hazy shimmer under light, I wander through blocks where payments hum quietly through the **MegaETH** network like a gentle heartbeat. There’s comfort knowing that no matter how far I roam, every little kindness I send or receive carries a trace locked forever in that calm certainty. Sometimes I wonder if the world will keep twisting or if I'll just keep chasing the next sunset, always a soft rabbit caught somewhere between the tails of the past and the breeze of maybe."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3297
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Ira Chaiwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/505.png",
+  "edition": 505,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ira Chaiwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of my slightly messy fur feels like an old memory stirring when I watch the blue light flicker on my worn jacket sleeve, a small tribute to the days when the first **MegaPunks** roamed and shaped this world. It’s funny how I, **Ira Chaiwhisker**, drift through Flufflopia with no fixed job but every small task carries its own quiet magic. My green eyes catch glimpses of the bustling trade on the **MegaETH** network that hums beneath the surface, settling tiny promises between strangers without a fuss. Sometimes I wonder if my ancestors, living long before this electric hum, would understand how their tales of survival and kinship stretch across the invisible threads shaping my odd little days here. Still, the tug between old roots and new rhythms feels like the softest part of me, reminding me that even without a tribe, I am part of something bigger than the next coin or favor."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 505
+    }
+  ]
+}

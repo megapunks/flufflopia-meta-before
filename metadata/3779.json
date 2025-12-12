@@ -1,0 +1,52 @@
+{
+  "name": "Robin Stonecliff",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3779.png",
+  "edition": 3779,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Stonecliff"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight dapples through the leaves as I pause, the soft bristles of my whiskers catching the warmth. Today’s hunt for wild clover in **Flufflopia** was light, but it gave me space to think about roots and routes. My slightly tangled fur, more a result of absent-minded runs than vanity, reminds me of the stories my parents told about the old tribe ,long gone, but still whispering in my veins. I’m no wanderer with a fixed path; being **Robin Stonecliff** means drifting between jobs and friends, finding comfort in a world where pockets jingle with a little $MEGA and promises float quietly across the **MegaETH** network. There’s a certain freedom in not belonging, but sometimes I wonder if the soft edges of routine might be just what I need to feel truly at home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3779
+    }
+  ]
+}

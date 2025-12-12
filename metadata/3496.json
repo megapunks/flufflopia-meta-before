@@ -1,0 +1,52 @@
+{
+  "name": "Hua Towerpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3496.png",
+  "edition": 3496,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "ROUGE Lady- Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Warm Sharp Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Hua Towerpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Nose twitching against the soft spring breeze, I plucked a stray dandelion from the patch behind the old elm, the sun catching in the pale fur of my ears like whispers of forgotten times. Being **Hua Towerpaw** means carrying a little more than just a curious spirit; the tales of my ancestors ripple beneath my paws, though I wander without a tribe now, tracing paths that no one else follows. The thread of trust that ties our world is more often woven through the invisible pulses of the **MegaETH** network, a quiet hum beneath the chatter of the village market where I sometimes trade stories for a few fractions of **ETH**. Sometimes I wonder if my mottled gray fur ,what the elders call “flaxen twilight” ,makes me look like I belong to no one, a soft enigma with no fixed job but a steady heartbeat of dreams. But in this restless wandering lay a freedom as fresh as clover underfoot, and that’s a treasure worth more than any coin."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3496
+    }
+  ]
+}

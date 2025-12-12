@@ -1,0 +1,52 @@
+{
+  "name": "Rowan Parkbench",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1702.png",
+  "edition": 1702,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rowan Parkbench"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The tips of my ears twitch as a gentle breeze sweeps through the tall grass, carrying with it the faint scent of old whispers from my ancestors, even though I’ve never been part of any tribe. Sometimes, being a wanderer in Flufflopia feels like having no roots to hold me, but at the same time, I’m free to choose where to land and who to become. The sun catches on the small tuft of white fur at my chin, a stubborn remnant of my younger days, and I figure it suits the laid-back vibe of **Rowan Parkbench**, the nomad who never quite sticks to one job or one story. My deep brown eyes watch a flicker of shadows near the edge of the field where the faint hum of the **MegaETH** network pulses  , a reminder that even in a quiet life, the world’s wild currents shift beneath my feet. I pull the collar of my worn jacket tighter and decide today isn’t about chasing something big. Today’s just about feeling the dirt under my paws and knowing, for once, that drifting can be a kind of home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1702
+    }
+  ]
+}

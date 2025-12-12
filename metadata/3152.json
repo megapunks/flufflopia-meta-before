@@ -1,0 +1,52 @@
+{
+  "name": "Misha Icepaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3152.png",
+  "edition": 3152,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Misha Icepaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Even with the softest fluff brushing my cheeks, the cold sometimes sneaks through the thin fabric of my jacket, making my ears twitch as I hop along the winding paths of **Flufflopia**. There’s something about this brisk air that reminds me of the old stories whispered among my ancestors ,how they raced under radiant moons that shone brighter than any city light, weaving through the silvered woods. Now, my light-blue eyes catch the shimmer of digital glows from obscure corners where tiny deals, all humming quietly over the **MegaETH** network, spark like fireflies. Being **Misha Icepaw** means carrying a bit of that elusive past without belonging to a particular tribe or title, always floating somewhere between shadows and warmth. Some days, it feels like chasing a wisp of cloud while wearing my slightly messy fur feels like carrying a secret rhythm only I understand ,a soft dance between what was and what might still become."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3152
+    }
+  ]
+}

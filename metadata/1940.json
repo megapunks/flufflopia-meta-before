@@ -1,0 +1,52 @@
+{
+  "name": "Freya Driftleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1940.png",
+  "edition": 1940,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Freya Driftleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of leaves beneath my paws always grounds me, even when the restless hum of **Flufflopia** pulls at my thoughts. I’ve worn this faded scarf tied loose, a little frayed at the edges, ever since I found it tossed near the Great Burrow ,it’s a bit like a badge of my wandering spirit, what the old tales call “whisper-threaded luck.” Even without a set path or tribe, there’s a strange comfort in feeling connected to the land beneath me, to the stories that ripple through the rootwinds. Sometimes, I catch myself wondering if the restless flicker in my amber eyes is a trace of those ancestral rabbits who chased starlit dreams rather than carrots. By day, I drift between quiet corners of market stalls and sketching little dreams onto worn parchment for the few who notice. Tonight, amidst glowing fireflies and the distant buzz of **MegaETH**, I’m reminded how fleeting and rich my world is ,no fixed job, no grand title, just the endless pulse of **Freya Driftleaf**, ever curious, ever soft-footed on the path ahead."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1940
+    }
+  ]
+}

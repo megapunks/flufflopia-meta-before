@@ -1,0 +1,52 @@
+{
+  "name": "Devi Rainstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/495.png",
+  "edition": 495,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Devi Rainstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That twist of sunlight hitting the soft curve of my cheek always reminds me how much I’ve shed from the wild stories my ancestors passed down, those thunderous nights and deep earth burrows in **Flufflopia**, far from where I lounge now. The grayish flecks in my fur catch the light just right, a little reminder that even someone without a fixed home like me can gather warmth and comfort wherever the breeze blows. It’s funny how I drift from one quiet, leafy nook to another, with no tribe to lean on, yet my heart taps along like a steady song, soft and undefined yet stubbornly present.\n\nPeople sometimes ask about my work, though “no fixed job” barely touches the curious trades and odd gigs I pick up under the neon gleam of the **MegaETH** grid. The pulse of this world feels different each day, like riding waves of invisible code powered by whispers of **MegaPunks** who once turned luck into legendary risk. I don’t chase coins or tokens, but they float around me like background music, and I think that’s enough. It’s in the quiet moments, the way my ears twitch at a half-remembered tune, or how my paws feel the earth when I pause ,this is where I belong, somewhere between then and now, between stories told and those I’m still living."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 495
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Robin Creekfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4126.png",
+  "edition": 4126,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Creekfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "It’s hard not to fidget with the patch on my worn jacket when the sun hits just right and the breeze carries hints of wild thyme. I’m **Robin Creekfur**, bouncing between odd jobs and daydreams, stumbling through the soft edges of Flufflopia without a real tribe to call my own. My fur is a little tufted, not quite neat as it should be, but that’s just me ,nothing fancy, just quiet and a bit scruffy. Sometimes I wonder if my roots ,whispered stories of old Flufflopian families who once thrived here ,still linger in my veins or if I’m really just a wanderer, testing the currents.\n\nLately, I’ve been poking around the edges of the **MegaETH** network, not for the shiny tokens but more for the connection, hoping to carve out something steady like a rhythm in a world that’s always shifting beneath my paws. It’s strange, trying to settle into a place without a clear map, but that’s the challenge and maybe even the charm. One day, I might find a patch of earth flat enough to really call home, but for now, I’m just drifting along, soft-footed and wide-eyed, with all the tentative hope any rabbit can carry."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4126
+    }
+  ]
+}

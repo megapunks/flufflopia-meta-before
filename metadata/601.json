@@ -1,0 +1,52 @@
+{
+  "name": "Kiran Petaltrail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/601.png",
+  "edition": 601,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Street Ballad-Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kiran Petaltrail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The scent of fresh clover lingers on my paws as I dart through the sunlit meadows, my fur still carrying the subtle traces of yesterday’s rain. It’s never easy being **Kiran Petaltrail**, known around here for my restless spirit and a patchy coat that looks like I barely bothered to brush it this morning. I’m not tied down to any one thing, which sometimes feels like drifting without roots, but maybe that’s in my blood ,my ancestors were wanderers, they say, hopping from one bloom to another without ever settling in one spot long-term. Today I caught whispers about the new buzzing blockchain called **MegaETH** that’s got some of the other rabbits trading $MEGA tokens like they’re shiny berries. It’s strange, this blend of old and new worlds pressing into the same soft earth where I hop, but I guess even the wildest trails eventually lead somewhere worth exploring."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 601
+    }
+  ]
+}

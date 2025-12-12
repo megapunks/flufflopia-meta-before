@@ -1,0 +1,52 @@
+{
+  "name": "Lan Lanternstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3603.png",
+  "edition": 3603,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Street Ballad-Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lan Lanternstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft fabric of my worn jacket catches the morning light just right as I sit curled up beneath the old elm, tracing tiny snowflakes with my nose. Sometimes I wonder if my slightly messy gray fur, more from laziness than style, betrays the restless spirit inside. **Lan Lanternstep**, that’s what they call me, bouncing between little odd jobs and bigger dreams without ever quite settling down. The quiet rhythm of **Flufflopia** threads through every twitch of my whiskers, a gentle reminder that even those of us with no fixed tribe still belong, somehow. Long ago, my ancestors might have hopped firmly rooted in one burrow, but I’m still learning to trust the shimmery hum of the **MegaETH** network that quietly nets our lives and whispers promises of things to come. Some days I feel caught between worlds, the pull of past paws and the tentative steps of now, but I keep moving forward, even if it’s just one soft hop at a time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3603
+    }
+  ]
+}

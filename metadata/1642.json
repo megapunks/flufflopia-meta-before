@@ -1,0 +1,52 @@
+{
+  "name": "Ren Driftleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1642.png",
+  "edition": 1642,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ren Driftleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The worn patch on my faded jacket always catches someone’s eye, like it’s a tiny confession about my slow mornings and hastily brewed tea. My soft gray fur is usually a little ruffled from sleeping up in the old elm, which feels like the only place where thoughts don’t chatter too loud. I wander through the open fields thinking about all the things I’m neither good at nor bad at, floating in that quiet in-between. Somewhere underneath this simple life, there’s a flicker of old roots, shadows from stories told by ancestors who might have chased storms instead of carrots. Ren Driftleaf might not have a clear path, but drifting through the days here in **Flufflopia** gives me just enough space to shape my own rhythm, even if it’s softly tangled. Sometimes I trade little favors for a bit of **ETH** through the **MegaETH** network, a gentle hum reminding me that connection isn’t just in the breeze ,it’s in how we trust and show up, even if a path seems undefined."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1642
+    }
+  ]
+}

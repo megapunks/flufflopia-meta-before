@@ -1,0 +1,52 @@
+{
+  "name": "Devi Saffronleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/402.png",
+  "edition": 402,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Devi Saffronleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft blur of morning light always finds a way to sneak under my curtains and tickle my nose, pulling me out of my favorite loose sweater and the comfort of a daydream. Somewhere in the quiet corners of my mind, **Devi Saffronleaf** wonders if the faint streak of cinnamon fur on my ear is a nod from ancestors who once roamed wider fields than this tiny part of **Flufflopia** where I wander without a fixed job or particular tribe. My hazel eyes scan the cluttered nook where a mix of wildflower outlines and a cracked old sketchbook share space with a flickering screen reminding me that a few $MEGA tokens could fuel whatever whimsy comes next. Life feels a little unpinned, like the slightly messy strands of fur that I casually tuck behind one ear, but there’s warmth in that uncertainty  , a small, steady beat of belonging that keeps sprouting new roots even if they don’t always fit the shape I expect."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 402
+    }
+  ]
+}

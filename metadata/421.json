@@ -1,0 +1,52 @@
+{
+  "name": "Kiran Ghatwalker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/421.png",
+  "edition": 421,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kiran Ghatwalker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Something about the way the wind rustled through the tall grass today reminded me that even without a tribe, some roots run deeper than any gathering. I traced the worn edge of my faded jacket, a little too big and patched in a couple of places from clumsy escapades, feeling the familiar tug of being neither here nor there. Being **Kiran Ghatwalker** means drifting, yes, but also noticing the small ways this world spins on quiet deals and whispers of the **MegaETH** network. I don’t have a fixed job, just these soft, wandering paws and a sense that somewhere, somewhen, my ancestors hopped the same uncertain paths under the same sun, quietly waiting for me to find the rhythm again. My eyes catch the light in a way that makes me think maybe being untethered is simply another kind of belonging."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 421
+    }
+  ]
+}

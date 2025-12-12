@@ -1,0 +1,52 @@
+{
+  "name": "Olli Hasenberg",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/42.png",
+  "edition": 42,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Voidrunner-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Aqua Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Olli Hasenberg"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Beneath the soft rustle of the Flufflopia breezes, the slight curl of my whiskers twitches with every fresh scent ,each one weaving stories I never quite catch but somehow carry with me. In the quiet corners where shadows stretch longer than my overgrown ears, I, **Olli Hasenberg**, wander without fixed purpose but with a gentle pull toward the unseen threads connecting this world. My faded wool scarf, a relic from ancestors who spoke of moonlit migrations like whispered dreams, flutters as if catching tales from the old **MegaETH** network, those silent handshakes of bark and byte that stitch our small lives together. Sometimes I fancy my amber eyes glow like candle flames, the way elders say a \"torch of longing,\" carrying both a wish to belong and the sweetness of endless wandering. This is a path without a set tribe or job, just a light step and open heart  , the kind that knows every small kindness, every quiet vote in town, moves the grand pulse of Flufflopia onward."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 42
+    }
+  ]
+}

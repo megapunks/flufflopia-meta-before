@@ -1,0 +1,52 @@
+{
+  "name": "Helga Steinhopp",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4044.png",
+  "edition": 4044,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Helga Steinhopp"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of my slightly messy fur blends into the warm breeze hopping through the fields, where every blade of grass and petal feels like a gentle reminder of my roots, even without a tribe to call my own. There’s something wild and comforting in the way the light catches my whiskers, a flicker of old Flufflopian tales about ancestor spirits weaving through the meadows, watching over those of us who wander. Being **Helga Steinhopp** means carrying a curious heart, always looking for new paths to follow, whether or not they’re written in the stories of others. My favorite worn jacket, patched with colors that locals jokingly call “fluff and flourish,” holds memories of small jobs and exchanges done quietly ,sometimes for a few fractions of **ETH** whispering their value like soft secrets. Life here may not tie me to any long line or label, but each hop forward is a stitch in the fabric of who I’m becoming, ever aware that the calm certainty of **MegaETH** keeps the world turning even as I leap through it."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4044
+    }
+  ]
+}

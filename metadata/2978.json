@@ -1,0 +1,52 @@
+{
+  "name": "Ilya Stormfield",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2978.png",
+  "edition": 2978,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ilya Stormfield"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes when the rain patters softly against my worn jacket, I think about how different life might be if I belonged to a tribe or had a fixed job. The way my slightly messy fur clings to my ears in damp weather, sitting quietly by the window in my little nook of **Flufflopia**, I can’t help but wonder if anybody else feels like a puzzle piece without its corner. I’ve spent most of my days drifting between odd jobs, hopping from one little task to another without any clear direction, not unlike a breeze caught in a gentle storm. There’s a strange comfort in that, though, being **Ilya Stormfield** ,someone who belongs nowhere and everywhere at once. Sometimes I imagine my ancestors, those steady folk who built their homes strong, would raise an eyebrow at my restless heart. Yet here I am, softly weaving myself into this patchwork world, hopeful that someday a thread might hold me closer to something solid, while still chasing the subtle hum of freedom that only a no-fixed-job life can hum in tune to."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2978
+    }
+  ]
+}

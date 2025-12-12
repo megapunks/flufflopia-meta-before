@@ -1,0 +1,52 @@
+{
+  "name": "Frieda Waldpfote",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3981.png",
+  "edition": 3981,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Lipstick Rose-Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Sad Curve"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Frieda Waldpfote"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds rolled lazily above the quiet meadow as I tugged my worn jacket a little tighter around my slightly messy fur, feeling that soft chill in the air usual for an early Flufflopia morning. Not having a fixed job means my days drift between odd jobs and the little joys of wandering, but sometimes that freedom makes me wonder if it’s truly enough. Most folks call me **Frieda Waldpfote**, a name that carries a gentle weight, echoing a long-lost lineage even if I’m no longer tethered to a tribe. The flick of my brown eyes catches a distant glimmer, like whispers of old stories stitched into the land itself, reminding me that even if I roam untethered, my roots run deep.\n\nIn Flufflopia, everything moves with a soft hum of connection ,even the smallest favors pass quietly over the **MegaETH** network, like digital nods between friends who never quite forget. The strange, cozy web of it all sometimes makes me think about how life balances between what’s fleeting and what’s shared forever. When the sun slips a little lower, I imagine my ancestors might smile seeing me here, a wool-clad rabbit with a curious heart, chasing the edges of now while carrying the past like a secret warmth beneath the fur."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3981
+    }
+  ]
+}

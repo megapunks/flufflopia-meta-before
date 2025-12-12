@@ -1,0 +1,52 @@
+{
+  "name": "Fadi Crescenttail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/994.png",
+  "edition": 994,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Fadi Crescenttail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Wearing a slightly rumpled old jacket that my great-grandpa probably would’ve frowned at, I watch the light shift just right on the edges of the meadow where I like to wander. You could say I don’t have a set path ,that’s just how **Fadi Crescenttail** rolls in this quiet part of **Flufflopia**, with no tribe tying me down. I’m the kind of rabbit other bunnies notice but can’t quite put into a box, like some soft blur between here and what my ancestors once knew. My eyes, a gentle shade of tawny brown, catch every flicker of breeze or shadow, reminding me to stay alert but not anxious, curious but not restless. Sometimes I tune into talks about the **MegaETH** network around town; though I’m no miner or trader, the buzz brings a strange kind of energy to my easy days out under the cottony clouds. There’s a quiet confidence in that, even without a fixed job or clear label, knowing I’m just doing my own small version of something maybe bigger than me."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 994
+    }
+  ]
+}

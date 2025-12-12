@@ -1,0 +1,52 @@
+{
+  "name": "Jana Seegras",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4365.png",
+  "edition": 4365,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Vintage Beauty"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jana Seegras"
+    },
+    {
+      "trait_type": "Story",
+      "value": "There’s a kind of comfort in the way my slightly messy white fur catches the afternoon sun while I hop between patches of wild clover. Even without a fixed job, mornings in **Flufflopia** feel like a fresh start, a chance to find purpose in small, simple moments. I’ve always felt a little out of step with the old tribal rhythms, like my ancestors, but there’s something freeing in being untethered from traditions that don’t quite fit. People often call me **Jana Seegras**, though it feels more like a name I’ve shaped myself than something handed down. That soft breeze carries a hint of the future; maybe one day I’ll stumble into a passion that grounds me, but for now, I’m content with this gentle uncertainty, watching the world turn bright and new beneath eyes that have seen more midnight fears than daylight ease. Someone once joked my curious spirit might find its way into the elusive corners of the **MegaETH** network, but I’m just here, hopping on, one paw at a time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4365
+    }
+  ]
+}

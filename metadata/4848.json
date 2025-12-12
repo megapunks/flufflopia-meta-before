@@ -1,0 +1,52 @@
+{
+  "name": "Lumen Astropad",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4848.png",
+  "edition": 4848,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lumen Astropad"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fur tousled by a careless breeze and eyes caught somewhere between curiosity and quiet wonder, the world feels like one soft, unfolding secret. Not that any in **Flufflopia** expect me to stand still long enough for secrets, but in the rare moments I do, I remember how my great-great-hop ancestors chased dawns with nimble feet and braved twilight shadows while the **MegaETH** network hummed quietly beneath the city’s pulse. I slip through morning markets and alleyways painted with the soft glow of new leaves, feeling the weightlessness of no clear purpose pull me along, yet grounded by a thread of something old ,something root-deep. As **Lumen Astropad**, a rabbit with no fixed tribe or job, I float like scattered petals, just gathering small fragments of belonging wherever I rest my paws ,a life stitched lightly with whispers of what came before, and the thrill of whatever comes next."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4848
+    }
+  ]
+}

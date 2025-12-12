@@ -1,0 +1,52 @@
+{
+  "name": "Robin Cloudridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/393.png",
+  "edition": 393,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Cloudridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The hum of the morning market shifts around me like a cozy blanket, though my thoughts wander far from the lively stalls. The worn edges of my favorite scarf, a quiet remnant of simpler days, brush against my fur as I tuck a stray tuft behind my ear. Being **Robin Cloudridge** means dancing on the edge of nowhere ,no tribe to claim me, no fixed job to define me, just the open road of choices and chances. Sometimes I catch myself wondering if the dreams my ancestors whispered into the winds still flutter in my veins or if this soft, uncertain path I walk is mine alone. Flitting through the crowds of Flufflopia, I smile to think that even without roots to hold me down, the pulse of **this city** keeps me moving forward, curious and alive, like a little spark on the vast, electric web of the **MegaETH** network humming under our feet."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 393
+    }
+  ]
+}

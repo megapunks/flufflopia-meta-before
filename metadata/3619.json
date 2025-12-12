@@ -1,0 +1,52 @@
+{
+  "name": "Yi Bridgewhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3619.png",
+  "edition": 3619,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Yi Bridgewhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "A tuft of fur stubbornly sticks up no matter how many times I smooth it down, and those wide, curious eyes of mine catch every shimmer of light from the patchy clouds above. It’s odd, feeling both utterly untethered and pulled by something ancient inside me ,maybe the quiet echo of my ancestors hopping between distant hills. Out here in this bustling world, drifting without a fixed tribe or job, I’m just **Yi Bridgewhisker**, a soft patch of fur in a city where wallets quietly hum with small trades on the **MegaETH** network. Sometimes I imagine the **MegaPunks** who shaped this flow of luck and chance, their spirit a smoky spark in my endless search for a place to call mine. It’s strange, balancing all this restless feeling while wearing a grin that's a little too hopeful for a rabbit with nowhere specific to run."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3619
+    }
+  ]
+}

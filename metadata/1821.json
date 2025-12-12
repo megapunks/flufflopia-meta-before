@@ -1,0 +1,52 @@
+{
+  "name": "Damien Rivière",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1821.png",
+  "edition": 1821,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Starborn-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Damien Rivière"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That fluttering in my chest when the wind tussles my fur just right makes me think of all the quiet corners in **Flufflopia** where secrets and soft hopes hide. Wearing this slightly rumpled jacket, the one that’s made more for comfort than style, I wander without a fixed direction, aware of how my green eyes catch even the faintest glimmers of life around me. Money and plans don’t bind me, but the hum of the **MegaETH** network buzzing softly through the city helps me feel connected to the pulse of this world without needing rigid purpose. Sometimes I wonder if my restlessness is a gift from ancestors who chased endless horizons, or just a stubborn itch I’ll never scratch.  \n\nThe beauty is in knowing I don’t have to answer anyone except myself each day, even if that means slipping between roles and little jobs, trying out thoughts as easily as I try on hats. There’s something smooth and strange about standing between past and present, feeling like a wanderer not of any tribe but a soft creature who listens more than he speaks. Damien Rivière, just a rabbit with messy fur and curious eyes, in a city that drifts and hums beneath gentle skies and flickering screens."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1821
+    }
+  ]
+}

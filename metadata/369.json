@@ -1,0 +1,52 @@
+{
+  "name": "Devi Rickshawtail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/369.png",
+  "edition": 369,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Devi Rickshawtail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Shadows of the day stretch long across my faded jacket as I wander through open fields, the soft breeze lifting the tips of my slightly messy fur just enough to remind me I’m not from some perfect lineage. Sometimes the quiet makes me think about what my ancestors might have done ,bold, deliberate, not like me, more lost in drifting than deciding. My name’s **Devi Rickshawtail**, and while I don’t hail from any tribe, I carry a patchwork of stories stitched from spoken whispers and half-remembered roots. There’s a certain freedom in living without fixed roles, even if it means the world outside keeps nudging me to pick one. The little bits of $MEGA I earn from scattered odd jobs barely fill my pockets, but they tap into the **MegaETH** network’s steady hum, a quiet assurance that even if I forget my steps, someone somewhere always knows where they lead. The city’s distant glow is a reminder of the bustle I pace around but never quite join, where paws tap-out rhythms louder than I ever will."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 369
+    }
+  ]
+}

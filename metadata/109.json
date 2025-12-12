@@ -1,0 +1,52 @@
+{
+  "name": "Sami Hilltop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/109.png",
+  "edition": 109,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Gothic Girl - Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Arch"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sami Hilltop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft weight of the worn canvas satchel against my side always brings a strange comfort, even on days when the sky leaks drizzle slow enough to soak right through my loose fur around the ears. Watching the ripples on the puddles made me think how my life in **Flufflopia** drifts between here and somewhere ancestral, a quiet tug from distant fields that once held more than just stories. My eyes, a calm shade of hazel that most say remind them of autumn acorns, scan the small crowd gathered near the old oak ,no fixed job means I drift, but today I’m waiting to trade a few fractions of $MEGA in exchange for some rare seeds. It’s the small things like this that patch together a quiet resilience in **Sami Hilltop**, even if the world seems too loud at times. The promise of tomorrow feels as soft as the clouds above, tied into a network everyone trusts, known simply as **MegaETH**, where every step taken is remembered, even when we want to forget."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 109
+    }
+  ]
+}

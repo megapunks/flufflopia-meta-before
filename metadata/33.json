@@ -1,0 +1,52 @@
+{
+  "name": "Matthias Weidenfell",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/33.png",
+  "edition": 33,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Matthias Weidenfell"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The faint rumble of rain against the window makes the little room feel like a soft nest, perfect for slipping into thoughts that wander well beyond the edges of **Flufflopia’s** usual chatter. My fur, a little tousled from dodging puddles outside, catches the dim glow of a flickering lamp, reminding me how much of myself feels like a quiet leftover from some ancient forest story. No one in the **Weidenfell** line ever cared much for the hustle, but seeing the bright, restless glow of the **MegaETH** network humming through town makes me wonder if I should try to catch a spark. Work? Not really. Maybe a string of small trades, a bit of $MEGA here and there, just enough to keep the day interesting and my mind from wandering too far. There’s a curious kind of freedom in not belonging to any tribe, though sometimes I fight the itch of wanting somewhere closer, warmer, tied by roots or promises. For now, I wear my faded scarf like armor and chase the soft edges of possibility, one quiet step at a time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 33
+    }
+  ]
+}

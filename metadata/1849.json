@@ -1,0 +1,52 @@
+{
+  "name": "Damien Garnier",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1849.png",
+  "edition": 1849,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Marinie Quinn- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Joker"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Damien Garnier"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Dragged along by a soft breeze that tangled my slightly messy fur, I found myself doodling futures on the cracked concrete with a spare twig. Sometimes, the world feels too vast for a rabbit like me, just Damien Garnier, wandering without a tribe or fixed job, trying to balance daydreams with the scraps of reality. I guess that’s why the nickname **“Dizzy Whisker”** stuck ,because my thoughts spin like leaves caught in the wind, always flitting between what was and what might be. The quiet hum of the **MegaETH** network buzzes nearby, invisible but humming through the small deals and favors that stitch our neighborhood together. Old stories of ancestors who once roamed with tight-knit clans trickle to me like whispered leaves, reminding me that maybe, somewhere down the line, I’m still part of something bigger, even if today’s path feels softly unraveled."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1849
+    }
+  ]
+}

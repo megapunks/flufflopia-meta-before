@@ -1,0 +1,52 @@
+{
+  "name": "Galina Snowburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3353.png",
+  "edition": 3353,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Galina Snowburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That tight little flutter in my chest never quite goes away when the cold wind nips my nose, no matter how many layers I wear. Watching the city hum softly on the **MegaETH** network feels like a reminder that everything moves onward, even if I’m still figuring out where I fit. My fur is a little tousled today, especially around the edges, proof of a sleepless night lost in dreams of the open fields where I once traced my ancestors’ paths. Somehow, the quiet rhythm here in **Flufflopia** wraps around me like a patchwork quilt ,comforting but unfamiliar. Being without a set job means my days swim between small chances and moments of whimsy, and the velvet green of my eyes often drifts into wondering whether chasing those random sparks of joy really counts as finding a place in this bustling world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3353
+    }
+  ]
+}

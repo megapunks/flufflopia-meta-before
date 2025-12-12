@@ -1,0 +1,52 @@
+{
+  "name": "Mathis Rivière",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1836.png",
+  "edition": 1836,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mathis Rivière"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fingers twitching with nervous energy, I trace the worn edge of my favorite green scarf, wondering if it still holds the scent of old fields beyond **Flufflopia**. The soft fuzz of my ears is slightly messy today, the way it gets when I stay up too late tinkering with small things, trying to catch that flicker of inspiration that’s so rare for someone like me without a fixed gig. Mathis Rivière, they call me, a name that drifts between the roots of forgotten forests and the quiet hum of digital chatter. Most days, I drift through the marketplace where whispers of the **MegaETH** network linger like invisible threads, helping small favors and tiny trades flutter like digital handshakes between neighbors. Sometimes I think about what it means to belong when no tribe claims you, when your past feels like a faded story but your future is just a soft promise wrapped in a few fractions of $MEGA and hope."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1836
+    }
+  ]
+}

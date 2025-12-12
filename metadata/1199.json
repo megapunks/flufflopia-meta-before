@@ -1,0 +1,52 @@
+{
+  "name": "Brook Blockhopper",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1199.png",
+  "edition": 1199,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Brook Blockhopper"
+    },
+    {
+      "trait_type": "Story",
+      "value": "There’s something about how the sunlight lands on my slightly messy fur that makes me feel like I’m exactly where I should be, even when wandering without a clear purpose. The world around **Brook Blockhopper** buzzes with quiet energy, especially near the old market where nobody really watches the clock and stories float like petals on the breeze. Sometimes I wonder if my ancestors, with their careful ways and steady tasks, would recognize this free thing I pull off. Not tied to any tribe or routine, I drift through days like a note bending in the wind, no fixed job but plenty of little sparks ,whether it’s a small favor, a shared smile, or a quick trade using that strange new **MegaETH** network. The city never feels like a cage though. Instead, it’s a playground where being soft around the edges and unsure in moments means I get to meet the unexpected, and that’s enough to keep hopping forward."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1199
+    }
+  ]
+}

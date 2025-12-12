@@ -1,0 +1,52 @@
+{
+  "name": "Samir Sunwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/893.png",
+  "edition": 893,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Marinie Quinn- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Joker"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Samir Sunwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft evening light filtered through the patchy fur on my ears as I sat on the edge of the meadow, poking at the wildflowers with restless paws. Nobody really expects much from **Samir Sunwhisker**, this scrappy little rabbit with a patch of faded orange on one cheek and eyes that seem to gather every secret whisper of the breeze. I don’t have a tribe or a fixed job, just drifting through the days watching the world around me, feeling the pull of stories both old and new ,the kind my ancestors might have dreamed about under the stars before cities grew and the **MegaETH** network stitched distant voices together like spiderweb threads. Sometimes I wonder if I’ll ever find a place that feels like more than temporary, but for now, I’m happy chasing the small moments that make life soft and strange all at once."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 893
+    }
+  ]
+}

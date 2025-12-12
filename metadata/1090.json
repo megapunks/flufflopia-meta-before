@@ -1,0 +1,52 @@
+{
+  "name": "Alva Foxridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1090.png",
+  "edition": 1090,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Marinie Quinn- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Joker"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Alva Foxridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "There’s a quiet thrill in hearing the soft rustle of grass as I sneak through the wild meadows near **Flufflopia**. My ears twitch at every distant sound, but it’s the shimmer of dew on the tips of dandelions that really catches my eye this morning. I’m not much for long-term plans, more the sort to follow where the wind blows, which suits me fine since my fur tends to look a little tousled and unofficial, like my ambitions. Sometimes I catch myself wondering how my distant ancestors, the great burrowers of old, would feel about me hopping from one odd job to the next instead of settling into a proper role. Yet, here I am with my quick paws and sharper instincts, earning a little ETH here and there by navigating the new world of **MegaPunks** trades online. It’s strange how the past lingers softly beneath, coloring but never defining who I am today."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1090
+    }
+  ]
+}

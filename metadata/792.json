@@ -1,0 +1,52 @@
+{
+  "name": "Echo Astropad",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/792.png",
+  "edition": 792,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Echo Astropad"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That twitch of my whiskers when the breeze hits just right feels like a secret handshake from forgotten ancestors, urging me forward. In a world spun by glowing screens and the gentle hum of transactions over the **MegaETH** network, I, **Echo Astropad**, wander without a fixed path, just a rabbit with twilight-blue eyes that catch light like whispered stories. My soft coat might seem plain, but here in Flufflopia, they call eyes like mine “star-windows,” a quiet nod to those who dream beyond the burrows. I’m no tribe’s guardian or city official, just someone who watches moments slip by, knowing that somewhere in the folds of time, those who came before me leapt over meadows under different skies. Sometimes I wonder if belonging means holding onto those echoes or chasing new ones in a world coded by endless possibility and late-night $MEGA trades."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 792
+    }
+  ]
+}

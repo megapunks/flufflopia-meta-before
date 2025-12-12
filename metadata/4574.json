@@ -1,0 +1,52 @@
+{
+  "name": "Ren Shrineleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4574.png",
+  "edition": 4574,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Gothic Girl - Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Arch"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ren Shrineleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft weight of dusk settles over the fields while my slightly tousled fur catches the last warm hues, making me feel more muddled than sharp, even if my hazel eyes try to hold steady. Sometimes it feels like the quiet pull of my past, the long-ago whispers from ancestor burrows, gently nudges me toward something steadier, though here in **Flufflopia** I drift between whatever work feels right today ,no fixed title to hold me down. Slipping through the tall grass, I muse how the old tales never mentioned things like the **MegaETH** network or the daring **MegaPunks** who carved out chances with clever bets and a laugh. I might not be a legend, but as **Ren Shrineleaf**, I’ve learned it’s enough to keep moving forward, curious, and just a bit hopeful for whatever finds me next."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4574
+    }
+  ]
+}

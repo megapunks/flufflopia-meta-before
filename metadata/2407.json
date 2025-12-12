@@ -1,0 +1,52 @@
+{
+  "name": "Neri Tidehopper",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2407.png",
+  "edition": 2407,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Neri Tidehopper"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft tug of the sea breeze always reminds me of my faraway roots, even when I'm nestled in the quiet corners of the meadow. With my slightly messy fur catching the late afternoon light, I sometimes wonder if I’m just a wanderer shaped by the ebb and flow of the tides or something more. Here in **Flufflopia**, trying out odd jobs and meeting all kinds of folks, it’s easy to forget that I’m **Neri Tidehopper**, a rabbit who carries waves in her heart. My mismatched blue and green eyes have poked into enough hidden corners that I started to believe there’s something special about this place, a touch of magic or maybe just the pulse of the **MegaETH** network humming beneath us. I don’t chase fortunes with **$MEGA** or the latest **MegaPunks** craze, but I’m certain my own long-term story is tucked inside the small moments I collect between hopping fields and sharing stories."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2407
+    }
+  ]
+}

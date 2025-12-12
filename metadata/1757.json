@@ -1,0 +1,52 @@
+{
+  "name": "Jamie Crosswalk",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1757.png",
+  "edition": 1757,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jamie Crosswalk"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fur a little tousled from the morning wind, the sunlight caught in my soft brown eyes like it was trying to tell me something. Sometimes I wonder if I’m still carrying that old, quiet pulse from my ancestors even though they lived far away from the city buzz I call home. Most days I drift between little jobs, never quite settling, hopping here and there through the nets of the **MegaETH** world without anchoring down, but today felt different. The feel of my well-worn jacket on my shoulders reminded me how simple things like a jacket or a small trade logged in **ETH** could make the day count. I guess that’s what being **Jamie Crosswalk** is about ,finding the rhythm in the mess, soft but steady, ready for whatever the city throws next."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1757
+    }
+  ]
+}

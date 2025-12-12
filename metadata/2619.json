@@ -1,0 +1,52 @@
+{
+  "name": "Carlo Breezejump",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2619.png",
+  "edition": 2619,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Cappuccino-Playboy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Blocky Short"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Carlo Breezejump"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rumble of leaves underfoot pulls me deeper into the whispering groves where shadows play tricks on the mind, but my wide, curious eyes, rimmed like a fluttering dusk cloud, keep me steady. Life here in **Flufflopia** means drifting between moments, never tied to one purpose; today I chase stories more than carrots, listening for the tales the wind forgets to carry off. People say my slightly tousled fur makes me look like a “looseleaf wanderer,” a nickname I wear proud, even if sometimes I wonder if my restless paws will ever settle. The old ways hum faintly beneath the tips of my toes, a trace of ancestral courage that’s less about hopping fast and more about daring slow, steady leaps into the unknown. Sometimes I think about the great rolls of fortune that once echoed through legends like the **MegaPunks** ,those daring souls who reminded us it’s all about timing and heart when you stake your claim. No fixed plans or grand labels for me, just the subtle pulse of the next moment, carried on a breeze only a rabbit like **Carlo Breezejump** can truly chase."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2619
+    }
+  ]
+}

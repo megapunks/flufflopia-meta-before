@@ -1,0 +1,52 @@
+{
+  "name": "Sacha Lepin",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1947.png",
+  "edition": 1947,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "TheGuy-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Slate Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sacha Lepin"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft twitch of my whiskers caught the scent of fresh clover, a small treasure tucked between stones near the riverbank of **Flufflopia**. Everyone says my **hazel eyes** hold the quiet dreams of those who once roamed wild grasses, a legacy whispered by the elders but never fully claimed. Today, beneath a sky lightly scribbled with clouds, I felt that old echo stirring  , the tug between chasing familiar roots and crafting something new without a tribe’s label to bind me. The worn edges of my scarf fluttered like a banner of freedom, a flaxen ripple that friends call the “soft shadow breeze,” a phrase native to this city that makes me smile. I sent a tiny thanks through the invisible threads of the **MegaETH** network, hoping a neighbor might catch the signal and share a little warmth or swap a tale over carrot stew. Being someone without a fixed role can be unsettling, yet the freedom lets me learn the subtle art of belonging in the spaces between stories, carrying the soft pulse of Flufflopia’s heart wherever I roam."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1947
+    }
+  ]
+}

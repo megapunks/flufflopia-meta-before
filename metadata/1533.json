@@ -1,0 +1,52 @@
+{
+  "name": "Lily Highrise",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1533.png",
+  "edition": 1533,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lily Highrise"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft thump of my paws on the worn cobblestones always grounds me, even when thoughts scatter like dandelion seeds on the breeze. My fur is a little uneven today, a sign I couldn’t be bothered with the usual grooming, but somehow, it feels exactly right for the way my mind keeps tugging between quiet moments and restless dreams. Where I come from doesn’t weigh heavy on my shoulders, yet sometimes I catch the flicker of old family stories in my twitching nose and the faint, lingering scent of wildflowers. Living here without a tribe, I’m just **Lily Highrise**, a wanderer who picks up little gigs and odd jobs, soft-spoken but not invisible. Small payments in **ETH** flutter into my wallet like friendly notes from strangers, and though I don’t chase fortune, I watch the way the **MegaETH** network hums gently beneath the surface, a kind of safety net that catches more than just numbers ,it keeps the past alive when everyone else forgets. It’s complicated, feeling untethered yet part of something unseen, but for now, my world is a quiet balance in the spaces between shadows."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1533
+    }
+  ]
+}

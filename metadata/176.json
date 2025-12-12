@@ -1,0 +1,52 @@
+{
+  "name": "Torin Driftleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/176.png",
+  "edition": 176,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Starborn-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Torin Driftleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Eyes half-lidded but alert, I trace the faded threadbare patches on my worn jacket, a little badge of all the days spent chasing shadows through the meadows. Being **Torin Driftleaf** means never quite settling, never really planting roots though sometimes I catch myself wondering about what the old tales whispered by my kin might have meant. Not tied to any tribe, I drift with the wind, barely anchored, carrying a hint of ancestral rhythm in my quiet steps. The faint brush of fur against my collar is my only constant companion, textures as soft as my thoughts about whether this restless path I walk is really mine or a tune played long before I was born. Flufflopia’s vibrant chaos hums outside, a mix of today’s bright neon and the older soft glow of tradition, knitting my pulse to something bigger, something I still haven’t fully unpacked. Sure, I’ve dabbled in the mystical side of things – swapping ideas on the **MegaETH** network, gathering the odd $MEGA token for a laugh – but mostly the day is mine to figure out where next to drift."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 176
+    }
+  ]
+}

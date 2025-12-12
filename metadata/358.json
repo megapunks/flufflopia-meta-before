@@ -1,0 +1,52 @@
+{
+  "name": "Kabir Saffronleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/358.png",
+  "edition": 358,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Gothic Girl - Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Arch"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kabir Saffronleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch myself staring at my paws, as if they hold secrets from some forgotten time when my ancestors roamed wider fields than these cracked cobblestones. The way the light hits my fur feels different here in **Flufflopia**, a city buzzing quietly with the hum of **MegaETH** transactions that feel as natural as breathing now. I don’t really have a proper job, and that’s fine ,drifting from one little odd task to another suits me just right, even if it leaves me wondering about the long-term. My eyes, a soft hazel, often follow the fluttering leaves caught in the breeze, thinking maybe I should have grown up among burrows, but here I am, a loose thread in this vast, tangled city. The worn edges of my feathers-thin jacket remind me I’m barely holding on to familiar threads, trying to find my own rhythm without a tribe or a steady role to define me."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 358
+    }
+  ]
+}

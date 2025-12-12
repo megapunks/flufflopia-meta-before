@@ -1,0 +1,52 @@
+{
+  "name": "Niko Pinejump",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1650.png",
+  "edition": 1650,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Voidrunner-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Niko Pinejump"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Eyes still a little sleepy and fur slightly tousled from a restless nap, **Niko Pinejump** wondered if today’s errands would ever end. The worn straps on his small satchel tugged gently at his shoulder while he shuffled through the quiet fluffs of grass, thinking about how the **MegaETH** network made simple favors between neighbors feel like a handshake passed invisibly under the sun. Nobody in Flufflopia knew exactly where his roots tangled, but the way he remembered his ancestors leaping through twilight fields lingered in his heart, a reminder that even a wanderer without a fixed tribe could carry a story worth telling. Maybe he’d stop by the market for a few fractions of **$MEGA** to trade for some fresh clover, no rush to anywhere but here."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1650
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Sol Starboard",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/39.png",
+  "edition": 39,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sol Starboard"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fiddling with the frayed cuffs of my old jacket, I couldn’t help but wonder how much of **Sol Starboard** was left in these twitching whiskers and tired paws. Every thread worn thin held a memory of wandering Flufflopia's quieter corners, chasing down moments instead of jobs. Without a fixed role, the days blur between small favors for a neighbor or swapping stories under soft streetlamps that twinkle like distant stars. My eyes, the same shade of dusky grey as forgotten clouds, catch glimpses of those ancestral echoes that whispered of grand hops and wide grasslands, even if I’m now tangled in a world wired by the **MegaETH** network. Quiet exchanges float by unnoticed, gentle reminders that life here is stitched together by more than just footsteps. Some days, I feel like chasing endless meadows again; others, like settling into a story only half told. Either way, being **Sol Starboard** means carrying that quiet wanderer’s itch beneath a fur coat that’s been through a few too many rainstorms but still holds its shape."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 39
+    }
+  ]
+}

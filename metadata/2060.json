@@ -1,0 +1,52 @@
+{
+  "name": "Céleste Montbunny",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2060.png",
+  "edition": 2060,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Céleste Montbunny"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds drift lazily above while I trace the chipped paint on this old bench, feeling the familiar hum of the **MegaETH** network in the air as neighbors settle small favors with a few fractions of **ETH** around me. My fur’s a little tousled from the morning breeze, and my eyes, soft and slightly wide, catch just enough light to remind me why wandering without a fixed destination suits someone like me ,no tribe, no clear path, just the quiet joy of discovery. Sometimes I wonder if the stories my ancestors whispered about root fields and forest glades echo in my steps or if they’re just a comforting hum beneath the constant buzz of today's world. Being **Céleste Montbunny**, a drifter in Flufflopia’s gentle chaos, sometimes feels like chasing moonlight ,always close, never quite caught, but always worth the chase."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2060
+    }
+  ]
+}

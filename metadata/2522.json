@@ -1,0 +1,52 @@
+{
+  "name": "Lumi Northwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2522.png",
+  "edition": 2522,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lumi Northwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Cold wind tangled through the strands of my fur as I crouched beside the wind-rippled grass, blinking against the afternoon glare. The quiet hum of the distant **MegaETH** network felt oddly grounding today, like a subtle heartbeat beneath the chatter of the world. I adjusted my slightly worn jacket, something I picked up during a late-night wandering in the old quarters. I don’t really have a set job in **Flufflopia**, but I get by being curious and nimble. Sometimes the glow of the market lights reminds me of whispered tales from my ancestors, how they’d navigate unseen paths that led them to fortune or loss. That mix of past and present leaves me tangled in a soft longing to settle, to belong, though roaming still feels like who I really am. Last week, an old timer spoke of the **MegaPunks** as if they were distant cousins ,bold rabbits who shaped this world with their fearless leaps and playful risks. Maybe one day I’ll leap like that too, but for now, it’s enough just to watch the sun dip low and dream."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2522
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Lyra Nightport",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4075.png",
+  "edition": 4075,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lyra Nightport"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fingers twitching at the edge of the faded leather satchel, the one that smells faintly of wild thyme and old books, I watch shadows stretch longer than they should. The soft glow of my eyes, just a shade darker than a midnight puddle, catches the light in that way older Flufflopians call \"moonskin shimmer.\" No fixed job means my days fold into one another like pages in an unread diary, but occasionally I trade little wonders for a bit of **ETH** or even a fraction of **$MEGA**, thanks to the quiet hum of the **MegaETH** network threading through Flufflopia. Folks don’t ask where I'm from; the patches on my worn jacket and the slight curl in my whiskers tell stories of a rootless path, caught somewhere between ancestral whispers and city winds. Maybe that’s why I often think about belonging ,not to a tribe, but to a moment I can hold without it slipping through my paws."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4075
+    }
+  ]
+}

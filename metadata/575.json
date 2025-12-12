@@ -1,0 +1,52 @@
+{
+  "name": "Kavi Bazaarwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/575.png",
+  "edition": 575,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kavi Bazaarwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "A soft breeze ruffled the scruffy edges of my fur as I wandered the winding paths of the meadow, feeling a little unmoored today. It’s funny living without a fixed tribe here in **Flufflopia**, where everyone seems to have a label, a story handed down like a well-worn scarf, but me, **Kavi Bazaarwhisker**, I drift. My ears catch the distant hum of chatter from the market, buzzing with talk about the new **MegaETH** network updates and whispered rumors of **MegaPunks** trading wild lately. Sometimes I wonder about my ancestors, how they might have found comfort in belonging, a sense of place tied to history, but I’ve grown fond of this loose rhythm, this freedom to find my own. My green eyes scan the horizon beneath the sun-bleached patch of fur over my brow, curious and hopeful, even if the path ahead feels a little less certain than I’d like."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 575
+    }
+  ]
+}

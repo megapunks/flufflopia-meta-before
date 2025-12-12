@@ -1,0 +1,52 @@
+{
+  "name": "Meera Rainstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/140.png",
+  "edition": 140,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Voidrunner-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Aqua Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Meera Rainstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft clatter of rain on worn cobblestones matches the restless flutter inside me. Salt-and-pepper fur barely tamed by an old scarf, eyes glinting with quiet dreams and lingering doubts ,the weight of feeling untethered feels almost familiar, like a whispered legacy from ancestors who once roamed wide fields beyond this tight-knit corner of **Flufflopia**. Without a fixed job or tribe, I drift like a leaf in the breeze, weaving small favors, odd jobs, and the occasional chance to trade a few fractions of **$MEGA** for a warm meal. The hum of the **MegaETH** network barely stirs beneath it all, connecting silent exchanges while I sip bitter wildleaf tea and wonder if someday I’ll find a place meant just for the soft edges of **Meera Rainstep**. The stories of **MegaPunks** sometimes flicker in the back of my mind, bold and vibrant, reminding me that even the restless can shape their own kind of home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 140
+    }
+  ]
+}

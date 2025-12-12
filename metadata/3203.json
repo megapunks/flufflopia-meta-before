@@ -1,0 +1,52 @@
+{
+  "name": "Yana Frostcliff",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3203.png",
+  "edition": 3203,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Pale Fairy-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Faint Marks"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Yana Frostcliff"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds gathered low over the thicket as I adjusted the twisted vine bracelet wrapped around my wrist ,a little charm from my days roaming the outskirts of **Flufflopia**. It’s not much, just some scraps of bark and wildflower petals, but to me, it’s a symbol of belonging somewhere unexpected. My patchy grey fur doesn’t exactly shout “tribe,” and that’s just fine. I drift from one odd job to the next, never tied down, which suits my restless spirit better than any long-term promise. Sometimes I wonder if the old tales about my ancestors tell more truth than I’m willing to admit ,maybe that quiet fear of being caught between worlds isn’t just in my head. When I check the flickering screen of my portable ledger, blinking with the latest balance in **ETH**, I remind myself that freedom doesn’t cost a token. It’s the same glow in my amber eyes that drew the starlit shadows here tonight ,and sent me wandering through the city breeze with just this vine and a stubborn smile."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3203
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Mina Sphinxear",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/990.png",
+  "edition": 990,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sailor Fuko girl- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mina Sphinxear"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filters through the leaves, making my patchy cream and brown fur warm in the coolest moments of Flufflopia’s mornings. Clutching my worn satchel, I always feel a little out of place, especially since I don’t belong to any tribe like the others. Being **Mina Sphinxear** means wandering without a fixed role, chasing odd jobs and new chances that pop up ,sometimes trading a small favor for a few fractions of **$MEGA** tokens, other times just sharing a smile with strangers on the **MegaETH** network. People say I look like I stepped out of an old story, maybe because of my pale eyes that catch the light just right, like they remember distant, untold journeys. It’s strange not having a tribe to call my own, but that soft kind of freedom feels just right as I watch the world spin ,always feeling like the next chapter is just a hop away."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 990
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Klaus Kleegrund",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/86.png",
+  "edition": 86,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Cappuccino-Playboy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Blocky Short"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Klaus Kleegrund"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The warmth of the afternoon sun tickled my ears as I sifted through the scattered leaves beneath the old whispering oak, the one everyone in **Flufflopia** calls the \"Tail-Feather Tree\" because its branches look like a rabbit’s fluffiest plume. Somehow, my soft, tousled fur felt like a tiny rebellion against the neat lines the **MegaETH** net enforces in their glowing city lights. My eyes, sharp though often dreamy, caught a shimmer that wasn’t just the play of light ,it was a whisper from my own wilder side, the one that remembers ancient burrows and moonlit councils before tokens and networks came spinning in. I don’t have a fixed job to tie me down, which sometimes feels like freedom and sometimes like an itch I can’t quite scratch. Trading a few coins here and there in **Flufflopia’s** lively market, with strangers who admire my patchwork scarf and call it \"the soft coil of a spring breeze,\" I sense a quiet tug between the carved laws of the city and my own silent legacy beneath the paws."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 86
+    }
+  ]
+}

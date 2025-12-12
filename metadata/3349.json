@@ -1,0 +1,52 @@
+{
+  "name": "Vera Riverice",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3349.png",
+  "edition": 3349,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Vera Riverice"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft thump of my paws on cool grass blends with the distant buzz of the city, a reminder that even in my quiet moments, I’m wrapped up in this sprawling world of **Flufflopia**. Waking up with my fur still a little messy, I trudge through the morning fog, wondering if today’s the day I’ll finally find a steady gig or if I’ll just keep drifting. Sometimes the weight of having no fixed job presses in, but I wear it like loose clothes ,comforting in its freedom, even if it’s a little ragged at the edges. My hazel eyes catch the flicker of digital signs for the **MegaETH** network nearby, tempting me with whispers of coins and connections, but something about the old tales my ancestors shared about the land keeps me grounded, reminding me there’s more to these roots than any token."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3349
+    }
+  ]
+}

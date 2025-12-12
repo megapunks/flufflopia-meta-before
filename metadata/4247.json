@@ -1,0 +1,52 @@
+{
+  "name": "Lara Peakwhisk",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4247.png",
+  "edition": 4247,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lara Peakwhisk"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fur not quite tamed, patched jeans a little too worn for a polished look, I trace the soft rhythm of the marketplace bustling just past my favorite quiet nook. Sometimes it feels like my thoughts hop faster than my feet in **Flufflopia**, and the world is a jumble of a thousand little choices, none quite fitting a neat mold. I've drifted between jobs, never claiming one as my anchor, but always drawn back to the little flutter of excitement that mirrors the distant stories my ancestors once shared beneath starry fields. The gentle hum of the **MegaETH** network threads through everyday exchanges without fuss, like an unseen pulse keeping trust alive in this endless game. Maybe soon I’ll find the moment where my soft, undefined path grows firmer ,but for now, I’m just Lara Peakwhisk, part dreamer, part wanderer, tangled in the present yet never quite forgetting the past."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4247
+    }
+  ]
+}

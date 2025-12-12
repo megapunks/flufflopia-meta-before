@@ -1,0 +1,52 @@
+{
+  "name": "Rahul Rainstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/231.png",
+  "edition": 231,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rahul Rainstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Soft light filters through the leaves, catching in the faint crooked whisker that somehow makes **Rahul Rainstep** feel more like himself. Clothes are just threads and stitches, but this worn-out jacket paired with lazy, tired eyes tells a story of late nights chasing unpredictable dreams. The city outside doesn't know what to make of a rabbit who doesn't stick to a tribe or title, but that’s never been the point for Rahul. Not having a fixed job sometimes feels like floating without an anchor, but it also lets him follow the threads of chance ,maybe a little inspired by those legendary **MegaPunks** who rewrote the game with their bold moves. Somewhere deep inside, a whisper from his lineage nudges him to keep moving, soft but steady, like rain on a quiet night in **Flufflopia**."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 231
+    }
+  ]
+}

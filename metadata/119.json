@@ -1,0 +1,52 @@
+{
+  "name": "Luisa Bunreich",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/119.png",
+  "edition": 119,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Pale Fairy-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Faint Marks"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Luisa Bunreich"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filters through the leaves and warms the soft, slightly messy fur on my ears as I sit flicking a loose thread on my favorite worn sweater. Sometimes I wonder what it would be like to have a steady gig instead of wandering Flufflopia with nothing but the day ahead of me. I’m **Luisa Bunreich**, and without a tribe to belong to or a fixed job, life feels like a constant balancing act between freedom and trying to fit in somewhere. My amber eyes catch a flash of a shiny screen ,someone trading $MEGA tokens ,reminding me how much this world buzzes just beneath the surface, a blend of old forest roots and new tech vibes. Maybe someday I’ll find the right patch of earth to plant my feet, but for now, I’m content watching clouds drift by on loose winds and dreaming in my own quiet way."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 119
+    }
+  ]
+}

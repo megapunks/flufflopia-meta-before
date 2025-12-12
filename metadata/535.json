@@ -1,0 +1,52 @@
+{
+  "name": "Anika Dustroad",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/535.png",
+  "edition": 535,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Anika Dustroad"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fur a little tousled from the breeze, I watch the sun lean low over the distant hills, thinking how strange it feels to float between moments of rest and restless wandering. Every time I tuck my paws beneath me, the soft earth of **Flufflopia** reminds me of whispers from old trails my ancestors once roamed, a quiet echo beneath my soft, undefined path. I’m **Anika Dustroad**, never tied down to a single job or tribe, just a patchwork of odd tasks and little trades here and there, sometimes snagging enough $MEGA to buy a warm meal or a quirky trinket. The dusty scarf wrapped loosely around my neck, faded from too many sunsets, feels like a small armor against the uncertainty. I like to think life here moves in rhythm with the quiet pulses of the **MegaETH** network, invisible threads binding strangers like a secret dance, even if no one talks about it out loud. There’s freedom in this loose drifting but a low hum of something unspoken too, like the ancient stories in my blood pulling me toward places I haven’t found yet."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 535
+    }
+  ]
+}

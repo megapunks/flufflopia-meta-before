@@ -1,0 +1,52 @@
+{
+  "name": "Kiran Riverjump",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/308.png",
+  "edition": 308,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kiran Riverjump"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Blue-tinted eyes caught the morning light as I shuffled through the patchy grass, a quiet sigh escaping with the cool breeze. The soft clatter of my worn sandals against the earth reminded me why I’d never stuck to one path for long. Being **Kiran Riverjump**, a wanderer without a tribe, means blending instincts inherited from unknown ancestors with the unpredictability of now. My fur might sometimes look like I’ve just tumbled through a bramble, but around here, they call that “earth-kissed fluff,” a sign you’re connected to the wild heart of Flufflopia, even if you’ve no formal place to call home. I find odd jobs here and there, small favors exchanged for a few fragments of **$MEGA**, somehow recorded on the reliable hum of the **MegaETH** network that everyone trusts to keep their promises. Maybe it’s the uncertainty of not belonging that sharpens my senses or the endless shape-shifting of my days, but I carry a quiet pride underneath this restless curiosity. Some say the river guides me, though I reckon it’s a little bit of ancient magic mixed with modern hustle, making every leap worth it."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 308
+    }
+  ]
+}

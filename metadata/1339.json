@@ -1,0 +1,52 @@
+{
+  "name": "Jamie Parkbench",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1339.png",
+  "edition": 1339,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Tiger's Eye- Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Punk Angle"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jamie Parkbench"
+    },
+    {
+      "trait_type": "Story",
+      "value": "My paws are a little dusty, the soft fur on my elbows worn from days spent hopping between cozy nooks and forgotten patches of wild clover. Sometimes the worn-out sneakers I found in a quirky little market feel like a second skin, the laces frayed but stubbornly tied tight. Living here in **Flufflopia** brings a curious mix of freedom and uncertainty ,no fixed job means I wander like the old tales my kin whispered, a distant echo from a past not quite mine. I’m Jamie Parkbench, and the truth is, I’m still figuring out how to make this messy, beautiful world belong to me without anyone’s roadmap.\n\nMost mornings, I sneak a peek at the glowing blue screen where the **MegaETH** network hums quietly in the background, a reminder that while I drift, the future is this weird, buzzing place full of possibilities and puzzles. The echo of those ancestral whispers sometimes makes me wonder if my restless spirit is part of a bigger story, but for now, I’m content threading through shadows and sunlight, chasing small adventures and tiny moments that might just add up to something real."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1339
+    }
+  ]
+}

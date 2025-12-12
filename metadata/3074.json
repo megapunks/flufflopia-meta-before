@@ -1,0 +1,52 @@
+{
+  "name": "Rhea Astropad",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3074.png",
+  "edition": 3074,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rhea Astropad"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the way my fur catches the sunlight reminds me of the old tales from my ancestors, who claimed their coats shimmered like the morning dew on Flufflopia’s hidden glades. It’s funny, because these days, I’m just **Rhea Astropad**, trying to figure out where to hop next without a fixed path. My eyes, this shade of weathered amber, are often caught watching the digital glow of the **MegaETH** network pulse quietly beneath the city's surface, like a heartbeat no one else hears. I don’t belong to a tribe or a guild, and maybe that’s why I feel both light and tethered ,a soft spirit caught between the past’s whisper and the tangled now. Sometimes I wear a scalloped scarf knitted in a pattern they call “cloud-splinter,” something about it feels like holding onto a dream while walking through the dust. In a place where everyone seems to trade small bits of $MEGA, I barter stories and moments instead, hoping that’s its own kind of currency."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3074
+    }
+  ]
+}

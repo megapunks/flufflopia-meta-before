@@ -1,0 +1,52 @@
+{
+  "name": "Alex Lambert",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2228.png",
+  "edition": 2228,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Alex Lambert"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That crooked tuft of fur always makes me look like I just rolled out of a berry patch, but somehow it feels like my little badge ,the **Alex Lambert** look, if Flufflopia had one. Sometimes when I catch my reflection in the still water by the riverbend, I imagine my distant ancestors, those burrow-dwelling rabbits who whispered secrets of the forest leaves and moonlight trades. They never dreamed we'd be tapping into the quiet, humming magic of the **MegaETH** network to keep our trades honest and our promises logged. Today I slipped a few fractions of $MEGA into a local artist’s jar, a tiny nod to keeping art alive, even if my job is no fixed thing. I guess that’s part of being a rabbit with no tribe ,floating but connected, like a breeze carrying petals across Flufflopia fields."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2228
+    }
+  ]
+}

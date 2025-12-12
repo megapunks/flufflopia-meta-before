@@ -1,0 +1,52 @@
+{
+  "name": "Orbit Stardust",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4456.png",
+  "edition": 4456,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Orbit Stardust"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft tug of my slightly messy fur against the evening breeze always reminds me how different life feels here in **Flufflopia**, especially when I let my mind wander to the creatures that roamed before me, those long-gone ancestors with stories I barely understand. Running errands anywhere is a bit of a gamble with my shifting roles, since I don’t have a fixed job to cling to, but that’s part of the charm for **Orbit Stardust**. Somewhere between chasing a quick nibble and watching the distant shimmer of the **MegaETH** network’s lights flicker in the sky, I feel the pull of belonging and the thrill of floating untethered. My eyes, mostly curious and a touch tired, catch the sparkle of a nearby token transaction, and I think, maybe someday, this driftiness will make room for something steady, something mine. Yet, for now, the soft undefined keeps me moving forward, a little unsure but definitely in the moment."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4456
+    }
+  ]
+}

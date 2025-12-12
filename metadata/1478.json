@@ -1,0 +1,52 @@
+{
+  "name": "Hailey Blockhopper",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1478.png",
+  "edition": 1478,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Hailey Blockhopper"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of my slightly messy fur never quite settles the way I want, especially when I’m bouncing between all the little odd jobs no one else seems to want. I can’t help but smile as I patch up a crunchy carrot stand for a neighbor, knowing my hands might be clumsy but my heart’s in it. Out here in **Flufflopia**, it’s easy to forget the long ago days of my distant ancestors who might have relied on swift legs and sharp instincts instead of trust in some digital lineage like the **MegaETH** network that keeps promises in bytes instead of burrows. Sometimes I wonder if my restless spirit is a tribute to that wild blood or just a craving for something new. The gentle tiredness that settles in my round eyes feels like a soft signature of all the places I’ve yet to hop to and all the small kindnesses waiting just beyond the next turn."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1478
+    }
+  ]
+}

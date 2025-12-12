@@ -1,0 +1,52 @@
+{
+  "name": "Jannik Waldpfote",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4532.png",
+  "edition": 4532,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jannik Waldpfote"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filters through the leaves and lands softly on my slightly messy ginger fur, making the green in my eyes catch just the right glow. I’m twisting a loose thread on my old sleeve, thinking how life caught me somewhere between ancient whispers of my wild ancestors and the buzzing pulse of **MegaETH** networks that keep the city humming beneath our paws. Without any formal tribe to call home, the quiet freedom feels like both a gift and a riddle ,sometimes I wonder if not belonging is what truly makes me belong. My name, **Jannik Waldpfote**, floats in the breeze with a promise to keep wandering, to find meaning in small moments and maybe, just maybe, discover what it means to have a place in this spinning world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4532
+    }
+  ]
+}

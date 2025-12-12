@@ -1,0 +1,52 @@
+{
+  "name": "Olli Silberohr",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4368.png",
+  "edition": 4368,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Starborn-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Olli Silberohr"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch myself watching the sun slide behind the hills, thinking about how my slightly messy fur must look like a mess of tangled grass after a long day of wandering. Living without a fixed job in **Flufflopia** gives me plenty of time to ponder the small things, like why my eyes tend to catch flecks of gold in the sunlight ,maybe a throwback from my ancestors who roamed free fields before cities cradled us in their complicated arms. There’s something freeing in not having to answer to anyone, but the quiet gnaws at me too, reminding me that even a soft undefined life needs moments of meaning. I’ve heard whispers from other wanderers about trading a little **ETH** here and there, skipping between the most curious parts of the **MegaETH** network, and sometimes I think about dipping a toe in, even if just for the thrill of change. Still, when the sky turns purple, I’m just Olli Silberohr ,no titles, no tribe, only the hum of the world around me and the promise of another slow day to be lived."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4368
+    }
+  ]
+}

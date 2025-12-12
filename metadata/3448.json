@@ -1,0 +1,52 @@
+{
+  "name": "Ping Lanternstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3448.png",
+  "edition": 3448,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Pale Fairy-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Faint Marks"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ping Lanternstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The faint shimmer of dawn caught in my pale eyes, making me think of the old Flufflopian saying about “moonfire paws,” those nimble creatures believed to dance straight from the stars. Wearing my usual slightly rumpled jacket, a coat I stitched together after a rainy night wandering the fields, I wandered through the dew-laced grass. No fixed job calls me in this restless life but the wind; I watch horizons instead of clocks. Sometimes the faint buzz of the **MegaETH** network hums underfoot, a reminder of the world beyond the thickets where I belong and the digital pulse shaping whispers of the new era. Flickering memories of a long-lost tribe surface now and then, but in this moment as **Ping Lanternstep**, I build my story one breath, one step, one uncertain sunrise at a time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3448
+    }
+  ]
+}

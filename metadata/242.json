@@ -1,0 +1,52 @@
+{
+  "name": "Sahil Lotusflop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/242.png",
+  "edition": 242,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Phantom-Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sahil Lotusflop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight flickers through the soft strands of my slightly messy fur while I watch the tiny dance of dust in the air, wondering if today will bring something different in **Flufflopia**. My name, **Sahil Lotusflop**, feels lighter when the breeze tousles my ears, and somehow my wandering spirit is tied to the quiet hum of the **MegaETH** network humming below the surface ,little digital handshakes that remind me connections matter, even without a fixed job or tribe to hold to. The vivid green of my eyes reflects a restlessness passed down from distant ancestors who once traveled far beyond these fields; their paths aren’t mine, but their whispers live inside me. Sometimes I think that the biggest journey isn’t across the land but within, chasing moments of belonging in a world that’s softly shifting beneath my paws."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 242
+    }
+  ]
+}

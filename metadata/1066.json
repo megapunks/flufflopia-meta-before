@@ -1,0 +1,52 @@
+{
+  "name": "Rami Desertwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1066.png",
+  "edition": 1066,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rami Desertwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Eyes tracing the shimmer of distant dunes, I wonder what my next step will be as **Rami Desertwind**, a wanderer without a tribe or fixed path through the swirling dust of Flufflopia. My soft ears twitch under the weight of old tales about our ancestors who danced through sandstorms, their courage whispered in nomadic winds. Wearing my signature faded shawl that locals call the \"mirage thread,\" I blend into the horizon, an echo of forgotten roots and new beginnings. Life here is a mix of chance and choice, much like the rise of the legendary **MegaPunks** who taught us about the pulse of risk on the **MegaETH** network. Trading moments of stillness with sparks of daring, I chase the warmth of sunlit days and the promise of nights painted with stars."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1066
+    }
+  ]
+}

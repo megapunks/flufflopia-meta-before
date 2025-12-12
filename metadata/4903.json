@@ -1,0 +1,52 @@
+{
+  "name": "Sora Neonpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4903.png",
+  "edition": 4903,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sora Neonpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft buzz of the **MegaETH** network hummed faintly through the rustling leaves as my ears caught the lazy afternoon breeze. I flicked a strand of slightly messy fur out of my eyes and adjusted the loose scarf that always earned me the playful nickname **“Neonwhisker”** among the handful who knew me well. It’s funny how that small trait, a flicker of light caught just right in my fur, seems to tie me back to some distant, unknown ancestors who thrived under open skies, long before the glitter of the city tangled around my paws. Navigating this world without a proper tribe hasn’t been easy, especially when my days drift between odd jobs and moments stolen for daydreams, but the city’s pulse, quiet yet steady, keeps me tethered. Sometimes I wish I understood the secret codes behind the flickers and glimmers, but for now, I’m just Sora Neonpaw, weaving through alleys and memories, chasing knots of light and tiny sparks of $MEGA from small favors earned or given. It’s a delicate dance, but it’s mine."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4903
+    }
+  ]
+}

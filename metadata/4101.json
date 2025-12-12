@@ -1,0 +1,52 @@
+{
+  "name": "Orbit Dockstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4101.png",
+  "edition": 4101,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Cappuccino-Playboy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Blocky Short"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Orbit Dockstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun caught the soft tousle of my thin brown fur just right while I nibbled on a patch of clover, the breeze carrying the faint hum of transactions settling quietly over the **MegaETH** network nearby. Orbit Dockstep, they call me in passing, though I prefer to think of myself as a bit of an explorer without borders, drifting lightly between whatever work the day offers. My worn sneakers pick up the rhythm of the cracked earth beneath, a subtle reminder that even without a tribe or a fixed home, I carry traces of my roots, whispers of ancestors who once might have raced through endless fields but now settle their stories into my wanderer’s heart. Sometimes I wonder if the restless flicker behind my wide eyes is inherited or something born from these streets shaped by those clever **MegaPunks** legends everyone talks about ,pioneers who made this world feel like it’s small enough to roam freely but vast enough to surprise me every dawn."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4101
+    }
+  ]
+}

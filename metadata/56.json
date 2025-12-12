@@ -1,0 +1,52 @@
+{
+  "name": "Ren Snowpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/56.png",
+  "edition": 56,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "ROUGE Lady- Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Warm Sharp Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ren Snowpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Too many fields to hop through and not enough time before the sky turns pink again. The edge of my fur is still a little damp from this morning’s dew, and my patched-up jacket feels heavier than usual. I never really expected to settle anywhere since the winds always pulled me toward something new, but there’s comfort in these small corners of **Flufflopia**. Somewhere between chasing scattered bits of **$MEGA** on the breeze and figuring out if I should finally claim a proper role, I catch myself wondering if those long-ago tales passed down by my ancestors were just hopes spun from quiet nights. It’s silly sometimes how a few soft blue eyes like mine can carry so much restless surprise, but that’s **Ren Snowpaw** for you ,always a little tangled between searching and staying. Just today I caught a faint smile recalling the days when the **MegaPunks** lit up stories, proving that a little luck mixed with boldness can shape more than just a day; maybe even a life."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 56
+    }
+  ]
+}

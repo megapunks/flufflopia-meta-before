@@ -1,0 +1,52 @@
+{
+  "name": "Ava Signalfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1214.png",
+  "edition": 1214,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ava Signalfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight sifted through the leaves as I twirled the ribbon stitched into my slightly messy fur, wondering if today’s small gigs would pay enough in $MEGA to cover more than just the basics. The faint shimmer of the **MegaETH** network made trading feel almost magical, like the invisible road we all hopped along without thinking. Being **Ava Signalfur**, a wanderer without a fixed city or tribe, means I learn to find value in the smallest connections, even if sometimes I feel untethered, like a feather caught in a gentle breeze. Though my big bright eyes often chase the horizon, there’s a quiet comfort in knowing that even my soft paws carry traces of the long stories passed down from ancestors who thrived in worlds full of thicker roots and harder paths. Today, I’m not just a rabbit without place or label; I’m a collector of moments, stitched together by the tiny sparks of belonging I build with each warm smile or shared look."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1214
+    }
+  ]
+}

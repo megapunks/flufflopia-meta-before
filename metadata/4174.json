@@ -1,0 +1,52 @@
+{
+  "name": "Quill Voidwalker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4174.png",
+  "edition": 4174,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Quill Voidwalker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the light catches on my loose tufts of fur, making them look messier than usual, it reminds me why I never cared much about fitting in anywhere. Wandering through the crowded squares where the whispers of payment requests hum quietly on the **MegaETH** network, I watch others hustle, trading favors for fractions of **$MEGA** while I just drift. Sometimes I wonder if the lack of a tribe sets me apart or if it simply means I’m free to stumble through Flufflopia on my own terms. There’s a strange comfort in that, even if it’s a bit lonely. Moments like these, with the soft breeze pulling at my ragged ears, I feel connected to something older, the quiet ancestors might understand better than I do, even though I’m nowhere near the roles they once held. **Quill Voidwalker** isn’t tied down, just looking for a moment that feels like it belongs to me."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4174
+    }
+  ]
+}

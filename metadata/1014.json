@@ -1,0 +1,52 @@
+{
+  "name": "Runa Glacierstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1014.png",
+  "edition": 1014,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Pale Fairy-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Manga Girl"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Faint Marks"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Runa Glacierstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft jingle of coins swapping hands on the **MegaETH** network plays quietly in the back of my mind as I hop through puddles left from last night’s drizzle. My fur is a bit tousled from chasing after a lost scroll, leaving me feeling oddly proud despite the mess. Sometimes I wonder if my restless steps carry the echo of wanderers from long ago, though now I float between odd jobs without a tribe to call my own. Being **Runa Glacierstep**, born under a quiet sky, means embracing the unplanned moments while clutching the faint hope that something steadier is just around the bend. My eyes catch the shimmer of neon signs against the wet cobbles, and I think maybe this city, with all its seeded promises and loose ends, will teach me how to root myself without a map."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1014
+    }
+  ]
+}

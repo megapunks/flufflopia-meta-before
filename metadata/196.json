@@ -1,0 +1,52 @@
+{
+  "name": "Leela Templeburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/196.png",
+  "edition": 196,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Leela Templeburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of my slightly messy gray fur against the worn seams of my jacket reminds me how little I belong anywhere ,but maybe that’s the point. Sometimes I imagine my ancestors, those clever burrowers from deep below, watching me fumble through another day without a clear tribe or job to call my own. It’s oddly freeing, though, drifting through Flufflopia without the weight of tradition pressing down. **Leela Templeburrow** here, chasing fleeting moments between the clouds and the crowded streets, finding warmth in the smallest things ,a stray berry, a shared laugh, or a quiet nod from a passing stranger. Even though I move like wind, the faint hum of the **MegaETH** network underground always reminds me the world won’t forget who I was today, even if I sometimes forget myself."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 196
+    }
+  ]
+}

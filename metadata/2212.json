@@ -1,0 +1,52 @@
+{
+  "name": "Sami Pinejump",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2212.png",
+  "edition": 2212,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sami Pinejump"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun slips low behind the tall grass of Flufflopia, casting long shadows that dance like whispered secrets. Ears twitching with the evening breeze, I tug my tiny, worn scarf tighter ,a piece my mother’s mother once called a “whispercloak,” believed to carry the gentle luck of our distant ancestors, though no one in the **Sami Pinejump** line claims a tribe anymore. Living untethered feels like balancing between the old stories and the buzz of today’s world, where most deals hum quietly over the **MegaETH** network and friends exchange favors with little fractions of $MEGA. I don’t have a fixed job, drifting like the wind through flower fields, but every step comes with a soft rhythm of purpose, as if the past is a heartbeat beneath my own, urging me forward without a map. My eyes, the pale blue of early spring skies here in Flufflopia, reflect that restless hope, inviting the unpredictable to tiptoe by and call me softly home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2212
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Neon Signalflare",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4063.png",
+  "edition": 4063,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Neon Signalflare"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the sky over **Flufflopia** wears the same electric blue as my eyes, and that’s when I feel closest to the whispers of my forgotten ancestors, even though I belong to no tribe. Flicking my worn scarf, said to be spun from the morning haze by old tales in the borough, I wander through the buzzing neon-lit alleys, where soft hums of the **MegaETH** network pulse beneath street chatter. No fixed job means I slip between moments ,offering a touch of calm here, a quick digital favor there ,and that fluidity feels like a rebellious dance against the idea of settling down. Sometimes I wonder if my restless heart comes from those before me, the wanderers who thrived on stories and shadows, or if it’s just who I am, Neon Signalflare, stitched together by scattered dreams and fingertips that crave a little light in the dark."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4063
+    }
+  ]
+}

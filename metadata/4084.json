@@ -1,0 +1,52 @@
+{
+  "name": "Franz Hoppel",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4084.png",
+  "edition": 4084,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Street Ballad-Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Franz Hoppel"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch my reflection in the shiny leaves, noticing how my fur has a few rough patches and a crooked whisker that never quite grew straight. It’s funny because most days in **Flufflopia**, I feel like just a regular rabbit drifting through the grass ,no grand title or tribe to claim. Yet deep inside, this oddly calming hum reminds me of my ancestors, long gone but still tucked into the patterns of my twitchy nose. Lately, I’ve been juggling small jobs without a permanent gig, hopping from here to there like a lost melody, always chasing a fresh breeze. One chilly morning I overheard traders whisper about the **MegaETH** network and some charming players called **MegaPunks** who dared to flip the game ,makes me wonder if I could find a new way to jump into something bigger, without losing the soft edges that make me, well, me."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4084
+    }
+  ]
+}

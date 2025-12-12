@@ -1,0 +1,52 @@
+{
+  "name": "Skye Billboardtail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1465.png",
+  "edition": 1465,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Skye Billboardtail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Moss stains on my soft, slightly messy fur never bothered me much, but today they whispered stories of all the trails I chased through the brush. The world around feels wired differently now, even though I don’t belong to any tribe or hold a steady job; there’s a quiet pulse in every corner of Flufflopia that hums along with the **MegaETH** network. It’s strange ,a soft web connecting favors and little deals, as natural as the twitch of my nose or the way my big ears catch the slightest breeze. Sometimes I wonder if my ancestors, who roamed wild and free across open fields, ever imagined this mix of tech and nature shaping my days. Still, Skye Billboardtail, just a rabbit like any other, finding meaning in the small moments feels enough. Watching city shadows stretch long, I carry the soft hope that life’s gentle rhythm will keep untangling new paths, even without a label or place pinned on my collar."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1465
+    }
+  ]
+}

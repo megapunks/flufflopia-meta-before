@@ -1,0 +1,52 @@
+{
+  "name": "Quill Starboard",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4187.png",
+  "edition": 4187,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Marinie Quinn- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Joker"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Quill Starboard"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun slips low, casting long shadows over my slightly messy gray fur as I fumble with the tiny pocket watch my late aunt left me. Quiet moments like these stitch the past and present together in a soft, humming thread that I can’t ignore, even as I roam the endless fields with no fixed job in **Flufflopia**. Nobody much cares about tradition here ,it’s all about the quick jumps and faster trades, maybe a little action on the **MegaETH** network when the mood strikes ,but sometimes I wonder if I’m chasing coins or something deeper. My amber eyes catch the sparkle of dew-dropped clover and I laugh quietly at myself, knowing that despite the new world, some part of me is still a child of forgotten roots, hopping between old stories and this tangled, ever-changing present. **Quill Starboard** might sound like a name made for adventure, but really I’m just trying to find a soft place to land."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4187
+    }
+  ]
+}

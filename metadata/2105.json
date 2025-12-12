@@ -1,0 +1,52 @@
+{
+  "name": "Kari Driftleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2105.png",
+  "edition": 2105,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "TheGuy-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Slate Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kari Driftleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the sunlight hits my soft, slightly messy fur makes me smile without thinking ,today I feel like **Driftleaf**, not just Kari. Tossing a loose strand behind one ear, I pause by the small creek where my reflection shows bright eyes that never seem quite settled. It’s funny how some days it feels like I’m half-rooted here in **Flufflopia**, tracing echoes of my ancestors who knew every inch of the forest floor, while other moments I’m scanning the sky for something new, restless as ever. I’ve never belonged to a tribe, and that’s both my freedom and my quiet struggle. The city hums around me, and sometimes I catch whispers about the **MegaETH** network buzzing through the town chatter. Coins like $MEGA skim like ripples beneath the surface of our simple lives, teasing a different future but leaving my paws firmly in the earth I know best."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2105
+    }
+  ]
+}

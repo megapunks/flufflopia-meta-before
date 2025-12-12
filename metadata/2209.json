@@ -1,0 +1,52 @@
+{
+  "name": "Vega Voidwalker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2209.png",
+  "edition": 2209,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Vega Voidwalker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds drift in slow currents above as I trace the worn stitching on my jacket, a keepsake from the old clans of **Flufflopia** that no longer gather in tribes. My name is **Vega Voidwalker**, though I often think my ancestors must have danced among stars because even the soft shimmer in my eyes carries a hint of the infinite. Without a fixed job, I roam the soft meadows and tangled woods, trading whispers and small goods ,little treasures that might fetch a few **$MEGA** coins from the wandering traders linked to the **MegaETH** network. People here joke that my slightly messy fur looks like the \"twilight fuzz,\" meaning I belong somewhere between the calm and the wild. There’s a kind of freedom in this drifting, but also a quiet ache as if loyalty to no tribe leaves a hollow spot beneath the moonlight, a place where stories stretch thin and warp until I find a new path to call my own."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2209
+    }
+  ]
+}

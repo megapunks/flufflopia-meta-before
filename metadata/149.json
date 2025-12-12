@@ -1,0 +1,52 @@
+{
+  "name": "Karo Snowpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/149.png",
+  "edition": 149,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Karo Snowpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The gentle twitch of my whiskers catches a breeze carrying the faint scent of wildflowers from across the field where I often lose myself in thought. Sometimes, my slightly messy fur feels like a soft shield against the recklessness of my own scattered dreams, a small comfort in a world that never quite stopped spinning since the old stories of my ancestors. Scurrying through the modest routines of Flufflopia, I, **Karo Snowpaw**, find my place without belonging to any tribe. There’s no fixed job tying me down, just the wish to stay open, to hear every quiet tale flitting through the wind or the busy clatter around me. Today I managed a tiny trade that settled quickly in **ETH** thanks to the **MegaETH** network, a reminder that even without a grand role, small connections still shape my days. Though my hazel eyes follow the roads where others chase certainty, a part of me marvels at freedom’s strange, soft grip, reminding me that belonging might be less about places and more about moments felt."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 149
+    }
+  ]
+}

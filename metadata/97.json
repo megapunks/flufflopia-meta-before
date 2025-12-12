@@ -1,0 +1,52 @@
+{
+  "name": "Jax Dockstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/97.png",
+  "edition": 97,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jax Dockstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft scratch of my worn shoes against the cracked pavement reminds me that not every day in **Flufflopia** is stitched with luck. Somehow, with a pair of dim green eyes and a tuft of fur that never quite behaves, the rhythm of the city still pulls me along. I’ve always drifted in and out of jobs, not by design but by charm or chance, a wandering spirit more than a steady hand, and that’s fine for **Jax Dockstep**, a rabbit who laughs at the idea of long-term plans. Most of the time, you’ll find me running small errands or chasing whispers of the next little break, with just enough $ETH in my pocket to feel like I’m dancing on the edge of something bigger. The shadow of old tales from ancestors who roamed far beyond these fields lingers with me, a quiet nudge that maybe one day my story will weave into the wider legend people nod to when they talk about the bold moves of **MegaPunks**. For now, I’m happy feeling the city’s pulse beneath my paws, chasing light through the tangled streets where every corner could hold a new chance."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 97
+    }
+  ]
+}

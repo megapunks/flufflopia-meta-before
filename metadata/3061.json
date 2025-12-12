@@ -1,0 +1,52 @@
+{
+  "name": "Sasha Pineburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3061.png",
+  "edition": 3061,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sasha Pineburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That feeling when the soft breeze ruffles my ears just right, and I catch a glimpse of the sky stretching wide over **Flufflopia**. The world feels smaller then, like all the tangled thoughts in my head untangle themselves for a moment. My coat’s a bit tousled from the morning scramble through bramble and dew, but that suits me well enough. I’ve never been much for sitting still, not with all the buzzing life around the meadows to pull me forward. Even though I wander without a fixed job, sometimes that unsettled hustle makes me wonder what paths my ancestors might have carved before me. Somewhere between chasing small adventures and the quiet hum of the **MegaETH** network running in the background, there’s a delicate dance inside me ,wanting to feel rooted but stretched wide enough to chase stories as endless as the summer sky. It's a strange comfort knowing I can be both the dreamer and the soft-footed wanderer of this gentle world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3061
+    }
+  ]
+}

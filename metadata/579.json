@@ -1,0 +1,52 @@
+{
+  "name": "Ira Festivalear",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/579.png",
+  "edition": 579,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ira Festivalear"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The loose fuzz around my ears tangles every time the wind catches it just right, and I kind of like that chaotic look ,it’s why my friends call me **Whiskerflip**. Odd as it sounds, it feels like a little rebellion against the neat, polished fluff they expect from someone like me in **Flufflopia**. Some days I’m just a soft shadow slipping between violet blooms, other days I’m flailing with excitement over a tiny victory in the slow dance of daily survival. No fixed job means the value I earn comes in odd little bursts, like a few fractions of **$MEGA** here and a whisper of a favor there, all flowing quietly through the **MegaETH** network that hums beneath everything. Sometimes I wonder if my ancestors ,those quick, clever rabbits spoken of in old tales ,ever imagined their descendants would trade tales and tiny treasures this way. The mix of old stories and new rhythms keeps my heart soft yet restless, reminding me that I’m part of something bigger even when I’m just chasing the next sunbeam."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 579
+    }
+  ]
+}

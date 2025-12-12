@@ -1,0 +1,52 @@
+{
+  "name": "Misha Stormfield",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3379.png",
+  "edition": 3379,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Misha Stormfield"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That soft, almost careless breeze tugged at my slightly messy fur while my pale eyes traced the horizon, wondering what today might hold. Being **Misha Stormfield** means I rarely stick to any one thing; some days I’m just a wanderer, other days I’m a storyteller hoping to catch a listener or two. The old stories of my ancestors can feel like whispers on a leaf, but I carry them quietly ,like that gentle tension between who I was born as and the world I’m shaping for myself now. The small transactions I make in **Flufflopia** usually pass through the calm certainty of the **MegaETH** network, which somehow feels more reliable than most promises. Maybe it’s the little things, like a few fractions of $MEGA, or a kind smile exchanged, that stitch my day together. The way my paws touch the soft ground is simple, but it steadies me better than any grand plans ever could."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3379
+    }
+  ]
+}

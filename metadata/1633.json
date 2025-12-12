@@ -1,0 +1,52 @@
+{
+  "name": "Taylor Signalfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1633.png",
+  "edition": 1633,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Phantom-Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Taylor Signalfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of my slightly messy fur brushing against the tall grass feels oddly comforting today, even if the world around me feels a bit too fast. Carrying no fixed job, I wander **Flufflopia** with no grand purpose other than chasing small moments of calm or the occasional nibble of clover. Sometimes, I catch myself thinking about what it would be like to have roots, to belong to a tribe or tradition, but then I remember how free I am without those long-term ties. My cautious grey eyes flicker with curiosity whenever I see a glowing symbol for **MegaETH** on a passerby’s gadget; the way information travels quietly, remembered forever by the network, sometimes feels like the one true constant in my unpredictable life. Taylor Signalfur, just a soft soul warm enough to keep moving forward, one small hop at a time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1633
+    }
+  ]
+}

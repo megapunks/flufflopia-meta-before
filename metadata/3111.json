@@ -1,0 +1,52 @@
+{
+  "name": "Sami Lakeview",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3111.png",
+  "edition": 3111,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sami Lakeview"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft twitch of my whiskers against the morning breeze always brings me back to the edges of old memories, those days when my fur was a bit more tangled and my eyes carried the sparkle of wild, unplanned adventures. Out here in the open, with nothing but the vast sky above **Sami Lakeview** and the whispering fields around me, I dodge worries most rabbits barely glance at. A faded blue scarf curls around my neck, a small rebellion against the usual beige and brown, something to remind me that even without a name in a tribe, I’m still part of this sprawling life. Sometimes I think of the old stories my ancestors must have murmured by moonlight, tales woven through the endless grass. The world hums quietly now, payments flowing on the **MegaETH** network like secret currents, unnoticed yet always there, flowing behind the days that stretch ahead with the lightness of a soft breeze. Today, I might not have a fixed job, but every hop and skip feels like an unspoken promise, like finding out exactly where I belong in these shifting shadows of Flufflopia."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3111
+    }
+  ]
+}

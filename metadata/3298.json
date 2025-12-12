@@ -1,0 +1,52 @@
+{
+  "name": "Olga Howlingwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3298.png",
+  "edition": 3298,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Olga Howlingwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the light hits the soft patch of fur above my left eye makes me think about how different things are from the quiet fields my ancestors once roamed. Sometimes, when I’m just sitting on the edge of this bustling town, I catch myself wondering if the restless twitch of my nose has been there since birth or if it’s something the streets of **Flufflopia** gave me. I don’t have a fixed job, which means every day is a little unpredictable, but there’s freedom in that. Most days I’m just **Olga Howlingwind**, a rabbit figuring out where I fit, trying to stay grounded while my mind races with ideas inspired by the hum of this place. People joke about how my ears always seem to catch distant chatter, like I’m wired into some secret network, maybe even the elusive whispers of **MegaETH** keeping the city’s stories alive beneath the surface. It’s funny carrying a piece of that digital pulse with me even though I’m more about feeling the earth beneath my paws than living in the cloud."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3298
+    }
+  ]
+}

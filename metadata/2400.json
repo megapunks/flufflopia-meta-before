@@ -1,0 +1,52 @@
+{
+  "name": "Neo Gullstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2400.png",
+  "edition": 2400,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Gothic Girl - Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Arch"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Neo Gullstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The streets felt different today, like the shadows stretched a little longer and the usual clatter of paws against cobblestones was softer somehow. Wearing my faded blue jacket that barely holds the patches I sewn on, I scanned the horizon for any sign of a familiar face. Being **Neo Gullstep**, a rabbit without a fixed job, means days shift like quicksilver ,sometimes bright and buzzing like the sporadic waves on the **MegaETH** network, sometimes quiet and uncertain. My amber eyes, sharp but clouded now with a pinch of doubt, try to balance the pull between what my ancestors might’ve expected and this odd, drifting life I’ve picked. There’s no grand tribe to claim me, no rallying call, just the soft throb of freedom and the faint hum of a city that never quite feels like home.  \n\nIt’s funny how soft fur and twitching whiskers can’t hide the itch for something more, something rooted yet wild. The old stories say our kind was built for boundless exploration, but right now, I’m mostly chasing moments ,coffee smells from a street vendor, the echo of laughter from a forgotten corner, a fleeting slice of connection in this bustling world of coins and codes. I catch myself wondering if the next jump will lead closer to belonging or just further into beautiful, restless solitude."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2400
+    }
+  ]
+}

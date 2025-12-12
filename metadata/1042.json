@@ -1,0 +1,52 @@
+{
+  "name": "Dana Palmshade",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1042.png",
+  "edition": 1042,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Dana Palmshade"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The warm sunlight sifted through the tall grass, brushing against my soft, slightly messy fur as I pondered how tangled my plans had become. No fixed job means chasing whatever the day offers, and the quiet hum of the **MegaETH** network in the background is a reminder that even in this scattered life, connections thread us all. Most days, I feel caught between the slow rhythm of my ancestral roots and the fast-paced buzz around me, but as **Dana Palmshade**, I've learned to find peace in the balance. My eyes, a steady mix of green and brown, scan the horizon for a new opportunity, a fresh moment to breathe out the doubts and lean into the soft chaos that is my world in **Flufflopia**."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1042
+    }
+  ]
+}

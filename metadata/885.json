@@ -1,0 +1,52 @@
+{
+  "name": "Youssef Sunwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/885.png",
+  "edition": 885,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "TheGuy-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Slate Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Youssef Sunwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "There’s a kind of quiet rhythm to mornings in **Flufflopia** that nobody talks about, but I live for it. My slightly messy fur is still damp from last night’s drizzle, and my eyes catch the soft light filtering through the leaves, feeling both alert and oddly heavy-eyed at the same time. Sometimes I wonder if my restless pacing, like the nervous tapping I do when nobody’s watching, is a twitch left over from generations of wild hares that once roamed far beyond this place. I don’t belong to a tribe or any usual role here, which means I drift in ways others might find unsettling. Still, there’s comfort in that freedom even if it leaves me guessing at where I fit beneath the wide skies. When I finally check my pouch for a few fractions of $MEGA to get by, it reminds me that life plugs quietly into the **MegaETH** network, underlining a calm in this buzzing world even when my own path feels uncertain. I’m just **Youssef Sunwhisker**, wandering, watching, and slowly stitching myself into whatever story this soft city lets me tell."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 885
+    }
+  ]
+}

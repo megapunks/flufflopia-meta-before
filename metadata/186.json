@@ -1,0 +1,52 @@
+{
+  "name": "Devi Spicefur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/186.png",
+  "edition": 186,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Winter's Tale-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Classic Edge"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Devi Spicefur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fur tousled like I've just raced through the whispering clover patches of Flufflopia, I pause to catch the wild flutter of my breath. It's the sort of messy look folks here call the **\"wind-kissed sprout,\"** and I wear it like a badge despite my usual tendency toward neatness. The storms in my mind are quieter today, though. This restless spirit, Devi Spicefur, has no fixed job but picks up odd tasks around the village, tracing stories and secrets like a soft, curious scholar of the everyday. Sometimes I wonder if the traces left behind by my ancestors, those bold wanderers who once charted unspoken paths across the wilds, seep into my veins whenever I pick up old leaves or dusty trinkets.\n\nThe way my soft hands cradle that cracked leather journal, full of sketches and scribbles, feels like holding a fragile promise; something the older rabbits won’t quite talk about out loud, but every apprentice hears in whispered legends. Meanwhile, the digital flickers of the **MegaETH** network buzz faintly in the background of the village square, an odd tether to a future I’m still learning to trust. I’m not sure where this scattered, patchwork life will lead, but right now, feeling the sun burn a lazy trail across my fur and watching bright new sprouts push up from the earth reminds me that even the slowest wanderer can find unexpected blooms."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 186
+    }
+  ]
+}

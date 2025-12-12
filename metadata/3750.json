@@ -1,0 +1,52 @@
+{
+  "name": "Mei Wallhop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3750.png",
+  "edition": 3750,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mei Wallhop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Lying back against the soft moss by the creek, my ears twitch as a light breeze ruffles the slightly messy fur around my neck. There's a kind of quiet I crave after drifting through another listless afternoon without a fixed job. People in **Flufflopia** always say you need purpose, but all I’ve really found is this odd balance between wandering and wondering. My amber eyes trace the shifting sky, thinking of those ancient tales about wild rabbits who once roamed in tribes ,though I’ve never felt that pull myself, no tribe ever quite felt like home. Sometimes, the distant hum of the **MegaETH** network pulses faintly through the air, a reminder that this weird, buzzing world isn't entirely natural, even for a soft soul like me. I guess I’m just Mei Wallhop, trying to figure out if it’s enough to belong without always fitting in."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3750
+    }
+  ]
+}

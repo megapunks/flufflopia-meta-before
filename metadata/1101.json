@@ -1,0 +1,52 @@
+{
+  "name": "Amira Lotuswhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1101.png",
+  "edition": 1101,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sailor Fuko girl- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Amira Lotuswhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of leaves beneath my paws blends with the gentle hum of distant chatter, a reminder that even without a fixed job, life in **Flufflopia** never really slows down. I tug at my slightly messy fur, something about the way the early sunlight catches those pale tips makes me think about my ancestors ,how they dreamed of open fields without fences or the constant buzz of digital networks like **MegaETH** weaving unseen connections between everyone here. Today, I’m just **Amira Lotuswhisker**, a small soul with curious eyes and an even softer heart. I suppose the choice to wander comes with a trace of restless hope, a quiet tug between wanting to belong and needing space to roam. My reflection in a puddle shows more than my tired gaze; it reveals the subtle stories of a rabbit who carries both the old world and the new, stitched quietly into every twitch of whisker and turn of ear."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1101
+    }
+  ]
+}

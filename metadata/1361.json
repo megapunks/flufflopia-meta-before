@@ -1,0 +1,52 @@
+{
+  "name": "Harper Parkbench",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1361.png",
+  "edition": 1361,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Manga Girl"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Harper Parkbench"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fur a little tousled and eyes a bit too shiny from the morning dew, today didn't feel like just any other in **Flufflopia**. I was chasing after those fleeting shadows of dreams that never quite catch me, though I know deep down there’s something more waiting beyond the quiet fields. Living without a tribe, as someone like **Harper Parkbench**, means the world can seem a little big and a little empty, but I like to think it’s also a patchwork of choices stitched by my own paws. Sometimes the hum of the **MegaETH** network drifts in through the grass, a reminder that even the smallest debts and promises shape this soft, wild life. Maybe one day I’ll feel rooted, but for now, wandering feels like the sweet awkwardness of discovering who I’m meant to be."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1361
+    }
+  ]
+}

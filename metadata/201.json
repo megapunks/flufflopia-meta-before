@@ -1,0 +1,52 @@
+{
+  "name": "Dev Lotusflop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/201.png",
+  "edition": 201,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Dev Lotusflop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Uneasy rests the soft weight of my slightly tousled fur every time the sun dips low and the world quiets down. Even though I wander without the ties of a tribe, the spirit of my ancestors tugs gently through my thoughts ,those old tales of long journeys while I nibble on a patch of clover, the small momentum of footprints behind me. Being **Dev Lotusflop**, with no fixed role in **Flufflopia**, means today’s path looks like it will unfold one curious step at a time. The faint buzz of the **MegaETH** network hums softly in the background, a reminder of the strange new ways trust travels even here in our quiet corners. Sometimes I wonder if the village sages or those legendary **MegaPunks** ever felt as untethered as I do now, or if they danced lightly on the edge of belonging, like I do."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 201
+    }
+  ]
+}

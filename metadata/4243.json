@@ -1,0 +1,52 @@
+{
+  "name": "Mila Steinhopp",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4243.png",
+  "edition": 4243,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mila Steinhopp"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fingers twitching, I finger the frayed edge of my oversized jacket as I watch the sun dip below the horizon, coloring **Flufflopia** in soft orange hues. This town never sleeps, but sometimes I need a moment just to be myself, stripped of any expectations. My ears, a little crooked from one too many scrambles through bushes, twitch at the distant hum of the **MegaETH** network powering the market stalls. It’s funny how my patchy fur and slightly messy coat don’t quite fit with the slick tech crowd buzzing around, but that's okay. I’m **Mila Steinhopp**, with no tribe to claim and no fixed path either ,just a soft undefined thread weaving through this wild world. There’s a quiet rebellion in that sort of freedom, even if it sometimes feels like drifting without roots. Maybe the old stories of our ancestors, those fast-footed wanderers, had it all figured out in a way I’m just starting to understand."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4243
+    }
+  ]
+}

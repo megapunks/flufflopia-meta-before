@@ -1,0 +1,52 @@
+{
+  "name": "Lumen Radiantcore",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3100.png",
+  "edition": 3100,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lumen Radiantcore"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds shifted lazily above, and the soft breeze tousled the tips of my fur, which often earns me the playful nickname **\"Whiskerwind\"** among the scant few who know me well. When I think about it, being a rabbit without a tribe or fixed job in **Flufflopia** feels like living between sips of fresh dew ,always tasting something new but never quite settling completely. Today brought a flutter of quiet excitement ,the tiny trade I made for a carrot scarf was secured with just a few fractions of **$MEGA**, thanks to this invisible thread called the **MegaETH** network that hums softly beneath the surface of the world. Even without roots in a clan, I find comfort weaving my own story here, where the faint echoes of ancestors who journeyed under moonlit skies mingle with the bright pulse of now. Somewhere between the unsteady steps of wandering and the confident hop toward what comes next lies my kind of belonging."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3100
+    }
+  ]
+}

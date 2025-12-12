@@ -1,0 +1,52 @@
+{
+  "name": "Sami Alpenpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/19.png",
+  "edition": 19,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "TheGuy-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Slate Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sami Alpenpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight caught just right on my pale whiskers while I poked around the edge of the thicket, feeling the familiar scratch of my slightly messy fur against the breeze. No fixed plan today, just wandering, an easy indulgence a creature like me knows well. Somehow the green of the leaves reminded me of home, though I’m no longer part of a tribe or tied to roots. The freedom tastes sweet, even if sometimes the quiet hum of the **MegaETH** network pulses beneath the surface of this world like a distant drum. People ask about my thoughts on the future, but honestly, there’s something comforting in the unknown for a soft-hearted soul like **Sami Alpenpaw**. Maybe my hazel eyes carry traces not just of now but of ancestors who hopped through fields far beyond these gentle woods, and every step I take feels like their whispers weaving with this new life I’m curating."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 19
+    }
+  ]
+}

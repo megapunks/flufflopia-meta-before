@@ -1,0 +1,52 @@
+{
+  "name": "Odin Snowpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1653.png",
+  "edition": 1653,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "TheGuy-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Aqua Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Slate Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Odin Snowpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds skim the tops of the pines as I pad through a tangle of quiet brush, my fur still a little tousled from the breeze this morning. Nobody in **Flufflopia** really knows what I do from day to day, maybe because **Odin Snowpaw** drifts like a shadow without roots or rituals to hold onto ,no tribe claimed me, no vault of tradition to shield from the world beyond. Sometimes I catch my reflection in a puddle and think about the long ears and soft whiskers my ancestors might’ve had, wondering if that restless streak I carry somehow flows from their untold stories. The small kindness I traded for a bag of carrots this afternoon felt like a tiny thread woven into a bigger fabric of community, one that hums quietly ,mostly unnoticed ,through the hum of the **MegaETH** network. I’m no grand fixture here, just a soft footprint wandering, hoping that even a stray rabbit can leave a mark worth following."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1653
+    }
+  ]
+}

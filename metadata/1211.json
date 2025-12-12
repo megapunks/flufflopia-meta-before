@@ -1,0 +1,52 @@
+{
+  "name": "Liam Taxi-ear",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1211.png",
+  "edition": 1211,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Liam Taxi-ear"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Tripping over my own oversized ears again, I swear they have a mind of their own some days. The soft tuft of fur by my cheek always gets caught in the breeze when I squat down to nibble wild clover patches just outside **Flufflopia**. No fixed job means I wander more than most, but being part of the quiet current on the **MegaETH** network lets me pick up odd bits from folks here and there ,whether it’s a few fractions of **ETH** or a whispered tip about the next big splash the **MegaPunks** are planning. There’s comfort in that gentle flow, even if my heart sometimes strings me between chasing simple days and wondering about the long line of rabbit kin before me, who never got to see these kind of days at all. Maybe that’s why I’m always tugging my worn scarf tighter, like holding on to something real, just in case."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1211
+    }
+  ]
+}

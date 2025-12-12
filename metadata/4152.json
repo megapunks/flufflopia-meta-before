@@ -1,0 +1,52 @@
+{
+  "name": "Aria Hullrunner",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4152.png",
+  "edition": 4152,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kira Kira- Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Aria Hullrunner"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight slipped through the cracks of my favorite nook, warming the soft fur along my arms as I traced lazy patterns in the dirt. Being **Aria Hullrunner**, with my slightly messy white-and-gray fur and those curious amber eyes, means there’s always a tail-twitching question buzzing around ,what's next when you have no fixed job? Some days I toy with the idea of settling into something solid, but then the restless thrill of unpredictability pulls me back. Small trades and favors paid in fractions of **ETH** keep me afloat, while the invisible hum of the **MegaETH** network assures me little in Flufflopia disappears without a trace. It’s funny how my ancestors’ steady, burrow-safe lives ripple beneath my steps, even though I bounce around without roots. Maybe that’s why I wear this soft scarf ,something to tie me just enough to keep my balance, but loose enough to roam wild."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4152
+    }
+  ]
+}

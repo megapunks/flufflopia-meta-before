@@ -1,0 +1,52 @@
+{
+  "name": "Noor Nilewatcher",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/760.png",
+  "edition": 760,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Noor Nilewatcher"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The wind always seems to find its way under my worn jacket, tugging at the sleeves like it’s trying to remind me of the vastness just beyond the edges of **Flufflopia**. Sometimes I stare out at the sky, my small whiskers twitching as the clouds drift, feeling the pull of adventures I might never chase because the city holds me close in its gentle chaos. My eyes, the color of soft chestnut, watch the flicker of screens and the hum of the **MegaETH** network buzzing quietly beneath the streets. Even though I don't have a fixed job, every day I float between moments ,sometimes trading a few bits of **$MEGA** for a fresh carrot or a warm corner in a café, other times just listening to the stories of travelers who pass through. My fur isn’t perfect, a little unruly as if it remembers ancestors who roamed wild, but I like that small hint of freedom stitched into my everyday look. It keeps me honest about who I am and where I come from, even if the future is still a bit fuzzy."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 760
+    }
+  ]
+}

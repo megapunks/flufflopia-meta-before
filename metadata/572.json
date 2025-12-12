@@ -1,0 +1,52 @@
+{
+  "name": "Om Lotusflop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/572.png",
+  "edition": 572,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Om Lotusflop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the quiet hum of the **MegaETH** network feels like a soft backdrop to endless thoughts bouncing around inside my head, making it hard to focus on the patch of clover I’m nibbling. I am **Om Lotusflop**, carrying the faint trace of long-gone ancestors who knew the forest trails better than any map, but today I’m just a rabbit with slightly messy grayish fur, wondering if I’ll ever find a job that fits or if drifting from one small gig to another is really my style. The way my pale eyes catch the afternoon light makes me think about how much the world changes while some parts of me stay stubbornly old-fashioned. It’s not the most glamorous life, but at least I don’t have to pretend ,I’m enough just as I am, a little scruffy and unpredictable, hopping through **Flufflopia** without a script."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 572
+    }
+  ]
+}

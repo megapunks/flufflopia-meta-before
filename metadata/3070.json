@@ -1,0 +1,52 @@
+{
+  "name": "Nina Frostwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3070.png",
+  "edition": 3070,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nina Frostwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fur slightly tousled from an early stroll through dewy grass, a soft pink of dawn still coloring the sky, thoughts tangle around simple things like where to find the next patch of wild carrots. Nights in **Flufflopia** stretch long and quiet, but today feels lighter somehow, like a gentle nudge from something old and familiar just beyond memory. The flicker of hope is almost playful beneath the usual uncertainty ,it’s strange living without a fixed role, yet somehow that freedom is a story I keep telling myself to stay afloat. Moments slip into the rhythm of the day like the constant hum of the **MegaETH** network nearby; invisible but steady, a chain of trust holding small promises in place. Curiosity pulls me along, the same restless pull my ancestors must have felt, reminding me that freedom and a few coins in $MEGA are enough to chase a new adventure ,even if the path is unclear. **Nina Frostwhisker**, no tribe, no title, just a soft mystery spinning along with the world’s quiet pulse."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3070
+    }
+  ]
+}

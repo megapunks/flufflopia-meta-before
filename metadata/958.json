@@ -1,0 +1,52 @@
+{
+  "name": "Hana Nilewatcher",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/958.png",
+  "edition": 958,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Chili-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Hana Nilewatcher"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft twitch of my whiskers catches the morning breeze as I weave through tangled patches of clover, paws barely stirring the earth beneath. Often, I catch myself wondering about the tales my ancestors buried long ago, though none of the old tribe stories fit quite right with my quiet drift through **Flufflopia**’s scattered fields. Wearing my slightly faded green scarf, something I picked up somewhere along the path with no fixed purpose except to remind me I've got roots even if they aren’t tied to any tribe. My name is **Hana Nilewatcher**, a wanderer without a map, moving through days layered with loose ends and chances.\n\nThere’s a certain rhythm to how the world hums here, a pulse you can almost feel in the soft exchange of favors and kindnesses that remind me of the subtle votes recorded on the **MegaETH** network ,small handshakes that glimmer beneath the surface. I’ve never held a fixed job, but the quiet work of watching, listening, and tending to the little cracks life leaves behind feels enough. Sometimes it makes me wonder if not belonging is just another way of belonging, one soft glance at a fading sunset at a time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 958
+    }
+  ]
+}

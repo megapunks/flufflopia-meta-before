@@ -1,0 +1,52 @@
+{
+  "name": "Lian Skylinebun",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3636.png",
+  "edition": 3636,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Rich Kid-PlayBoy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Long Curve"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lian Skylinebun"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The early sunlight filters through the leaves just right, catching the soft gray of my fur and making my green eyes gleam a little sharper than usual. Sometimes it feels strange to be a **rabbit without a tribe** in a world that still whispers tales of ancient kin and long-lost hops through the forests. I’m **Lian Skylinebun**, a wanderer by habit and heart, no fixed job but plenty of small moments where I trade favors or stories for a bit of $MEGA. The gentle hum of the **MegaETH** network remains a quiet backdrop to my days, like a comforting promise that even if memories fade, small acts will be securely remembered. Today, though, all I’m focused on is how the breeze plays with the curl of my fur, wondering where this restless path will lead next."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3636
+    }
+  ]
+}

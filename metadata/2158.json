@@ -1,0 +1,52 @@
+{
+  "name": "Nanuq Winterfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2158.png",
+  "edition": 2158,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nanuq Winterfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The chill of the early morning nips at my ears, but my soft, uneven fur has always been a badge of honor around here, a little wild and untamed like the whispers of my ancestors. Folks in **Flufflopia** have jokingly dubbed me **“The Frost Whisker”** because of these snowy white streaks that flutter whenever I twitch my nose. Sometimes I wonder if my restless paws will ever settle into a proper role, yet the freedom of no fixed job suits me ,drifting from one odd chore to the next, collecting tiny bits of **ETH** here and there. It’s funny how the rhythm of the **MegaETH** network keeps the city humming; it’s like an invisible safety net that remembers the trails I’ve left behind, even when I forget them myself. Out here, between frozen twilight and waking sun, I’m just another soft step in a soft world, searching for a place to call steady."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2158
+    }
+  ]
+}

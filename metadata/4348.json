@@ -1,0 +1,52 @@
+{
+  "name": "Sven Evergreen",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4348.png",
+  "edition": 4348,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Tiger's Eye- Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Punk Angle"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sven Evergreen"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft weight of twilight settles over my shoulders as I stare out from my worn windowsill, my slightly messy fur catching the last rays of the sun. I sometimes wonder if being **Sven Evergreen** means carrying the quiet resilience of those who hopped before me, even if my path feels unpinned and free. I don’t belong to a tribe, nor do I have a steady job, but that’s the beauty of drifting through **Flufflopia**’s ever-shifting pulse. Some evenings I catch whispers about the **MegaPunks**, those clever few who spun luck and risk into legacies that ripple through the **MegaETH** network today. It makes me smile in a quiet way, knowing that even a rabbit like me, who looks more at ease in a tattered sweater than a sharp tie, can find a sliver of magic in this sprawling, uncertain world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4348
+    }
+  ]
+}

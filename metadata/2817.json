@@ -1,0 +1,52 @@
+{
+  "name": "Kara Waveburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2817.png",
+  "edition": 2817,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kara Waveburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Trying to keep my whiskers from twitching, I hop along the familiar path near the brook, where the reflections always remind me that even my slightly messy fur has its own charm. Around here, nothing ever really stays still, neither the ripples in the water nor the chance to find some new freelance gig to pay the bills in **Flufflopia**. Being **Kara Waveburrow** without a fixed job means my days blend like soft colors bleeding into one another, but I like it that way ,no ties, no pressures, just moments to catch my breath and wonder about what the **MegaETH network** might bring next, though I’m more curious than invested. Sometimes I catch myself thinking about my ancestors who probably never dreamed of a world where coins like $MEGA would hold any value beyond the crisp crunch of a fresh carrot. Life’s simple, uncertain, but it’s mine, tangled with a bit of restless hope and the quiet joy of hopping toward whatever the horizon has in store."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2817
+    }
+  ]
+}

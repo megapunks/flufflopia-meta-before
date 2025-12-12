@@ -1,0 +1,52 @@
+{
+  "name": "Sam Highrise",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1529.png",
+  "edition": 1529,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sam Highrise"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Beneath my slightly messy fur, there’s always a twitch of restless curiosity that no quiet burrow can tame. When I wander past the whispering willow groves, I remember tales from the old **Flufflopian** days, when our ancestors danced under moons that painted the fields silver. It’s funny how those stories often feel more like gentle clocks ticking inside me than distant history. Balancing that deep-running heritage with the unpredictable rhythm of no fixed job means my days spread out like wildflowers ,sometimes tangled, sometimes glowing bright. I’ve got this old scarf I wear, a soft, patchy band they call a “cloud-wrap,” said to protect wanderers from the sharp edges of luck. Maybe it’s why I still believe in chance, especially after hearing whispered legends of how the **MegaPunks** once shifted fortunes without a second thought. For now, the city’s pulse mingles with my own: a quiet flicker of longing and light enough hope to smell the first sprouts of something new."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1529
+    }
+  ]
+}

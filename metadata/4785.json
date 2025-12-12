@@ -1,0 +1,52 @@
+{
+  "name": "Haru Subwaybun",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4785.png",
+  "edition": 4785,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "The Dude-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "High Arch Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Haru Subwaybun"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Grass still damp from the night’s dew brushed against the tips of my fur as I sat watching the slow hum of the **MegaETH** network flicker softly over my cracked old communicator. There’s something comforting about how those faint pulses stitch the scattered corners of Flufflopia together, like the whisper of an ancient clan around a fire, though my roots belong nowhere but the streets. The tousled tuft above my eye catches the sun just right, earning me a grin from a passerby who calls it my “cloud-tip” ,a nod to some forgotten sky-watching custom from long ago. Without a fixed job, every day spills like a gentle river, flowing between odd jobs and lazy afternoons where I imagine the trails my ancestors might have bounded, chasing the wind with ears full of stories I will never fully tell but feel pulsing inside me as deeply as the city’s heartbeat."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4785
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Vega Nightport",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/946.png",
+  "edition": 946,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Vega Nightport"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch myself staring at my reflection, wondering if the soft, dusty hues of my fur hint at where I really belong. Out here in the open, with no tribe to tie me down, it’s easy to feel like a ghost passing through **Flufflopia**. My name is **Vega Nightport**, and though I don’t have a fixed job, I carry a quiet rhythm, a softness that doesn’t quite fit the world’s sharp edges. This morning, tangled strands of ear fur almost brushed the brass ring I never take off, a little rebellion I let live on my skin. People around me trust the hum of the **MegaETH** network for small promises, and I sometimes dream that technology will stitch up the emptiness left by tradition. But maybe it’s not about filling that space; maybe it’s simply learning how to live alongside it, one gentle step at a time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 946
+    }
+  ]
+}

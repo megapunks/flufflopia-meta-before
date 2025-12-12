@@ -1,0 +1,52 @@
+{
+  "name": "Amélie Beaumont",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1872.png",
+  "edition": 1872,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Pale Fairy-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Faint Marks"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Amélie Beaumont"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Warm spring air tangled with the faint smell of fresh clover as I adjusted the slightly messy fur around my ears, eyes scanning the shimmer of **Flufflopia**’s bustling paths. It’s funny how living without a fixed job leaves me with so much room to wander but also wondering if I’ll ever feel truly rooted. Sometimes I think about my distant ancestors, those steady workers of the woodland groves, and wonder what they’d make of my days filled with small adventures rather than long-term nests. The amber flecks in my eyes catch the glow of the evening sun just right, reminding me that even without a grand title, there’s comfort in simply being **Amélie Beaumont**, a rabbit who knows every corner of this lively place and still hopes to carve out her own quiet legacy. Running into someone with a rare **MegaPunk** tattoo once made me smile; it’s strange how technology strings itself into this natural world, whispers of the future drifting among the wildflowers."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1872
+    }
+  ]
+}

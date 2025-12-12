@@ -1,0 +1,52 @@
+{
+  "name": "Benno Seegras",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4943.png",
+  "edition": 4943,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Benno Seegras"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way light hits my soft brown fur in the early morning reminds me of simpler times, those whispered legends my ancestors passed down about far-off meadows and the wild rhythm of the old world. It’s funny how none of that really fits my life here in **Flufflopia**, chasing odd jobs that come and go like sudden gusts across the hills. My name is **Benno Seegras**, and I’ve never belonged to a tribe or a fixed role; that’s part of what keeps me restless but free. Today, I’m patching up a worn jacket that’s seen better days, its frayed edges like little badges of all the narrow escapes and quiet triumphs I’ve collected. With eyes the color of faded leaves, I sometimes wonder if the digital buzz around the **MegaETH** network and the laughable rise of those **MegaPunks** will ever feel as real as the dirt beneath my paws or the old stories that tug at this wanderer’s heart."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4943
+    }
+  ]
+}

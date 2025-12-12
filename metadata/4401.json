@@ -1,0 +1,52 @@
+{
+  "name": "Emi Alleyecho",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4401.png",
+  "edition": 4401,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Gothic Girl - Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Arch"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Emi Alleyecho"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the soft twitch of my whiskers feels like a small rebellion against the quiet of this morning, just as the early sunlight hits my slightly messy fur in the corner of the field. I’ve never been one to stick to a fixed job  , wandering through Flufflopia lets my thoughts roam free alongside my paws. The world of **Emi Alleyecho** folds gently between moments of careless joy and a subtle tug toward something deeper, like the whispers of ancestors watching over from past harvest moons. Even without a tribe to call home, that sense of belonging creeps in when I find myself lost in the hum of the **MegaETH** network’s pulse, remembering tales about the **MegaPunks** who made luck something everyone could share. Life isn’t about having it all figured out. It’s about hopping through the patches of green, sensing the glimmer of possibility in every breeze."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4401
+    }
+  ]
+}

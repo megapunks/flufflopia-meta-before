@@ -1,0 +1,52 @@
+{
+  "name": "Mina Rainstreet",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4678.png",
+  "edition": 4678,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mina Rainstreet"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Those first golden rays sneaking through the window always catch me off guard, like the day’s already started without asking. Fur slightly tousled from a restless sleep, I tug my sleeves down, feeling the soft threadbare patches where they’ve worn thin. Out here in the quiet corners of Flufflopia, nobody really pins you down with expectations, which means my days drift a bit, much like my thoughts. Sometimes I wonder if the whispers of distant ancestors ever nudge me, reminding me I was made for more than just wandering.\n\nEvery now and then, I pull out my little wallet and glance over some $MEGA tokens ,small reminders of deals made or favors swapped over the **MegaETH** network that hums quietly beneath this city’s everyday rhythm. Though I have no settled path, I wear my ambivalence like a second skin: part reluctance, part hopeful curiosity. It’s hard to say where the days will take me next, but as **Mina Rainstreet** with no fixed role, I guess that’s the story worth telling in Flufflopia’s soft, unpredictable hum."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4678
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Hugo Fontaine",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1850.png",
+  "edition": 1850,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Hugo Fontaine"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Some days I catch my reflection in the rippling stream and think about how wild my fur looks when the morning breeze tangles it just right. They call me **Whiskerflux** around **Flufflopia** ,a nickname that stuck because of these sweaters I knit myself, ever-soft and a little messy like my thoughts. Being a rabbit with no clear tribe or long-term gig means every sunrise is a fresh canvas. Sometimes this makes me nervous, especially when I peek too long at the shiny coins swapping hands on the **MegaETH** network; it’s like everyone else’s rhythm is perfect chaos, but I’m still learning the steps. Yet, beneath it all, there's a quiet pride in belonging to no one but myself, like my ancestors hopping freely across open fields long before any city walls rose. It’s not just about surviving here in **Flufflopia**; it’s about carving out a soft, wild place where I can always be just me, whiskers twitching under the sun."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1850
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Rong Teaear",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3520.png",
+  "edition": 3520,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rong Teaear"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The gentle weight of my slightly messy fur catches the afternoon sun just right, making me feel a little less like the wandering soft soul I often am. Sometimes when I pause by the quiet creek in **Flufflopia**, I catch my reflection and wonder if I’m chasing shadows or something more real. Not belonging to any tribe helps me move freely but also leaves me balancing between too many worlds, like trying to tune into the constant hum of the **MegaETH** network without catching every signal. People think a rabbit without a job is lost, but I like to think of myself as an artist of moments, collecting small joys and odd jobs here and there, always with a curious flick of my ear and an honest gaze that shies from big crowds but never from connection. It’s funny how a soft outsider can carve out a space just by being patient, even while hearing the echo of old stories about where fur like mine might have run wildly before roads and wires shaped Flufflopia’s pace."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3520
+    }
+  ]
+}

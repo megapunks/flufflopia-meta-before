@@ -1,0 +1,52 @@
+{
+  "name": "Aoi Subwaybun",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4883.png",
+  "edition": 4883,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Starborn-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Aoi Subwaybun"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft weight of my little worn jacket wraps around me as I hop through the quiet streets, my twitchy nose catching the scent of early rain and fresh clover. Sometimes I wonder if life as **Aoi Subwaybun** is just a gentle dance between moments of calm and bursts of restless curiosity. My eyes, one a subtle shade of warm brown and the other a faint, almost shy blue, have always reminded me of the stories my ancestors told ,of a time when rabbits roamed wide open meadows, not cramped alleys under flickering neon. Even though I don’t belong to any tribe or hold a steady job, I carry a quiet pride in my simple freedom. Just now, tapping a few fractions of **ETH** on the **MegaETH** network to order a late-night carrot stew feels like its own little rebellion, a reminder that in this tangled world, I’m still weaving my own path."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4883
+    }
+  ]
+}

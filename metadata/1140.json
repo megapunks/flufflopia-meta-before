@@ -1,0 +1,52 @@
+{
+  "name": "Noor Driftleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1140.png",
+  "edition": 1140,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "The Dude-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "No Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "High Arch Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Noor Driftleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Long evenings in **Flufflopia** have a quiet magic, especially when the sun drapes its last light over the lilac fields. My paws, a bit dirt-smudged from wandering, tug at the soft grass while my slightly messy cream fur catches the faint breeze. Sometimes I wonder if I’m too restless for this peaceful rhythm ,no fixed job means invincible freedom or just invisible piecing-together of days. The tiny flicker in my amber eyes carries a mix of hope and hesitation; ancestral tales whispered about long journeys stick softly in my mind, reminding me that roots stretch deeper even when legs want to roam. I’m **Noor Driftleaf**, and even without a tribe, the world feels full of potential, like the distant hum of the **MegaETH** network weaving stories none of us quite follow but all of us somehow join. The quiet is my canvas today, waiting for the sketch of the next adventure."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1140
+    }
+  ]
+}

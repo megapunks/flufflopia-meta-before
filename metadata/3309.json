@@ -1,0 +1,52 @@
+{
+  "name": "Sasha Fuchsler",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3309.png",
+  "edition": 3309,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sasha Fuchsler"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch my reflection in a patch of water near the old willow tree, my slightly messy fur tousled by the wind, and wonder if anyone would guess how tangled my thoughts get underneath this soft exterior. The sun’s warmth feels good on my ears, reminding me of how distant the burrows of my ancestors seem now, even though their quiet courage still hums somewhere deep in my veins. Wandering through Flufflopia without a tribe or fixed job leaves plenty of time for dreaming and doubt. **Sasha Fuchsler** knows she could settle down, try to fit into one of the many bustling circles here, but the unpredictable spaces between gigs and favors, where a tiny bit of **ETH** flickers quietly in tips or trades, keep her feeling alive and untamed. Sometimes she wonders if the boldness of the original **MegaPunks** runs in her blood after all, offering a hint that the stories she weaves today might just change tomorrow’s path."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3309
+    }
+  ]
+}

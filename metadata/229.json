@@ -1,0 +1,52 @@
+{
+  "name": "Anja Stormburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/229.png",
+  "edition": 229,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Pale Fairy-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dream Lady"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Faint Marks"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Anja Stormburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That shaky feeling when the wind tugs at my long, soft ears is the closest I get to adventure around here. Sometimes I wonder if the old stories from my ancestors, who once roamed the wild thickets beyond **Flufflopia**, sneak into my dreams just to remind me of something bigger than hopping between grocery runs and coffee breaks. Wearing my faded denim jacket, with the sleeves just short enough to show my freckled wrists, I stare out at the quiet streets where everyone seems busy chasing promises that don’t quite fit. I don’t have a fixed job, but that means I get to chase little sparks ,like that tiny buzz around the **MegaETH** network and maybe grabbing a few $MEGA tokens when the moment feels right. It’s not much, but it’s mine, and maybe that’s how I keep the shadows of those wild tales alive; by holding on to all the small, ragged hopes stitched into my everyday life."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 229
+    }
+  ]
+}

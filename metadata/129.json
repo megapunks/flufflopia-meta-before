@@ -1,0 +1,52 @@
+{
+  "name": "Greta Steinhopp",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/129.png",
+  "edition": 129,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Greta Steinhopp"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Drifting through the soft light of late afternoon, the weight of my tangled fur felt less like a mess and more like the natural cloak of a wanderer in **Flufflopia**. Every hop carries whispers from old tales, ancestors stitching past and present into a worn tapestry only I seem to catch the edges of. The town’s buzz hums quietly with transactions flickering on the **MegaETH** network, gentle as a breeze through the tall grass. There’s something odd about being a rabbit who floats with no fixed job or tribe, a small blip in the story of our lively community, but it lets me trade moments for meaning at my own rhythm. Sometimes, when the sun dips just right, I catch a few reflections that make me grin ,like the old folks say, my eyes shine with the “soft flame of restless roots,” a secret language for those who carry both home and wanderlust in their gaze."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 129
+    }
+  ]
+}

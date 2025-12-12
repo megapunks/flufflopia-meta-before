@@ -1,0 +1,52 @@
+{
+  "name": "Quill Astropad",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4125.png",
+  "edition": 4125,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Cappuccino-Playboy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Blocky Short"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Quill Astropad"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds floated lazily above, mirroring the swirl of thoughts tangled in my fuzzy, slightly messy fur. Sometimes it feels like my big, curious eyes see more than just the next hop or nibble of clover. I’m **Quill Astropad**, a wanderer with no fixed nest, drifting through **Flufflopia** with a restless heart and a soft spot for weird adventures. The stretch of tall grass behind the old burrow reminds me of stories our ancestors might’ve told during the long dusk ,tales of daring leaps and the quiet power in small, steady paws. I’ve never belonged to a tribe, which means no one really tells me where to go or what to do next, but I’ve been learning that freedom carries its own weight, especially when the world buzzes with things like the **MegaETH** network humming beneath our paws. It’s funny how these invisible threads shape our moves, much like the legendary **MegaPunks** who rewrote the rules for all of us here. Some days, I wonder if settling down would feel too much like closing a book before the last page, but for now, I’m content to roam ,eyes wide, ears twitching, searching for the kind of story only a rabbit without a map can find."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4125
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Mila Whitehill",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2920.png",
+  "edition": 2920,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mila Whitehill"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The loose strands of my slightly messy fur catch the breeze as I hop through a quiet meadow, feeling the soft earth beneath my worn paws. Sometimes I wonder whether the restless streak inside me is a quirk of my own making or a whisper from those unknown roots my ancestors carried across strange lands long ago. There’s no tribe to claim me, no fixed job to tie me down; in **Flufflopia**, I’m just **Mila Whitehill**, a rabbit who drifts between small moments of stillness and bursts of curious adventure. The light shifts as I watch tiny glimmers float past, reminders that transactions and little acts of kindness quietly pulse on the **MegaETH** network, shaping our shared world like invisible threads. I might never settle, but somehow that feels just right for now."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2920
+    }
+  ]
+}

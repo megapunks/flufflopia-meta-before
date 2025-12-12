@@ -1,0 +1,52 @@
+{
+  "name": "Leela Dustroad",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/501.png",
+  "edition": 501,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "ROUGE Lady- Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Warm Sharp Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Leela Dustroad"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rumble of the marketplace crowd blends with the faint jingle of coins dropping into worn leather pouches. Wearing a faded scarf that no longer matches my slightly messy fur, I tuck a wild strand behind my ear, wondering how many more streets in **Flufflopia** I’ll wander before feeling truly settled. **Leela Dustroad** hardly feels like a name tied to any one place ,not like the old stories from my ancestors who claimed roots in distant meadows. Sometimes I think about a simple job, something stable, but my restless paws always push me toward new, small adventures instead. Maybe that’s why folks in the city still ask questions when I pass by, curious about the rabbit who’s never stayed long enough to be pinned down. Even when I overhear chatter about the new token craze swirling through the markets or whispers about the **MegaETH** network, I figure my kind of riches are better found in moments, not wallets."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 501
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Henrik Fellmann",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4830.png",
+  "edition": 4830,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Henrik Fellmann"
+    },
+    {
+      "trait_type": "Story",
+      "value": "A flicker in my peripheral vision caught me just as the sunlight hit my fur, which gets all tousled after a long day of wandering through fields without a real plan. Out here, I’m just **Henrik Fellmann**, a rabbit who’s figured out that stability is for nests and not for those like me. I’m no stranger to the way my pale eyes scan the horizon, always alert for the next chance or the next risk, the kind of instinct that the old tales from my ancestors hinted at but never fully explained. Most days I’m just drifting, no fixed job to weigh me down, though the buzz around the **MegaETH** network and whispers about the **MegaPunks** have me wondering if there’s a new kind of rhythm I should learn to dance to. It feels strange, this itch between the quiet, gentle life I want and the rush of possibility crackling beneath my paws, yet that’s what makes being from **Flufflopia** so different ,there’s room for someone like me to stumble and try again without losing the soft feeling of home beneath my feet."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4830
+    }
+  ]
+}

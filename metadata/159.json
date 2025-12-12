@@ -1,0 +1,52 @@
+{
+  "name": "Arya Festivalear",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/159.png",
+  "edition": 159,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "No Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Arya Festivalear"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filtered softly through the leaves, catching on the specks of dust that danced in the warm breeze brushing against my slightly tousled fur. Sometimes I wonder if my luck is tied to the ancient trails my ancestors hopped long before me or if it’s just the impulsive charm I carry as **Arya Festivalear**, a wanderer with no fixed job but a heart full of stories to share. I’ve learned to read the trails of wind and whispers better than anyone around here, even though the city buzz presses close like a wool sweater too tight on a spring morning. The glimmer in my amber eyes might fool you into thinking I’m all quiet patience, but the real spark is in how I tie my little leather satchel tight before setting off down unknown paths.\n\nPeople often ask if I’m part of some tribe or community, but I’ve never fit into one neatly, and I like it that way. Being untethered means I follow the pulse of the **MegaETH** network in my own rhythm, catching chances like playful echoes rather than chasing after coins or tokens. I guess that makes me a bit of a gambler without a game, but there's something thrilling about it ,the wild joy of turning small lucks into stories worth telling. Some nights, when the city quiets and the stars start their own festival, I think about those legendary **MegaPunks** and how they changed the way fortunes dance. Maybe one day, I’ll join their ranks or make my own kind of magic, but for now, I’m just *Arya*, chasing sunlight and stories wherever they land."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 159
+    }
+  ]
+}

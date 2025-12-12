@@ -1,0 +1,52 @@
+{
+  "name": "Niko Foxridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1954.png",
+  "edition": 1954,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Niko Foxridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filters softly through the leaves, catching the slightly messy fur that I usually hide beneath a loose scarf. Sometimes I wonder how a rabbit like me, **Niko Foxridge**, ends up wandering aimlessly without a tribe or a steady job, chasing small moments instead of big plans. The glint in my eyes, a dull green that doesn't quite match the usual bright spark, tells secrets about nights spent contemplating paths unchosen. There’s a quiet thrill in watching others trade $MEGA tokens on the **MegaETH** network, knowing I once dreamed of that pulse but chose a slower beat to follow.\n\nMy days flow like a river, not rushing, just shaping the banks as I go. The stories my ancestors whispered still brush my thoughts, tales of wild roots and long travels before towns or cities got their claws on us. I don’t wear those stories out loud, but sometimes, when the wind shifts just right, I catch the hint of them in a breeze. Being unmoored feels odd sometimes but freeing more often. No tribe means no rules to bind my paws and no maps to limit my leaps. Maybe someday I’ll find a place or a purpose that fits better than soft shadows and quiet dreams. Until then, I’m perfectly happy being the rabbit who’s always ready to hop just a little further."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1954
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Elai Mangroveear",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2582.png",
+  "edition": 2582,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Elai Mangroveear"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft wind ruffled through the strands of fur around my ears as I crouched by the babbling creek, eyes fixed on the shimmering reflections of the canopy above. With my slightly messy fur catching flecks of sunlight, it was easy to forget the tangled noise of the city behind me. Out here, far from the sparse chatter of **Flufflopia’s** streets, moments felt held in a quiet bubble ,suspended between the echoes of ancient tales my ancestors once whispered and the unpredictable buzz of everyday life. Sometimes, I wonder if the gentle pull I feel toward wandering ties somehow to a forgotten tribe I never belonged to. As a soft undefined spirit with no fixed job, the pulse of the **MegaETH** network hums faintly beneath every step, a subtle promise threading small kindnesses and debts through the day. This unanchored rhythm suits me, even if it leaves me chasing a feeling more than a place."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2582
+    }
+  ]
+}

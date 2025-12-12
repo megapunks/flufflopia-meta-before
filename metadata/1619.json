@@ -1,0 +1,52 @@
+{
+  "name": "Skye Crosswalk",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1619.png",
+  "edition": 1619,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Vintage Beauty"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Skye Crosswalk"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The faint rustle of leaves always pulls my thoughts back to something older than all this city life, even if I don’t wear a tribe name to show it. Clutching the worn leather strap of my bag, I think about how my slightly messy fur and tangled whiskers are just a part of the day’s rhythm ,never prim, but always ready for whatever comes next. Sometimes when I’m wandering, I catch a glimmer of the subtle magic embedded in the everyday glow of the **MegaETH** network flowing through our streets. It’s quiet and easy, like the background hum of a song you didn’t realize you were humming. Without a fixed job, I float between odd gigs and moments of inspiration ,sometimes a delivery, sometimes a quick sketch for a friend ,but in all of it, I carry pieces of older stories whispered by ancestors who never quite let the wild out of their hearts. I guess that’s why I name myself **Skye Crosswalk**: a reminder that no matter where I land, I’m crossing lines ,finding my own paths."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1619
+    }
+  ]
+}

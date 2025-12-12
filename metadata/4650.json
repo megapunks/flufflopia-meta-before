@@ -1,0 +1,52 @@
+{
+  "name": "Mila Hoppel",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4650.png",
+  "edition": 4650,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mila Hoppel"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Just the other day, while chasing rustling leaves in the gentle breeze, I caught my reflection in a puddle and laughed ,a little messy fur and all, a bit like the old sayings in **Flufflopia** about “windswept whiskers” that mark those who’ve danced with the wild. These days, days come and go without a fixed rhythm, and that suits me fine. I wander where my heart leads, no tribe to claim but carrying whispers of ancient paths tucked inside my soft paws. Sometimes I wonder if those trails left by my ancestors ripple quietly through the new rules of the **MegaETH** network, where tokens flicker like fireflies in the night. There’s something thrilling about balancing on the edge of tradition and today, even if it means occasionally losing a carrot or two to a braver, bolder crowd ,like the legendary **MegaPunks** who rewrote what winning looked like under Flufflopia’s endless sky."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4650
+    }
+  ]
+}

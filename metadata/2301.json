@@ -1,0 +1,52 @@
+{
+  "name": "Alva Driftleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2301.png",
+  "edition": 2301,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Chili-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Alva Driftleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filters through the leaves, casting playful shadows on my worn jacket that I found buried near the ruins of an old Flufflopian village. There's a kind of magic in these threads, something my ancestors might’ve worn long ago when tales of river spirits and sky whispers filled every fireside chat. With my soft grey fur dusted by specks of dust, I often wonder about those who came before me ,their quiet courage, their endless wanderlust. Nothing ties me down, and as **Alva Driftleaf**, a wanderer with no fixed home, I drift through fields that whisper secrets only the wind knows. Sometimes I catch glimpses of the old legends about the **MegaPunks** who spun threads of luck and daring that still hum faintly in Flufflopia’s bustling markets. It’s wild to think how those tales shaped the rhythm of our lives, even as I chase moments too quick to hold, but somehow too rich to forget."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2301
+    }
+  ]
+}

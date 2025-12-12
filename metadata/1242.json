@@ -1,0 +1,52 @@
+{
+  "name": "Liam Highrise",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1242.png",
+  "edition": 1242,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Liam Highrise"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the sky over **Flufflopia** gets this weird blush pink, and I swear it reminds me of old family tales, even though I don’t belong to any tribe. Just a rabbit with a patch of messy grey fur above my eyes, trying to figure out what fits. Today, I was chasing down a fluttering leaf, half convinced I’d find a secret stash of something valuable beneath it  , maybe a forgotten **ETH** token or a rusted trinket tossed away by some careless MegaPunk collector. It’s silly, but I like the chase more than the catch. People say I don’t have a fixed job, but I call it exploring, seeing what makes this place tick without tying myself down. One day, I might find a rhythm, but for now, the soft shadow of my uncertain path feels like home enough."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1242
+    }
+  ]
+}

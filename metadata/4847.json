@@ -1,0 +1,52 @@
+{
+  "name": "Kenta Moonlantern",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4847.png",
+  "edition": 4847,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kenta Moonlantern"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Cloud shadows play over the tufted edges of my worn jacket, mottled with splotches like the evening sky of **Flufflopia** just before moonrise. Sometimes I catch my reflection in the market stalls’ cracked mirrors, eyes wide with that old curious shimmer ,some say it’s the trademark of those who carry moon dust in their veins. Being **Kenta Moonlantern**, a wanderer without a fixed path, means I steer clear of the usual burrow life packed with daily chores and endless carrot bakes. The fur around my ears stays soft but a little messy, a subtle nod to the wild roads my feet have known, and maybe a hint of my distant kin, lost somewhere in whispered Flufflopian legends. I’m not one for long-term plans though, which sometimes bugs me like a stubborn itch. But the small deals I strike using a few coins of **ETH** and the odd $MEGA token keep me afloat between naps and star-gazing. Flufflopia’s whispering winds always remind me: even a rabbit without a tribe can leave footprints in the moonlight."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4847
+    }
+  ]
+}

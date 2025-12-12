@@ -1,0 +1,52 @@
+{
+  "name": "Rico Dunkelwald",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4743.png",
+  "edition": 4743,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rico Dunkelwald"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Cold wind tugged at the sparse patches of fur that hadn’t been smoothed down by a careless morning grooming. Somehow, all the fuss about looking sharp didn’t apply much to me, **Rico Dunkelwald**, the one-who-drifts through the unknown with no fixed job, only a quiet hope pinned somewhere beneath the surface. The scent of fresh dirt and crushed leaves mixed in with faint traces of **Flufflopia’s** restless night life, painting a world that was hers to hustle through, whether she liked it or not. Sometimes I paused, staring at my reflection in puddles, noticing the tired sparkle in my eyes that probably came from too many nights dancing between chances. Someone told me once that my ancestors might have been city builders or storytellers, and part of me likes to think some of that still whispers inside me, but for now, being the soft soul without a tribe or name bothering me allows me to drift. Even today, when a stray pup asked if I had a coin for chance on the **MegaETH** network, I smiled and said the best currency was always a little hope and a ready ear."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4743
+    }
+  ]
+}

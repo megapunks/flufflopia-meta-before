@@ -1,0 +1,52 @@
+{
+  "name": "Sol Dockstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4064.png",
+  "edition": 4064,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sol Dockstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "When the morning light spills over my small nook, I catch a glimpse of my slightly messy fur peeking from under a faded scarf, a quiet reminder that I'm not much for appearances, but I’m always ready to listen. The rhythm of the **MegaETH** network hums softly in the background as I hop through familiar paths, no fixed path in life, no fixed tribe to bind me. Sometimes it feels like my ancestors chase me in dreams, their shadows gentle and uncertain, but I fold those whispers into my pace and keep moving. Sol Dockstep wasn’t born in a city, nor does he own a trade or title, but he’s learned to float through Flufflopia’s edges, gathering small favors in $MEGA and offering kindness in return. There’s something tender about this soft undefined space, a quiet place where even a rabbit who belongs nowhere feels at home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4064
+    }
+  ]
+}

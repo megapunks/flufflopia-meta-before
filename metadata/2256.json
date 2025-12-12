@@ -1,0 +1,52 @@
+{
+  "name": "Saga Glacierstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2256.png",
+  "edition": 2256,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Winter's Tale-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Classic Edge"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Saga Glacierstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The breeze felt sharp against my fur today ,slightly messy from the walk, just how I like it. Being **Saga Glacierstep** means always carrying a whisper of something cold and distant from my ancestors, even if my feet are planted firmly in the soft earth of now. I wandered past the quiet edges of the park, watching a few kids trade tiny digital stickers through the **MegaETH** network. It’s strange how this soft hum of modern life blends into the pulse beneath my paws, where no tribe calls yet and no fixed job holds me down. Sometimes I wonder if drifting between moments is my real home, or just a way to keep the weight of old stories at bay. Still, those keen eyes of mine catch every flicker of movement, every flutter of a new thought, and I like knowing I’m part of something bigger, even if it’s just a few fractions of $MEGA in an ever-changing world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2256
+    }
+  ]
+}

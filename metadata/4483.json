@@ -1,0 +1,52 @@
+{
+  "name": "Rei Hilltemple",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4483.png",
+  "edition": 4483,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Chili-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rei Hilltemple"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That uneasy twitch in my whiskers can’t be ignored when the wind shifts just right, pulling hints of old forest memories through the city streets. I’m **Rei Hilltemple**, and even though I don’t belong to any tribe, there’s a restless pull from my ancestors’ roots that surfaces whenever I’m caught between the quiet rustle of leaves and the hum of this buzzing place. With my soft grey fur a little tousled and those bright amber eyes scanning the next corner, I move through the crowd like I’m tracing something just out of reach. I’ve never stuck to a fixed routine, more of a wanderer in this patchwork world, playing with chances here and there ,sometimes earning a little in **ETH** or trading a rare **$MEGA** token to make the day smoother. It’s a strange rhythm, blending the pulse of the digital and natural, but it feels like home, even if my heart sometimes drifts to a quieter land where my ancestors once ran free."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4483
+    }
+  ]
+}

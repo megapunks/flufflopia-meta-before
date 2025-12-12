@@ -1,0 +1,52 @@
+{
+  "name": "Pixel Orbitwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3991.png",
+  "edition": 3991,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Pixel Orbitwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun warming my fur this morning stirred a flicker of restlessness I couldn’t quite shake. With my slightly messy fur and those eyes that reflect just a hint of yesterday’s dreams, I wandered Flufflopia’s quieter paths. Sometimes it feels like my feet are drawn more toward possibilities than purpose, slipping between the cracks of any one job. Being **Pixel Orbitwhisker**, a soft spirit free of tribe or title, means balancing the pull of the past with the scatter of now. My ancestors might have thrived on certainty, but I find comfort in gentle unpredictability, even if the occasional digital whisper of **MegaETH** ticking in the background reminds me that trust does quietly underpin this whole unpredictable dance. Maybe tomorrow I’ll stabilize, or maybe I’ll keep chasing those playful sparks no one else seems to see."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3991
+    }
+  ]
+}

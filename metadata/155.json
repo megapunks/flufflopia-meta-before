@@ -1,0 +1,52 @@
+{
+  "name": "Asha Bazaarwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/155.png",
+  "edition": 155,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Lipstick Rose-Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Aqua Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Sad Curve"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Asha Bazaarwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sticky scent of wet leaves clings to my soft fur as I shuffle through the tangled underbrush, my long ears twitching at every rustle. **Asha Bazaarwhisker**, they call me among the stray rustlers of Flufflopia, though no tribe claims me. Sometimes the world feels like a maze drawn in shadows, but there’s a quiet thrill in staying unpinned, like a trick of the light. My slightly crooked whiskers catch the breeze just right, the kind elder bunnies say means I’m woven from the same wild roots as those who once watched the moon rise over endless fields. Outside, the hum of quiet trades done in small doses of **ETH** floats through the air ,Flufflopia’s pulse, soft as a moss-dropped feather.\n\nSome days, the weight of invisible threads pulls tight around me, reminding me I’m a bit untethered in a city that thrives on connections, contracts, and promises made with a flick of a paw and a sealed code. But the freedom is a kind of warmth, like an old patch on my worn cloak, the one neighbors say looks like “a ripple from the ancient rivers.” I dive deeper into the rush of leaves, sure that every step forward stitches my story tighter into Flufflopia’s ever-shifting quilt, neither bound by heritage nor by long-term tradition, just my own soft, undefined rhythm."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 155
+    }
+  ]
+}

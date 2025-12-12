@@ -1,0 +1,52 @@
+{
+  "name": "Alexei Stormfield",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3182.png",
+  "edition": 3182,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Alexei Stormfield"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Navigating through the tangled thicket with my slightly messy fur damp from morning dew, I caught myself lost in thought about all the days I’ve drifted without a fixed purpose. It’s funny how **Alexei Stormfield** ended up here, far from anything resembling a tribe or tradition, choosing the quiet hum of the woods over bustling crowd noise. That soft balance between wanting to belong and craving freedom tugs at me constantly. My keen eyes, a shade lighter beneath tired lashes, flicked toward a flicker of activity ,a small glint of **ETH** tokens blinking on my worn pocket screen, a reminder that even in this world of brush and branch, the digital pulse never fades. Sometimes, I wonder if my ancestors would’ve danced with these bytes or simply shrugged it off, but right now, I’m just trying to find where the next step fits in Flufflopia’s ever-moving puzzle."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3182
+    }
+  ]
+}

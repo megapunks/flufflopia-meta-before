@@ -1,0 +1,52 @@
+{
+  "name": "Kim Fuchsler",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/96.png",
+  "edition": 96,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "No Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kim Fuchsler"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds drifted lazily above while the soft hum of distant machines mixed with the rustle of the tall grass around me. My ears twitched, still catching stray sounds of the old tales about the **MegaPunks**, those clever pioneers who spun luck and value like no one else could. In those moments I catch myself wondering if having no fixed tribe or title really makes me any less rooted. Beneath the slightly messy fur and the worn-out scarf that’s seen better days, I’m just **Kim Fuchsler**, a wanderer in this big world, chasing little sparks of purpose. The way the sunlight hit my eyes this morning reminded me I’m made of more than my uncertainties, and maybe that’s enough to keep hopping forward."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 96
+    }
+  ]
+}

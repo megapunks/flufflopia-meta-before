@@ -1,0 +1,52 @@
+{
+  "name": "Enzo Sunshore",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2701.png",
+  "edition": 2701,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Enzo Sunshore"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That moment just before the sun dips low and shadows stretch long, I find myself tugging at the slightly rumpled collar of my jacket, still feeling the softness of my fur catching stray evening light. Being **Enzo Sunshore**, the kind of rabbit who drifts between odd jobs and quiet corners of Flufflopia, I’ve never really settled into one role. Some days I wonder if that unsettled streak is a gift or just the echo of some distant lineage, whispering about roots I barely remember. Still, the way the tiny neon signs flicker, letting people swap a few fractions of **$MEGA** over a shared cup, makes me smile quietly to myself. This world holds its promises in more ways than one, and somewhere between the hum of the **MegaETH** network and the soft shuffle of my worn boots, I like to think I’m carving out a little space that’s all mine."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2701
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Nanuq Snowpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2008.png",
+  "edition": 2008,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "ROUGE Lady- Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Warm Sharp Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nanuq Snowpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The chill of the morning rustles through my slightly messy fur as I wipe dew off my whiskers, watching tiny bubbles shimmer on frozen puddles. There’s a calm kind of magic in the quiet moments before the day wakes fully in **Flufflopia**, like the first brushstroke of a foggy painting. I’m **Nanuq Snowpaw**, usually wandering without a fixed path, sometimes a courier or a scavenger for hire, but mostly just a soft shadow slipping between stories and corners. Everyone around here trusts the **MegaETH** network to hold their promises safe, though I sometimes wonder if it remembers my own quiet, forgotten footsteps as clearly as the loud trades and votes. Maybe that’s the legacy of my ancestors ,always tracing the smallest tracks, the ones most others miss ,carrying little secrets tucked under a coat of white and silver that doesn’t quite shine, but maybe fits just right for roads less traveled."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2008
+    }
+  ]
+}

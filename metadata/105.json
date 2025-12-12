@@ -1,0 +1,52 @@
+{
+  "name": "Kim Bunreich",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/105.png",
+  "edition": 105,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kim Bunreich"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft twitch of my whiskers blends with the morning breeze curling through the tall grass where I’ve found a quiet patch to rest. Flopping down in my slightly messy fur, I think about how different my life in **Flufflopia** feels compared to my ancestors who once roamed wide forests under open skies. Here, I drift between odd jobs and small favors, never tied down, which suits my restless heart just fine. Sometimes, when I check the tiny screen clipped to my sleeve, I see the latest whisper of a trade or a vote moving through the **MegaETH** network, a subtle reminder that even in these gentle moments, the city breathes and shifts beneath me. People often say I carry the blend of softness and unpredictability that lets me wedge myself into the city’s quiet corners and noisy marketplaces alike. It’s not always easy to balance the urge to belong and the urge to roam, but for now, that tension makes each day something I almost want to chase. **Kim Bunreich** isn’t just a name; it’s this pulse of possibility that keeps my paws moving, even when I pause to listen to the rhythm of life around me."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 105
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Karl Weidenfell",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3104.png",
+  "edition": 3104,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Karl Weidenfell"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The tip of my nose twitched as the scent of fresh clover wrapped around me, a small comfort in the quiet corners of **Flufflopia** where I usually wander without plans or ties. My fur is never quite tidy, more tousled than that of most, but it suits **Karl Weidenfell** just fine. Mostly, I drift from one odd job to another, never quite settling into a proper role, which means mornings can surprise me with anything from painting signs to delivering packages through tangled briars. Sometimes I catch myself wishing for a clear calling, but then again, my days would lose their color if I did. It’s funny how an old whisper from my ancestors flickers in my mind now and then, stories of long runs across open fields, even as I lean on the hum of **MegaETH** to pay for a fix or a favor ,a small digital nod that feels surprisingly human. Being unanchored has its perks; no tribe, no rules, just me, a scruffy rabbit navigating life with a quiet pulse of freedom and curiosity."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3104
+    }
+  ]
+}

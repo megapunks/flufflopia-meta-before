@@ -1,0 +1,52 @@
+{
+  "name": "Nahla Pyramidstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1019.png",
+  "edition": 1019,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nahla Pyramidstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft morning light caught the worn edges of my favorite old jacket, the one that always feels a little too big now but somehow holds the shape of so many afternoons spent wandering. Wanderlust is a funny thing for a rabbit like me, especially when I’m known as **Nahla Pyramidstep**, with no fixed job to tie my paws down. Sometimes I catch myself wondering what my ancestors would think of me, hopping between small gigs and quiet corners of the marketplace where whispers about the **MegaETH** network drift like dust. Watching the glow of digital coins flicker through town screens, I can’t help but smile quietly because even without a tribe, I’ve carved out something soft and solid, something that feels mine. The light in my hazel eyes changes with the weather, and those moments where the sky and my heart match color make me feel less like a wanderer and more like a steady pulse in this ever-shifting world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1019
+    }
+  ]
+}

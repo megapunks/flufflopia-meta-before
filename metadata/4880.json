@@ -1,0 +1,52 @@
+{
+  "name": "Aki Subwaybun",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4880.png",
+  "edition": 4880,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Aki Subwaybun"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That moment when your whiskers catch the scent of fresh clover and your paws itch to explore the underbrush, you know the city can’t hold you forever. Even with the faded blue scarf wrapped around my neck like a badge of honor, the fibers have frayed just like my usual moods. Around **Flufflopia**, folks call me **Aki “Twinkletoes” Subwaybun**, thanks to the way I dart through bustling crowds with my slightly messy fur barely brushing the cobblestones. No fixed job ties me down, which means I ride the flow of the day, sometimes hopping into the **MegaETH** network just to peek at the $MEGA tokens flashing across my screen, dreaming of what lies beyond these familiar fields. My eyes catch the shimmer of neon signs as I ponder if my ancestors, who once thrived in open meadows, would recognize this blend of chaos and charm that is now my home. Freedom tastes like wild mint, and though city life hums loud around me, the nostalgia flickers gently beneath my twitching nose."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4880
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Kiko Metropaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4996.png",
+  "edition": 4996,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kiko Metropaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The world feels softer when the sun barely brushes the edges of the tall grass I call home, yet somehow my slightly messy fur still manages to catch the light, making me look less like I belong and more like an accidental part of this wild patch. I've been bouncing through the quiet corners of **Flufflopia** today, carrying the kind of restlessness that doesn’t settle well in a body used to hopping free without a fixed job or a defined place to stand. Sometimes it gnaws at me, the thought that my ancestors probably thrived in ways that now feel distant, wrapped in stories I only catch in fragments, like whispers carried on the wind. Still, here I am, **Kiko Metropaw**, navigating this delicate balance, not quite a shadow of my past, but definitely not a copy, with glimmers of modernity like that strange buzz about **MegaETH** floating around, hinting at futures I’m nowhere near ready to chase. Yet, something tugs me forward, maybe curiosity or the soft hope of belonging without losing what makes me uniquely me."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4996
+    }
+  ]
+}

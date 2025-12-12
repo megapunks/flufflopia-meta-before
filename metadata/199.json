@@ -1,0 +1,52 @@
+{
+  "name": "Eirik Stargaze",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/199.png",
+  "edition": 199,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Eirik Stargaze"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft weight of the clouds felt like home above the fields where I often wander, a gentle reminder that **Eirik Stargaze** doesn’t quite fit the usual mold of Flufflopia’s rabbits. My fur might be a little tousled, and yes, these days I prefer comfortable layers over fancy carrot-stains, but it suits the life I’m carving out without a tribe to call mine. No fixed job, just an urge to watch the horizon, think about old stories from ancestors who once followed the stars the same way I do now, even if I chase different dreams beneath them. Something about dipping my paws in the quiet morning dew while scrolling through odd tales on the **MegaETH** network gives me a buzz that city life never could. Sometimes I wonder if my path will ever line up with others or if this wandering spirit is just how I’m meant to be."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 199
+    }
+  ]
+}

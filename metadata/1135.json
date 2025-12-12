@@ -1,0 +1,52 @@
+{
+  "name": "Laila Pyramidstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1135.png",
+  "edition": 1135,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "The Dude-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "High Arch Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Laila Pyramidstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Someone once told me curiosity was a soft kind of trouble, and I guess that’s why I’m always poking my nose into this world a bit too eagerly. Today, my slightly messy fur got tangled in the wild grass while chasing thoughts faster than my feet could carry me, and I found myself wondering how life might have been if I’d been born into one of the ancient clans whispered about in Flufflopian tales. Instead, I’m just **Laila Pyramidstep**, a rabbit with no fixed home or tribe, drifting between odd jobs and the gentle hum of the **MegaETH** network that stitches neighbors’ hopes quietly through the daily grind. Sometimes, I catch my reflection in a puddle and wonder if my golden eyes hold some flicker of that lost heritage, or just the everyday spark of a wanderer with too many questions. The city’s twinkle is all the family I need, even if it dances on the edge of something bigger and older that I don’t fully know yet."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1135
+    }
+  ]
+}

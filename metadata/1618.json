@@ -1,0 +1,52 @@
+{
+  "name": "Lily Rooftopflop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1618.png",
+  "edition": 1618,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lily Rooftopflop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes it feels like my slightly messy fur is the only thing keeping me grounded when the world twists a little too fast. Today I caught my reflection in a puddle near the old market, dark eyes blinking back at me with that familiar mix of curiosity and quiet hope. Being **Lily Rooftopflop** means bouncing between whatever captures my attention, never quite tied down to one routine or place. I drift through the days, feeling the subtle hum of the **MegaETH** network in the background, like a pulse connecting forgotten corners and small deals nobody shouts about. My roots might be tangled somewhere in stories I barely remember, but here in this moment, I’m just a soft wanderer figuring out how to hop through the spaces between dreams and tomorrow."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1618
+    }
+  ]
+}

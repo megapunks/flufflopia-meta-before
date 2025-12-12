@@ -1,0 +1,52 @@
+{
+  "name": "Alex Steinhopp",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4049.png",
+  "edition": 4049,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Street Ballad-Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Alex Steinhopp"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch my reflection in the quiet puddle by the old oak and wonder if this slightly messy tuft above my left ear once meant something to my ancestors. Even if I don’t carry a tribe name or a fixed job, being **Alex Steinhopp** has its own rhythm ,a soft shuffle through days that fold into each other like worn pages in a notebook. In this world, where even small favors get tracked on the **MegaETH** network, life feels both connected and curiously free, kind of like the loose threads in my light brown fur. No grand legacy pulls me, though sometimes I imagine what it’d be like to have one. For now, it’s enough to keep hopping, to keep shifting through the grass, learning what it means to belong without binding myself to a label or a place."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4049
+    }
+  ]
+}

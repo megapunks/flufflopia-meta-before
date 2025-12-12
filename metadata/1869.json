@@ -1,0 +1,52 @@
+{
+  "name": "Charlie Montbunny",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1869.png",
+  "edition": 1869,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Charlie Montbunny"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Leaves crunched softly beneath my paws as I wandered the edge of the meadow, the slight roughness of my fur catching stray sunbeams. Sometimes I wonder if my restless heart floats somewhere between the past of my kin and this odd life I’m building here in **Flufflopia**. Nobody really pins me down ,no tribe, no title ,just **Charlie Montbunny**, a somewhat aimless spirit who finds comfort in quiet corners and the slow hum of the **MegaETH** network carrying tiny debts like whispered promises. I don’t have a fixed job, though lately I’ve taken to trading bits of **ETH** for scraps of inspiration, sniffing out stories and secrets wherever they may be tucked away beneath a twitch of a tail or a half-glimpse of a knowing eye. It’s not glamorous, but it feels true, like a gentle pulse beneath the surface of all things."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1869
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Robin Snowridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4984.png",
+  "edition": 4984,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Snowridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight spilled lazily through the leaves, warming the patch of grass where I lounged, the soft edges of my fur catching the light just right. The white tip of my tail twitched with a nervous energy that didn’t quite match my calm posture. It’s odd how sometimes, being a wanderer with no fixed place to call home can feel both freeing and like drifting. In **Flufflopia**, where the whispers of distant ancestors mingle with the hum of the **MegaETH** network, I find myself caught between old stories and new chances. My gaze drifted to a tiny, almost invisible hole beneath a cluster of daisies, half of me tempted to hide away like the past wants me to. But the other half, the one I like to think of as **Robin Snowridge**, wanted to keep moving, to carve a path that wasn’t tied to any given tribe or tradition. Maybe someday the tales of the **MegaPunks** who spun risk into loyalty will inspire me to own a little luck of my own. For now, I’m content to hop along, eyes bright and ears twitching, quietly weaving my own story through this vast, curious world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4984
+    }
+  ]
+}

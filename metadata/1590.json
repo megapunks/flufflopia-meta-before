@@ -1,0 +1,52 @@
+{
+  "name": "Ruby Streetstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1590.png",
+  "edition": 1590,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Pale Fairy-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Faint Marks"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ruby Streetstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the soft rustle of my slightly messy fur feels like a small rebellion against everything neat everyone seems to expect in **Flufflopia**. I catch my reflection in puddles ,those deep, thoughtful brown eyes that hardly match the chaos of my day ,to remind myself that being **Ruby Streetstep**, a rabbit without a fixed role, is its own kind of freedom. Hopping between odd gigs means sometimes I earn a bit of $MEGA here and there, a tiny nod from the **MegaETH** network that makes the world feel less endless and lonely. Ancestors who ran steady burrows would probably find my wandering ways baffling, but my heart beats better chasing the unknown, one soft pawstep at a time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1590
+    }
+  ]
+}

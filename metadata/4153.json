@@ -1,0 +1,52 @@
+{
+  "name": "Robin Trailhopper",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4153.png",
+  "edition": 4153,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Trailhopper"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filtered through my slightly messy fur, and I adjusted the tiny amulet ,a \"fluff-charm\" from old Flufflopian tales ,that always seemed to sparkle when the wind whispered stories of ancestors. Out here, with no fixed path or tribe to claim me, I’m just **Robin Trailhopper**, a wanderer who follows the soft rhythms of the land and the digital pulse that hums beneath the fields. Somewhere between the rustling leaves and the hum of the **MegaETH** network, I figure my worth not in coins but in the gentle bonds I stitch every day.\n\nSometimes, I catch my reflection in a glass shard or a puddle and see eyes that carry a thousand little tales, none fully told yet. Those eyes tell stories of the wild past, stalking through tangled roots under moonlight, and they also glow faintly with the shimmer of modern **Flufflopia** ,where even a simple nod can mean a quiet transfer of $MEGA or a whisper exchanged through pixel-dusted trails. I might wear my past lightly, but I carry my present like a soft cloak, knowing that whatever path I choose, it will be uniquely mine."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4153
+    }
+  ]
+}

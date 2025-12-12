@@ -1,0 +1,52 @@
+{
+  "name": "Devi Lotusflop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/456.png",
+  "edition": 456,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "No Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Devi Lotusflop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filters through the fluttering leaves, casting a patchwork of golden light across my soft fur, which always seems just a little rumpled ,as if I’ve been caught in a gentle breeze dance. The way my ears twitch when the world hums too loud is what the old tales in **Flufflopia** call seeing with the “whisper-winds,” a fleeting gift from ancestors who once roamed wild meadows. My thoughts wander to how unpredictable my days as **Devi Lotusflop**, the one with no fixed job but a heart full of soft hopes, often are. Sometimes I trade stories by the buzzing leaf cafés, where the gentle hum of the **MegaETH** network moves like an unseen river beneath us, carrying favors and small $MEGA tokens just as effortlessly as the wind caresses the fields. In this quiet, unstyled life, I keep chasing the balance between roaming free and belonging somewhere, even if my roots are more tangled memories than a steady ground."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 456
+    }
+  ]
+}

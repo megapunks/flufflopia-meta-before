@@ -1,0 +1,52 @@
+{
+  "name": "Hina Sakuraflop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4454.png",
+  "edition": 4454,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Hina Sakuraflop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The gentle sway of my ears always catches the breeze just right, reminding me of quiet mornings spent hopping between the wildflowers near the edge of **Flufflopia**, even though I’m far from those fields now. My fur has a little mess to it, proof of a restless night and more than a few late walks thinking about what it means to drift without a tribe or fixed job. Sometimes, the hum of the **MegaETH** network buzzes softly through my thoughts, a reminder that while I may not have roots as deep as some, the city around me twinkles with a rhythm all its own. Being **Hina Sakuraflop**, untethered and curious, means understanding that the loose twine of today’s life can still hold warmth if you twist it just right."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4454
+    }
+  ]
+}

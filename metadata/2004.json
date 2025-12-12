@@ -1,0 +1,52 @@
+{
+  "name": "Robin Alpenpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2004.png",
+  "edition": 2004,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Alpenpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight flickers like shy whispers through the petals of the violet clover, and I can feel the soft hum of Flufflopia’s breeze brushing past my slightly messy fur, the kind that earns me the nickname “wind-tossed dreamer” among the meadow folk. There’s a kind of magic in how the tips of my ears catch the morning’s warmth, a reminder that even though I roam without a fixed tribe, I carry the quiet strength of generations who once hunted beneath ancient trees. I’m **Robin Alpenpaw**, neither bound by jobs nor by borders, just following where the whispers of the wild lead. Sometimes, late at night under the glow of twin moons, I trade tales of the daring **MegaPunks**, those legendary risk-takers who spun luck into a shared dance for all Flufflopians. It’s thrilling to imagine their footsteps beside mine as I navigate my own small adventures ,trying to find a moment that feels like carving out a new nook in a familiar, ever-changing world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2004
+    }
+  ]
+}

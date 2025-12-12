@@ -1,0 +1,52 @@
+{
+  "name": "Mariam Palmshade",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/853.png",
+  "edition": 853,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mariam Palmshade"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Mist still clung to the tall grass when the first flicker of dawn painted my gray fur with soft hues, and I thought about the stories my grandmother once whispered ,how our ancestors danced beneath the silver moons of Flufflopia, calling it the land where stars kiss the earth. These days, I wander without a fixed path, a small-time dreamer named **Mariam Palmshade**, trying to find purpose beyond fleeting shadows. My eyes, the kind that folks here call \"moon-misted,\" give away the quiet hopes nesting inside me, even if I tuck them beneath a slightly crooked ear. The world might spin on the solid beats of the **MegaETH** network, quietly etching memories into its endless ledger, but part of me still chases the wild freedom that no token can ever capture. Some evenings, I sit beneath eucalyptus boughs with a scarf wrapped loosely around my neck and wonder if belonging means holding onto roots or letting go to write new tales for Flufflopia."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 853
+    }
+  ]
+}

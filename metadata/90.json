@@ -1,0 +1,52 @@
+{
+  "name": "Jana Weidenfell",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/90.png",
+  "edition": 90,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jana Weidenfell"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes, when the sun dips low and the meadow’s shadows stretch long, I catch myself tracing the soft line of my whiskers in the fading light. The tangles in my fur remind me I’m no pristine city rabbit, but that’s part of the charm, right? As **Jana Weidenfell**, wandering without a tribe or a fixed job, the quiet rhythm of not belonging fits me better than any sculpted role ever could. Out here, I feel the pulse of a distant past humming beneath my paws, even if it's muted by the wide-open now. Just yesterday, a small café ,one that lets you pay with a few fractions of **ETH** ,had me thinking about how this strange digital thread called **MegaETH** is weaving through our little world, tying together unlikely friendships and unexpected chances. Maybe that’s what I’m searching for: a bit of connection caught between the flutter of leaves and the click of a token in a new friend’s pocket."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 90
+    }
+  ]
+}

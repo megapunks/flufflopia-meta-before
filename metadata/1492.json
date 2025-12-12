@@ -1,0 +1,52 @@
+{
+  "name": "Brook Streetstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1492.png",
+  "edition": 1492,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Brook Streetstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fluff catching the morning light on my slightly crooked whiskers feels like a quiet reminder that today might turn out different. Walking through the tangled paths of **Flufflopia**, I tug my loose scarf up a bit, hoping to hide the frayed edge from curious eyes. It’s easy to drift among the shadows when you don’t have a fixed job, especially when most friends talk about their steady gigs or the booming trade of $MEGA on the **MegaETH** network. Yet here I am, **Brook Streetstep**, always hovering between wanting to belong and carving out my own place without a label. Sometimes I wonder if my ancestors, those mysterious wanderers who never stayed long, would smile at how tangled my days are or frown at the idea of settling ,still, the soft ache of their stories hums quietly beneath my loose fur and wandering paws."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1492
+    }
+  ]
+}

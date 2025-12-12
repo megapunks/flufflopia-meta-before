@@ -1,0 +1,52 @@
+{
+  "name": "Rei Towerlight",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4450.png",
+  "edition": 4450,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Chili-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rei Towerlight"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Curled up among the tangled roots of a whispering willow, the soft gleam in my eye echoes the shimmer of dew drops after dawn. I trace the faded stitches on my worn jacket ,locals call this faded blue fabric the “Drowsy Sky Cloak,” a quiet badge of all the long walks and short naps beneath Flufflopia’s endless clouds. My thoughts wander as lightly as my paws, recalibrating the balance between the free spirit that drifts through this world and the subtle pull of memories tucked deep in my fur, reminders of ancestors who chased twilight in lands far quieter than these bustling fields. \n\nBeing **Rei Towerlight** means carrying enough restless hope to light a hundred tiny fires, just enough to leave a warm glow without burning bright too fast. My days drift in and out of soft jobs here and there, sometimes bartering a few fractions of **ETH** for a fresh carrot or a comforting story. The quiet hum of the **MegaETH** network pulses beneath the fields, a silent thread weaving us all together in trust and tiny promises, the heartbeat beneath my paws. It’s strange and sweet, this life without a fixed home or name on a tribe's roll, but the endless possibilities pull on me like a gentle breeze calling from the horizon."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4450
+    }
+  ]
+}

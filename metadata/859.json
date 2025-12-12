@@ -1,0 +1,52 @@
+{
+  "name": "Nanuq Stormburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/859.png",
+  "edition": 859,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nanuq Stormburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The wind tugged at my slightly tousled fur as I crouched behind a patch of wild clover, feeling like the neighborhood’s most unintentional spy. Around here, they call me **Nanuq Stormburrow**, but a few cheeky friends have taken to calling me **“Cloud-Whisker”** because of the way my ears flare out when I’m deep in thought or just about to bolt. I don’t have a fixed job, though I pick up little gigs whenever I can; sometimes I help patch burrow entrances using old digital scraps linked on the **MegaETH** network, a quiet way we show we care without uttering a word. It’s funny how a creature like me, with roots tangled in stories of wild ancestors who chased storms, now spends days navigating a world of fleeting signals and tiny packets of $MEGA, hoping I’m weaving my own path between the old winds and new whispers."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 859
+    }
+  ]
+}

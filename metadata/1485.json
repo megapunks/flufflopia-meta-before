@@ -1,0 +1,52 @@
+{
+  "name": "Cole Streetstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1485.png",
+  "edition": 1485,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "TheGuy-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Slate Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Cole Streetstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The street lamps cast a soft glow on the tangle of fur around my ears, giving me that scruffy look everyone in **Flufflopia** teases me about. People call me **Cobweb**, because of the way my silver-gray fur almost blends into the shadows, making it ridiculously easy to sneak past bakery windows and snag a crumb or two. It’s funny, since I don’t belong to any tribe and bounce between jobs, but moving like a ghost through the city makes me feel like I carry a little piece of ancestral trickery with me. Most nights, I’m darting through alleys, trying out little hacks I heard about from the talkers on the **MegaETH** network. I don’t have much coin in my pocket, just a few $MEGA tokens saved up for emergencies or maybe a treat from the neon-lit carrot stand. This life, living without roots but with a spark of wildness, keeps me curious and restless ,I’m a soft soul in a world that never stays still."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1485
+    }
+  ]
+}

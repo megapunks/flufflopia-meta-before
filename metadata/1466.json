@@ -1,0 +1,52 @@
+{
+  "name": "Sadie Subwaytail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1466.png",
+  "edition": 1466,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sadie Subwaytail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Caught between the feel of my slightly messy fur brushing through the morning breeze and the flicker of ideas playing behind my wide eyes, there’s this quiet pull in my chest. It’s been this way since I left behind the predictable rhythm of a single job and embraced living untethered in the endless flow of Flufflopia’s streets. The soft glow of **MegaETH** transactions hums in the background like an invisible current, reminding me that favors, tiny trades, and the odd $MEGA token tip patch together my days. Sometimes, when the sun hits just right, my worn boots leave a trail locals call “the tunnels’ whisper” ,a little nod to long-lost ancestors who once carved hidden paths beneath these very city streets. Being **Sadie Subwaytail** means blending that ancient rhythm with the chaos of now, piecing together a life where every small choice feels like stepping lightly atop a thread that could unravel or bind me."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1466
+    }
+  ]
+}

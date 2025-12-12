@@ -1,0 +1,52 @@
+{
+  "name": "Irina Moonstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3219.png",
+  "edition": 3219,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Irina Moonstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight peeks through the leaves, warming my slightly messy fur just enough to remind me of the lazy days when my ancestors roamed wild fields instead of chasing after uncertain gigs. There’s something quietly thrilling about not having a fixed job, wandering through Flufflopia’s bustling corners while the soft glint of my faded blue eyes catches strangers’ attention. I’m **Irina Moonstep**, a wanderer at heart, clutching a threadbare satchel that’s seen better days but still feels like part of me. Sometimes when I pause at a café, sipping a bitter brew, I sketch the flicker of **ETH** prices on napkins, half-curious about the digital currents that ripple through this city’s underbelly. The tension between craving stability and the freedom to roam keeps me on my toes, but tonight, under the glow of a flickering streetlamp, it all feels right ,the uncertainty, the stories not yet told, and the soft pulse of Flufflopia weaving through every step I take."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3219
+    }
+  ]
+}

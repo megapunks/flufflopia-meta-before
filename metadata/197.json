@@ -1,0 +1,52 @@
+{
+  "name": "Pooja Spicefur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/197.png",
+  "edition": 197,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Pooja Spicefur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The flicker of neon signs casting soft colors on my slightly messy, cinnamon-hued fur makes me feel like I’m wrapped in a warm embrace from the streets of **Flufflopia**. Sometimes I catch my reflection and think about how my eyes, a curious mix of hazel and chestnut, hold stories not only of today but whispers from distant ancestors who once hopped across wild meadows, free and fierce. Balancing my days with no fixed job, I drift from one odd gig to another, always careful with a few fractions of **ETH** in my pouch since the hum of the **MegaETH** network keeps even the smallest deals neat and tidy around here. People say my wanderer’s cloak folds to me like a second skin ,some call it the “Tailwind Wrap,” a soft nod to both my restless heart and the gentle breeze that guides my steps. Despite the pull of tradition, I’m crafting a life uniquely my own, weaving whispers of old into the bustling patterns of the city streets where every hop counts."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 197
+    }
+  ]
+}

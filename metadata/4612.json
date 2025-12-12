@@ -1,0 +1,52 @@
+{
+  "name": "Takumi Shrineleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4612.png",
+  "edition": 4612,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Rich Kid-PlayBoy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Long Curve"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Takumi Shrineleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of leaves brushing against my worn jacket reminds me how much I’ve come to rely on the little comforts of my current life, far removed from any tribal roots I never fully knew. The tousled patch of fur just behind my left ear tends to catch the morning light, and some days it feels like a small anchor to who I was before wandering into unknown rhythms. I’m **Takumi Shrineleaf**, a bit of a wanderer without a fixed role, yet somehow part of every whispered myth about luck and change in **Flufflopia**. The stories about the **MegaPunks** get traded in hushed tones over evening fires, inspiring me to keep chasing days where odds and fortunes turn just enough so a soft soul like me finds a place to belong, even if just for a moment."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4612
+    }
+  ]
+}

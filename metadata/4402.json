@@ -1,0 +1,52 @@
+{
+  "name": "Hina Towerlight",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4402.png",
+  "edition": 4402,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Gothic Girl - Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Arch"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Hina Towerlight"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch myself staring out into the soft hues of a Flufflopian dawn, wondering if the twitch of my whiskers or the shift of my worn boots ever tells a story as old as the forest shadows from which **Hina Towerlight** once came. The day slips by, light and unbound, much like my restless spirit ,I don’t have a fixed job, and somehow that suits me. My eyes, a little too bright for early mornings, scan the flutter of wings and leaves as if I’m trying to decode a message only a few of us can hear. I keep a faded scarf tied loosely around my neck, more from habit than warmth, a small homage to the unspoken traditions that hum beneath Flufflopia’s gentle chaos. People say the boldness of **MegaPunks** still lingers in our bones when fortune teases the timid, and maybe that’s why I never quite fold when facing the unknown. It’s in those moments, soft as a whispered promise, that I feel belonging even without tribe or title."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4402
+    }
+  ]
+}

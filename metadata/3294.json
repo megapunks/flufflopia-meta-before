@@ -1,0 +1,52 @@
+{
+  "name": "Galina Moonstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3294.png",
+  "edition": 3294,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Galina Moonstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft texture of my slightly messy fur often reminds me why the elders in **Flufflopia** say I wear the \"whisper of the moon\" on my skin, a phrase passed down from long ago when rabbits were said to speak with shadows at twilight. My restless hop through tangled thickets this morning grounded me, even if I have no fixed role or tribe to answer to. Sometimes the world expects clarity, but all I feel is the gentle pull of curiosity under my knowing, green-rimmed eyes, the same green that’s joked about in the markets as a \"jade spark of a thousand dreams.\" I might not have a grand legacy or a booming business like the tech whizzes spinning magic on the **MegaETH** network, but I hold something just as precious ,a quiet hope wrapped in soft chaos, a wandering soul who watches the stars and wonders if I’ll ever find where I truly belong."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3294
+    }
+  ]
+}

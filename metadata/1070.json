@@ -1,0 +1,52 @@
+{
+  "name": "Robin Cloudridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1070.png",
+  "edition": 1070,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Cloudridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Dancing shadows of the tall fluffs near the hollow stirred memories deeper than the moss beneath my paws. That slight twitch around my ears, the soft rustle of the wind through my slightly messy fur, makes me feel like a child of both yesterday’s tales and today’s uncertain wanderings. When the sun dips low in **Flufflopia**, light pools like melted honey, coaxing me out from my quiet corners where I tinker with tiny trades and puzzles between the bustling flows of **MegaETH**. Some days I wonder if I’m just a passing breeze or something steadier ,a rabbit without a tribe but not without heart. The world might whisper of legends like the **MegaPunks**, whose brave blend of chance and wisdom built the roads I hop along now, but I’m here weaving my own stitches in this vast quilt, soft and undefined, yet not quite lost."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1070
+    }
+  ]
+}

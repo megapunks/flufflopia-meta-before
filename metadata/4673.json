@@ -1,0 +1,52 @@
+{
+  "name": "Yori Moonlantern",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4673.png",
+  "edition": 4673,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Rich Kid-PlayBoy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Long Curve"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Yori Moonlantern"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft blush of dawn caught the edge of my slightly messy fur as I wandered through the dew-soaked grass, eyes still adjusting but heart wide awake. Being **Yori Moonlantern** in this ever-changing world means carrying quiet hopes tucked behind each tentative step, especially without a tribe to lean on. I often wonder if the restless flicker in my gaze echoes those long-gone ancestors who roamed wild, yet here I am, chasing a rhythm that feels more like the tick of the **MegaETH** network ,steady, unpredictable, and pulsing with unseen potential. Sometimes, when the wind fluffs my ears just right, I imagine the legendary **MegaPunks** rolling their dice somewhere close by, sparking a playful grin even on the toughest mornings. No fixed job or title weighs me down. Instead, I wander, soft and undefined but ready to shape my own trail, one leap at a time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4673
+    }
+  ]
+}

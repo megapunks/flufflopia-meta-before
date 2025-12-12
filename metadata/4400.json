@@ -1,0 +1,52 @@
+{
+  "name": "Sami Alpenpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4400.png",
+  "edition": 4400,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Pale Fairy-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Faint Marks"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sami Alpenpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the soft twitch of my whiskers catches a memory ,an echo from the long shadows of my ancestors, who once danced through moonlit glades far from the bustling patches where I now hop. The patches here in Flufflopia aren’t the wild yonders, but they’re enough to keep me curious and wondering. Wearing my slightly rumpled scarf, which the old-timers call a “whisper-loop,” I wander between cafés and quiet gardens, chasing the scent of freshly baked root cakes. It’s funny how the **MegaETH** network hums quietly beneath this city’s life, like a pulse nobody thinks about until a favor, an **ETH** transfer, or a promise glides through it smooth as a breeze.\n\nMost days, being **Sami Alpenpaw** means swapping odd jobs and lending an ear to those tangled in their small dramas, even if it means postponing my own wild daydreams. My soft fur, still a tad tousled from sleep, often mirrors my scattered thoughts. I sometimes wonder if belonging to no tribe makes me a lone leaf drifting, or a free breeze brushing across the wide open fields of Flufflopia. Either way, the city keeps me close, and I love the quiet dance of moments between friends, strangers, and the unbroken thread of stories buzzing beneath us all."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4400
+    }
+  ]
+}

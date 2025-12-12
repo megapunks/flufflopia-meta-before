@@ -1,0 +1,52 @@
+{
+  "name": "Sami Stonecliff",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/43.png",
+  "edition": 43,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sami Stonecliff"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun filters softly through the leaves as I trace the familiar path behind my ears, feeling the slight shuffle of my worn sneakers against the forest floor. Most days I wander aimlessly, untethered to any tribe or title, but there’s a quiet comfort in that freedom. Sometimes it feels like the gray flecks in my eyes hold echoes from long ago, whispers of ancestors who rarely left their burrows, unlike me, Sami Stonecliff, who thrives on discovery. The world around me hums with subtle transactions, like the gentle hum of **MegaETH** stitching together countless small promises, and somehow knowing that lets me relax into whatever the day might bring. My fur may be a little messy and my clothes loose but, as a rabbit with no fixed job, that fits just right with this soft, wandering life I’ve carved out."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 43
+    }
+  ]
+}

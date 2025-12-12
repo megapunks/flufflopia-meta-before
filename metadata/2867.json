@@ -1,0 +1,52 @@
+{
+  "name": "Sasha Stormfield",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2867.png",
+  "edition": 2867,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sasha Stormfield"
+    },
+    {
+      "trait_type": "Story",
+      "value": "This soft shimmer in my white-tipped ears, they say it’s the signature look of a **Flufflopian wanderer**, one who’s never quite settled but never fully lost. When the breeze tousles my whiskers just right, I catch glimpses of my grandpappy hopping through the fields long before the **MegaETH** network hummed quietly beneath our paws. Sometimes I wonder what tales he’d tell about a time when the world didn’t move with the flick of a paw or the blink of an eye. These days, I’m not tied down by any job or tribe, just drifting between gardens and markets, wearing what I like and meeting who I please. My slightly messy fur often gets called “storm-cloud fluff,” a little nod to my name, **Sasha Stormfield**, though my eyes hold that restless glint. It’s funny, carrying a hint of history in my bones but choosing my own path like a leaf riding the currents of the wind."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2867
+    }
+  ]
+}

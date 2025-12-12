@@ -1,0 +1,52 @@
+{
+  "name": "Brook Crosswalk",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1522.png",
+  "edition": 1522,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Rich Kid-PlayBoy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Long Curve"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Brook Crosswalk"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rumble of the bustling market feels oddly comforting today, even if my paws are a little gritty from wandering too long with nowhere solid to rest. My slightly messy fur catches the sunlight just right, making me wonder if anyone notices the small rebellions in my appearance, reminders that I’m not tied down like most rabbits here in **Flufflopia**. Sometimes, I think about how my ancestors used to claim a patch of land to call home, how their lives had rigid boundaries, yet here I drift, preferring the unspoken freedom of no fixed tribe or title. No one expects me to be anything, but sometimes the weight of that floating feeling pulls on me. When I exchange a few fractions of **ETH** through the quiet hum of the **MegaETH** network for a hot carrot tart or an old book on fluffy tails, I feel like I’m stitching threads together ,a patchy kind of belonging that suits me just fine. Being **Brook Crosswalk** means walking all the edges of a place without ever quite settling, and somehow, I’m learning that’s exactly where I want to be."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1522
+    }
+  ]
+}

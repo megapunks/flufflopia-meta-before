@@ -1,0 +1,52 @@
+{
+  "name": "Yori Hilltemple",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4864.png",
+  "edition": 4864,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Starborn-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Yori Hilltemple"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight slipped through the gaps in my slightly messy fur, warming my ears as I watched the soft flutter of leaves outside. Most days, I wander with no particular plan ,that’s part of being **Yori Hilltemple**, no-fixed-job rabbit in this tangled corner of Flufflopia. I’ve always been a little too restless for the simple life my ancestors led, the stories of steady burrow-building echoing in my mind like distant echoes. Sometimes I feel the pull of that calm, steady purpose tugging at me, but freedom tastes sweeter, even if it comes with its own kind of loneliness. My eyes catch the shimmer of a $MEGA exchange flickering quietly on a nearby screen; it’s funny how the **MegaETH** network hums beneath everything here, invisible but everywhere, like a silent river feeding the roots of our small world. Maybe one day I’ll settle down, but for now, the road and the quiet hum of possibility feel just right."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4864
+    }
+  ]
+}

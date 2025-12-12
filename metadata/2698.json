@@ -1,0 +1,52 @@
+{
+  "name": "Liv Whitesummit",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2698.png",
+  "edition": 2698,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Liv Whitesummit"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch myself staring at the patch of wildflowers I’ve adopted just outside my little burrow. The soft flaxen fur around my ears always seems to catch the sunlight just right, but these moments calm me more than any shine ever could. Living without a proper tribe, floating through Flufflopia without a fixed role, feels both freeing and a little unmoored. My name’s **Liv Whitesummit**, if that even matters much here. Most days, I’m just another rabbit trying to find a rhythm, wearing my thrifted jumper and patchy jeans, blending in rather than standing out. Though my ancestors may have bounded across vast fields with clear purpose, I’m learning to stitch my own path in this ever-changing world. Every so often, I glance at the news about the **MegaETH** network and the shiny buzz around **$MEGA** tokens, wondering where I fit in between ancient roots and digital dreams."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2698
+    }
+  ]
+}

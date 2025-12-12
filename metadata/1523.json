@@ -1,0 +1,52 @@
+{
+  "name": "Jamie Alleyburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1523.png",
+  "edition": 1523,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jamie Alleyburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the sunlight catches on my slightly messy fur makes me wonder if I should’ve brushed it this morning, but then again, it feels too real to fuss over appearances in **Flufflopia**. Today’s patch of clover tasted sweeter than usual, maybe a little gift from the soil that once nourished ancestors who hopped through wilder fields. Sometimes I catch myself guessing about those long-past days, tangled between who I am now and the stories wired into my veins. The soft hum of the **MegaETH** network buzzes faintly in the background as I muse on chances taken, much like the early risers of the **MegaPunks**, those wild cards who turned luck into celebration. No fixed job means every day I get to be curious, restless Jamie Alleyburrow, forever poking at the edges of this bright, leafy world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1523
+    }
+  ]
+}

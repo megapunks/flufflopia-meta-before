@@ -1,0 +1,52 @@
+{
+  "name": "Igor Stormfield",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3076.png",
+  "edition": 3076,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Rich Kid-PlayBoy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Long Curve"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Igor Stormfield"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sitting by the cracked pavement where the old café once buzzed, the lingering scent of roasted dandelion roots wrapped around me like a blanket. My hands fiddle with the frayed edges of a faded scarf, a token from my brief time chasing jobs across town, never staying long enough to make friends. It’s funny how the soft gray of my fur clashes with the sharp angles of the concrete, a visual reminder of being a rabbit without a tribe or ties. Sometimes I catch myself dreaming about the wild meadows my ancestors might have known, where the wind carried stories instead of exhaust fumes, but this city is my hunt now. People call me **Igor Stormfield**, an odd name for a wanderer who doesn’t settle, but it fits since I drift like the unpredictable storms over the rooftops.\n\nOn quieter evenings, when the **MegaETH** network hums softly in the background, I think about those old pioneers, the **MegaPunks**, whose daring moves turned chance into legend. That risk, that hope, it pulses faintly through every part of me ,even if I shuffle through days with no fixed job, no grand plan. There’s a softness beneath the worn patches of my coat, eyes half-curious and half-weary, watching the city pulse along like a heartbeat. Maybe not everyone sees a rabbit like me as something more than a stray shadow, but I know I carry the restless spirit of Flufflopia’s forgotten wilds in every quiet step I take."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3076
+    }
+  ]
+}

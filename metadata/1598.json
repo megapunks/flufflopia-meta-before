@@ -1,0 +1,52 @@
+{
+  "name": "Mila Neonwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1598.png",
+  "edition": 1598,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mila Neonwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fingers twitching with a restless energy, I stare out over the busy hive of Flufflopia’s market square, wondering if today’s luck will finally tilt my way. My fur’s a little tousled by the unpredictable breeze that seems to sweep through **Flufflopia** just as I start feeling comfortable, and that swirl of grayish-blue has always reminded me of my uncertain place in this soft jumble of city life. Nobody really pins me down as part of a tribe or a trade, which can be freeing but also heavy sometimes. They call me **Mila Neonwhisker**, a name that sticks because of the curious brightness in my eyes, which outshines most of the dull, tried-and-true traders who pass by. Balancing my casual wanderings with the occasional dive into the cryptic world of the **MegaETH** network feels oddly thrilling, like I’m catching a secret wave beneath all the hustle. I’m not built for long-term plans, but I treasure the patchwork of moments where I feel like a genuine thread in Flufflopia’s vibrant tapestry."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1598
+    }
+  ]
+}

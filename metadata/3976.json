@@ -1,0 +1,52 @@
+{
+  "name": "Echo Starboard",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3976.png",
+  "edition": 3976,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Echo Starboard"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun had barely climbed over the treetops when **Echo Starboard** pulled the worn sleeves of their faded jacket a little tighter. The slight messiness of their fur caught the breeze, reminding them that mornings like this belonged to those with no fixed job but plenty of wandering in their bones. Out here, far from the bustle of **Flufflopia**, there was space to wonder if their ancestors ever chased dreams this restless or just settled where roots took hold. A quick glance at the cracked screen on their pocket device flashed a small balance in **ETH**, enough for a quiet café or maybe a token or two in that curious new system everyone's whispering about called **$MEGA**. Somewhere between the shadows and the light, **Echo** felt the tug of city stories blending with their own soft, undefined path ,half tethered to tomorrow, half lost in the thrill of right now."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3976
+    }
+  ]
+}

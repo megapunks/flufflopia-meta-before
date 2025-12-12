@@ -1,0 +1,52 @@
+{
+  "name": "Alva Stargaze",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2865.png",
+  "edition": 2865,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Alva Stargaze"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the soft twitch of my ears feels like a secret signal no one else notices, a subtle reminder that even though I roam without a fixed home in **Flufflopia**, I carry a little piece of every place I’ve ever hopped through. My fur isn’t perfect; it’s got that slightly messy look from mornings spent tangled in wildflowers or rolling down grassy slopes, but it suits me just fine. I’ve never claimed a tribe or a steady job, which means the days drift with a kind of gentle freedom, even if that freedom sometimes feels like a soft puzzle I haven’t quite solved. I’m **Alva Stargaze**, and while I wander, I keep an eye on the shimmering threads connecting our world ,just yesterday, I peeked at something on the **MegaETH** network, curious how the digital hum of that realm mixes with the quiet rustle of the real. It’s strange sometimes, this blend of traditional footprints and those electric footprints yet to be fully traced. Yet, beneath it all, there’s a hope I’m chasing, a quiet promise whispered through the leaves that maybe one day, I’ll find a rhythm that feels like exactly where I belong."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2865
+    }
+  ]
+}

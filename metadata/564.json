@@ -1,0 +1,52 @@
+{
+  "name": "Nanuq Driftleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/564.png",
+  "edition": 564,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Tiger's Eye- Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Punk Angle"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nanuq Driftleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds draped low over the mossy banks as I dug my paws into the soft earth, the chill of the morning reminding me why I never quite settled. The shifting shadows felt like a quiet echo of my restless thoughts, tangled up with whispered legends of the **Driftleaf** ancestors who once roamed wider fields beyond my reach now. My neatly cropped ears and fur, stitched with tiny snippets of silver, earned me the nickname “**Silver-thread Wanderer**” among the few friends who still know my story here in **Flufflopia**. People say my gaze has the softness of fresh dirt, but those deep russet eyes carry the crackle of hidden embers ,a restless surprise for anyone who thinks I'm just a dreamy drifter without a job. Sometimes, between errands that run through the quiet art market or when I scroll through new postings about **$MEGA** treasures tucked away on the **MegaETH** network, I catch that pull to wander again, wondering if the tales of my bloodline’s long-lost homes are just stories or a call waiting to be answered."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 564
+    }
+  ]
+}

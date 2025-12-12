@@ -1,0 +1,52 @@
+{
+  "name": "Jamal Sunwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1006.png",
+  "edition": 1006,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jamal Sunwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the sunlight filters through the soft tufts of fur around my ears always makes me feel grounded, even when everything else feels like it’s spinning. I could be chasing down one of those shiny **MegaPunks** on the open market or simply trying to find a quiet corner to sketch what the world looks like through my slightly goofy, earnest eyes. There’s a bit of a wanderer in me ,maybe it’s from the faint history whispered among my distant relatives ,but for now, I’m just **Jamal Sunwhisker**, a rabbit without a fixed job, making sense of things one small hop at a time. Some days the weight of not belonging anywhere feels heavy, but I carry it lightly in my heart, helped along by the buzzing hum of the **MegaETH** network humming softly on my pocket device, a small reminder that if nothing else, the world’s wired in ways I’m still trying to figure out."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1006
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Eirik Driftleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2497.png",
+  "edition": 2497,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Eirik Driftleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Cold dew tickles the tips of my fur just before dawn, while my eyes, the shade folks call “emerald from the Misty Glades,” catch the faint shimmer of the **MegaETH** network blinking somewhere in the distance. I trace the soft patterns of the long, tangled leaves draped over my shoulders ,a loose cloak not quite fitting someone without a tribe like me, **Eirik Driftleaf**, roaming Flufflopia’s wild edges. Everyone back home says you can tell a wanderer by the way their fur ruffles against the whispering winds and how their gaze constantly strays toward stories told out loud in flickers of light above the forest boughs. Sometimes, I feel the pull of the old roots clawing at me, a quiet echo of a lineage I never met. Still, my feet keep leading where no paths are scribbled, chasing small chances and the rustle of hidden coins ,maybe even a forgotten $MEGA token tucked beneath the moss ,because in Flufflopia, wandering without a map feels like the closest thing to belonging I’ll find."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2497
+    }
+  ]
+}

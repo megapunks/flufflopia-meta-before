@@ -1,0 +1,52 @@
+{
+  "name": "Haruto Metropaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4575.png",
+  "edition": 4575,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Gothic Girl - Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Arch"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Haruto Metropaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Nose twitching, I stared down at the tangled mess of wires that nobody else seemed to notice beneath the city’s old wooden floorboards. Daydreaming helped keep the cold away better than my patchy sweater ever could, though the city lights outside flickered just like my thoughts ,bright moments tangled with doubt. Being **Haruto Metropaw** with no fixed path gave me room to explore when others stuck to tradition, but sometimes my slightly messy fur and worn shoes made me feel like I’d never quite fit in. Still, this quiet corner of **Flufflopia** always whispered stories of ancestors who might have chased shadows and dreams just like me. Out here, a small nod on the **MegaETH** network was sometimes all it took for someone to believe in that sliver of hope, like a soft tap on the shoulder from the past saying, keep going."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4575
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Leela Moonpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/210.png",
+  "edition": 210,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Rich Kid-PlayBoy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Long Curve"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Leela Moonpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of leaves against my fur is the only sound as I twitch my nose, pondering if today’s outfit really suits the mood. My slightly messy white fur never quite sits right, especially around my cheeks, but that’s part of the charm in a place like **Flufflopia**. Sometimes I wonder if my ancestors, who were said to roam faraway fields beyond the city lights, had this much trouble picking just the right shade of green to wear while hopping through the day. Now, most things in town hum quietly on the **MegaETH** network, even the little favors I trade for a few fractions of $MEGA ,it’s become the unseen rhythm of my casual hustle. Leela Moonpaw, unanchored with no fixed job, but always chasing the gentle pulse of possibility right under this fluffy, ever-tangled coat."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 210
+    }
+  ]
+}

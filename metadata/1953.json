@@ -1,0 +1,52 @@
+{
+  "name": "Camille Garnier",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1953.png",
+  "edition": 1953,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Voidrunner-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Camille Garnier"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The worn edges of my faded jean jacket always remind me of the long walks through quiet meadows when I was younger, back before I settled into a rhythm in **Flufflopia**. There’s something about the soft scent of lavender in the air and the way the sun hits the tops of the trees that pulls me out of my haze, even when all I want is to hide beneath my oversized hood. It’s curious, this feeling of almost belonging but never quite answering the question of where I came from. Some days, I wonder if those distant memories of my ancestors are just ghosts or if they quietly nudge my paws as I chase simple dreams. Everyone in **Flufflopia** knows the **MegaETH** network keeps the city’s heartbeat steady; it’s like a silent guardian I barely notice but feel grateful for whenever I trade a few fractions of $MEGA to buy a late-night snack. I’m just Camille Garnier, a soft soul drifting without a fixed job, trying to sniff out a purpose in all this fluff."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1953
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Robin Meadowstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3983.png",
+  "edition": 3983,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Cappuccino-Playboy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Blocky Short"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Meadowstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Feeling the soft tug of the breeze through my slightly messy fur, I let my fingers trace the worn edges of the scarf I always carry. It’s a simple thing, but in **Flufflopia**, where tradition gently touches everything, that scarf holds the whispers of my grandparents’ stories ,tales from a time when rabbits like me were part of a tribe, though now I wander on my own. I never had a fixed job; I'm more of a wanderer, a listener. Today, though, the little screen in my pocket buzzed  , something about the **$MEGA** token gaining traction on **MegaETH**. Tech runs the world like the old winds shaped the land before, but I find my rhythm in the quiet moments between all those digital noises. Sometimes it’s a strange balance, feeling connected to past and future without belonging fully to either, but oddly, I like it that way."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3983
+    }
+  ]
+}

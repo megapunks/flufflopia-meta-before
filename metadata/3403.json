@@ -1,0 +1,52 @@
+{
+  "name": "Misha Riverice",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3403.png",
+  "edition": 3403,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Misha Riverice"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds drift lazily over the fields where I once chased the wind without a care, though now my thoughts circle tighter than my worn, soft ears. The world of **Flufflopia** has a curious way of twisting old roots with new soil, especially for a wanderer like **Misha Riverice**, no tribe to tether me but an invisible thread pulling me toward something more. My faded green eyes catch the glint of the sun against the cracked leather of my jacket, the one my ancestors might call \"Whisperclaw’s legacy,\" a small nod to those who once read the stars for our people. Some days I wonder if the stories I carry are meant to guide me or simply remind me that belonging is a quiet ache inside. When I dive into the pulse of the **MegaETH** network, watching tokens flicker like scattered fireflies, it’s a strange comfort ,something ephemeral, like a dream woven into the circuits of this world, just as my past weaves itself softly into my steps."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3403
+    }
+  ]
+}

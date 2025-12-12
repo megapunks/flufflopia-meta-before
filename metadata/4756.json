@@ -1,0 +1,52 @@
+{
+  "name": "Robin Valleyflop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4756.png",
+  "edition": 4756,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Valleyflop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft jingle of the small bell on my collar always reminds me I'm a long way from my ancestors who hopped freely under open skies, but here in **Flufflopia**, a rabbit without a tribe is still a rabbit with stories to tell. My fur is a little tousled this morning, and my amber eyes catch the light from the digital market board buzzing quietly in the corner ,a tiny nod to the pulse of **MegaETH** beneath the city's surface. Wandering through crowds, answering odd jobs, and chasing curious crumbs of hope feel simpler lately, even on days when I’m unsure what’s next without a fixed path. It’s the small kindnesses in bits of **ETH**, the subtle handshake of a shared moment, that remind me we’re all stitched together in this patchwork life, different yet connected in ways my wandering heart finds oddly comforting."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4756
+    }
+  ]
+}

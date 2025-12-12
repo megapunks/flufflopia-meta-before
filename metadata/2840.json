@@ -1,0 +1,52 @@
+{
+  "name": "Anja Foxridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2840.png",
+  "edition": 2840,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Anja Foxridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft weight of my slightly messy fur brushing against the cool breeze always grounds me when the world feels too big. Somehow, being **Anja Foxridge** without a fixed job in this sprawling place makes every small choice a quiet rebellion. I wander with no tribe to bind me, but in the way I tilt my head or squint under these unremarkable clothes, there’s history woven through my veins, whispered by ancestors who played with chance before it shaped the **MegaETH** network we track today. Sometimes I catch myself dreaming about the bold moves of the **MegaPunks**, those playful legends lighting ways for folks like me, even if my day ends just with a casual hop past market stalls and a warm twitch of my nose. It’s a simple life laced with quiet hope, and I like to think my wandering spirit adds a little spark wherever I go."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2840
+    }
+  ]
+}

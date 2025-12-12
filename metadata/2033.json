@@ -1,0 +1,52 @@
+{
+  "name": "Kaia Moonflake",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2033.png",
+  "edition": 2033,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kaia Moonflake"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Watching the soft ripple of silver moonlight on the pond, I couldn’t help but feel a little untethered ,like the gentle sway of my loose fur whenever the night breeze catches it just right. Some nights, being **Kaia Moonflake** feels like living between two worlds: one foot in the quiet glow of Flufflopia’s woodland edges, the other tapping into the pulse of the **MegaETH** network that hums invisibly beneath everyday life. I don’t have a fixed job or label yet, which sometimes worries me, but also lets me explore mysteries others might overlook. It’s strange, knowing my ancestors might have thrived in tightly knit warren clans when I prefer wandering with no defined tribe, weaving my own way with curious eyes and a heart that treasures small, shimmering freedoms."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2033
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Ren Frosttail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/865.png",
+  "edition": 865,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Tiger's Eye- Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Punk Angle"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ren Frosttail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The rough fraying at the edge of my simple coat is a quiet reminder that no matter how far I wander, some things stay the same ,like the weight of those soft shadows under my eyes after a long night watching the skies above **Flufflopia**. Sometimes I imagine the ancient ears who once roamed here, making these fields home long before me; their tales seem to hum in the breeze even if I never quite fit the mold they left behind. I’m **Ren Frosttail**, roaming without a fixed job or defined path, just chasing the unpredictable spin of fortune. It’s funny how life feels a bit like those legendary spins the **MegaPunks** used to talk about, full of risk but brimming with possibility, no matter how fuzzy the outcome. The strange silver shimmer in my fur might fool someone into thinking I’m polished; really, I’m just figuring out how to hop forward, one uncertain step at a time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 865
+    }
+  ]
+}

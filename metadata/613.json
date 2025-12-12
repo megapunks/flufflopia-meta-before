@@ -1,0 +1,52 @@
+{
+  "name": "Kiran Bazaarwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/613.png",
+  "edition": 613,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kiran Bazaarwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft weight of the early twilight pressed against my fur as I nibbled on a patch of clover, trying to ignore how the gentle breeze teased my slightly messy whiskers. Every now and then, I catch a glimpse of my reflection in a puddle near the berry bushes, reminding me that I’m just **Kiran Bazaarwhisker**, no fixed tribe or title to lean on ,just a wanderer shaped by the wild flow of **Flufflopia’s** endless meadows. Sometimes I wonder if my ancestors, those quiet keepers of the old trails, would be proud or puzzled by how I drift between gatherings and quick jobs, chasing moments rather than roots. There’s a twitch of uncertainty beneath the ease, a longing to belong somewhere more certain, but then I think about the gentle hum of the **MegaETH** network softly lighting up my tiny pocket device, and I smile knowing even the wildest paths have their maps now."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 613
+    }
+  ]
+}

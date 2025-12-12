@@ -1,0 +1,52 @@
+{
+  "name": "Hanna Seegras",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/67.png",
+  "edition": 67,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Starborn-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Manga Girl"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Hanna Seegras"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight trickled through the leaves, casting dappled patches on my slightly messy fur as I curled up in a quiet nook. It’s funny how people around **Flufflopia** expect me, Hanna Seegras, to have everything figured out even when I bounce between jobs like a restless breeze. Sometimes that uncertain blur teases me, that nagging feeling I don’t quite belong anywhere, though I don’t come from any tribe or tradition that would anchor me. Yet, there’s a strange comfort in knowing the **MegaETH** network quietly logs my little trades and favors, like a gentle backbone that remembers when I forget myself. Today, in my worn jacket with a tiny tear just above the pocket, I felt that tender balance  , part lost, part free  , a reflection of who I am, floating softly but surely in this buzzing world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 67
+    }
+  ]
+}

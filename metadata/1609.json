@@ -1,0 +1,52 @@
+{
+  "name": "Logan Riverview",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1609.png",
+  "edition": 1609,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Logan Riverview"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight slips through my slightly messy fur, warming the edges of the well-worn collar that’s been my little good-luck charm since childhood, a soft reminder of forgotten corners in **Flufflopia** where ancestors once danced beneath moonlit boughs. They say a patch of fur that looks like spilled chalk means dreamer, and maybe that’s true ,I wander without a fixed path, pockets rarely heavy with more than a few fractions of $MEGA from a quick favor or two. Some nights I listen to old tales of the **MegaPunks**, those daring rabbits who reshaped our gentle world with a wink and a wild card. It’s strange, balancing the weight of dreams against the softness of now, especially when every so often I catch the faint hum of the **MegaETH** network threading through market whispers, reminding me that even in uncertainty, the world keeps scoring quiet victories just beneath the surface."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1609
+    }
+  ]
+}

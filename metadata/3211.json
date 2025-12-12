@@ -1,0 +1,52 @@
+{
+  "name": "Jannik Weidenfell",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3211.png",
+  "edition": 3211,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jannik Weidenfell"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft tug of the morning breeze ruffled my slightly messy fur as I traced the familiar scent trails near the old willow, a corner where dreams sometimes felt close enough to catch. Being **Jannik Weidenfell** means I rarely stay in one place long enough to call it home, drifting through days without a fixed job but never without the urge to explore Flufflopia’s quiet corners and lively whispers. Those moss-green eyes I inherited from stories told by my grandparents caught a glint of gold in the early light, reminding me that even without a tribe, I carry a thread of something old and steady. Sometimes I wonder if the legends of the **MegaPunks** ,those bold players who spun luck into community magic ,live a little inside me, sending sparks along this wandering path fueled by nothing but hope and a few coins in $MEGA saved for the unexpected."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3211
+    }
+  ]
+}

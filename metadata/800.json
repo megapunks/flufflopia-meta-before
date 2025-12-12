@@ -1,0 +1,52 @@
+{
+  "name": "Noor Sphinxear",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/800.png",
+  "edition": 800,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Noor Sphinxear"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes, when the afternoon sun hits just right, I catch the light in my soft, slightly messy fur and think about how different life feels without a fixed role or tribe to call home. Moving through the gentle hustle of **Flufflopia**, I’m just **Noor Sphinxear**, a rabbit with no map but plenty of curiosity. The quiet hum of the **MegaETH** network threads through everyday chatter, a reminder that even in this patchwork world, there’s a silent ledger keeping track of truths and stories we’ll never forget. I wear my hazel eyes like open windows, a little cautious but always warm, and sometimes I wonder if my ancestors would recognize the life I lead ,one small, soft step at a time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 800
+    }
+  ]
+}

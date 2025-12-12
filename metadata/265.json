@@ -1,0 +1,52 @@
+{
+  "name": "Orion Radiantcore",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/265.png",
+  "edition": 265,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Orion Radiantcore"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun barely creeps through the shuffled leaves as I fiddle with the frayed cuffs of my old jacket, wondering why the new digital world feels heavier than the last patch of soft earth I knew. Everyone says the **$MEGA** token will change things for rabbits like me, roaming between coding gigs and quiet moments, but the clamor of the **MegaETH** network doesn’t drown out the echoes of simpler days or the way my slightly worn fur still catches the remnants of dust from forgotten trails. Sometimes I catch my reflection in a puddle and realize my eyes, a soft shade of hazel, hold the same restless spark that once urged my ancestors to chase the open sky. It’s strange living untethered, a rabbit without a tribe, bouncing between dreams and scripts, but here in the randomness, **Orion Radiantcore** finds a small kind of freedom ,one pixelated path at a time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 265
+    }
+  ]
+}

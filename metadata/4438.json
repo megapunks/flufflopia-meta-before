@@ -1,0 +1,52 @@
+{
+  "name": "Yuki Metropaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4438.png",
+  "edition": 4438,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Yuki Metropaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of my slightly messy white fur feels like a quiet rebellion against the polished streets of **Flufflopia** where I wander without a fixed path or purpose. Sometimes I catch my reflection in shop windows ,the faint hint of pink in my eyes like a secret passed down through generations who dreamed bigger than just hopping from one carrot patch to the next. The city hums with the invisible pulse of **MegaETH**, and even though I’m not part of any tribe or guild, I feel its rhythm beneath my paws, like a faint heartbeat that keeps us all connected. People say I drift too much, a rabbit with no proper role, but I like to think I’m just waiting for the right moment to hop into something real, something that feels like it’s mine. Maybe even something the legendary **MegaPunks** would tip their hats at, if they passed by. For now, I’m just Yuki Metropaw ,a soft shadow weaving between the bright lights, chasing small sparks of belonging."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4438
+    }
+  ]
+}

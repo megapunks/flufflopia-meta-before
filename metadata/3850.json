@@ -1,0 +1,52 @@
+{
+  "name": "Liang Harborwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3850.png",
+  "edition": 3850,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Liang Harborwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The wind tussles my slightly messy fur as I sit by the edge of the field watching clouds drift lazily above **Flufflopia**. Sometimes, my mind wanders back to where my ancestors might have hopped, though I’ve never felt I truly belonged to any single tribe. I wear a simple vest patched from hand-me-downs, stained here and there from days spent exploring or trading small favors around town. There’s a quiet satisfaction in not having a fixed job, even if it means scrambling for **ETH** here and there to keep the basics. My amber eyes catch the shimmer of a nearby screen marking transactions on the **MegaETH** network; the world of cryptocoins buzzes around me, but the grass beneath my paws feels more real. Sometimes I wonder if this restless freedom I cling to masks a deeper question I don’t want to answer yet, but for now, the breeze and endless possibilities are enough."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3850
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Noor Crescenttail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/716.png",
+  "edition": 716,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Cappuccino-Playboy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Blocky Short"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Noor Crescenttail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight flickers through the leaves, catching on the tuft of silvery fur at the tip of my tail, the one the old rabbits call “moonlight’s whisper.” Sometimes I wonder if that gentle shimmer holds some secret from my ancestors, but right now I’m tangled up in simpler worries ,the soft hum of the **MegaETH** network at my paws, reminding me I owe a little ETH to fix the cracked screen of my holo-pad. Life here in **Flufflopia** feels like a thread in a sprawling, unfinished tapestry. Without a fixed job, I drift through days wrapped in uncertainty, drifting like dandelion fluff caught in a gentle breeze. Yet, beneath this gentle unease is a spark of resolve; even without a title or tribe, I am **Noor Crescenttail** ,a quiet wanderer who’s learning that sometimes the brightest glow comes from unsure steps taken bravely."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 716
+    }
+  ]
+}

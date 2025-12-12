@@ -1,0 +1,52 @@
+{
+  "name": "Leela Saffronleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/236.png",
+  "edition": 236,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Marinie Quinn- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Joker"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Leela Saffronleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight slips through the tangled green leaves, dappling the soft pastel fur along my ears and shoulders. Everyone in **Flufflopia** calls this the “amber whisper” glow, and it always makes me feel like I’m part of some old tale spun by the wandering storytellers who once roamed our fields. My name’s **Leela Saffronleaf**, and I’m still figuring out this no-fixed-job life, drifting between quiet moments with my sketchbook and the bustling hum of the market stalls below. Sometimes it feels like I’m caught between the calm of ancient roots and the shiny neon flicker of the digital realm ,the faint hum of the **MegaETH** network pulses just beneath my paws, reminding me that even in this soft world, the future is wired into our footsteps. There’s a certain lightness in the way my whiskers twitch when I think of all the places I might wander next, but a tender tug at my heart whispers I can’t fully leave this place behind."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 236
+    }
+  ]
+}

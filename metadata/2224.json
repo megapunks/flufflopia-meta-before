@@ -1,0 +1,52 @@
+{
+  "name": "Coralie Lapointe",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2224.png",
+  "edition": 2224,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Coralie Lapointe"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filters through the eucalyptus leaves, catching the soft tousle of my fur and setting my mismatched eyes to glint like tiny gems. They call me **\"Patchpaw\"** around here, a nickname earned from chasing down a sneaky field mouse through the city’s overgrown alleys. Life in **Flufflopia** isn’t about having a fixed job or a tidy story to tell, though sometimes I catch myself wondering what the old burrows of my ancestors might have looked like beneath the streets. My days float between spontaneous quests and quiet moments spent watching the spinning cycles of the **MegaETH** network ,there’s something fascinating in watching a digital pulse so different from my own heartbeat. Even without a tribe to anchor me, there’s a gentle comfort in the rhythm of this place, the way the city hums quietly like a secret just begging to be explored."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2224
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Leif Glacierstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2794.png",
+  "edition": 2794,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Leif Glacierstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The weight of my oversized boots felt heavier today, like they were trying to ground me to the cold, rocky paths of **Flufflopia** more than usual. I ran a paw through my fur, still a bit tousled from last night’s restless sleep, trying to shake off a strange mix of nostalgia and uncertainty. Being **Leif Glacierstep**, known for wandering without a fixed job or tribe, means I’m constantly chasing something I can't quite name ,maybe a hint of where my ancestors once thrived or simply a place to call home. I’ve never been good at sitting still, especially when the distant hum of the **MegaETH** network is calling out in the city, a reminder that the world keeps spinning and evolving beyond my restless paws. It’s a funny life, feeling like you belong to nowhere and everywhere at once, but I guess that’s what makes each day worth the walk."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2794
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Eira Frosttail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/991.png",
+  "edition": 991,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Gothic Girl - Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Arch"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Eira Frosttail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds drift low over the soft hills where the whispers of my ancestors seem to hum with every breeze. The pale sweep of my fur blends easily into the twilight, earning me the quiet nickname **Eira Frosttail**, \"the dawn ghost\" among the scattered folk of **Flufflopia**. Today, hopping lightly through the wild carrot fields that ring the old settlement, I felt the old tug ,whether from the roots in my paws or the threads of past lives stitched invisibly across the land. I’m no tribal warrior or keeper of ancient scrolls, just a wanderer piecing together moments for my own curious heart, but the old tales always hover in my mind like a gentle frost. Even as trade and chatter hum softly on the **MegaETH** network nearby, turning grains and paintings into whispers of $MEGA, I’m tied to the rhythm of softer things: the hum of twilight, a cool breeze weaving through tangled fur, and the silent promise of something tomorrow might bring."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 991
+    }
+  ]
+}

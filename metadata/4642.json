@@ -1,0 +1,52 @@
+{
+  "name": "Echo Dockstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4642.png",
+  "edition": 4642,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Echo Dockstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Pulling my worn jacket tighter around my neck, I watched the sun catch the slight fluff of my fur, making it almost glow. In **Flufflopia**, everyone seems obsessed with shining coins or flashy tokens yet here I am, **Echo Dockstep**, hopping between quiet moments and restless dreams. I’m not tied to any tribe or fancy title, just a rabbit trying to find meaning in this ever-buzzing world. Some days it feels like every twitch of my whiskers is a code on the **MegaETH** network, a tiny secret dance that could lead to something bigger, though mostly I’m still figuring out whether I want to chase coins like **$MEGA** or simply enjoy the wind in my ears and the promise of new paths.\n\nThere’s a softness I like to carry, a kind of undefined hum that makes me hesitate before making big moves. Sometimes I wonder if I’m holding onto fragments of an old life, passed down in stories from long before this city sparked to life, or if I’m just a stray reflection caught between what I was and what’s still yet to come. My slightly messy fur feels like a quiet rebellion, an outward sign that I don’t need to fit any mold. Maybe that’s the real magic in being **Echo Dockstep** ,finding a way to listen to my own rhythm even when all eyes seem fixed on flashing lights and the next big jump."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4642
+    }
+  ]
+}

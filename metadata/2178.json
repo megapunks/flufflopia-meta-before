@@ -1,0 +1,52 @@
+{
+  "name": "Sacha Lerose",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2178.png",
+  "edition": 2178,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sacha Lerose"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That quiet moment before the soft sun sinks past the wild hedgerows always makes me wonder where my roots really lie. Barely tied-back bangs and a trusty, worn jacket make no promises about where I’m going, just that I’m ready to wander. Sometimes it feels like the world expects me to pick a tribe or hold a job steady, but drifting suits me fine. As **Sacha Lerose**, I’m not bound by labels, which is both freeing and a little lonely when the whispers of ancestors brush through the trees behind me. Around here, the gentle buzz of the **MegaETH** network threads through daily life, payments and favors sliding softly like a breeze nobody notices but everyone relies on. It’s strange to think past lives might have marched in tighter formations while I’m content skimming the surface, but maybe some paths take longer to carve. For now, it’s enough to explore and breathe, feeling the pulse of this world in every hop and pause."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2178
+    }
+  ]
+}

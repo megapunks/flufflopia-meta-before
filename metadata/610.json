@@ -1,0 +1,52 @@
+{
+  "name": "Sahil Riverjump",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/610.png",
+  "edition": 610,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sahil Riverjump"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of grass underfoot and the quick tap of my paws always pull me back to the same restless itch inside. Sometimes the world feels bigger than the cramped corners where I find my nibbles, like there's a whisper from long ago calling me to leap further. **Sahil Riverjump** isn’t just a name; it’s a promise I chase every day here in Flufflopia ,its endless fields and hidden hollows painting the backdrop of my quiet, uncertain dance. My fur might look a little unruly, that “wildwood tangle” the elders say shows a spirit tangled between roots and sky, but the sparkle in my eyes holds the same soft glow of those legendary dreamers who came before me. I’ve no fixed job, just the rhythm of the breeze and the pulse of **MegaETH** weaving through market chatter and gentle trades, reminding me that some parts of the world never forget a name, even if I sometimes forget where I'm heading."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 610
+    }
+  ]
+}

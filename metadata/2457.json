@@ -1,0 +1,52 @@
+{
+  "name": "Robin Evergreen",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2457.png",
+  "edition": 2457,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "ROUGE Lady- Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Warm Sharp Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Evergreen"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes when the sun spills golden light through the last leaves of autumn, I catch my reflection in a still pond and wonder how much of **Robin Evergreen** is just a scatter of old roots ,and how much is something new, something I’m still figuring out. My fur has this soft, untamed messiness that feels like a quiet rebellion against the tidy burrows of my ancestors, the distant whispers of a life I never lived but sometimes hear in my dreams. Wandering without a fixed path, I float through the meadows of Flufflopia, sometimes pawing at the idea of a steady role, yet drawn instead to the uncharted edges of this world. A few local friends joke I’m part historian, part wanderer, and part something inexplicably tied to the subtle hum of the **MegaETH** network, though who really understands those whispers? For me, it’s about moments like this, feeling both rooted and adrift, finding home in the quiet heartbeat of Flufflopia itself."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2457
+    }
+  ]
+}

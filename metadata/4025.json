@@ -1,0 +1,52 @@
+{
+  "name": "Beta Astropad",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4025.png",
+  "edition": 4025,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Beta Astropad"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The breeze tangled softly through my slightly messy fur as I scurried past worn-out crates, clutching a small bundle of wild carrots, thinking how odd it was to feel so untethered. Without a fixed job or a tribe, life in **Flufflopia** had become a fluid blur, a dance between moments where I felt rooted and others where I drifted like a feather in the wind. I catch my reflection in a spotless pond ,a pair of bright eyes blinking back, tired but hopeful, a silent reminder that somewhere deep down, I’m still Beta Astropad, a soul slowly learning to embrace the quiet balance between belonging and freedom. Sometimes I joke with myself about how even the little donations I get in **ETH** through the **MegaETH** network feel like tiny, digital pats on the back, gentle affirmations that I’m seen, even if my place isn’t nailed down just yet."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4025
+    }
+  ]
+}

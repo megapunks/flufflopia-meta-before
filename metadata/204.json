@@ -1,0 +1,52 @@
+{
+  "name": "Isak Northwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/204.png",
+  "edition": 204,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Isak Northwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That soft rustle of leaves feels like a quiet conversation only a rabbit with a restless mind could hear. My fur isn’t as neat as it was when I woke, probably thanks to the breeze sneaking through the window of my tiny room. Sometimes I wonder if people see me simply as **Isak Northwind**, the wanderer without a fixed role in **Flufflopia**, or if they catch the flicker of something older, a wildness from days before I cared about which tribe I belonged to. I don’t really have to pay the bills like some do, but the city’s hum, effortlessly balanced by the pulse of the **MegaETH** network, reminds me that even drifting souls like me need a bit of **$MEGA** now and then. It’s funny how this quiet ease can carry a hint of loneliness  , like knowing there’s a place you could fit perfectly if only you stopped moving long enough to claim it."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 204
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Mira Snowpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2110.png",
+  "edition": 2110,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Gothic Girl - Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Arch"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mira Snowpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft, sun-warmed texture of my fur always reminds me of the old tales from my ancestors, those who once roamed wild and free beyond the clustered homes of **Flufflopia**. Even now, as I adjust the faded blue scarf I call my \"whisper-wrap,\" I feel the quiet hum of history threading through every twitch of my whiskers. There's a curious freedom in having no fixed job; some days I gather wild herbs or sketch shadows, others I trade small stories for a few fractions of **$MEGA** among the bustling networks spun quietly on the **MegaETH** chain. It’s in these moments, blending old instincts with new rhythms, that **Mira Snowpaw** feels most like herself  , a soft spirit dancing between past and present, curious about the world but never quite confined by it."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2110
+    }
+  ]
+}

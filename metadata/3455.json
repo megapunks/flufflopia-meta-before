@@ -1,0 +1,52 @@
+{
+  "name": "Yi Dragonstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3455.png",
+  "edition": 3455,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Yi Dragonstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the light catches my fur in the morning, a little too long at the tips, makes me wonder if I should finally get around to trimming it. Out here, living with no permanent job in the loose rhythms of **Flufflopia**, it’s easy to let things slide. I’m **Yi Dragonstep**, just a rabbit with a curious glint in my eyes and a tendency to overthink every small choice. Sometimes I catch myself wanting that steady anchor, maybe a tribe or a place to truly belong, but the pull of wandering keeps me chasing shadows instead. The other day, I found myself staring at my worn scarf, the one with faint patterns inherited from old tales told about my ancestors ,part of me wants to honor those routes, but I’m still figuring out the dance with the present. Even when I get a rare tip or trade in **ETH** or $MEGA tokens, it's the freedom of unpredictability that pulls my paws forward, not the numbers."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3455
+    }
+  ]
+}

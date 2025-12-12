@@ -1,0 +1,52 @@
+{
+  "name": "Lina Sandpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/665.png",
+  "edition": 665,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Voidrunner-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lina Sandpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The rough edges of my favorite old jacket tug at the wind as I hop through the morning dew, eyes sharper than usual today, the dark flecks catching every glint of sunlight. Being **Lina Sandpaw**, a rabbit with no fixed tribe, means waking up to a world that never quite settles. Sometimes I envy those tied down, the ones with neat burrows or steady jobs, but there’s a curious freedom in my scattered days. Trading small favors and rare finds around the outskirts of **Flufflopia**, I catch whispers of the old legends my ancestors once lived by, though frankly, I’m more curious about whether I’ll ever snag a lucky drop on the **MegaETH** network or maybe even earn enough **$MEGA** tokens to try that fancy carrot patch lease. It’s a soft thrill, the idea that the future’s wide open, even if my thoughts keep looping back to a place I barely understand yet can’t quite leave behind."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 665
+    }
+  ]
+}

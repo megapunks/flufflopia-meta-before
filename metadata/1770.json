@@ -1,0 +1,52 @@
+{
+  "name": "Hugo Lerose",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1770.png",
+  "edition": 1770,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Hugo Lerose"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Crunching through the soggy leaves, I tug at the edges of my worn jacket, trying to ignore how patchy my fur looks in this dim light. Sometimes it feels like the city around me weighs heavier than these dull skies ,**Flufflopia** has this weird pressure, like everyone’s chasing after some bright new token or the latest twist on the **MegaETH** network while I’m just trying to figure out where I fit. Nobody expects much from a rabbit without a fixed job, but I like to think I’m more than that, even if my own reflection looks like yesterday’s worries stitched around tired eyes. Somewhere in there, past the fuzz and the hustle, maybe those old whispers of my family’s past really do have something to say; it’s just not clear enough yet to know if I’ll listen or keep walking forward, with my head down but ears twitching for the next chance."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1770
+    }
+  ]
+}

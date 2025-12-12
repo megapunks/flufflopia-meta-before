@@ -1,0 +1,52 @@
+{
+  "name": "Rowan Blockhopper",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1489.png",
+  "edition": 1489,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rowan Blockhopper"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The tail of my jacket flaps just a bit in the breeze, catching the late sun as I pad through the tall grasses outside the edge of **Flufflopia**. I’m chasing memories more than carrots today, trying to remember if the old stories about my ancestors really meant they hopped between worlds or if it was just a way to explain why we never quite settled. Sometimes the softness of my fur catches a stray leaf, grounding me back to now instead of then. Living without a set tribe means I’m a bit of a wanderer ,sometimes a courier, sometimes a berry picker, always feeling the pull of both belonging everywhere and nowhere at once. The flicker of a squirrel in the distance reminds me no one here really stays put for long, not even the trees. Somewhere between these roams, I’ve learned to keep a few $MEGA tokens tucked away, just for fun, as if hoarding stories and coins could both save me in an unpredictable world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1489
+    }
+  ]
+}

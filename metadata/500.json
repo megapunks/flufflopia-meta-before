@@ -1,0 +1,52 @@
+{
+  "name": "Savita Moonpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/500.png",
+  "edition": 500,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Winter's Tale-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dream Lady"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Classic Edge"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Savita Moonpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun slipped behind the soft hills as I ran through the tall grass, my fur catching the last golden rays just right to show off the faint scorch marks from my last adventure. Being **Savita Moonpaw**, with no tribe to call home, means the world is a bit wide and wild for me. I guess that’s why I wander so much, chasing stories and dreams, sometimes wondering if the legends of my ancestors ever felt this restless. The echo of their footsteps in the soil makes me feel connected even though I build my days differently ,without the weight of belonging but with the thrill of choice. It’s strange, this mix of freedom and loneliness, but I wouldn’t trade being a free spirit hopping untamed through the fields of **Flufflopia** for anything.\n\nSometimes I catch myself staring at my worn leather satchel, fingers twitching to check the latest **$MEGA** token balance I somehow picked up during a market visit. It’s funny how the world changes while some things stay the same ,like the hunger for connection or the need to prove I’m more than just a stray with slightly messy fur and ocean-blue eyes that always seem to see just a little further. The city calls it hustle, but for me, it’s just living ,feeling the pulse of something bigger, even if I’m just a small hop away from home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 500
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Ruby Alleyburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1656.png",
+  "edition": 1656,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Pale Fairy-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Faint Marks"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ruby Alleyburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Could feel the soft rumble of my own paws digging into the earth, digging for that first sweet root of the day, the one that feels like a little victory. The sun was just stretching its fingers over the hill when I caught my reflection ,slightly messy fur and these eyes that probably inherited some wild spirit from long-ago burrowers, even if no one talked about tribes around here anymore. Out here in Flufflopia, you make your own path, no fixed role to lean on, though sometimes that freedom pulls at me, like a whisper saying I should settle or stand for something. I’m **Ruby Alleyburrow**, chasing the quiet pulse of the wild while keeping an eye on the shimmer of new things, like catching wind of the **MegaETH** network, wondering if my next venture should be digital or just digging deeper in real dirt. Life’s a balance, and maybe that’s the kind of hustle a soft soul like me needs."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1656
+    }
+  ]
+}

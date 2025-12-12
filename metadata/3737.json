@@ -1,0 +1,52 @@
+{
+  "name": "Lian Wallhop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3737.png",
+  "edition": 3737,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kira Kira- Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Manga Girl"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lian Wallhop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft tug of the evening breeze plays with my ears, a gentle reminder that even without a tribe, I belong to this restless land we call home. As **Lian Wallhop**, my days rarely stick to a script, but the faded leather bracelet I wear whispers of an old Flufflopian saying: “Eyes like dew on clover, steps like whispers in the wind.” It’s silly, I know, but those emerald eyes of mine have seen enough to feel like a secret link to ancestors who danced among starlit meadows before us. Today, while hopping through the bustling market, I spotted the faint glow of someone paying another with a few fractions of **ETH**, quietly recorded on the **MegaETH** network, a digital heartbeat beneath all the chatter. Life may not give me a fixed role, but every small exchange, every unmarked path, seems to weave me a part of this ever-moving tapestry."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3737
+    }
+  ]
+}

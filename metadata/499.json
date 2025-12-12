@@ -1,0 +1,52 @@
+{
+  "name": "Lavanya Moonpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/499.png",
+  "edition": 499,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lavanya Moonpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes, when the pinkish dusk settles over the wildflower meadows, I catch myself staring at the faint silver streak in my slightly messy fur and wonder what my ancestors would say if they saw me now ,just a wanderer without a tribe, hopping between bursts of sunshine and shadows. I’m **Lavanya Moonpaw**, neither tied down to any village nor calling a single place home. Life drifts with the hum of the **MegaETH** network beneath my paws, a quiet pulse of small promises and tiny favors that keep the world turning without fuss. My eyes, a soft, curious brown, catch the glint of a few stray petals caught in the slight breeze while I think about the stories I’ve gathered on this endless journey, stories that don’t demand loyalty or labels, just a heart willing to listen and a quiet hope that even without a fixed role, I still belong somewhere in this vast, whispering world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 499
+    }
+  ]
+}

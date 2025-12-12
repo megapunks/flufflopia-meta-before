@@ -1,0 +1,52 @@
+{
+  "name": "Riko Stormburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1991.png",
+  "edition": 1991,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Riko Stormburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight warmed my ears as I traced the soft pattern of the moss beneath my paws, feeling the gentle thrum of **Flufflopia** breathe through the earth. The slightly messy fluff around my cheeks caught stray pollen, a reminder of long days spent weaving through wildflower patches, chasing the quiet rhythm of this place. People say my amber eyes glow with a kind of “softfire,” an old Flufflopian term for a spark that’s both gentle and unyielding. It fits me, Riko Stormburrow, a wanderer without a fixed path, always balancing the pull between my restless heart and the calm whispers of ancestral fields.\n\nSome might call me a drifter; others see a dreamer lost in the infinite threads of **MegaETH** stories, but I prefer to think of myself as a storyteller in motion, gathering moments like coins ,sometimes $MEGA, sometimes just plain luck. The patchwork of my life feels like an unfinished braid, woven from every friend I’ve made and every chance I’ve taken. Tonight, when the moon slides low and the wind hums old songs through the leaves, I’ll earwig the tales out of the shadows, stitching between past and present with the careful hands of one who knows: even a soft paw can leave a lasting print."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1991
+    }
+  ]
+}

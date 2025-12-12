@@ -1,0 +1,52 @@
+{
+  "name": "Inès Lambert",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2325.png",
+  "edition": 2325,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "The Dude-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "High Arch Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Inès Lambert"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun fell just right on my slightly messy white fur, catching the faint freckles that always make me wonder where they came from. Carrying a worn leather satchel and juggling a half-empty sketchbook, I wandered through the quiet paths, feeling the flicker of long-gone tales from my ancestors ,those quick-footed wanderers who knew every secret corner of Flufflopia. Being **Inès Lambert** without a fixed tribe, I sometimes feel like a puzzle piece missing its place, yet the freedom to roam and create colors my days with something rare and unshackled. The faint hum of the **MegaETH** network's distant chatter reminds me that even here, in the comfort of simple moments, our world is tangled in stories of chance and promise shaped by legends like the **MegaPunks**. Maybe being untethered isn’t a gap but an invitation to live every day as a fresh page."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2325
+    }
+  ]
+}

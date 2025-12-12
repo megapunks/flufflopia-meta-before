@@ -1,0 +1,52 @@
+{
+  "name": "Han Lanternstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3513.png",
+  "edition": 3513,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Han Lanternstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun hitting the tips of my slightly messy fur always feels like a quiet promise, even if the day drags its feet like slow mud. Sometimes I catch my reflection in a puddle and wonder why **Han Lanternstep**, wandering without a fixed job, feels this constant shuffle in his paws. It’s not just the unsettled path beneath or the soft ache of roots left behind. I guess part of me still hears faint echoes from those long-ago clans of Flufflopia, even while I shuffle through noisy city streets. Today, a quick nod for a few fractions of **ETH** on the **MegaETH** network helped keep a small meal warm. In moments like that, the mash of past and present feels less like a tug and more like an odd kind of dance worth trying."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3513
+    }
+  ]
+}

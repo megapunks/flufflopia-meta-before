@@ -1,0 +1,52 @@
+{
+  "name": "Yue Bridgewhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3629.png",
+  "edition": 3629,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Starborn-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Yue Bridgewhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Watching the sunlight catch on the soft curve of my whiskers, I can’t help but feel a flicker of my ancestors’ quiet strength whisper through me. Days in **Flufflopia** can be gentle, even lazy, though a restless sort like me, **Yue Bridgewhisker**, never quite settles for too long. My fur tends to get a bit messy, the kind that suggests I’ve been chasing curious ideas rather than straight paths. No set job tags me, which sometimes makes the world feel wide-open and sometimes a little too wide. I’ve found small ways to move through this city’s hum, accepting tiny amounts of **ETH** in exchange for odd favors, always careful to not let convenience dull my softer edges. Life here flows quietly, even with the steady pulse of **MegaETH** behind the scenes, and somehow that rhythmic hum feels like a steady thread connecting the unrooted parts of me. Sometimes I wonder if my own story will fold into the city's future or drift away like a loose tuft of fur on the breeze."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3629
+    }
+  ]
+}

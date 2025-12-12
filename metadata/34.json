@@ -1,0 +1,52 @@
+{
+  "name": "Lia Bergpfote",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/34.png",
+  "edition": 34,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lia Bergpfote"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft morning sunlight filters through the leaves and catches on the tip of my worn satchel, the one marked by a faded paw print ,a little badge of honor from when I first arrived in **Flufflopia**. Somehow, my slightly messy fur always seems to draw curious glances, like the old tales my ancestors whispered about \"wind-whiskered wanderers\" who roamed the meadows. Even now, sometimes I catch myself lost between who I was and who I want to be, drifting without a fixed place or purpose but still holding onto this gentle pulse of belonging. Stepping lightly through the bustling market, I watch as coins clink through the **MegaETH** network, a quiet hum beneath the chatter ,proof that even in a world spinning with chaos, some things remain steady. It’s funny how a little hope can fit inside a soft smile, a well-worn backpack, and an open afternoon waiting to happen."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 34
+    }
+  ]
+}

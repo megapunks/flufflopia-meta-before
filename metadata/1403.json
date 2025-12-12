@@ -1,0 +1,52 @@
+{
+  "name": "Sami Lakeview",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1403.png",
+  "edition": 1403,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Voidrunner-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sami Lakeview"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft flicker of sunset caught in the corner of my amber eyes, like a whispered secret among the willows of **Flufflopia**. I tugged my slightly messy fur behind an ear, feeling like a patchwork quilt sewn from the echoes of old forest tales and the quiet hum of **MegaETH** transactions flowing unseen around us. Some say my look channels the “whisper-winds of the Silver Thicket,” a nod to those long-gone ancestors whose stories linger in the rustling leaves. Though there’s no fixed path for me ,a wanderer without a clan ,I carry the gentle tension of wanting roots but fearing the hard soil. Every tiny payment passed in **ETH** for favors or favors in return stitches me closer to this patchwork world, slowly weaving a new kind of belonging beside the familiar rhythms of my soft paws. **Sami Lakeview** they call me, and in every small moment between dusk and dreaming, I’m tracing the borders of who I was and who I want to be."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1403
+    }
+  ]
+}

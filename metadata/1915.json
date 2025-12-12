@@ -1,0 +1,52 @@
+{
+  "name": "Éloise Morel",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1915.png",
+  "edition": 1915,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Éloise Morel"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of leaves underfoot always brings me back to those old tales whispered by my ancestors, even though I’m nothing like the brave knights of Flufflopia’s past. Still, with my slightly messy fur catching the light like a “fallen star in the meadow,” they say I carry a bit of that wild magic in my bones. There’s something about wandering the quiet edges of this world that feels more honest than any fixed job could offer. Today, I counted the gentle clicks of $MEGA as it flowed through a tiny deal, a quiet reminder that even without a tribe or title, the **MegaETH** network binds us all in threads thinner than my favorite sky-blue scarf.\n\nSometimes, I wonder how different things would be if I settled down and embraced a clear path, but the freedom of drifting suits me better. **Éloise Morel** is just a name I slip behind like soft whispers when the world grows too loud. Maybe I’ll never belong to a tribe, but that’s exactly what gives me room to skim beneath the surface, watch clever shadows dance, and listen for stories the elders forgot to tell. My eyes catch the light now and then, a quiet rebellion wrapped in fur, still searching for a place where soft footsteps and brave hearts meet as one."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1915
+    }
+  ]
+}

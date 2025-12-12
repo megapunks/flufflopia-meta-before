@@ -1,0 +1,52 @@
+{
+  "name": "Dalia Sandpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1171.png",
+  "edition": 1171,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Voidrunner-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Dalia Sandpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight spills through the scraggly window as I tug the soft, worn scarf around my neck ,an old relic from my days roaming the outskirts of Flufflopia. Somehow it still smells faintly of wild carrot fields and the promise of fresh air, even though my paws rarely leave the bustling heart of **Flufflopia** now. The afternoons drift by quietly, and my thoughts wander back to my own reflection in the cracked mirror, wondering if my slightly untamed fur counts as a badge of freedom or just laziness. It’s funny how a loose tuft can feel like a whisper from some long-forgotten ancestor who thrived on unpredictability, a soft reminder that even a **no-fixed-job wanderer** like me carries stories beneath their twitching whiskers. The latest buzz about those mysterious **MegaPunks** floating through town feels distant yet thrilling, like a secret rhythm beneath the everyday hop and twitch of life. Sometimes I catch myself wishing for a tether, a reason to settle ,not because I crave roots but because even in a city as lively as this, the pulse of belonging sometimes beats too faintly within my own chest."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1171
+    }
+  ]
+}

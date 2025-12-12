@@ -1,0 +1,52 @@
+{
+  "name": "Ava Crosswalk",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1500.png",
+  "edition": 1500,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dream Lady"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ava Crosswalk"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds swirled low above the mossy knolls where I like to stare out and chew on my slightly crooked whiskers, those little marks some say make me look like a Flufflopia artisan's sketch come to life. Today’s mood was caught somewhere between the fading warmth in my honey-brown eyes and the long traces of shadows left by the setting sun, painting the world around me with a softness that nodded quietly to the days my ancestors spent beneath starlit boughs. My name is **Ava Crosswalk**, a wanderer without a fixed path, draped in a well-worn tunic tied tightly at the waist ,the kind old tails called the \"leafbound cloak,\" as if it somehow links me to the sprawling forests I sometimes dream I belong to. On the edge of my thoughts hummed a small tug, like counting breadcrumbs of **$MEGA** tokens I’d found tossed across the village square. It felt strange to carry digital whispers next to the pulse of my bare paws on earth, but here in Flufflopia, old roots and new sparks are learning to blend ,softly, quietly, like the hum beneath my breath as I step into the night."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1500
+    }
+  ]
+}

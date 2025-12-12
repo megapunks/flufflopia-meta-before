@@ -1,0 +1,52 @@
+{
+  "name": "Soraya Oasisstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1001.png",
+  "edition": 1001,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Soraya Oasisstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Something about the soft curve of the horizon feels like it’s always pulling me away from whatever quiet corner I’ve found to nibble on clover. My long ears twitch at the faint hum of distant city buzz where **Soraya Oasisstep** wanders without a fixed path, wearing a simple vest that’s seen a few too many rainy days. It's funny how people around here think I’m lost or wandering aimlessly, but there’s a curious kind of freedom in not having a rigid role, even if sometimes the echoes of my ancestors' hardworking paws linger like a quiet challenge inside me. I’ve caught whispers about the **MegaETH** network from a friend in the market and wondered if something digital might finally settle the dust around my restless feet, but for now I watch the playful light in my own amber eyes and decide some journeys are about discovery, not destination."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1001
+    }
+  ]
+}

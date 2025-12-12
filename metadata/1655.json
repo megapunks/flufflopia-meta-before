@@ -1,0 +1,52 @@
+{
+  "name": "Skye Skylinepaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1655.png",
+  "edition": 1655,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Pale Fairy-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Faint Marks"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Skye Skylinepaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That tiny glimmer of moonlight caught just right in my silvery fur makes me feel like I’m carrying the whole night sky on my back. Some say it’s an old sign of the **Skylinepaw** line, a whisper from the wild ancestors who danced under starlit leaves. I wander without a tribe, weaving between the tangled reeds and forgotten paths of **Flufflopia**, chasing stories instead of roots. My restless paws have no fixed job but plenty of dreams, and sometimes I wonder if this drifting life is a gift or a trick. The way my soft eyes catch the shimmer of the **MegaETH** network’s glow reminds me that even without anchors, there’s a whole web of connections underfoot ,waiting to be followed, one hopping step at a time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1655
+    }
+  ]
+}

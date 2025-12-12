@@ -1,0 +1,52 @@
+{
+  "name": "Beta Comettail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2622.png",
+  "edition": 2622,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Beta Comettail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sunlight warms the soft patch of grass where I like to settle, my fur still a little unkempt from chasing through fields this morning. It’s funny how the loose strands of my brown and cream coat always remind me of old family portraits, dusty but full of motion. I’m **Beta Comettail**, no fixed job to call my own, but that’s part of the charm in **Flufflopia** ,days can stretch out like the endless clover patches I dig through. Sometimes I wonder if my scattered skills would ever fit better into a tribe or settled life, but for now I’m happy drifting between small adventures, a little wild and unsure, chasing whatever feels right. The faint hum of the distant **MegaETH** network sometimes buzzes in the background when I lean against a tree, a reminder that this world is bigger than the soft burrows and meadows I call home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2622
+    }
+  ]
+}

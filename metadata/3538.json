@@ -1,0 +1,52 @@
+{
+  "name": "Yu Cloudtail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3538.png",
+  "edition": 3538,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Yu Cloudtail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Soft morning light filters through the patchy fur on my ears as I fumble with a frayed sleeve, restless in my usual nook by the creek. The world outside feels oddly still, as if even the breeze respects the quiet in my thoughts. Being **Yu Cloudtail**, without a tribe to lean on or a fixed job to anchor my days, means I drift through Flufflopia like a whisper, both free and strangely unmoored. Sometimes I imagine my ancestors’ footprints hidden beneath the moss, long-limbed and bold, letting their courage mingle with this softer rhythm I keep now. A small transaction just went through on the **MegaETH** network, barely a flicker of $MEGA changing hands, but it’s enough to remind me everything here is connected, even when I don’t quite feel it. It’s odd, but that’s life for a rabbit with no map, only the stars overhead and a quiet hope scribbled somewhere deep inside."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3538
+    }
+  ]
+}

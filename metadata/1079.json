@@ -1,0 +1,52 @@
+{
+  "name": "Nadir Palmshade",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1079.png",
+  "edition": 1079,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nadir Palmshade"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch my reflection in a puddle and think about how **Nadir Palmshade** can look like he belongs nowhere and everywhere at once. My fur is a bit ruffled today, like I’ve been wandering through the brambles of Flufflopia’s forgotten edges, tracing the slow pulse of those old forest ancestors who once ran wild and free. Nobody asks much about where I come from because **I don’t have a tribe** to claim; I drift, uncertain of the long-term, holding a few fractions of $MEGA in a creaky wallet that hums quietly on the **MegaETH network**. There’s something soft about this wandering ,part of me wonders if not having a clear path makes the journey richer, even if the world keeps asking for roots. Today, those green eyes I was born with saw a tiny hand-carved token from a friend, a reminder that sometimes place is less about soil and more about the warmth people scatter like seeds."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1079
+    }
+  ]
+}

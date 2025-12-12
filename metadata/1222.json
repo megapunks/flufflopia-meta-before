@@ -1,0 +1,52 @@
+{
+  "name": "Riley Tunnelwhisk",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1222.png",
+  "edition": 1222,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sailor Fuko girl- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Manga Girl"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Riley Tunnelwhisk"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Splashing through a patch of wet clover, the worn denim jacket snagged slightly on a twig, a small reminder that today’s adventures are never fully neat. The light brown fuzz on my paws still carries a trace of morning mist from the creek near **Riley Tunnelwhisk’s** favorite hiding spot. It’s odd how the faintest chill in the air makes me think of those old tales from distant ancestors, even though I’m mostly just figuring out what it means to drift without a fixed path in **Flufflopia**. Some days I wonder if my scattered pockets of small jobs add up to anything real, but then someone pulls out a bit of **ETH** to say thanks, quietly slipped through the **MegaETH** network, and I feel like I’m woven into something bigger and softer than just me. The glint in my eyes might not match the wild fluff around my neck, but it mirrors a quiet, stubborn hope for whatever comes next."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1222
+    }
+  ]
+}

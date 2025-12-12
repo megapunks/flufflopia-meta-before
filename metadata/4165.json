@@ -1,0 +1,52 @@
+{
+  "name": "Nyx Orbitwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4165.png",
+  "edition": 4165,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Gothic Girl - Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Arch"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nyx Orbitwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way golden light filters through the lavender haze makes my patchy fur seem like it’s stealing glimpses from the dawn itself. It’s a trick we in **Flufflopia** call \"twilight shimmer,\" something old folk whisper about, believing it holds a bit of ancestral magic. My name is **Nyx Orbitwhisker**, no tribe to bind, just the loose threads of countless wanderers stitched into my patchwork soul. Today the wind carries stories from the old **MegaETH** chains, tales whispered by the rustling grass where some claim our ancestors once danced under starlit pines. I’m drawn to those echoes even if my paws are firmly planted here and now, juggling days with no fixed job, chasing fleeting moments and **$MEGA** tokens like elusive seeds scattered across the meadow. Life’s a fluttering dance on narrow blades, unpredictable yet thrilling, and sometimes I wonder if that’s all any of us ever really want."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4165
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Miko Crossinghop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4706.png",
+  "edition": 4706,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Miko Crossinghop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Beneath the soft glow of Flufflopia’s twilight sky, the texture of my slightly tousled fur feels like an old friend  , familiar and unpretentious. Sometimes I wonder if my restless paws will ever settle into a single path. Miko Crossinghop, the no-fixed-job wanderer, juggling moments as they come and drifting through the day with curiosity instead of a strict plan. The patchwork of streets and flowered meadows here shapes how I see the world, each corner holding the whisper of a story or the scent of fresh clover to chase. There’s a quiet tug at my heart, a trace of some long-buried rhythm from ancestors I guessed might have been brave travelers too, but something about the looseness of my current days fits better  , maybe even better than the call of tradition. I've caught glimpses of others talking about this tech undercurrent, the **MegaETH** network buzzing softly beneath Flufflopia’s hustle, yet I’m just as happy letting my mind wander where the wind takes it, wearing my worn-out shoes and watching the sun paint shadows with a gentle kind of freedom."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4706
+    }
+  ]
+}

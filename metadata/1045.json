@@ -1,0 +1,52 @@
+{
+  "name": "Amira Sandpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1045.png",
+  "edition": 1045,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Amira Sandpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rumble of the **MegaETH** network pulses quietly around the corner, settling tiny deals that no one stops to notice but everyone depends on. I tug my worn jacket tighter around my slender frame, the slightly messy fur around my ears catching stray sunbeams. Navigating days without a clear tribe, I've crafted my own rhythm here as **Amira Sandpaw**, a wanderer wrapped in the unspoken past of ancestors who once thrived beneath vast open skies. The burden of no fixed role feels like both freedom and a restless itch ,sometimes I wonder if settling into a proper job would teach me how to quiet that whispered longing for roots. Still, this life ,marked by soft, uncertain steps ,lets me paint my own story in shades no one else could own, and I like it that way."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1045
+    }
+  ]
+}

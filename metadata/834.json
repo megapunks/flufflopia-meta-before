@@ -1,0 +1,52 @@
+{
+  "name": "Jamal Sandpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/834.png",
+  "edition": 834,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jamal Sandpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The rough scratch of dirt under my paws feels oddly grounding today, like a reminder I’m still just me ,**Jamal Sandpaw** ,even if my oversized, cracked glasses make me look more lost scholar than wanderer. I don’t follow a fixed job like the others trying to catch whatever coin falls from the sky; instead, I drift where the breezes of **Flufflopia** take me, poking at old ruins with a curious smirk. Sometimes I wonder about the long-silent whispers of my ancestors, rabbits who once raced through dense forests, heads held high. Now, my pace is slower, more thoughtful. I caught wind of a new project on the **MegaETH** network; those tokens might be what keeps a wanderer like me afloat. Still, it’s the unscripted moments ,the scuff of cracked earth or the way the sun warms my fur as I watch the world spin ,that make this ever-changing city feel a little like home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 834
+    }
+  ]
+}

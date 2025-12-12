@@ -1,0 +1,52 @@
+{
+  "name": "Sami Frosttail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2766.png",
+  "edition": 2766,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sami Frosttail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds of dust swirled as I tugged the slightly crooked scarf tighter around my neck, the cold nibbling at my whiskers sharper than usual today. This part of Flufflopia wasn’t exactly the easiest place to find steady work, especially for someone like me, **Sami Frosttail**, who drifts from odd job to odd job with no set tribe or calling. Sometimes I wonder if those restless paws were inherited from ancestors who leapt across snowy hills to chase dreams or if it’s just me, chasing a feeling I can’t quite catch. I glanced down at the screen glitching softly on my weathered wristband, a small payment glowing in $MEGA that someone sent for fixing their old comm-link. The hum of **MegaETH** circulating quietly underneath the streets always reminded me we were connected, even when my path felt unpinned. Maybe tomorrow I'll meet some bold **MegaPunks** and find a spark to ignite this wandering heart again, but tonight, I’ll settle for a warm spot beneath the stars and the soft twitch of these restless ears."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2766
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Om Saffronleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/443.png",
+  "edition": 443,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Om Saffronleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun slips through the patchy leaves, dappling my soft, ginger fur ,the sort of shade that Flufflopia bunnies call “whisper-knit sunlight,” a thing as delicate as the old tales from my ancestors. Carrying my worn satchel, I wander through fields where the breeze smells faintly of clover and old secrets. The world feels gentle, though a flutter of uncertainty ticks beneath my calm. Without a tribe to lean on, I’m just **Om Saffronleaf**, a seeker in the endless green, chasing fleeting moments between dusk and dawn. Sometimes I wonder if this drifting soul can ever find a true home or if I’m forever caught between the legacy of what my kin were and the soft edges of what I am now. Quieter towns run on a pulse of the **MegaETH** network, small trades and gratitude flowing in scribbles of $MEGA tokens that settle promises no one says out loud. It’s funny to think that even nature can be woven into the hum of a digital heartbeat, but here in the hush, that’s just one more thread in the tangled tapestry of my wandering ways."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 443
+    }
+  ]
+}

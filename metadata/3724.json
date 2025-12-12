@@ -1,0 +1,52 @@
+{
+  "name": "Zhen Towerpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3724.png",
+  "edition": 3724,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Zhen Towerpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch my reflection in the bubbling creek, and even with my slightly messy fur and those earnest, wide eyes, I think I might look like one of those ancient Flufflopian legends ,**Zhen Towerpaw**, wandering between worlds, neither here nor anywhere else. It’s funny how the cloak I weave from the quiet moments between meals feels less like a piece of cloth and more like a soft shield for the restless parts of me, the bits that don't settle into any tribe or fixed routine but still dream of belonging somewhere. The hum of the **MegaETH** network is like a distant heartbeat beneath the city's breath, carrying whispers and tiny favors that flow like a hidden river, barely seen but always shaping the land where I hop around. In the silence of twilight, I sometimes imagine my ancestors, those bold souls who first danced beneath the silver moons, watching me muddle through my unpredictable days, knowing the true journey is more about becoming comfortable in the question than rushing toward an answer."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3724
+    }
+  ]
+}

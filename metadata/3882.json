@@ -1,0 +1,52 @@
+{
+  "name": "Jie Harborwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3882.png",
+  "edition": 3882,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jie Harborwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun cast a lazy glow across the tangled roots where I usually daydream, my mottled grey fur catching the golden light in a way the elders call the \"Whispering Twilight,\" a soft sign of Flufflopia’s gentle magic. Life without a fixed role can feel like hopping in circles, but today I spotted a shiny glint tucked beneath the leaves ,a little $MEGA token someone must have dropped. It sparked a curious mix of hope and uncertainty inside me. I’m **Jie Harborwind**, a wanderer more than anything, never rooted but always drawn to the stories whispered by the wind and the hum of the **MegaETH** network floating beyond the horizon. Sometimes I wonder about my ancestors who might have built the first burrows under ancient oaks, yet here I am, chasing fleeting moments, hoping to carve out a place where I’m more than a shadow in the underbrush."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3882
+    }
+  ]
+}

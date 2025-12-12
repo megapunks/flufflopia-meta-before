@@ -1,0 +1,52 @@
+{
+  "name": "Mina Shrineleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4595.png",
+  "edition": 4595,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sailor Fuko girl- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mina Shrineleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filtered through the thin, messy strands of fur tangled at my ears while I squinted against the light, pondering the quiet jitter in my chest. Here in **Flufflopia**, where the old ways whispered through the rustling leaves, I often feel torn between chasing anything like a settled path and just letting the days drift by. Most days, I wander with no fixed job, not quite ready to settle into the roles others expect, but chasing small joys that keep me softly tethered to this place. The glow in my mossy-green eyes flickers with thoughts about how my ancestors might have thrived under a different sky, hopeful yet restless in the same way. Sometimes I imagine trading flickers of **ETH** for something solid, but I’m still figuring out if I want to hold on or let go. In the end, I am **Mina Shrineleaf**, a little lost perhaps, but quietly grounded in this spinning world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4595
+    }
+  ]
+}

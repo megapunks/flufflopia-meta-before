@@ -1,0 +1,52 @@
+{
+  "name": "Robin Meadowstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2279.png",
+  "edition": 2279,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Meadowstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft nudge of morning sunlight catches the faint orange flicker in my otherwise brown fur, reminding me that even a rambling softfoot like me can't hide from the quiet pull of the world’s rhythms. Today’s coat has that slightly lived-in look, the kind a wanderer picks up without meaning to, and my green eyes scan the horizon with that mix of curiosity and calm you’d expect from **Robin Meadowstep** ,someone with no fixed job but endless stories whispered through twitching whiskers. Sometimes I wonder about the long-ago burrows my ancestors might have known, places etched into old memories while I roam free, tracing new paths in the vibrant, quiet hum of the **MegaETH** network that seasons every exchange, every small favor handed with a nod or a token of **ETH**.\n\nIn this sprawling, whispered world, where stories mingle like breeze and leaf, I’m part of no great tribe but something equally steady – a soft pulse threading through the everyday, a mix of playful luck and steady hope much like the tales of the old **MegaPunks** who rolled their chances for all they were worth. Maybe that’s why, despite the drifting days and scattered jobs, I feel tied to this gentle flow: the way the city’s soft edges catch and carry me, as much as I catch the moments that bloom and slip away."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2279
+    }
+  ]
+}

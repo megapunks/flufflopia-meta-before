@@ -1,0 +1,52 @@
+{
+  "name": "Artem Caveflop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3127.png",
+  "edition": 3127,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Street Ballad-Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Artem Caveflop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight sneaking through the cracked window paints stripes across my careful mess of soft fur and the loose thread of my old scarf, more habit than style these days. The streets outside echo with the hum of the **MegaETH** network doing its quiet work, powering tiny trades and tiny dreams alike ,a whisper familiar as the family tales of past wanderers that drift in my mind. I shuffle through another day without a fixed path, the freedom both a gift and a weight, leaving me wondering if the roots I never claimed still hold any pull. Beneath this soft uncertainty, **Artem Caveflop** keeps twitching whiskers, feeling a strange pride in the small, sideways steps of a life that doesn’t quite settle but always moves forward in this strange, buzzing world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3127
+    }
+  ]
+}

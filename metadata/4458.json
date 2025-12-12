@@ -1,0 +1,52 @@
+{
+  "name": "Takumi Rainstreet",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4458.png",
+  "edition": 4458,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Cappuccino-Playboy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Blocky Short"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Takumi Rainstreet"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight stretched lazily over the rooftops as I folded the edges of my worn jacket tighter around my arms. Sometimes the softness of my fur, dusted lately with a hint of dust from wandering city corners, made me feel like I belonged both nowhere and everywhere. Being **Takumi Rainstreet**, a wanderer with no tribe to call home, means the streets of this buzzing place are more than concrete and cables ,they are a patchwork quilt of quiet moments and bustling webs of connection, almost like the fleeting bursts of trades that hum quietly through the **MegaETH** network beneath our feet. There’s something both wild and warm about this city’s pulse that keeps me on the edges, watching, guessing, and waiting for a sign or a nod from the unseen threads tying strangers together. I’m not much for fixed jobs, more of a soft shadow with gentle instincts, and sometimes I catch myself wondering if my ancestors, whoever they were, ever felt this restlessness too or if it’s a modern itch in a world swelling with silent networks and stories waiting in the cracks."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4458
+    }
+  ]
+}

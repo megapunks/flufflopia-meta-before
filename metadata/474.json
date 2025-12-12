@@ -1,0 +1,52 @@
+{
+  "name": "Nyx Dockstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/474.png",
+  "edition": 474,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nyx Dockstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun slides low behind the scruffy edges of the quiet street, casting long shadows over my worn jacket, which has seen better days but still feels like a small armor against the world. My soft gray fur, with just a hint of caramel by the ears, barely catches the fading light as I trace patterns in the dirt with my foot. Sometimes I wonder if my restless spirit comes from those long-gone ancestors who never stayed put, always chasing something just out of reach. Living without a tribe meant I learned quick how to fend for myself, rolling through the ebb and flow of Flufflopia without a fixed anchor. Lately, the gentle hum of the **MegaETH** network keeps me feeling less alone, like invisible threads connecting me to others who trade favors and stories in quiet ways.\n\nI’m Nyx Dockstep, and I don’t own a job title or a place to call home, but that doesn’t stop me from moving through this patchwork city with a kind of quiet hope. Some days I cheat the clock by picking up odd gigs, paid in small fractions of $MEGA while chatting with folks who know the city’s pulse better than any map. It’s a strange blend: half wandering soul, half part-time hustler, all wrapped up in the soft uncertainty of belonging nowhere and everywhere at once. I’m okay with that, mostly. It means every moment holds the chance to shake off one tired layer and step lighter into something new."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 474
+    }
+  ]
+}

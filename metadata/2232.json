@@ -1,0 +1,52 @@
+{
+  "name": "Alex Fontaine",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2232.png",
+  "edition": 2232,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Alex Fontaine"
+    },
+    {
+      "trait_type": "Story",
+      "value": "There’s a certain weight in the faded shimmer of my old leather satchel, one of those “echo straps” that folks in **Flufflopia** say carry the footsteps of their ancestors whenever the breeze catches just right. Today, it’s bulging with a crumpled map, a few scribbled notes about strange patterns spotted in the sky, and a tiny jingle from a worn bell someone gifted me to keep my nerves steady. Sometimes I wonder if **Alex Fontaine** was meant to be more than a wanderer without a fixed path ,if my restless paws are tugged by the same whisper that set the first **MegaPunks** chasing luck through the city’s glowing streets. The flicker in my amber eyes is no accident, they say. It’s the same wild fire that once lured old Flufflopians to dream up the **MegaETH** network, a place where every vote or token felt like planting a seed in the soil of tomorrow. Every day is a little gamble, a soft dance between what’s left behind and the unknown trails calling me forward."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2232
+    }
+  ]
+}

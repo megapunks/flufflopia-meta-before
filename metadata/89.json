@@ -1,0 +1,52 @@
+{
+  "name": "Torin Glacierstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/89.png",
+  "edition": 89,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Starborn-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Torin Glacierstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds blur the sun as I pull my worn jacket a little tighter around my thin frame. There’s something peaceful in pattering down a quiet path here in the outskirts of **Flufflopia**, away from the buzz of the city and its constant hum of ETH exchanges and $MEGA transactions. People think a rabbit like me, **Torin Glacierstep**, with my slightly messy, silvery fur and eyes that seem a little too thoughtful, should have some clear direction or job, but drifting feels like its own quiet rebellion. I like to imagine those who came before me, whatever tribe or story they might’ve belonged to, quietly watching over these same woods, leaving their marks in the soft earth as much as the blockchain leaves ours in digital lore. Today though, I’m caught between wanting to stay loose and free and a secret itch to build something lasting ,even if it’s just with tiny, clumsy steps."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 89
+    }
+  ]
+}

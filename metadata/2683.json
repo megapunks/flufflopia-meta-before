@@ -1,0 +1,52 @@
+{
+  "name": "Nanuq Snowpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2683.png",
+  "edition": 2683,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Tiger's Eye- Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Punk Angle"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nanuq Snowpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sticky snowflakes caught in the tufts of my fur always remind me why they call me **Nanuq Snowpaw** in these parts. Among whispers of ancient trails from long before my time, I wander through the softness of Flufflopia’s winding fields, sometimes chasing the shimmer of the distant glow where the **MegaETH** network hums quietly like a heartbeat beneath the ground. Folks joke about my \"frostpaw\" nickname because of my habit of leaving frosty prints everywhere I go, but I like to think it’s a gentle mark of someone who's always a step into the wild unknown, even when they have no fixed job to call their own. Between scattered clumps of grass and the occasional brave sprout poking through snow, I balance being a wanderer and a keeper of warm stories that stretch beyond the edges of this soft, sprawling world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2683
+    }
+  ]
+}

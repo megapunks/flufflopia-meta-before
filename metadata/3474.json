@@ -1,0 +1,52 @@
+{
+  "name": "Echo Signalflare",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3474.png",
+  "edition": 3474,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Echo Signalflare"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Trying not to let the tangled patch of fur around my ears bother me, I slipped through the grass, watching the way the daylight scattered over the wildflowers. No fixed plans today, just the gentle itch to see what the air might bring. Being **Echo Signalflare**, a loner with no tribe to lean on, means world-weary eyes that catch more than just the obvious ,sometimes a whisper from ancestors, hinting at a long trail behind this quiet life. It’s funny how the soft wearable layers I patch together match my mood better than anything fancy; a little rough around the edges, mostly comfortable. I still owe a few tiny favors through the **MegaETH** network, paid in fractions of $MEGA, which somehow feels less like debt and more like a quiet nod between friends in a world that never stops spinning. Sometimes I wonder if this drifting is freedom or just the space between what I was and what I’m expected to be."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3474
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "An Silktrail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3662.png",
+  "edition": 3662,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "An Silktrail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filtered softly through the whispering leaves, brushing over my slightly messy fur as I paused on the edge of the meadow. The delicate twine woven around my neck, a keepsake from my brief stint as a wandering storyteller, flickered in the light ,it’s called a Whisperbind in Flufflopia, a token meant to carry tales safely between ears. Sometimes, I wonder if the threads can hold all my scattered thoughts or just show the parts I want seen. Being **An Silktrail**, with no tribe to lean on and no fixed job to weigh me down, comes with a strange freedom, but also a quiet ache for belonging. I often think about ancestors who might have mapped their journeys on the **MegaETH** network, trusting that their footprints would never fade even as the forest around us changed. Today, though, I’m just a soft runner between worlds ,half caught in the pulse of Past and Present, hoping my stories will find a place to rest, even if only for a moment."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3662
+    }
+  ]
+}

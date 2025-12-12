@@ -1,0 +1,52 @@
+{
+  "name": "Alex Lapointe",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1781.png",
+  "edition": 1781,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Alex Lapointe"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun slipped through the lace curtains, casting lazy stripes on the worn wooden floor where **Alex Lapointe** sat tangled in last night’s thoughts and a slightly faded sweater that still carried the scent of rain. That soft gray-green color always made me pause, a quiet reminder that despite drifting through days with no real plan, the past sometimes pokes its nose in like a timid shadow. I’m not really from any tribe, but that lack of roots feels both like a loss and a freedom, a puzzle piece missing and a world waiting to be discovered instead. Some nights I dream of old burrows filled with stories from far-off kin, but today, the little apartment in **Flufflopia** is all the territory I own, with its crooked shelves full of books, scattered papers, and the faint buzz of **MegaETH** quietly humming in the background like a promise. It isn’t much but it’s mine, tangled up in the slow stretch between anxious and hopeful, like the gentle flick of a twitching whisker before the next leap."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1781
+    }
+  ]
+}

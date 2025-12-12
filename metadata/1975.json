@@ -1,0 +1,52 @@
+{
+  "name": "Nanuq Stargaze",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1975.png",
+  "edition": 1975,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nanuq Stargaze"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That twitch in my whiskers tells me something’s coming, even before the cool breeze carries the scent of wet grass. Loose strands of fur catch the morning light, making my otherwise plain brown coat seem like it’s sprinkled with tiny stars. In the quiet edges of **Flufflopia**, where the hum of the **MegaETH** network hums faintly in the background, I wander with no fixed job and fewer commitments than the busiest burrow. Some days, I’m just Nanuq Stargaze, a rabbit with soft paws and uncertain plans, caught between chasing passing carrots and wondering if the old legends of my ancestors ,the nomads who mapped the skies ,still mean something today.\n\nSometimes, I sit by the riverbank and think about what it’s like to belong to a tribe, even if I’m not part of one. The others have their clans, their woven tales stored safely like treasures on the MegaETH ledger, but I float like a leaf, tethered only by my own restless heartbeat. No matter how tangled my fur gets after a long day of exploring, there’s a comfort in the freedom ,the simple truth that every path I choose is mine, even if it’s uncertain. I’ll trade a fraction of $MEGA or two for a story from a traveling friend, but for now, I’m content just to watch the sky, waiting to see if it will finally share some secrets with **Nanuq Stargaze**."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1975
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Kareem Sphinxear",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/677.png",
+  "edition": 677,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Tiger's Eye- Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Punk Angle"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kareem Sphinxear"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The feel of the soft grass underfoot always pulls my mind back to simpler days, even if now my fur has a little more dust and my clothes aren’t as pristine as they once were. Sometimes I catch my reflection in a water puddle and notice my slightly crooked whiskers and tired eyes, a bit hazier than when I first started roaming the corners of **Flufflopia**. Nobody really asks what my next move will be since I’m known as **Kareem Sphinxear**, the rabbit who drifts with no fixed job and no real tribe to claim. It’s strange how that emptiness can feel like freedom, but on quiet nights I wonder if the ancestors who once thrived through the long-term challenges of our world would see this drifting as breaking or evolving. Between trading a few coins in **ETH** here and there and eyeing those rare **MegaPunks** collectibles, I keep trying to find a path that fits inside me without boxing me in. Maybe one day I’ll settle, but for now, I like the softness of uncertainty better than the sharp edges of a plan."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 677
+    }
+  ]
+}

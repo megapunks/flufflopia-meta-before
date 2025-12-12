@@ -1,0 +1,52 @@
+{
+  "name": "Artem Pineburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3321.png",
+  "edition": 3321,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Artem Pineburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That soft flicker of moonlight over my fur always feels like a small nod from the past, as if my ancestors, though no longer of any tribe, still quietly watch over me. My slightly messy coat tends to catch little stray leaves on my wanderings through the meadows near Flufflopia, where time moves just slow enough to let a rabbit like **Artem Pineburrow** forget about the mapped-out paths others follow. Without a fixed job, I drift between small odd jobs and the kindness of friends, feeling the pulse of **Flufflopia** beneath my paws. The shimmers of **MegaETH** network ripple softly in the background of everyday chatter, tucked into whispered deals or the occasional exchange of a fraction of **ETH** for a cup of dandelion tea. I don’t crave much besides a moment where the world quiets enough to hear my own thoughts without the noise of who I’m “supposed” to be."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3321
+    }
+  ]
+}

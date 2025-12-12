@@ -1,0 +1,52 @@
+{
+  "name": "Mei Lanternstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3553.png",
+  "edition": 3553,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Marinie Quinn- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Manga Girl"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Joker"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mei Lanternstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Cold dew clings to the tips of my soft, gray fur as I sit on the edge of a quiet glade, ears twitching at the faint hum of the distant **MegaETH** network buzzing through the wind. Sometimes I wonder if my small city could ever notice a rabbit like me, **Mei Lanternstep**, whose days drift without a fixed rhythm or job. The light green eyes I inherited from ancestors who once thrived in open fields flicker thoughtfully as I consider how the world races forward while I keep close to the earth, slipping through the shadows between tall grass and forgotten roots. That lingering sense of belonging somewhere, yet nowhere at all, hangs quietly behind every cautious step I take. Yet today, the soft sunlight filtering through leaves feels enough ,a peaceful reminder that even without a tribe, a home, or a map, there’s warmth in wandering."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3553
+    }
+  ]
+}

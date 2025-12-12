@@ -1,0 +1,52 @@
+{
+  "name": "Alva Pinejump",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1566.png",
+  "edition": 1566,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Phantom-Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Alva Pinejump"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch myself staring into the soft folds of my fur, wondering if the old Flufflopian saying about “wearing your whiskers like a map” really holds true. It’s silly, yet somehow I feel those tangled tufts carry whispers of my untold past, a reminder that I’m not quite like the others here in **Alva Pinejump’s** quiet world. No fixed home or tribe claims me, but I wander with a gentle purpose, more a shadow than a legend, tracing forgotten paths where the trees hum old songs only the wind remembers. My eyes, the kind that catch too many colors for one creature’s own good, blink away the dust of the day while the subtle buzz of the **MegaETH** network hums behind the scenes, like a heartbeat no one talks about but everyone depends on. It’s strange, being a soft-bodied mystery all at once ,neither root nor crown ,just a rabbit skimming the edges of a dream that feels too big to leap in one bound."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1566
+    }
+  ]
+}

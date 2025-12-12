@@ -1,0 +1,52 @@
+{
+  "name": "Yuki Lanternstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4901.png",
+  "edition": 4901,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Cappuccino-Playboy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Blocky Short"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Yuki Lanternstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Cloud-gray fur dusted with bits of moss isn't exactly the traditional \"shimmer fluff\" the elder tales of **Flufflopia** boast about, but it’s mine, and it tells its own story. They say with fur like this, I have the “whispering woods” look, a nod to a history I never quite belonged to yet carry like a secret token. Today, my eyes caught a glint from a peeled berry beneath the ancient oaks, and I thought about how my restless paws never quite settle in one patch. Being **Yuki Lanternstep**, a wanderer without a fixed tribe, feels a bit like living between shadows and light. I carry no ancient emblem, but the flicker of a small, makeshift lantern tied to my side pulses like a heartbeat ,both guide and gentle rebellion against the mapped-out futures of my kin. Sometimes, when I roam through the underbrush thinking of what my ancestors might have scavenged for, I imagine that somewhere on the **MegaETH** network, a distant cousin packs snacks for a journey across neon-lit hollows. Meanwhile, I’m here, enjoying this quiet lineage of freedom, stitched not with silk but with wildweed and hope."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4901
+    }
+  ]
+}

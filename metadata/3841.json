@@ -1,0 +1,52 @@
+{
+  "name": "Anke Silberohr",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3841.png",
+  "edition": 3841,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Winter's Tale-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Vintage Beauty"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Classic Edge"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Anke Silberohr"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight sifted through the leaves, casting soft patterns on my faded blue jacket, its edges a little frayed from too many restless nights. Sometimes I catch myself tracing the flicker in my amber eyes, wondering if they carry a hint of the wild forests where my ancestors once roamed. Here in this quiet corner of Flufflopia, the bustle feels distant, like watching a play through fogged glass. As **Anke Silberohr**, I don’t have a fixed job or a steady place to call home, but the rhythm of passing days, the small trades I manage ,often settled in fractions of **ETH** through the **MegaETH** network ,keep me tethered enough to the world. Still, there’s a soft tension inside me, a longing to find something solid, something more than drifting shadows and whispered promises. Maybe tomorrow I’ll hop a little farther, find a new patch of green that feels a little more like belonging."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3841
+    }
+  ]
+}

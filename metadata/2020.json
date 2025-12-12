@@ -1,0 +1,52 @@
+{
+  "name": "Paul Lepin",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2020.png",
+  "edition": 2020,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Paul Lepin"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The weight of my slightly messy fur feels snug against the gentle morning breeze, reminding me that another day’s rhythm awaits in this curious spot I call home. Somewhere between hopping through tangled meadows and half-forgotten dreams of ancestors who once roamed wide open fields, I find a strange peace, even if the world feels a little uneasy around my uncertain place. Sometimes I wonder if drifting from tribe to tribe would offer a clearer path, but in truth, being part of no one is part of my secret badge. Trading small favors here and there, I scrape together a bit of **$MEGA** through quiet deals that buzz softly over the **MegaETH** network, nothing flashy, just enough to keep my paws nimble and my heart steady. If the eyes are windows, mine are hazel but shadowed by a hint of restless wondering, the kind that keeps you looking beyond the next hill, waiting for the day to feel less defined by what’s missing and more by what’s quietly unfolding. **Paul Lepin’s** story is still scribbled in light footsteps, unfinished but mine all the same."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2020
+    }
+  ]
+}

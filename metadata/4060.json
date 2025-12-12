@@ -1,0 +1,52 @@
+{
+  "name": "Lyra Stardust",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4060.png",
+  "edition": 4060,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lyra Stardust"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft twist of my fur, still a little tangled from this morning’s breeze, reminds me that Flufflopia’s wind has a way of teasing out memories even when you’re just trying to keep your ears warm. I wander through patches of clover, feeling the grass tickle my paws, thinking about how different life might have been if I’d ended up with a tribe instead of floating somewhere undefined, like a leaf caught gently on a stream. Some days, the line between wandering and belonging blurs, but being **Lyra Stardust**, with eyes the color of dawn clouds, means I’ve always carried a streak of curiosity that feels bigger than the village boundaries. The whisper of old stories though isn’t far from me; my ancestors used to say that a rabbit’s shadow could walk between worlds, and sometimes when the moon is just right, I like to believe mine still flirts with the legends of Flufflopia. I don’t have a fixed job, but I keep my paws busy tracking small fortunes in **ETH** ,a silent nod to the new world humming alongside the ancient beats that shape us here."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4060
+    }
+  ]
+}

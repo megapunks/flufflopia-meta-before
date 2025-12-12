@@ -1,0 +1,52 @@
+{
+  "name": "Erik Bunreich",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/116.png",
+  "edition": 116,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Cappuccino-Playboy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Blocky Short"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Erik Bunreich"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Tucking a loose strand of fur behind my ear, I watch the sun scatter golden light across the quiet street where I wander. Being **Erik Bunreich** means sometimes feeling too soft for the world around me, like I’m caught between the calm rhythm of today and echoes of a distant past I never fully knew. My eyes, a gentle shade of chestnut, catch the shimmer of **MegaETH** transactions humming invisibly through the air, a reminder that even in moments of stillness, the world moves in quiet pulses. No fixed job ties me down, but that freedom brings its own kind of weight ,I’m always balancing what I want with what I expect of myself, like soft footsteps on a path that’s both new and somehow very old. At times, it feels like I’m sketching a new story over old furrows, figuring out how to be both myself and something more."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 116
+    }
+  ]
+}

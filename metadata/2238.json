@@ -1,0 +1,52 @@
+{
+  "name": "Amélie Duval",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2238.png",
+  "edition": 2238,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Amélie Duval"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight dappled through the treetops, catching in the loose strands of fur that framed my face, making my usually calm eyes flicker with quiet excitement. Living without a set path, I often wonder if my ancestors who tunneled quietly beneath Flufflopia’s oldest roots ever imagined a world where a soft footprint could leave such a mark. My name, **Amélie Duval**, feels a little lighter on these days when I’m chasing small adventures between the patches of clover and thickets. Nobody pins me down with a label, though the city’s pulse hums something different beneath my paws, a rhythm fueled by whispered deals and the subtle glow of the **MegaETH** network that keeps our world turning. Sometimes the idea of sticking to one thing, one role, feels strange ,as if the grass on this side of the field should stretch endlessly, inviting me to test just how far I might hop."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2238
+    }
+  ]
+}

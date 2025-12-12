@@ -1,0 +1,52 @@
+{
+  "name": "Nova Comettail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3946.png",
+  "edition": 3946,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dream Lady"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nova Comettail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "There’s a kind of comfort in the way my slightly messy fur catches the morning light, even if it’s just me, alone again, wandering through the quiet meadows beyond **Flufflopia**. I never minded not having a set tribe to belong to, but some nights the **soft undefined** part of me hears the distant echoes of those ancient burrows, of kin I never met yet somehow feel tethered to. It’s funny how my eyes sometimes catch glimpses of the stars that gave me my name ,**Nova Comettail** ,shimmering like distant promises, like little sparks on the gentle breeze.\n\nLife floats along easier when I’m weaving tiny jobs around town, collecting a few fractions of $MEGA here and there without fuss, mostly helping with simple favors or odd errands vetted through the understated hum of the **MegaETH** network. The world doesn’t need loud ambitions from me, just quiet moments to breathe, to exist softly, and maybe to dream about a future light enough to carry without forgetting where it all begun."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3946
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Dominique Chevalier",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2015.png",
+  "edition": 2015,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Dominique Chevalier"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the world feels like a swirl of shadows and light playing through the fur of my slightly ruffled ears, which the old timers in **Flufflopia** say is how you measure a rabbit’s honest mood. That little trick, passed down from some long-forgotten ancestor, always makes me smile when my mind wanders too far off into worries about what tomorrow might bring me without a fixed job tethering me. With eyes that catch the breeze the way the whispering grass does, I’m still piecing together what it means to be Dominique Chevalier here, trying to balance between staying rooted and chasing something just beyond paw’s reach. The network of stories tied to **Flufflopia’s** fields and the subtle hum of the **MegaETH** web remind me that even if I’m not rich in coins or tokens like the famed **MegaPunks**, there’s wealth in feeling the earth underfoot and the sky above, alive and vast."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2015
+    }
+  ]
+}

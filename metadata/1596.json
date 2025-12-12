@@ -1,0 +1,52 @@
+{
+  "name": "Brook Parkbench",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1596.png",
+  "edition": 1596,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Voidrunner-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Brook Parkbench"
+    },
+    {
+      "trait_type": "Story",
+      "value": "My paws sank into the soft moss as I watched the sun paint Flufflopia's sky in hues only a dreamer from the **Brook Parkbench** clan could appreciate. Being a wanderer without a fixed job leaves space in my mind for curious wonders like the whisper of our ancestors echoing through these woods, as if they’re nudging me to remember what was and what might be. Sometimes, my slightly messy fur feels like a badge earned from chasing too many wild adventures, earning me the nickname “moss-hopper” among my few close friends. Every tiny rustle makes me think of stories that could be recorded, maybe even anchored on the **MegaETH** network, so no one forgets the colorful threads of our days, not even when time pulls us apart. I wear my braided grass necklace loosely ,something old I found near the river, a simple nod to where I come from even if I’m not part of any tribe. Life’s a soft puzzle, stitched together with the gentle missteps of a rabbit who might never have a place to call just their own."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1596
+    }
+  ]
+}

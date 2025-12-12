@@ -1,0 +1,52 @@
+{
+  "name": "Heidi Kleegrund",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/107.png",
+  "edition": 107,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Heidi Kleegrund"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight spills through the cracked window, catching the soft copper gleam in my fur and making my mismatched eyes sparkle just a little more than usual. Sometimes, I wonder if my slightly messy whiskers or my scruffy paws give away how hard it is to settle on one thing in **Flufflopia**, especially when my inner voice wrestles with wanting both calm and chaos. The gentle hum of the **MegaETH** network drifts faintly from my handheld ,invisible but reliable, much like the loose threads of my life without a fixed tribe or steady job. As **Heidi Kleegrund**, I float between moments of quiet hope and playful distraction, chasing after small gigs or wild daydreams while the past traces softly behind me, like a shadow I can barely catch. Some days it feels like I’m a bit of everything and nothing all at once, and yet that tangled, uncertain feeling keeps me moving forward, step by scratchy step."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 107
+    }
+  ]
+}

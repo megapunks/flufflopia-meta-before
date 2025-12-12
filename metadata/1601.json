@@ -1,0 +1,52 @@
+{
+  "name": "Chloe Streetstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1601.png",
+  "edition": 1601,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Marinie Quinn- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Joker"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Chloe Streetstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun was just warming the tips of the grass when I realized my oversized denim jacket had a patch catching all the dust from yesterday’s wander, but I didn’t mind  , it told a story. Somewhere deep down, I’m still carrying whispers of the wild meadows my ancestors once roamed, though today I float through streets more than fields as **Chloe Streetstep**, no-fixed-job drifter and soft dreamer. Sometimes I wonder if chasing small moments between sips of chai or trades of a few fractions of **$MEGA** will ever settle into something steady. The bright corners of the **MegaETH** network flicker quietly in the background, like an old friend humming just out of sight, reminding me that even in this restless city, everything I do threads into a bigger pattern I’m only starting to see."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1601
+    }
+  ]
+}

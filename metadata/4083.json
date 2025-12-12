@@ -1,0 +1,52 @@
+{
+  "name": "Beta Nebulapaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4083.png",
+  "edition": 4083,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Beta Nebulapaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes it feels like the slight curl on my ear catches more than the morning breeze ,it tugs at memories of a quiet family lineage I never quite belonged to. Running through the wildflower fields outside the borders of **Flufflopia**, I trace gentle patterns with my paws in the dirt, knowing that my fur, dusted with soft gray strands, doesn’t mark me as any grand tribal heritage. Just **Beta Nebulapaw**, a wanderer with no fixed nest, drifting between odd jobs and small favors made for friends who appreciate a lazy grin and an honest heart. There’s a strange comfort in that freedom, though at times I wonder if the stories whispered digitally on the **MegaETH** network will ever weave me into a tapestry bigger than my own soft thoughts. For now, I keep it simple ,an unhurried ripple in a world that often races just a bit too fast."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4083
+    }
+  ]
+}

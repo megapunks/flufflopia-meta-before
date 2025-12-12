@@ -1,0 +1,52 @@
+{
+  "name": "Brook Riverview",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1755.png",
+  "edition": 1755,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Brook Riverview"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That moment when your ears twitch at the faintest sound but you’re too distracted by the woven bracelet on your wrist that you never took off since trading it by the river. It’s been a weird week in **Flufflopia** for someone like me who drifts without a real job, bouncing between different nests and naps. I often catch myself staring at the shimmery blue of my eyes in puddles, wondering if the distant rhythms of the **MegaETH** network buzzing beneath the soil somewhere have anything to do with the stories my grandparents whispered about the old meadow clans. My name’s **Brook Riverview**, though I spend more time thinking about where I’m flowing next than where I might have come from. Some days, the softness of my fur and the stillness I crave seem at odds with the noisy cityscape, yet it’s these contradictions that give the quiet rhythm to my days."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1755
+    }
+  ]
+}

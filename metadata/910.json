@@ -1,0 +1,52 @@
+{
+  "name": "Noura Desertwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/910.png",
+  "edition": 910,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Noura Desertwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft warmth of the sun on my fur reminds me why I never settled down in one place, even though my slightly messy coat always feels like I’m carrying a bit of wind’s wildness with me. Every day as **Noura Desertwind**, I wander without a fixed job or a rigid plan, just chasing the quiet comfort of open spaces where the scent of fresh grass mingles with faint echoes of old stories from a past I can’t quite grasp. Sometimes I wonder if the roots I lack make me lighter or if they leave a hole no amount of wandering can ever fill. The sparkle in my green eyes, though, says I’m ready for another unexpected adventure, maybe into digital realms where they say the **MegaETH** network hums quietly under the surface of everything, whispering new chances in mysterious tokens like **$MEGA**. Life’s unpredictable, but that’s what makes being a soft wanderer like me feel like home in this sprawling world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 910
+    }
+  ]
+}

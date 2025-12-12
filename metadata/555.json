@@ -1,0 +1,52 @@
+{
+  "name": "Dev Riverjump",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/555.png",
+  "edition": 555,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Dev Riverjump"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Warm sunlight drifts over my slightly messy fur as I pause beside the winding river, watching reflections ripple with the breeze. No fixed job keeps me tied down in **Flufflopia**, and that’s just how I like it. Sometimes I catch myself wondering if my ancestors had a similar restless streak or if they preferred the cozy certainty of burrows and family nests. This uncertainty is part of the charm, though. The green eyes staring back at me from the water are the same shade as my scruffy hop-strap, the one I snagged from a market stall while daydreaming about chasing **$MEGA** tokens on the **MegaETH** network. I’m just a hare who gambles on curiosity more than coin, carving out my own path while watching the city hum around me."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 555
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Yi Dragonstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3641.png",
+  "edition": 3641,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Yi Dragonstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft glow of the setting sun caught in my slightly messy fur, casting a warm honey tint that reminded me why I never quite fit in with the sharp, neat lines favored back in the old tales of my distant ancestors. Everyone calls me **Yi Dragonstep** now, a nod to some ancient rhythm I carry without fully knowing its beat. Wandering through the tangled thickets and quiet glades of **Flufflopia**, I often catch passersby muttering about my \"whisper-ears,\" a local compliment for the way I hear things others miss ,a gift and a curse depending on the day. No fixed job ties me down; I drift like the soft wind through the meadows, trading small favors and stories, often paid with a few fractions of **$MEGA** through the ever-quiet pulse of the **MegaETH** network that hums beneath this world’s surface. It’s strange, this life of no anchors yet enough roots to keep stepping forward, always wondering if the dragon in my name is meant to be a roar or just a quiet breath of smoke."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3641
+    }
+  ]
+}

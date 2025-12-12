@@ -1,0 +1,52 @@
+{
+  "name": "Rex Voidwalker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4120.png",
+  "edition": 4120,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "The Dude-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "High Arch Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rex Voidwalker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the quiet hum of the **MegaETH** network reminds me I’m part of something bigger, even if I float through days with no fixed role. Ears twitching in the gentle breeze, I trace the faded scars on my paw and think about how my soft, slightly messy fur hides more stories than my calm eyes admit. Out here, drifting between light jobs and quieter moments, the weight of not belonging to any tribe feels like both freedom and loneliness. Being **Rex Voidwalker** means I keep walking ,past old trails of ancestors who sought belonging, and towards a path only I can shape with tiny gestures sending echoes in bits of **$MEGA** across Flufflopia."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4120
+    }
+  ]
+}

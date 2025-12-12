@@ -1,0 +1,52 @@
+{
+  "name": "Amira Sphinxear",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/983.png",
+  "edition": 983,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Amira Sphinxear"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of leaves always pulls me back to those long afternoons beneath the ancient oaks where my ancestors once listened to the wind’s secrets. Even now, with my slightly tousled fur catching stray beams of golden light, I feel that quiet hum of history brushing past me. It’s strange how wandering through Flufflopia’s tangled hedgerows makes me both restless and rooted, like a whisper caught between fading traditions and the pulse of this ever-shifting world. Some call my gaze the \"shadow-sift of a sphinx,\" a curious wink to the quiet riddles my eyes carry. Without a tribe to tie me down, the notion of belonging wobbles on the edge of everything I do. Yet I find small joy in the city's odd pulse, where even the tiniest trades and favors echo around the unspoken ledger of the **MegaETH** network, weaving a web of quiet trust that keeps dreams tethered just long enough to bloom.  \n\nI imagine who I might be if the past weighed heavier, but here in this breath of now, I am simply **Amira Sphinxear**, flitting through Flufflopia with no fixed role except to feel, to move, and maybe, just maybe, to understand a little more about the delicate balance between what once was and what still could be."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 983
+    }
+  ]
+}

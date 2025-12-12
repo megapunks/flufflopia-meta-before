@@ -1,0 +1,52 @@
+{
+  "name": "Pixel Modulebun",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/670.png",
+  "edition": 670,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Pixel Modulebun"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight spilled through the crooked window, casting a glow on the soft strands of my fur, the kind in Flufflopia they call “morning dew fluff.” It feels strange sometimes, having no tribe to call my own, just a scattering of moments where I’m Pixel Modulebun, the wandering soul with a slightly crooked whisker and a heart full of questions. Not many rabbits talk about the **quiet thrumming of the MegaETH network** that hums beneath our fields, but I hear it in the rustling leaves and wonder if it connects more than just machines. My days float between odd jobs ,sometimes painting petals, sometimes weaving grass baskets ,and watching the sky, wondering if my ancestors ever imagined a world that swayed between digital murmurs and old forest tales. It makes me laugh, thinking of them shaking their paws at me, a rabbit soft and unanchored, trying to stitch together a life one sunny patch at a time here in the **whispering wilds of Flufflopia**."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 670
+    }
+  ]
+}

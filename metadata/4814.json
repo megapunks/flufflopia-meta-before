@@ -1,0 +1,52 @@
+{
+  "name": "Miko Hilltemple",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4814.png",
+  "edition": 4814,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Starborn-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Miko Hilltemple"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filtered through the edge of the market stall, glinting off the soft flecks of grey in my fur, a little messier than usual from a morning spent jumping puddles. It’s funny how in **Flufflopia**, life can feel both tangled and free at the same time. The city pulses quietly around me, like an old rhythm etched into the streets, where even the smallest vendors trade goods for a fraction of **$MEGA** using the **MegaETH** network without blinking. I guess that’s the kind of background buzz a rabbit like me, called **Miko Hilltemple** by birth certificates and half-remembered family stories, can’t quite escape. Some days I wonder if the restlessness I carry is an echo from ancestors who bounced between trails unknown, or just the itch to find purpose beyond this soft, wandering life without a job or tribe holding me tight. Either way, it’s the way I edge through the world ,ears up, eyes wide, ready for whatever patch of sun or shadow comes next."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4814
+    }
+  ]
+}

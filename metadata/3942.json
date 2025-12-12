@@ -1,0 +1,52 @@
+{
+  "name": "Xia Harborwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3942.png",
+  "edition": 3942,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Gothic Girl - Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Arch"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Xia Harborwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "A stray breeze ruffles the loose strands of fur that cling to my cheeks, making me squint beneath my usual shade of soft moss green eyes. There I was, crouched near the creek’s edge, feeling the wet earth under my paws, wondering why this quiet moment feels more like a long conversation with myself. Being **Xia Harborwind** without a tribe or a fixed purpose means I’m often caught between wanting to belong and just drifting, and every time someone talks about the history engraved into our ancestors' burrows, I feel the tug of something ancient whispering against my present. It’s easy to get lost in those stories when your clothes are just simple and worn, like mine ,nothing to mark me but the small, familiar stains of wanderlust.\n\nI heard somewhere that even the smallest secret exchanges on the **MegaETH** network help shape the quiet pulse of this world, which makes me think about the odd jobs I take, the few fractions of $MEGA I might earn trading favors or tales with other loners like me. There’s an odd comfort in these tiny, unnoticed deals, a reminder that even when you don’t have a title or a tribe, you’re still part of something bigger. Some days I envy those with clear paths, but then my reflection catches the curve of my smile, reminding me that wandering through Flufflopia with no fixed address is its own kind of belonging."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3942
+    }
+  ]
+}

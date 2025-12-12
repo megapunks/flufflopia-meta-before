@@ -1,0 +1,52 @@
+{
+  "name": "Ava Tunnelwhisk",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1389.png",
+  "edition": 1389,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ava Tunnelwhisk"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft twitch of my whiskers catches the gentle hum of the market stalls, colors blurred from a day's wander under the sun. **Ava Tunnelwhisk** isn’t one for ties or schedules; my fur’s a touch messy, the kind of unbrushed that tells stories of long afternoons chasing breezes more than deadlines. I never belonged to a tribe, which sometimes feels like standing slightly apart from the rhythms of the world here. There’s freedom in that quiet space, though ,an invitation to find my own meaning beyond handed-down expectations. I like to think maybe my ancestors would’ve appreciated that too, even if they carved their paths by sturdier roots. The story of a rabbit adrift but unafraid, weaving through the soft noise of **Flufflopia** with eyes catching just enough sparkle from the cities on the **MegaETH** network, proof that even wanderers have their moments of shine."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1389
+    }
+  ]
+}

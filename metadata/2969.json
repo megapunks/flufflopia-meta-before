@@ -1,0 +1,52 @@
+{
+  "name": "Sven Dunkelwald",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2969.png",
+  "edition": 2969,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sven Dunkelwald"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun spilled warm light onto my slightly messy fur as I sat by the creek, thinking about how my days drift without a fixed plan. No one expects much from **Sven Dunkelwald** ,a rabbit with no tribe, no title, only quiet moments of wandering and wondering. The shimmer of the water reminded me of the old stories my ancestors might have told about forests deeper than these meadows, but those days feel far away now. Somehow, there’s comfort in knowing the **MegaETH** network is silently keeping track of this little life, like a digital scrapbook that nobody quite reads aloud. I tugged at my worn jacket sleeve, a soft reminder that even without a job or tribe, I’m part of something quietly humming beneath the surface of the bustling world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2969
+    }
+  ]
+}

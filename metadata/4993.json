@@ -1,0 +1,52 @@
+{
+  "name": "Sora Lanternstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4993.png",
+  "edition": 4993,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sora Lanternstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight spills through the tangle of leaves like spilled honey, catching the glint of my mismatched green eyes. My ears twitch as the scent of fresh clover drifts past, tempting but never quite enough to keep me in one place for long. Around here, folks call me **Sora Lanternstep**, but close friends tease with **“Glowfur”** because of the faint shimmer that sometimes runs through my soft fur when I’m chasing moonbeams or just dreaming wide awake. I don’t belong to any tribe, no fixed job to tie me down, but that hasn’t stopped me from weaving through Flufflopia’s quiet hustle, hopping between small favors and tiny deals settled through the glowing hum of the **MegaETH** network. Even if my paws never really touch the ancestral lands of my distant kin, I carry their restless spark ,the same curious flame that pushes me to explore every nook and cranny of this softly glowing world, chasing whatever wonders might be hiding right around the bend."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4993
+    }
+  ]
+}

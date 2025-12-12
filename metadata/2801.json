@@ -1,0 +1,52 @@
+{
+  "name": "Jori Pearltrail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2801.png",
+  "edition": 2801,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jori Pearltrail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The trail of soft moss underfoot brings back a tangle of thoughts that never quite settle. I trace my name, **Jori Pearltrail**, through the patchy sunlight that slips between branches, my fur still catching bits of dew even after the morning chill has faded. There's a quiet rhythm to this wandering, the kind that feels a little like chasing a shadow of myself ,someone who once might have belonged somewhere but now drifts without a firm anchor. No tribe claims me, no city shapes my steps; I’m just a soft presence moving where the world seems to open. In my reflection, my eyes hold a hint of the wild ancestors who ran these woods long before the buzz of **MegaETH** whispered through the leaves, a soft reminder of roots tangled beneath the fleeing moments and unspoken dreams. Today, the soft fur along my cheek feels like both a comfort and a question, the kind only a rabbit who knows the value of quiet can understand."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2801
+    }
+  ]
+}

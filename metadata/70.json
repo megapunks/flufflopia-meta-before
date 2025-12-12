@@ -1,0 +1,52 @@
+{
+  "name": "Torin Northwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/70.png",
+  "edition": 70,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Marinie Quinn- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Joker"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Torin Northwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The worn edges of my favorite scarf catch the morning sun as I mechanically twirl it between my fingers, a quiet nod to the old Flufflopian saying about “threads stitched from the sky’s own breath.” No fixed job means the days blur in colors and smells rather than clock hands, and the soft sparkle in my blue eyes often betrays how the bustling world of **MegaETH** quietly hums beneath my paws. Sometimes the weight of untethered days presses on me, a whisper of ancestral roots seeking some sort of anchor hidden in the ether, a gentle tug from the old legends of the **MegaPunks** who dared to shape risk into art. Out here, in the shifting dance between shadow and light, I am just **Torin Northwind**, a rabbit with slightly messy fur and enough hope to keep chasing the next quicksilver moment."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 70
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Coralie Rivière",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2259.png",
+  "edition": 2259,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Coralie Rivière"
+    },
+    {
+      "trait_type": "Story",
+      "value": "When the morning sun catches the soft twitch of my whiskers, it reminds me how much I prefer wandering without a fixed plan. The faint scent of dew on the clover outside blends easily with the small warmth inside my worn hoodie, which has a faded patch from last autumn’s forest run. People who know me as **Coralie Rivière** often ask what I do, but I shrug and say I’m “between things” while my mind flips through quiet dreams of belonging somewhere more solid. The truth is, drifting through Flufflopia suits me better than any job title because life flows here like the gentle hum of the **MegaETH** network  , invisible but always connecting. Sometimes I wonder if my ancestors felt this same pull, the urge to roam yet root, in places unpinned by tribe or tradition. Maybe that’s why my green eyes catch the smallest details no one else does, or why the soft untouched patches of grass feel like a secret map only I know how to read."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2259
+    }
+  ]
+}

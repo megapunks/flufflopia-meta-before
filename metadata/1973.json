@@ -1,0 +1,52 @@
+{
+  "name": "Sacha Lapointe",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1973.png",
+  "edition": 1973,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kira Kira- Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sacha Lapointe"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Soft sunlight warmed the tips of my ears as I traced the patterns of bark on an old tree, feeling the quiet hum of the morning around me. Sometimes, it feels strange being **Sacha Lapointe** with no tribe to call my own, especially when I catch the slightest twitch of instinct from generations past, nudging me toward belonging. My fur is a little tousled today ,never cared much for perfect grooming ,an outward nod to the easygoing rhythm I cling to. The world’s shifted a lot since my ancestors hopped through wilder fields, but the pulse of connection remains, especially when I think of how the small, everyday exchanges flow like the invisible threads on the **MegaETH** network, carrying little acts of kindness and support through the shadows of this place we call home. I’m picking up bits of this and that, always searching, not for a fixed job, but for moments and stories to call mine."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1973
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Charlie Lapointe",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1838.png",
+  "edition": 1838,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Charlie Lapointe"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The mornings in **Flufflopia** always sneak up faster than I expect, especially when my ears still feel tangled from sleep, which happens a lot even though I try to keep my fur tidy. I’m **Charlie Lapointe**, and while I don’t really have a set job or tribe, I carry this quiet hope that something will click ,maybe using a bit of **ETH** on the side to trade snacks or small favors. Today, I’m eyeing that stubborn patch of clover by the creek, thinking about how my ancestors maybe used to roam much wilder, following the rhythm of the land instead of a digital glow. It’s funny how the old stories filter through when you’re just trying to figure out where your feet belong in a world that never quite feels made for you, though that’s just another part of being **Charlie** ,a wanderer with soft paws and restless thoughts."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1838
+    }
+  ]
+}

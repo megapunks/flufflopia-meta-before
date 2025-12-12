@@ -1,0 +1,52 @@
+{
+  "name": "Alva Icewhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1610.png",
+  "edition": 1610,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Chili-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Manga Girl"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Alva Icewhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The chill of early morning nipped at my nose as I brushed a handful of stray leaves off my worn jacket, the one with the faded patch from the old marketplace where I’d tried my luck once or twice. Sometimes I wonder if those restless nights in **Flufflopia** were worth giving up the steady routine, but the wild tangles of my slightly messy fur remind me I’m not built for simple paths. I’m **Alva Icewhisker**, drifting somewhere between the quiet comfort of home and stories spun by the legendary folks who shaped the world with their bold moves ,like those **MegaPunks** I heard about in passing. There’s a softness in my gaze today, a kind of quiet hope that maybe this loose thread in my life, without a fixed job or place to call mine, is exactly the kind of freedom my ancestors would’ve admired even as they huddled close to familiar warmth in times long gone."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1610
+    }
+  ]
+}

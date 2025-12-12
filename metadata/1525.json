@@ -1,0 +1,52 @@
+{
+  "name": "Evan Riverview",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1525.png",
+  "edition": 1525,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Evan Riverview"
+    },
+    {
+      "trait_type": "Story",
+      "value": "There’s something about the gentleness of my slightly tousled ears and the way my soft gray fur catches the afternoon light that makes me pause, just for a second, on the edge of the clearing. Out here, away from the tangled buzz of the **MegaETH** network that threads through every whisper of Flufflopia, I feel a little less like a rabbit without a tribe and a little more like Evan Riverview ,the quiet wanderer who picks up odd jobs but promises no long-term roots. I’m not one for flashy roles, never have been, but when I stare at the unfinished paths stretching past the wildflowers, I catch traces of those uncertain ancestors who knew what it meant to chase something bigger than themselves, even when it slipped just beyond reach. Sometimes, I think about how the flicker in my honey-brown eyes holds stories I’ll never tell, and that’s okay. For now, it’s enough to carry a few fractions of $MEGA in my pocket and the hope that, someday, this soft uncertainty might shape into a story worth sharing."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1525
+    }
+  ]
+}

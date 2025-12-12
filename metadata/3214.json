@@ -1,0 +1,52 @@
+{
+  "name": "Nora Fuchsler",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3214.png",
+  "edition": 3214,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Lipstick Rose-Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Manga Girl"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Sad Curve"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nora Fuchsler"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way sunlight hits the soft tuft of my slightly messy fur makes me think about how easy it is to get caught up in small moments here in **Flufflopia**, even if I have no fixed job to keep me busy. It’s funny ,sometimes I catch myself wondering if my ancestors, once bound to their burrows and meadows, could imagine me roaming the streets with a worn backpack and a curious grin, trading stories instead of carrots. Most days, I shuffle between cozy cafés and quiet patches of grass, sneaking little glances at the shiny screens around me where deals flicker in **ETH** or the occasional $MEGA token bounces across the market. The whispers about the **MegaPunks** remind me that this world wasn’t just made for hustlers with a plan; it’s for dreamers who build from a pinch of luck, good rules, and a lot of heart. Somehow, in all that, I’m learning to make this patch of the city my own even if my path feels uncertain ,there’s a kind of freedom in that, and maybe that’s the point after all."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3214
+    }
+  ]
+}

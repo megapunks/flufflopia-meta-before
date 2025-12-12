@@ -1,0 +1,52 @@
+{
+  "name": "Eira Stormburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2376.png",
+  "edition": 2376,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Pale Fairy-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Vintage Beauty"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Faint Marks"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Eira Stormburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That restless twitch in my nose doesn’t quit, especially on days like today when the wind carries old scents from forgotten trails. The fur around my ears has that barely-tamed kind of messiness, making me look more like I just tumbled through a bramble patch than anyone who’s ever thought about a steady job. But that’s the charm of being **Eira Stormburrow**, wandering through the edges of what’s known without belonging to any tribe, no predetermined path steering me. I often catch myself wondering if my ancestors ever dreamed of patched-up leather vests or scavenged maps to hidden caches ,my fur’s got a flash of silver at the tips, maybe a wink from that legacy.\n\nSometimes, I wander down by the river, watching the ripple of **MegaETH** transactions float invisibly like currents shaping Flufflopia’s quiet economy. The old-timers talk about how the first **MegaPunks** sparked that whole dance of risk and creativity, casting a spell that’ll never fade entirely. I don’t carry tokens or titles but move through this world like a breeze rolling over soft grass ,free, curious, just trying to savor the day while the sun climbs and my paws find new stories in the dirt."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2376
+    }
+  ]
+}

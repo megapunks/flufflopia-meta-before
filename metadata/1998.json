@@ -1,0 +1,52 @@
+{
+  "name": "Sila Pinejump",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1998.png",
+  "edition": 1998,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sila Pinejump"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filtered through the tall grasses, landing softly on my slightly messy fur as I sat pondering what the day might bring. Life without a fixed job suits me, but sometimes I wonder if the restlessness in my heart is tied to those distant ancestors who always seemed bound to a tribe or a purpose. In **Flufflopia**, where everything hums quietly on the **MegaETH** network, even the smallest favor or oat trade feels connected through invisible threads of trust and promise. They call me **Sila Pinejump**, a name I've worn as lightly as my worn-out satchel, and with every hop, I try to balance the freedom of solitude alongside a faint wish to belong somewhere more certain. Some days the longing feels like a soft ache, but mostly, I keep moving forward, curiosity twitching at the edges of everything I meet."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1998
+    }
+  ]
+}

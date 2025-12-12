@@ -1,0 +1,52 @@
+{
+  "name": "René Duval",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2012.png",
+  "edition": 2012,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "René Duval"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight spilled over the dew-kissed grass as I tugged my worn scarf tighter around my neck, its faded stripes known among Flufflopia’s wanderers as the “Whisper Weave.” It’s funny how a simple piece of cloth can feel like carrying a family story stitched into every thread, even when you don’t quite belong to any tribe. Most days, I drift between odd jobs, never settling long enough for a title, but this restless rhythm suits **René Duval** just fine. My slightly askew glasses catch every glint from the nearby tree leaves, reflecting the soft chaos inside me ,an urge to belong clashing quietly with a love for freedom. Sometimes when I lean into the marketplace’s hum, I overhear whispers about the new **$MEGA** token and the promise it holds, though my pockets stay light. Still, the idea that somewhere beyond the city, old lines drawn by ancestors intended to cage us might dissolve feels oddly comforting. Tonight, I’ll trade stories under the glowing lanterns, feeling that even a wanderer can cast a long shadow in **Flufflopia**."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2012
+    }
+  ]
+}

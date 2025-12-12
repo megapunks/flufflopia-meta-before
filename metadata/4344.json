@@ -1,0 +1,52 @@
+{
+  "name": "Sabine Lakeview",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4344.png",
+  "edition": 4344,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sabine Lakeview"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Thoughts swirl like the soft breeze teasing the tips of my slightly messy fur as I watch Flufflopia’s sunset cast a golden sheen over everything. People call my gaze “brook-clear eyes,” a little nod to the wells our ancestors told tales about, though those stories seem more distant now. Without a tribe, I drift, not anchored to any clan’s rhythm but still part of this city’s pulse. Sometimes, the quiet hum of the **MegaETH** network threads through my day, reminding me how much this place is woven between past and future. There’s comfort in knowing I’m Sabine Lakeview, a wanderer in a world alive with whispers and possibilities, figuring out what it means to belong to nowhere and yet feel tied to everything around me."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4344
+    }
+  ]
+}

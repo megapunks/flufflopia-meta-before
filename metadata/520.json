@@ -1,0 +1,52 @@
+{
+  "name": "Dev Moonpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/520.png",
+  "edition": 520,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Phantom-Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Dev Moonpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Watching the sun spill lazy light over the wildflower patch, I finger the worn edges of my jacket, the one I picked up back when I was wandering near the outskirts of **Flufflopia**. My fur isn’t as neat as it used to be, a little tousled from mornings spent chasing the breeze rather than grooming obsessively like my ancestors might have expected. Sometimes I wonder if my restless heart belongs anywhere at all or if I’m just a wanderer by nature ,no tribe to call my own, just this quiet, unruly freedom. Being **Dev Moonpaw** means I show up when I feel like it, drifting from odd jobs to smooth moments beneath this endless sky. The rumors about the **MegaETH** network have reached even my ears, some say it could change everything for animals like me, but I’m still learning if the new world has space for a soft, undefined soul who loves her freedom more than chains or coins."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 520
+    }
+  ]
+}

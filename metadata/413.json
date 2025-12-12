@@ -1,0 +1,52 @@
+{
+  "name": "Devi Lotusflop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/413.png",
+  "edition": 413,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Devi Lotusflop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Crunching through soft leaves, the cool air brushes past my slightly tousled ears, reminding me why wandering the outskirts of **Flufflopia** feels like home. Sometimes I catch my reflection in a rain puddle ,those pale green eyes are just me, no filters, no fancy titles. Letting the dirt stick beneath my paws feels honest, even when the world prefers neatness and sharp edges. Being **Devi Lotusflop** means no fixed job to hold me down, no tribe to answer to ,which is freeing but quietly lonely. Still, the little things matter: a shared nod on the **MegaETH** network, a few fractions of $MEGA tossed toward a neighbor’s attempt at flower breeding, tiny gestures that keep us tethered to one another in a world that can be both sprawling and close. Sometimes I wonder if my ancestors, those rabbits who nibbled through the wild thickets before cities took over, would understand how complicated it is to be soft and undefined in a hard-edged world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 413
+    }
+  ]
+}

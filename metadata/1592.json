@@ -1,0 +1,52 @@
+{
+  "name": "Jordan Riverview",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1592.png",
+  "edition": 1592,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jordan Riverview"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds are gathering, but I’m still here, paws tucked under, tracing patterns in the dirt with my slightly messy fur catching the breeze. Sometimes it feels like my bright, curious eyes hold all the restless questions of the world, even if I have no fixed job to answer them. Living in **Flufflopia** means every little promise I make or favor I owe is quietly tracked on the **MegaETH** network, a web of trust humming beneath the surface of my days. People say old stories of my ancestors weigh like a soft cloak on my shoulders, though honestly, I’m just chasing the next hop and the next warm patch of sun. They don’t see how often I wonder if the next token of $MEGA I earn will carve a clearer place for me, or if I’m just weaving a quiet path through a world that moves a little faster than I ever expected."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1592
+    }
+  ]
+}

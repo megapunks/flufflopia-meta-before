@@ -1,0 +1,52 @@
+{
+  "name": "Lumi Pinejump",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2754.png",
+  "edition": 2754,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lumi Pinejump"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Cold breezes tugged softly at the edges of my faded tunic as I perched on the fallen log, watching the dance of sunlight through whispering pines. My fur wasn’t perfect ,a little scruffy around the ears ,but it felt natural, like the imperfect brushstrokes of a long-forgotten artist in **Flufflopia**’s wildwood corners. Sometimes I caught myself wondering where my paws might lead next, especially since I didn’t belong to any **tribe** or carry a fixed title. The world moved fast, with pockets of folk trading bits of **ETH** quietly through the air on the **MegaETH** network, and I felt that pull to keep pace without losing the soft hum of my own rhythm. There was freedom in this untethered life, though a whisper of old stories flickered in my mind, nudging me gently with thoughts of belonging I never fully chased."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2754
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Arya Petaltrail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/234.png",
+  "edition": 234,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Arya Petaltrail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft nudge of the morning breeze ruffles the slightly messy fur across my ears, reminding me why they call it the “Flufflop twist” around here ,it’s the simplest sign you belong to the quiet corners of **Flufflopia**, even if you don’t carry a tribe’s banner. Clutching my favorite patchwork scarf, woven together from scraps of old tales and a hint of the wild past my ancestors left behind, I wander without a fixed purpose, chasing the soft hum of the **MegaETH** network weaving through the trees like an unseen river of whispers. Sometimes, I catch myself wondering if the restless pull towards the unknown is just an echo of their forgotten paths or my own hope to leave a little spark in the tangled weave of this city’s ever-flowing story. The sparkle in my eyes, a little like flecks of iris dew, is a small rebellion ,both shy and bold ,a signature look that hints I’m part wanderer, part dreamer, and absolutely a daughter of this patchwork land."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 234
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Pavel Moonstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2845.png",
+  "edition": 2845,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Pavel Moonstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft edge of evening wraps around me as I trace invisible patterns on the cracked pavement. My fur, a little tousled from today’s wanderings, catches the last light just right, making me feel part shadow and part story. **Pavel Moonstep** isn’t a name you hear much in the quieter corners of Flufflopia, but it fits, slow and steady like how I move through days without a fixed job or much hustle. Sometimes I wonder if my restless heart inherited the echoes of wild ancestors who sprinted across open fields, though all I chase now are fleeting moments between chasing ideas. On quieter nights, when the hum of the **MegaETH** network down the street blends into the rustling leaves, I think about how soft edges and sharp pixels can mingle  , much like me, caught between worlds that don’t always understand the in-between."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2845
+    }
+  ]
+}

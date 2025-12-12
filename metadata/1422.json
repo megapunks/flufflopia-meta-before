@@ -1,0 +1,52 @@
+{
+  "name": "Ryan Billboardtail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1422.png",
+  "edition": 1422,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ryan Billboardtail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the soft twitch of my whiskers and the casual flick of my slightly scruffy tail feel like a quiet rebellion against the tidy, flashy world everyone expects me to fit into. The mornings in **Flufflopia** are always a bit cool and perfect for a leisurely stroll, and with my loose-fitting jacket unraveling in the faint breeze, I try to soak in the simplicity instead of chasing endless hustles that hardly know my name. It’s weird knowing my ancestors probably never imagined a rabbit like **Ryan Billboardtail** running errands or chasing fleeting gigs instead of burrowing deep into traditions. I’m not really part of any tribe, but somehow that feels freeing, letting me carve a patch of comfort in the chaotic noise of this place. Even if my eyes catch reflections of neon signs and pixelated dreams tied to networks like the **MegaETH**, I’m still just figuring out where my own twitch fits in the picture."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1422
+    }
+  ]
+}

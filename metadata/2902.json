@@ -1,0 +1,52 @@
+{
+  "name": "Drift Iontrail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2902.png",
+  "edition": 2902,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Drift Iontrail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes my fluffy ears catch the breeze just right, and I swear it carries whispers from a past I never lived but feel tangled in my fur. Wandering without a fixed job means every day in **Flufflopia** is a little adventure, with bits of $MEGA changing paws like secrets shared between friends. My slightly messy fur gets dusted by the wind as I hop through corners of the city where neon hums quietly, and I think about who Drift Iontrail might become if I ever stopped drifting. Maybe I’ll carve out something solid soon, though for now, the freedom feels like a soft hug ,sometimes warm, sometimes tangled but always mine. Between the flicker of holographic signs and the gentle tug of old stories, I keep moving, a rabbit shaped by now and then."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2902
+    }
+  ]
+}

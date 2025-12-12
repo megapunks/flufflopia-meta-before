@@ -1,0 +1,52 @@
+{
+  "name": "Neon ZeroG-flop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1.png",
+  "edition": 1,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Aqua Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Neon ZeroG-flop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Nestled beneath the tangle of wild grasses, my paws trembling slightly in the cool earth, the faint shimmer of **Flufflopia’s** twin moons casts my shadow long and thin across the dirt. Those sleek, luminous eyes of mine that friends joke are “glasses of twilight” reflect the old tales whispered by the wind ,that we rabbits carry the pulse of forgotten forests inside us, even if I wander now without a tribe. Nobody pins a label on **Neon ZeroG-flop**, not here, where the markets hum quietly with the flow of **MegaETH**, and a gentle trickle of $MEGA pays for dreams as well as crumbs.\n\nToday, my long ears catch a breeze carrying hints of far-off roots and the soft rustle of cloaks, the threads worn but still proud in the way I like to think of my own fur ,unruly yet soft, a soft rebellion without cause. There is a freedom in this untethered life, but a shadow too, where sometimes I wonder if my ancestors would recognize these open skies or if they would find me a flake, lost in the crowd that never remembers how to pause. Yet, I keep moving forward, a gentle flick of my whiskers, comforted by the quiet network stitching all our stories together like stitches in a long-forgotten quilt."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1
+    }
+  ]
+}

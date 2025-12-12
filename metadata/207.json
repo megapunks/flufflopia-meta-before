@@ -1,0 +1,52 @@
+{
+  "name": "Arya Dustroad",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/207.png",
+  "edition": 207,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Arya Dustroad"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the sunlight catches the soft brown of my fur, especially on this one tuft that’s always a little messy, makes me think about how little I actually plan my days. Sometimes I wish I had a fixed job, something I could brag about to the other rabbits in **Flufflopia**, but the truth is I drift, which maybe works better for me right now. I’ve been wandering this patch of wildflowers longer than I expected, partly because the steady hum of the **MegaETH** network somewhere in the distance is oddly comforting. It’s funny how my paws leave tracks on these dusty paths much like my ancestors might have, even though my life is far from what they knew. There’s a soft tug in my chest, wondering if I’m brave enough to carry their quiet strength, or if I’m just content watching clouds and imagining what my next adventure might be. **Arya Dustroad** is as loose as her name suggests, but there’s something grounding about the freedom I wear like my old, scruffy scarf."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 207
+    }
+  ]
+}

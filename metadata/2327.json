@@ -1,0 +1,52 @@
+{
+  "name": "Marc Bonnet",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2327.png",
+  "edition": 2327,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Phantom-Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Marc Bonnet"
+    },
+    {
+      "trait_type": "Story",
+      "value": "A flicker of sunlight warms the corner of my worn jacket, the threads frayed just enough to tell a handful of stories from nights out in the rain. It’s funny how these little signs of wear make me feel more connected to my days wandering through Flufflopia, chasing whatever odd job pops up or sharing a laugh over a couple of snacks traded with a local vendor. Being **Marc Bonnet** with no fixed tribe or proper claim on the world is its own kind of freedom. Sometimes, though, I catch myself wondering about the paths my ancestors might have taken long before the quiet hum of the **MegaETH** network hinted at a future where every little exchange, every vote or favor, gets tracked somewhere unseen. My amber eyes scan the bustling crowd, a little tired but still hopeful, ready to find my next moment  , no grand role needed, just me and the soft rhythm of Flufflopia’s endless surprise."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2327
+    }
+  ]
+}

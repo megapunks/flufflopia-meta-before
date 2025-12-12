@@ -1,0 +1,52 @@
+{
+  "name": "Tariq Pyramidstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/833.png",
+  "edition": 833,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Cappuccino-Playboy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Blocky Short"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Tariq Pyramidstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That slight crinkle by my left eye always shows when I’m deep in thought, especially while hopping through patches of clover I found near the edge of the market. The worn-out collar I fumbled into this morning is maybe a little too snug, but it’s the only piece of apron I have to slip on during my odd-jobs around **Flufflopia**. There’s no grand tribe or title pinned to my name ,just **Tariq Pyramidstep**, a rabbit who drifts from task to task, catching whispers of tall tales from the ancients between bites of fresh greens. Some days I wonder if the echoes from my ancestors’ rhythm still guide my feet or if I’m just tracing loops in this city’s quiet hum. When I helped settle a small barter for a patch of ETH yesterday, it felt like a tiny stitch, a little thread weaving me closer into the city's pulse ,never quite owning, but always part of its quiet unfolding."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 833
+    }
+  ]
+}

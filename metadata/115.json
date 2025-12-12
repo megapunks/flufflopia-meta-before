@@ -1,0 +1,52 @@
+{
+  "name": "Lotte Flitzler",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/115.png",
+  "edition": 115,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Tiger's Eye- Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Punk Angle"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lotte Flitzler"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filters through the patchy fur along my ears, a little lighter than the rest, catching the warmth of the morning in a way that always makes me pause. I’m figuring out what today holds for me, lounging near the edge of the meadow, watching grass blades wave like they’re in on some secret dance. Being **Lotte Flitzler** means I’m not tied down to any one job or tribe, which can feel both freeing and a little lonely. There’s a tug somewhere deep down that whispers of those who came before me, the long line of burrowers who thrived on routine and roots, but I stray, following the rhythm of my own paws. Sometimes the quiet hum of the **MegaETH** network breezes through the air, and it reminds me how even in a world this wild and soft, the threads of new technology stitch us all together. It’s not home yet, but it’s a start."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 115
+    }
+  ]
+}

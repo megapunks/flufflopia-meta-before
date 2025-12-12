@@ -1,0 +1,52 @@
+{
+  "name": "Adel Starankh",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/750.png",
+  "edition": 750,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Street Ballad-Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Adel Starankh"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch myself staring too long at my reflection in a puddle, wondering if the scattered flecks in my green eyes hint at stories my ancestors left untold. Being **Adel Starankh**, a rabbit with no fixed job and a somewhat messy patch of fur that always seems to catch the morning dew, means embracing a life that’s more about exploration than settling. The quiet hum of the **MegaETH** network gently threads through my small daily trades, from trading wild herbs to lending a paw during neighborhood chores for just a few fractions of $MEGA. It feels like soft background music to a world where I’m still figuring out how to blend a bit of old wisdom with the messy, unpredictable beat of now."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 750
+    }
+  ]
+}

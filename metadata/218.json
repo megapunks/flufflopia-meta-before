@@ -1,0 +1,52 @@
+{
+  "name": "Rohan Lotusflop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/218.png",
+  "edition": 218,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "The Dude-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "High Arch Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rohan Lotusflop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight spilled across the cool grass, catching strands of my slightly messy fur and making my usual faded scarf look almost golden. Sometimes the quiet moments remind me of the stories the elders whispered about the brave rabbits who once roamed beneath vast forests, though I’m no historian. The streets of **Flufflopia** buzz gently with life, and though I drift between odd jobs and favors, there’s comfort in knowing the **MegaETH** network hums quietly under everything, like a silent promise that small kindnesses and little debts settle without fuss. Today, I felt a tug of longing and ease all at once ,as if the soft rustle of leaves mirrored the uncertain flutter in my chest, the way I always wonder if I’m rooted somewhere yet free enough to hop wherever the breeze blows me next. It’s a strange balance, being the **rabbit who belongs nowhere but everywhere**, but I kind of like it."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 218
+    }
+  ]
+}

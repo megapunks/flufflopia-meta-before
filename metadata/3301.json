@@ -1,0 +1,52 @@
+{
+  "name": "Viktor Icepaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3301.png",
+  "edition": 3301,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Phantom-Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Viktor Icepaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Every morning feels like a gentle shuffle in my soft, slightly messy fur as I wander through the wild patches just outside **Flufflopia**. The world around me brims with quiet secrets, and the coolness of dawn settles deep in my chest, the same way my sharp blue eyes catch the first blush of light. Without a solid calling like others in the **Flufflopia** community, I drift through days balancing between feeling rooted and untethered ,a soft tension that makes the presence of my past, hinted at in the faint whispers of my ancestors' long hops and survival stories, feel both comforting and far away. Sometimes I imagine those ears that listened to distant forest tales, while I patch together small moments, or a few loose coins of **ETH** in a worn pouch, wondering if this mysterious digital tide might hold the next step for one like me, even as I stay grounded in the earth beneath my paws."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3301
+    }
+  ]
+}

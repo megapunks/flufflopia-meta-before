@@ -1,0 +1,52 @@
+{
+  "name": "Theo Montbunny",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1790.png",
+  "edition": 1790,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Theo Montbunny"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fur slightly tousled from last night's restless dreams, the soft grey patches on my paws catch the morning light as I hop through a quiet glade where whispers of old Flufflopian legends seem to tickle my ears. It’s strange carrying this blend of restless curiosity and quiet comfort, especially for **Theo Montbunny**, a softly wandering soul without a fixed tribe or routine. I’ve often wondered if my ancestors ever felt this tug ,the pull between longing to belong and the freedom of not being tied down. My amber eyes reflect the dappled sunlight, flickering with the buzz of whispers and small deals from the distant hum of **MegaETH** transactions floating invisibly through the forest like a secret song. The subtle rhythm of that network keeps the world turning for all of us dreamers who move gently between places, never quite holding on, but always leaving a trace of something kind and soft behind."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1790
+    }
+  ]
+}

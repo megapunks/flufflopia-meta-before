@@ -1,0 +1,52 @@
+{
+  "name": "Ali Sunwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1155.png",
+  "edition": 1155,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ali Sunwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Eyes half-lidded from the gentle blur of dawn, I rest my paws on the soft earth, feeling the slight chill against my fur that’s more tangled today than I’d like. Living without a fixed job in **Flufflopia** means mornings like this are gifts, quiet moments before the day pulls me in. I think about the restless stories my ancestors whispered, tales woven in shadows under starry skies, how they hunted and hopped with purpose. Now, my purpose shifts like the breeze ,sometimes gathering herbs, sometimes chasing the distant echo of a good game or a new friend’s laughter. There’s charm in that freedom, even if it means questioning where I truly belong. Somewhere between the old whispers and this ever-changing present is where **Ali Sunwhisker** finds a kind of peace, watching the sun paint everything gold and remembering how a few legendary **MegaPunks** once dared to spin chance into shared magic, reminding me that luck feels sweetest when it’s shared."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1155
+    }
+  ]
+}

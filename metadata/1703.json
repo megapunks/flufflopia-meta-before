@@ -1,0 +1,52 @@
+{
+  "name": "Dylan Streetstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1703.png",
+  "edition": 1703,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Dylan Streetstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That scruffy patch of fur on my left ear still gets me comments, but I figure it shows some character, right? Most days, the way I shuffle through the grass feels quieter than my thoughts, though I’m known around here as **Dylan Streetstep**, the off-and-on wanderer. Never really caught up in one place long enough to claim it, just drifting with the breeze through Flufflopia’s outskirts until my curiosity pulls me somewhere new again. Wearing a faded jacket that’s seen better moons, I carry a little weight between living past and the no-fixed-job life I keep trying to make work. The tales my ancestors must have had ,those bold, fur-covered adventurers ,sometimes sneak into my mind when the silence stretches too thin. Last week, I overheard a trader talking about some new token on the **MegaETH** network, the kind of thing that might change the game, but for now, I stick to small grins and soft paws, wondering where my next step leads in this wild, untamed world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1703
+    }
+  ]
+}

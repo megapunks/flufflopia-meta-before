@@ -1,0 +1,52 @@
+{
+  "name": "Inès Chevalier",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2147.png",
+  "edition": 2147,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Inès Chevalier"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filtered through the thin curtain, catching on the slightly messy fur around my ears and making my soft, pale whiskers glisten. Somehow the gentle chaos of my little room in **Flufflopia** always made me feel like things were possible, even when nothing was certain. Sometimes I wonder if my restless heart and patchwork days come from a long line of ancestors who never settled ,maybe that’s why I’m no good at sticking to one place or job, just floating between odd favors and small kindnesses paid through a few sweeps of **ETH** over the **MegaETH** network. I’ll probably never be anyone’s official something, but that’s fine. I get to wear my faded green jacket and knock around town with a lightness in my step, knowing I’m carving out my own weird little path ,one soft hop at a time. The world can feel sharp sometimes, but I’m better at fluffing up and bouncing back."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2147
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Lin Neonfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3415.png",
+  "edition": 3415,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lin Neonfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Paws tucked under my chin, I watch the sun catch the soft fuzz at the tips of my ears, turning them a gentle pink. Sometimes I wonder if my slightly crooked whiskers and the way my tail curls just a bit too much tell an old tale about who I might have been in a world before **Flufflopia** or if they're only quirks I made my own. No fixed job gives me freedom to roam, but thoughts about settling nag at me, especially with the quiet hum of the **MegaETH** network threading through my daily exchanges, like a pulse beneath the city's quiet heartbeat. When I catch my reflection in a pond, those deep, thoughtful eyes staring back remind me I’m more than just a rabbit drifting  , I’m **Lin Neonfur**, someone who still wonders where the past ends and the present truly begins."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3415
+    }
+  ]
+}

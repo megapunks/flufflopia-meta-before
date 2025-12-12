@@ -1,0 +1,52 @@
+{
+  "name": "Xiu Lanternstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3485.png",
+  "edition": 3485,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Xiu Lanternstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft weight of my oversized scarf scratches gently against my cheek as I hop through the dappled sunlight filtering between the trees, feeling that familiar jitter of nerves. Being called **\"Lantern,\"** a nickname earned from the faint glow of my long ears caught in twilight, always reminds me I'm visible in more ways than one. Sometimes I wonder if my ancestors, who once thrived beneath the moonlit canopies, would chuckle at how tangled my thoughts can get between chasing daydreams and the quiet hum of the **MegaETH** network, which feels just like a slow, steady heartbeat beneath Flufflopia’s surface. That hum kept me tethered when I found myself tangled in a little mess with a promise I'd barely sent a few fractions of **$MEGA** to cover. Though I have no fixed tribe or title, I’m steadily learning that the spaces in between ,like slivers of sunlight catching my whiskers just right ,are where I feel most alive."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3485
+    }
+  ]
+}

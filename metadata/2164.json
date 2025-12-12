@@ -1,0 +1,52 @@
+{
+  "name": "Léa Bonnet",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2164.png",
+  "edition": 2164,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Pale Fairy-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Faint Marks"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Léa Bonnet"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Thoughts bounce like a restless tail when I’m called **Cottonflash** by the few who know me well, possibly because of my quick hops through dappled light or the way my soft, snow-white fur refuses to stay neat. The tangled whiskers I try to smooth every morning remind me of old tales whispered about ancestors who roamed forests far from here, wild and untamed. Here in **Flufflopia**, where payments flutter quietly through the **MegaETH** network like gentle breezes, sometimes I wonder if I’ll find a steady role or just keep drifting. Some days, I watch the bustling market stalls and pretend I’m trading rare seeds for a few fractions of $MEGA, but mostly I’m just a wanderer with no fixed job, chasing curiosity instead of deadlines. It’s a tug of comfort and freedom, a soft fuzz of belonging tangled with the thrill of endless possibility  , and maybe that’s exactly the kind of rabbit I’m meant to be."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2164
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Sami Meadowstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3837.png",
+  "edition": 3837,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sami Meadowstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds of lavender stretched low this evening, making the world feel like a soft, rolling quilt stitched by old tails. I tugged my worn scarf a little tighter around my neck, its faded pattern known around **Flufflopia** as a \"whisper weave,\" said to carry the calm of ancient meadows. With ears twitching at every gentle rustle, I could still feel traces of my ancestor’s bold leaps through untamed fields, though these days I mostly hop between bustling market stalls and quiet corners where the flow of the **MegaETH** network hums quietly beneath the chatter. There’s something tender about being a rabbit with no fixed job, a soft wanderer who learns stories from every hop and pause, balancing the urge to chase the wild with the warmth of settled moments. Sometimes I wonder if the old **MegaPunks** felt this same kind of restless joy when they first shaped their daring paths in the world. My fur, a touch tousled, catches the last light of day, reminding me that even the smallest creatures can carry big histories and bigger hopes in their gentle steps."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3837
+    }
+  ]
+}

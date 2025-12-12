@@ -1,0 +1,52 @@
+{
+  "name": "Talia Stargaze",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/305.png",
+  "edition": 305,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Talia Stargaze"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft twitch of my whiskers blends with the morning mist as I wander through a patch of wild lavender, my fur catching hints of dew like a painter’s brush on canvas. It’s days like these when being **Talia Stargaze** feels like carrying a secret melody beneath my paws, a rhythm inherited from the distant hills where my ancestors first learned to read stars like open books. No tribe binds me, no label sticks, but the warmth of **Flufflopia** life coils through me like a gentle pulse, and my eyes, shaded a curious silver, catch the promises hidden in every shifting cloud. Sometimes I wonder if my drift between no-fixed goals is a dance or a kind of quiet rebellion, but running through these fields beneath a sky that glimmers faintly with incoming **MegaETH** packets, it feels more like a story just waiting to be told ,soft, unfolding, and entirely mine."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 305
+    }
+  ]
+}

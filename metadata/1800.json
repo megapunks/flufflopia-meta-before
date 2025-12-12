@@ -1,0 +1,52 @@
+{
+  "name": "Sacha Beaumont",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1800.png",
+  "edition": 1800,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sailor Fuko girl- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sacha Beaumont"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Nose twitching from the scent of spring radishes and distant rain, the soft curl of my fur feels like a patchwork quilt stitched with the tales of old Flufflopia, where every twitch of whisker unfolds a story. Wandering through puddles that mirror the pastel sky, I sometimes wonder if those ancient rabbits spoke of the same gentle storms when they roamed before me. My slightly messy fur, often called a “whispered wind tuft” by the few who know me, makes me feel like a living breath of the wild tales in the breeze. Working no fixed job allows me the freedom to bounce between moments ,collecting stories, small favors, or a bit of $MEGA from a friendly passerby who trusts the subtle flow of the **MegaETH** network beneath our feet. Sometimes it gets tangled in my thoughts, this soft pull between belonging nowhere and everywhere, but that’s just how **Sacha Beaumont** rolls through this patch of the world ,fluid, a little wild, and quietly weaving my own legend."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1800
+    }
+  ]
+}

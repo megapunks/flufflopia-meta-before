@@ -1,0 +1,52 @@
+{
+  "name": "Ke Harborwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3672.png",
+  "edition": 3672,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ke Harborwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the sun catches the smallest bits of dust floating over the meadow makes me wonder if I’ll ever truly settle down or if my restless paws will always be bound to wander. It’s a strange feeling, having no fixed nest to call my own in all of **Flufflopia**, but maybe that’s just who **Ke Harborwind** is ,someone who’s more at home chasing shadows than holding onto roots. My fur’s a little rough from the long days spent across fields and thickets, and the one old pendant I wear sometimes feels like a link to ancestors who loved the earth the way I love the open air. I don’t have a steady job or tribe, but lately, between hopping from one place to the next, I’ve been playing around with this new idea about the **MegaETH** network and how maybe a few $MEGA tokens could help me finally buy a little spot to call mine. It’s funny how the future still pulls me forward even when I’m most grounded in the wild."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3672
+    }
+  ]
+}

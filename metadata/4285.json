@@ -1,0 +1,52 @@
+{
+  "name": "Timo Waldpfote",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4285.png",
+  "edition": 4285,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Pale Fairy-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Faint Marks"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Timo Waldpfote"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of fallen leaves always makes my whiskers twitch with a strange mix of comfort and longing. Wearing my slightly crooked scarf, which my grandma called a “forest’s whisper,” I hop through the underbrush thinking about how different life feels without a set tribe. Being **Timo Waldpfote**, a wanderer in the vast stretches of Flufflopia, means I carry a little of everywhere in my heart but belong clearly nowhere. My wide, amber eyes catch the subtle glimmer of the late sun as it spills through branches, reminding me of tales from my ancestors who once danced under brighter moons and trusted the **MegaETH** network to keep their secrets safe. Sometimes I wonder if this rootless path I choose, chasing small jobs or odd favors for a few tokens of **ETH**, will ever fill the quiet corners of my fur with the kind of home my forebears dreamed of."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4285
+    }
+  ]
+}

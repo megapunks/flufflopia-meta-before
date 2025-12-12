@@ -1,0 +1,52 @@
+{
+  "name": "Neri Breezejump",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2646.png",
+  "edition": 2646,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Neri Breezejump"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The chill of early morning still clings to my fur as I tumble through the dew-soaked meadow, my thoughts tangled between the ancient whispers of Flufflopia's lore and the weightless freedom of now. Sometimes the silver glint in my eyes draws curious looks ,old souls say it's the \"Moonshard gleam,\" a sign my veins carry traces of sky-dwellers long vanished. I’m **Neri Breezejump**, a wanderer without a tribe, yet tied to this patchwork world by the softest threads of wind and whimsy. My patched, worn satchel jingles faintly with odd trinkets and the occasional coin, not much but enough to spin a tale or two on the bustling paths where whispers of the **MegaETH** network float like fireflies, glittering softly in the undercurrent of city chatter. Sometimes I wonder if trading a token or two might bring me closer to something lasting, or if I’m meant to chase the horizon like the breeze, restless and ever-changing."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2646
+    }
+  ]
+}

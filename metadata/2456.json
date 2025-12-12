@@ -1,0 +1,52 @@
+{
+  "name": "Rhea Reefwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2456.png",
+  "edition": 2456,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Manga Girl"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rhea Reefwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Soft sunlight filtered through the tangle of wildflowers just outside my burrow, dusting my whiskers with a lazy glow. Sometimes I wonder if the slightly messy fur around my ears betrays the restless part of me that never quite settled into one rhythm or habit. The quiet hum of the distant **MegaETH** network buzzed softly, a reminder of how even a rabbit with no fixed job like me can still feel the pulse of the wider world. Long ago, my ancestors might have been bound by stronger roots, but now I drift with simple whims, chasing moments instead of plans. It’s a kind of freedom tinged with a little loneliness, but here in Flufflopia, where every twist of the wind feels like an invite, I find pieces of myself scattered through each new trail and smile. Rhea Reefwhisker is just a name, but it holds the promise of stories I haven’t yet told."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2456
+    }
+  ]
+}

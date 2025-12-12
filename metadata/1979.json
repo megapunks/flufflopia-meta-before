@@ -1,0 +1,52 @@
+{
+  "name": "Robin Hilltop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1979.png",
+  "edition": 1979,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Gothic Girl - Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Arch"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Hilltop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The morning sun hit my slightly crooked ears as I crouched in the tall grass, feeling the cool breeze tease the edges of my worn shirt. It’s funny how **Robin Hilltop** from nowhere really could end up chasing wild dreams most rabbits wouldn’t dare whisper aloud. No tribe claims me, no fixed job ties me down; I wander where I please, chasing scraps of inspiration and the quiet rhythm of the **MegaETH** network humming deep in the background of this wooly world. Sometimes I catch myself wondering if my ancestors used to sit just like this, ears perked for danger or a story. I keep that thought close, like the faint twitch of my whiskers when anticipation hits. The city's hum might be soft for a rabbit without roots, yet somehow, the wild pulse of life here feels like home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1979
+    }
+  ]
+}

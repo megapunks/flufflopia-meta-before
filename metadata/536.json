@@ -1,0 +1,52 @@
+{
+  "name": "Pooja Lotusflop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/536.png",
+  "edition": 536,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Pooja Lotusflop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "There’s a quiet kind of magic in feeling the sun warm your ears when you’ve just rolled out of a nap spot, fur still a little tousled and eyes sharp from a sudden idea. Today, I wandered through the thicket near the edge of **Flufflopia**, thinking about what it means to have no fixed job, just a thousand little things to do and learn. Somehow, with my soft paws and an odd collection of chipped stones, I ended up making tiny amulets that folks trade quietly through the **MegaETH** network, a whisper of connection that feels like a modern thread in a very old tapestry. Pooja Lotusflop ,that’s me ,even if my name carries no formal tribe, it carries the weight of those stories my grandparents told, soft as their voices but strong enough to push me forward. Sometimes, I catch myself wondering if I’ll ever find a rhythm that’s just mine, or if I’m meant to keep flopping along the edges, gathering pieces of something bigger, something still unfolding."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 536
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Dana Nilewatcher",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/832.png",
+  "edition": 832,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Dana Nilewatcher"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the morning sun catches the copper flecks in my fur always reminds me why I keep roaming these soft meadows, chasing whatever under-the-skin feeling that says there’s more to this quiet life. My name’s **Dana Nilewatcher**, and though I don’t belong to any **tribe**, my heart often drifts to the whispers of those who once mapped our ancestors’ skies. The worn edges of my satchel, known around here as a “moonshadow pouch,” hold my most prized collection of wildflower petals and a tiny digital screen glowing faintly with the latest from the **MegaETH** network. People joke that the world spins too fast for a rabbit, but I find peace watching the light shift through a single leaf, wondering how old stories and modern threads weave together. Most days, I’m drifting without a fixed job, but maybe that’s just the rhythm my kind needs to keep the wild breeze in our fur and a spark of playful freedom in our country souls."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 832
+    }
+  ]
+}

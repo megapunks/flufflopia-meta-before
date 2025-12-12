@@ -1,0 +1,52 @@
+{
+  "name": "Qiao Silktrail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3563.png",
+  "edition": 3563,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Chili-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Qiao Silktrail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft gleam in my eyes often catches people off guard when they realize the shimmer isn’t from the sky but from within **Qiao Silktrail**. A strand of loose fur curls just above my ear, what the old Flufflopian tales call “wisps of the wind’s memory,” reminding me of ancestors who once danced with the long grasses under moonlit skies. Most days drift between the patchwork warmth of sun puddles and the hum of the bustling marketplace, where small trades of stories and trinkets feel as precious as any **ETH** token in the digital vaults. I’ve never had one fixed place to call home, though sometimes, I wonder if my restless paws chase shadows of belonging sewn somewhere deep in Flufflopia’s fabric. The quiet struggle of feeling untethered flickers beneath the surface, but there’s a freedom in it too, a rhythm all my own, like the perfect stitch in a silken trail left softly behind."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3563
+    }
+  ]
+}

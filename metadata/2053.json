@@ -1,0 +1,52 @@
+{
+  "name": "Sacha Lambert",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2053.png",
+  "edition": 2053,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sacha Lambert"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds spilled shadows across my soft, speckled fur as I carefully adjusted the loose sleeve on my faded shirt. Traveling light means trusting pockets more than lockers, a habit born partly out of necessity and partly out of the restless spirit that defines **Sacha Lambert**. My green eyes caught a glint from a tiny screen tucked in the corner, a silent buzz reminding me that the **MegaETH** network was humming through the city’s veins, carrying whispers of deals and dreams in threads of code. I don’t belong to any tribe or guild, and some mornings that weighs in my chest like a stone, a silent tug of ancestral paws long gone but never quite silent. Yet here I am, weaving between moments, rabbit feet padding softly on this unpredictable world, chasing threads of $MEGA and little victories in a city that never quite stops dreaming."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2053
+    }
+  ]
+}

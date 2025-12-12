@@ -1,0 +1,52 @@
+{
+  "name": "Amir Desertwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1119.png",
+  "edition": 1119,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Tiger's Eye- Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Punk Angle"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Amir Desertwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft scratch of my slightly messy fur against the old fabric of this jacket feels oddly comforting, even if the sleeves are a bit too long for my wiry arms. I could be anywhere right now, but **Amir Desertwind** tends to drift where the wind pushes him, not where others expect. The sunlight caught my amber eyes just right this morning, stirring up memories of those early tales about the **MegaPunks** ,the pioneers who took chances when everything was unknown. I don’t have a fixed job or a tribe telling me where to go, yet there’s a quiet pride in carving out a life with nothing but the open path ahead and a restless heart. There’s something about walking lightly through the world, maybe because my ancestors whispered in the breeze, reminding me that freedom sometimes feels like both a gift and a challenge. It’s neither rush nor race, just the gentle hum of days spent searching, stumbling, and sometimes, finding small pockets of meaning along the way."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1119
+    }
+  ]
+}

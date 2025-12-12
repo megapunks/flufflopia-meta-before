@@ -1,0 +1,52 @@
+{
+  "name": "Cyra Comettail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4204.png",
+  "edition": 4204,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Cyra Comettail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the sunlight catches the soft curl at the tip of my fur reminds me of simpler days, though my thoughts rarely settle that easily. Sometimes, my pale gray paws hesitate before the next step, caught between the freedom of wandering and the memories tucked deep inside my family tree. Life without a fixed role makes the world seem vast and uncharted, but it also lets me watch the quiet hum of **Flufflopia**’s quiet bustle, where promises glide invisibly through the **MegaETH** network while merchants swap little debts in silent trust. I’m **Cyra Comettail**, just a rabbit with a slightly messy tuft curling over one ear, a loose scarf that smells faintly of wildflowers, and a heart curious about whatever path might show up next. Some days I wonder if the legacy of the hares who scurried before me holds a map to what I’m really searching for, but maybe the journey itself is the real story."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4204
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Runa Coldstream",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1950.png",
+  "edition": 1950,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Runa Coldstream"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rumble of the market crowd blends with the distant hum of **MegaETH** transactions flickering invisibly between stalls, and I find myself tugging at the loose thread on my worn jacket, wondering if anyone notices the faint silver around my ears that hints at the wild streams my ancestors once crossed. Most days, wandering aimlessly suits me fine. No grand title, no tribe to answer to ,just **Runa Coldstream**, a rabbit chasing stories and odd jobs wherever the breeze steers me. My eyes, a pale glint like rain-wet stone, catch the glimmer of a small coin purse someone dropped. Picking it up, I realize it’s barely a few fractions of $MEGA, but hey, even that makes a difference when you don’t have a fixed job. Maybe tonight I’ll find a warm fire and a quiet corner to dream up some new path forward, one soft step at a time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1950
+    }
+  ]
+}

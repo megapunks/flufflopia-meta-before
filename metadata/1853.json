@@ -1,0 +1,52 @@
+{
+  "name": "Céleste Beaumont",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1853.png",
+  "edition": 1853,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kira Kira- Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Céleste Beaumont"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft morning light always catches the flecks of silver in my fur just right, making me wonder if the stories of my ancestors hiding secrets in the moon’s shimmer were more than just tales. Today, like most days in **Flufflopia**, I wandered without a plan, my oversized sweater sleeves dragging slightly past my paws, soaked in the scent of wild clover and old woodsmoke. Sometimes I think I’m no one’s rabbit, no tribe to call my own, but the quiet hum of trading on the **MegaETH** network threading through the village square feels like a whispered connection to the bustling life just beyond my tranquil corners. I’m **Céleste Beaumont**, roaming softly, a creature of impulse and comfort, stitching together fleeting moments with the loose threads of belonging and that stubborn flicker of something more. Every bite of fresh carrot from the market tastes like a tiny rebellion against the idea that I should fit neatly into a box labeled “fixed job” or “defined path.” Maybe finding the right place means being a little untethered, or maybe I’m just chasing the shimmer in the silver strands, hoping one day it glows steady enough to follow."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1853
+    }
+  ]
+}

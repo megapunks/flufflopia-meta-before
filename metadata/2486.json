@@ -1,0 +1,52 @@
+{
+  "name": "Eira Northwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2486.png",
+  "edition": 2486,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Cappuccino-Playboy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Blocky Short"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Eira Northwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft weight of the worn stolen scarf around my neck grounds me when the chill wind of early dusk rustles the last golden leaves through the quiet woods. Sometimes I catch my reflection in the rippling pond and grin ,those amber eyes always remind me I’m not from just anywhere, even if I don’t belong to any tribe now. Around here, in this tucked-away corner of **Flufflopia**, being **Eira Northwind** means juggling between the old stories whispered by my ancestors and the scattered moments of adventure that come with no fixed job. My fur is a little tangled from the day’s chase, and my paws are dusty enough to prove I’m not just a dreamer. Sometimes I wonder if those wild, untethered days are just a soft rebellion against whatever legacy tries to pin me down. Oh, and someone mentioned the **MegaETH** network is humming nearby ,I don’t keep much crypto but dabble enough to keep things interesting, a small thread to the bustle wrapping the city beyond these woods."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2486
+    }
+  ]
+}

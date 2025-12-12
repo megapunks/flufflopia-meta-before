@@ -1,0 +1,52 @@
+{
+  "name": "Bo Riverlight",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3532.png",
+  "edition": 3532,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Street Ballad-Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Bo Riverlight"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That twitch in my whiskers always tells me when something’s just not quite right, a little reminder from the old days when alertness kept the ancestors safe in the wild thickets. Today, though, it’s the soft fabric of my green vest that carries that flair the elders call “dawnleaf,” a nod to how it catches the light like fresh spring shoots in **Flufflopia**’s dawn haze. With no fixed job to tie me down, I wander through quiet markets where a quick scan on my holo lets me send a few fragments of **$MEGA** for a patch of wild carrots or perhaps an evening treat. I’m Bo Riverlight, always caught between the breeze of the past and the quiet pulse of the city’s future. The eyes I meet sometimes hold stories older than any settlement here, even while the hum of **MegaETH** softens the edges of trust between us all. It’s a curious dance, this life without roots or a tribe, but it’s mine, stitched together from moments like the soft shuffle of paws on the cobblestones and the shimmer of moonlight tangled in my fur."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3532
+    }
+  ]
+}

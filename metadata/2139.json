@@ -1,0 +1,52 @@
+{
+  "name": "Luc Rivière",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2139.png",
+  "edition": 2139,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Tiger's Eye- Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Punk Angle"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Luc Rivière"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fingers twitching nervously against my worn jacket, I watch the last rays of sun slip behind the trees, wishing I could pause the moment and figure out where to hop next. Not having a fixed job means every day is a scattered scramble, but being **Luc Rivière** means I’m used to this restless pulse under my slightly messy fur. Sometimes I wonder if those old stories my ancestors whispered about hopping through vast fields still matter when most deals and favors are stitched together quietly through the glowing threads of the **MegaETH** network. It’s strange, seeing a world that thrums with digital connection while my ears stay tuned to simple things like the crunch of leaves and the soft thrum of my own heartbeat, wondering if maybe somewhere between these two lives there’s a place that feels like home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2139
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Asha Lotusflop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/193.png",
+  "edition": 193,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Marinie Quinn- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Joker"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Asha Lotusflop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Some days, the soft hum of the **MegaETH** network feels like a distant lullaby beneath Flufflopia’s buzz, but today it’s tangled in my thoughts like the wispy strands of fur that catch the morning light just right. My name’s **Asha Lotusflop**, and I guess I have no tribe to lean on, which is both freeing and a little lonely when twilight stretches long and the world turns quiet. I’ve always worn those bright-eyed, curious looks that folks here call the “nestled glimmers,” like you might find a secret tucked between a lotus petal’s fold. It’s funny how something as simple as watching the way the sunlight refracts on spring leaves can pull me back to the whispers of unnamed ancestors, knowing they roamed these meadows and watched the skies, too.\n\nNo fixed job keeps me moving between kind smiles and gentle trades, sometimes a bit of ETH exchanging hands with a nod or a soft chuckle behind the veil of misty mornings. It’s like being a shadow made of light, easing between stories and moments without needing to claim a single patch of earth forever. Sometimes I wonder what it means to belong, to have roots like the ancient oaks rather than the fluttering ivy I so often seem to be. But for now, I’ll keep weaving my path in Flufflopia’s quiet chorus, a soft rhythm of wandering, of belonging nowhere and everywhere at once."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 193
+    }
+  ]
+}

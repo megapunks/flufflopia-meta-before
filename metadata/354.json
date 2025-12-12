@@ -1,0 +1,52 @@
+{
+  "name": "Arjun Chaiwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/354.png",
+  "edition": 354,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Arjun Chaiwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun slipping behind tangled hedgerows always pulls me out of myself, especially when my slightly messy fur sticks up in that stubborn way that makes me look like I’ve been rummaging through too many crates of forgotten things. Today, the two tiny golden flecks in my eyes caught a glimmer from some distant data stream floating quietly on the **MegaETH** network. It’s funny how those delicate pulses of light remind me that even without a **tribe**, I’m still woven into something bigger. Nobody knows for sure, but I like to think a few brave souls from the old **MegaPunks** line carried some kind of restless spark through their genes, and some of it found its way into me. I drift between odd jobs, never tied down but always curious, whether it’s fixing a glitch in a bot’s code or sharing a worn-out story. Being **Arjun Chaiwhisker** means walking my own path, a little lost sometimes but always watching the horizon for what comes next."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 354
+    }
+  ]
+}

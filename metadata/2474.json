@@ -1,0 +1,52 @@
+{
+  "name": "Robin Peakwhisk",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2474.png",
+  "edition": 2474,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Peakwhisk"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds tumbled lazily overhead as I nibbled on a patch of dandelions, the tidy tufts of my fur catching the dappled sunlight in that way old Flufflopians call the “whispered breeze” shimmer. It’s funny how a rabbit like me, **Robin Peakwhisk**, floats through Flufflopia with no tribe to lean on, no fixed job tying my paws, just an endless sea of possibilities flickering in my wide, mossy eyes. Sometimes I wonder what my ancestors, those bold burrowers who shaped the tangled roots of our kind, would think of me trading stories on the **MegaETH** network or juggling a few fractions of $MEGA at the marketplace instead of following well-worn paths. Maybe they’d chuckle, sensing that even without a clan, this soft heart can still find its rhythm beneath the same sky they once knew."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2474
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Coralie Garnier",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1918.png",
+  "edition": 1918,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "TheGuy-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Slate Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Coralie Garnier"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds brushed low in the soft morning light as I tugged on my worn jacket, its frayed cuffs a quiet reminder of restless nights in **Flufflopia's** wind-swept fields. The big, curious eyes in the mirror are still my own, just a shade lighter than my grandmother’s, who once marched where tides turned and stories grew. I’ve never claimed a tribe or a fixed path here. Instead, I drift ,sometimes a painter, other times a butcher’s helper ,whatever holds my paws steady for the day. The flicker of the **MegaETH** network on my cracked pocket screen hums softly, a reminder that this world beyond the clover still spins fast, even if my own rhythms catch me slower than I'd like. It’s strange, carrying that connected pulse without ever fully joining the beat. But maybe that’s my way. A little unpinned, a little untamed, just like the sprawling horizon beyond the burrows where **Coralie Garnier** always finds room to breathe."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1918
+    }
+  ]
+}

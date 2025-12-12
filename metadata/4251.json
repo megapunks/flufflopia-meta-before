@@ -1,0 +1,52 @@
+{
+  "name": "Sami Hilltop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4251.png",
+  "edition": 4251,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Rich Kid-PlayBoy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Long Curve"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sami Hilltop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the quiet of the meadow makes my thoughts spin faster than my twitchy nose. With my slightly messy fur catching the late sunlight, I watch shadows stretch across the grass and wonder if I’ll ever find a steady path. Without a tribe to call my own, I roam, picking odd jobs here and there ,nothing fixed, nothing quite defined. The digital hum beneath the soil, where the **MegaETH network** records every small deal, feels like a pulse reminding me that even without roots, my moves still matter. Sami Hilltop is what the world calls me, though it feels more like a soft whisper than a bold name. Sometimes I think about the ancestors who might’ve settled these lands with fur more orderly, eyes sharper, and hope a little less tangled up. But today, I’m just here, fiddling with a worn patch on my sleeve, feeling the sweet awkwardness of belonging nowhere in particular yet somehow belonging everywhere."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4251
+    }
+  ]
+}

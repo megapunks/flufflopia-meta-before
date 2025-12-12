@@ -1,0 +1,52 @@
+{
+  "name": "Ping Skylinebun",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3843.png",
+  "edition": 3843,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ping Skylinebun"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That twitch in my nose always gets me in trouble when I’m trying to look nonchalant on the crowded market paths of **Flufflopia**. People see the patch of rogue gray fur by my left ear and assume I’m old-fashioned or sentimental, but really, it’s just one of those things that stuck around since my days chasing after wild carrots on the hilltops outside town. There’s no fixed job on my resume, which sometimes makes me wonder if I’m just floating through life, but then I remind myself that being **Ping Skylinebun** means embracing a certain restless kind of freedom ,skipping from one little adventure to the next without being pinned down. The way the sunlight hits the soft fur on my paws always makes me think about where I come from and where I’m bound, even though I haven’t chosen a tribe to call my own. Once in a while, I tinker with a few digital tokens on the **MegaETH** network, curious if these flashing numbers might lead me somewhere unexpected or just a bit more sure-footed than I’ve ever been."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3843
+    }
+  ]
+}

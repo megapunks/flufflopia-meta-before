@@ -1,0 +1,52 @@
+{
+  "name": "Xia Jadeleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3576.png",
+  "edition": 3576,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Xia Jadeleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft morning light brushes through the leaves, catching the faint copper sheen in my fur and making my green eyes sparkle just enough to remind me I’m still a bit of a wanderer at heart. In this restless moment, I can’t help but think back to those old tales my ancestors whispered about ,how they navigated forests unknown, paw by careful paw. It feels strange not belonging to any tribe or city, especially when every whispered rumor in **Flufflopia** seems to tie someone to somewhere. But here I am, **Xia Jadeleaf**, drifting between short gigs and quiet corners, a patchwork life that somehow fits better than any label pinned on me. Sometimes I joke that my luck would make the **MegaPunks** grin, bold and unpredictable like their own rise. Yet beneath that playful glance lies a subtle tug ,whether this untethered freedom is exactly what I hoped for or merely a way to hide from choosing. At least my slightly messy fur and worn boots remind me that this path, uncertain as it is, feels real."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3576
+    }
+  ]
+}

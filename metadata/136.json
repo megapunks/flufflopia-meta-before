@@ -1,0 +1,52 @@
+{
+  "name": "Anand Templeburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/136.png",
+  "edition": 136,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Anand Templeburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the soft brush of my slightly messy fur against an old oak leaf reminds me how different I am from the long-buried burrows of my ancestors. The echo of their steady paths feels distant, especially in this world where the ground beneath me hums with digital pulses from the **MegaETH** network, a strange rhythm mingling with the natural thump of my heart. Even though I have no fixed job, drifting from one small task to another, I take a quiet pride in being **Anand Templeburrow**, a wanderer without chains, tied loosely only to this ever-shifting moment.\n\nMy eyes catch the glint of sunlight through the canopy above, dappled and warm, and for a moment I forget about tokens like **$MEGA** that others chase, obsessed with their climb. Instead, I savor this dance of light and shadow, feeling that it’s enough to simply be here, as this soft, undefined rabbit in a world that moves too fast. Maybe that’s the real challenge, learning to balance the digital buzz and the slow stretch of my real skin and fur, quietly choosing to belong to nothing but the feel of the earth beneath my paws and the freedom I carry inside."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 136
+    }
+  ]
+}

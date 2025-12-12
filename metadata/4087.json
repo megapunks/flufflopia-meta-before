@@ -1,0 +1,52 @@
+{
+  "name": "Kim Kleegrund",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4087.png",
+  "edition": 4087,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Voidrunner-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kim Kleegrund"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filters through the leaves in dappled patterns, drawing lazy shapes on my soft cream fur and the faded blue sneakers scuffed from chasing warm breezes. The city feels strangely quiet today, less hummed along by the usual bustle of trading small bits of **ETH** and the low chatter about **MegaETH** network glitches. Somehow, that pulse under the surface gives life to places where an aimless rabbit like me ,**Kim Kleegrund** ,can find tiny adventures between one uncertain job and the next. There’s a restless feeling, like my ancestors who once roamed long forests, whispering in the wind about belonging and wandering, that still ticks somewhere beneath all this casual, everyday softness.  \n\nCurled up on a cracked bench near the old arboretum, I watch a squad of young critters scanning their devices, trading a few fractions of the rarest $MEGA tokens like sparkles caught in sunlight. I wonder if they even realize a life could flow slower, quieter, without those invisible connections. For now, I’m just happy to be here, with my slightly messy tuft of fur catching the light and the soft warmth of this city that never quite feels like home but never quite lets go either."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4087
+    }
+  ]
+}

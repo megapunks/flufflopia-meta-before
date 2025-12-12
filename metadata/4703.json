@@ -1,0 +1,52 @@
+{
+  "name": "Beta Dockstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4703.png",
+  "edition": 4703,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Beta Dockstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filtered softly through the leaves, catching the hint of messy brown fur that always seemed to curl just enough to feel like me. Legs twitching with nerves, I clutched the little device humming quietly in my paw, thankful for the familiar buzz of the **MegaETH** network in the background. Without a fixed job, days blurred like this, half-spent exploring and half-spent wondering how far a few fractions of $MEGA might stretch. Somewhere deep down, the stories of my ancestors whispered in the wind, reminding me that even without a tribe, there’s strength in wandering and the quiet hope in every small connection. Beta Dockstep might not have a clear path yet, but the city’s hum and my own restless heart keep me moving forward, even when the shadows get long."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4703
+    }
+  ]
+}

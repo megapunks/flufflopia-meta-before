@@ -1,0 +1,52 @@
+{
+  "name": "Cami Tidehopper",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2750.png",
+  "edition": 2750,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Cami Tidehopper"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight slips through the leaves, dappling my worn-out jacket in bits of gold. The soft curl of my whiskers and the gentle sway of my slightly messy fur always make me feel like a breeze is just about to carry me off somewhere new. Some friends call me **“Flufffoot”**, mostly because my paws never seem clean enough for their fancy cafes, but I quite like it. It fits, especially since I’m not tied down with a proper job or a tribe, just drifting between odd jobs and quiet moments. The faint hum of the **MegaETH** network trails behind city chatter, a reminder that this wild mix of old stories and new tech keeps connecting everyone, even a soft-undefined soul like me. There’s an echo of ancestors in my bones that makes me wonder if I’ll ever find where I truly belong. For now, I’m happy just hopping on, watching the world spin in its oddly comforting rhythm, one half-finished dream at a time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2750
+    }
+  ]
+}

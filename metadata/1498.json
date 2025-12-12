@@ -1,0 +1,52 @@
+{
+  "name": "Jamie Skylinepaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1498.png",
+  "edition": 1498,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jamie Skylinepaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of my slightly messy fur brushing against the tall grass makes me feel like I’m part of some ancient rhythm even though I wander without a clear path. They call this look the “whispering breeze” in **Flufflopia**, like the gentle tales of our ancestors are stitched into every strand. Today, I’m chasing ideas more than carrots, hopping between little quests and odd jobs that sprinkle some **ETH** into my worn pouch. Being **Jamie Skylinepaw**, with no tribe to cling to, means I’m freer than most but also lonelier when the sun dips low. Maybe that’s why the tiny flicker of a blinking screen announcing a new message on the **MegaETH** network feels like someone threading a lifeline back into my world ,proof that even a soft wanderer belongs somewhere, even if that somewhere shifts like shadows at dusk."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1498
+    }
+  ]
+}

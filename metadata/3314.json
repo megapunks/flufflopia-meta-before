@@ -1,0 +1,52 @@
+{
+  "name": "Tanya Snowburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3314.png",
+  "edition": 3314,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Tanya Snowburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight trickled through the leaves, sketching patches of gold on my slightly messy fur, and I could almost forget the itch of uncertainty stirring deep inside. Being **Tanya Snowburrow**, with no fixed tribe or title to lean on, means every day carries the weight and thrill of choosing who I want to be, not who I was born to follow. That uncertainty feels like soft grass underfoot ,comforting beneath the nerves of piecing together a place in this stretch of the world. Sometimes I catch myself staring at the faint shimmer of the **MegaETH** network, imagining how its quiet pulses keep daily life humming the way ancestors once relied on rhythm and stories. Still, those long-forgotten roots tug at me gently, reminding me that even wanderers carry a map somewhere inside, waiting to be drawn out on a canvas all my own."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3314
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Kiran Templeburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/511.png",
+  "edition": 511,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "No Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kiran Templeburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That scruffy patch near my ear is from a scuffle last week, which somehow feels more like a badge of honor than a mishap. Living out here in **Flufflopia**, everything about my day is a little unpredictable, from teasing the breeze through the tall grass to idling around in a sweater that’s a bit too big for me. Folks say wandering without a fixed path is risky, but as **Kiran Templeburrow**, I’ve always found comfort in the unexpected. Though I drift between no tribe and no job, those quiet moments when my light brown eyes catch a glimpse of old, mossy roots remind me there’s a long line of survivors behind me, even if their stories stay buried. Lately, I’ve been messing around with some crypto on the side, mostly tinkering with **$MEGA** tokens, but nothing big enough to change the rhythm of my soft, undefined days. It’s strange how roots you never meet can still nudge you forward in a place as wild as this."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 511
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Quill Stardust",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1840.png",
+  "edition": 1840,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Quill Stardust"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Something about the soft glow of the twilight always pulls me into a quiet kind of thinking. Flipping through the worn edges of my sketchbook, I trace the outline of a cityscape that feels more like a dream than where I actually live. Being **Quill Stardust**, a no-fixed-job wanderer with a messy tuft of fur and these big, patchy eyes that probably see the world a bit too deeply, means watching other rabbits hustle here and there can be its own kind of story. Sometimes I catch myself wondering if those distant ancestors ,long gone but still whispering in the wind ,felt this same tug between wanting to belong and just drifting. There’s no tribe to tie me down, but occasionally I find small warmth in the bustling chatter about the **MegaETH** network; even if it’s just a loose thread in my daily tapestry, it’s a reminder that every rabbit here is weaving in some way. My worn sneakers and a light jacket, spot-faded from too many quiet afternoons under the sky, are my armor against feeling invisible, even when I’m just another face lost in the swirl of **Flufflopia**’s endless hum."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1840
+    }
+  ]
+}

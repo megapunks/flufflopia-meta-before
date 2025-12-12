@@ -1,0 +1,52 @@
+{
+  "name": "Noor Glacierstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1526.png",
+  "edition": 1526,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Noor Glacierstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds thickened overhead as the chill crept up my neck through the collar of my worn jacket. My paws were hardly suited for the rocky ground I’d found myself hopping across, but the quiet thrill of exploring outside the usual nibbled edges of **Flufflopia** was enough to keep me moving forward. Those bright, unassuming eyes have seen their share of city lights, but nothing quite compares to the way shadows stretch over the old forest paths I dreamed my distant ancestors once bounded through. Not having a fixed tribe or village feels strange sometimes ,like I’m a ghost rabbit caught between the past and whatever future I might carve out for myself. Still, I’m Noor Glacierstep, a mix of silent hope and restless paws, trying to find my place in a world that’s moving faster than a twitch of a nose. The rumors about some new wave of traders using the **MegaETH** network buzz faintly in the distance. Maybe there’s a hidden patch of carrots or a clue to belonging somewhere in that digital thicket too."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1526
+    }
+  ]
+}

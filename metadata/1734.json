@@ -1,0 +1,52 @@
+{
+  "name": "Brook Parkbench",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1734.png",
+  "edition": 1734,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Brook Parkbench"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The cool breeze tangled softly in my scruffy fur as I perched on an old log, staring up at clouds drifting over **Flufflopia’s** patchwork fields. Sometimes the world feels too big for someone like me, someone without a tribe or steady work, just drifting like a leaf. But then I think about those stories my ancestors whispered about, wild and free, chasing freedom instead of routines. I guess that’s why slipping on my slightly worn jacket feels like a quiet rebellion ,a reminder I’m still part of something, even if it’s just being **Brook Parkbench, the wandering rabbit**. Sometimes I daydream about hopping into the newest **MegaPunks** gossip, but mostly I watch, waiting for the right moment when my own little tale might finally start to take shape."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1734
+    }
+  ]
+}

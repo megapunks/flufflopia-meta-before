@@ -1,0 +1,52 @@
+{
+  "name": "Éloise Garnier",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1798.png",
+  "edition": 1798,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Éloise Garnier"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way sunlight hits the soft bronze tips of my fur always makes me pause, just for a moment, before bouncing off to the next thing that needs fixing or figuring out. Living here in **Flufflopia** means you never really sit still ,the streets hum with a mix of old tales and the buzz from the newer **MegaETH** network that some friends keep whispering about. I’ve never been much for sticking to one job, but there’s a quiet pride in showing up with a chipped mug and messy fur, ears twitching, ready to listen or help. People say rabbit blood runs quick with nervous energy, but for me, it’s all about finding those few seconds of calm where I can just be **Éloise Garnier**, no expectations except a good story at day’s end. Sometimes I wonder if my ancestors felt this same itch, the pull between chasing freedom and tying roots down, but for now the worn corners of my favorite jacket and a city that smells of rain and wildflowers are enough."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1798
+    }
+  ]
+}

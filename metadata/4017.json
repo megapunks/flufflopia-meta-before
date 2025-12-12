@@ -1,0 +1,52 @@
+{
+  "name": "Lumen Modulebun",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4017.png",
+  "edition": 4017,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lumen Modulebun"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight spilled through the leaves like spilled honey, warming the soft patch of moss where I lounged, my ears twitching at distant giggles echoing from the thicket. Ever since wandering through **Flufflopia**, I’ve learned to treasure these quiet moments ,between the wild chase and the nights spent chasing dreams spun from the glowing threads of ancestral whispers. The faint tint of my soft gray fur always invites teasing from other rabbits, calling it my \"moonlit mist cloak,\" but it’s more than a fashion; it’s a small symbol of who I am, parts tangled in the soft poetry of a past I sometimes chase like a fleeting shadow. Hopping between odd jobs here and there, I’m known as **Lumen Modulebun**, no fixed role but a heart full of stories, and a pocket tucked with a single, well-loved **$MEGA** token ,just enough to remind me of the sparks that connected this curious soul to the ever-shifting pulse of the **MegaETH** network beyond our meadows. It’s a dance of old and new that gives rhythm to my restless paws."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4017
+    }
+  ]
+}

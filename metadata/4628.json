@@ -1,0 +1,52 @@
+{
+  "name": "Aya Riverbridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4628.png",
+  "edition": 4628,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Aya Riverbridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch myself tracing the delicate scars on my paw, remnants of a tumble that felt like a rite of passage among the wild hops of my childhood. By now, my fur’s got that slightly messy look, not quite groomed but not reckless either, like I've been chasing a breeze too eager to slow down. Living untethered in **Flufflopia** means each day shapes itself by whim, and though I drift without a fixed job, there’s a strange comfort in the patchwork of odd favors I collect. The gentle hum of the **MegaETH** network keeps things flowing beneath the city’s chatter, like distant thunder shaping the sky, quietly reminding me that even without a tribe, I’m woven into something bigger than a solitary path. Aya Riverbridge, they call me ,just a name, but sometimes it feels like the bridge I build between the soft pulse of now and the whisper of a wild past long before any city laid its roots."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4628
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Ravi Dustroad",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/404.png",
+  "edition": 404,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ravi Dustroad"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Even when the sun dips low, casting long shadows over the dusty paths I roam, my fuzzy ears catch every whisper of the wind in **Flufflopia**. Those around me might see a rabbit with slightly messy fur and curious amber eyes, but beneath that unassuming look, there's a restless spirit named **Ravi Dustroad** who’s still figuring out what kind of mark to leave in a world that sometimes feels too big and fast. I never claimed a tribe or fixed job, preferring to bounce from one place to another, chasing small adventures and occasionally trading stories about the old days when my ancestors hopped through quiet meadows, long before cities buzzed with chatter about crypto coins or the flickering allure of **$MEGA** tokens. It’s strange how something so digital sneaks into my otherwise simple life, yet maybe it’s a sign that even wanderers like me can find a new rhythm in a world that’s always moving forward."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 404
+    }
+  ]
+}

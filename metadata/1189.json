@@ -1,0 +1,52 @@
+{
+  "name": "Riley Parkbench",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1189.png",
+  "edition": 1189,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Riley Parkbench"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight strained through the soft fluff of my slightly messy ears as I nibbled on a sprig of wild clover, my thoughts wandering back to when my coat was prized for the “dew-gleam\" it caught like a mirror of Flufflopia’s morning light. It’s funny now, feeling neither tied to any tribe nor boasting a steady role, yet there's a quiet pride in the way the streets of **Flufflopia** seem to recognize me ,a shadowy figure weaving through their bustling paths, a patchwork of small jobs and whispered lore from my ancestors who once thrived on the marshlands. The glint in my eyes always brings to mind an old saying about hunters of past and present, though I am no hunter ,just a soft wanderer matching pace with the hum of the city’s pulse and the distant buzz of the **MegaETH** network rumored to hold secret fortunes. The weight of the world’s demands might unsettle others, but here in my loose, threadbare jacket, patches worn like the leather soles of my boots, I carry my own quiet kind of luck."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1189
+    }
+  ]
+}

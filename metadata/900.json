@@ -1,0 +1,52 @@
+{
+  "name": "Fadi Desertwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/900.png",
+  "edition": 900,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Fadi Desertwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the quiet hum of the **MegaETH** network beneath the surface feels like the pulse of the whole city ,steady, unseen, and endlessly patient. My fur, a bit tousled from the desert wind that inspired my name, carries the dust of the open plains even when I’m far from home. Walking through the marketplace, dodging bustling traders and their colorful stalls, I realize that not having a fixed job lets me wander and listen more than most. My tall ears twitch, catching whispers of deals paid in a few fractions of **$MEGA** and tales of old ancestors who once thrived under starry skies with nothing but the grit to guide them. I might not have a clan or a tribe, but the soft roots of my past tug gently at the edges of my quiet, shifting life. **Fadi Desertwind** is just a name people call me, but the wind carries the memory of something deeper ,a restless search for a place to truly belong."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 900
+    }
+  ]
+}

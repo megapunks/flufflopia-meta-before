@@ -1,0 +1,52 @@
+{
+  "name": "Aya Sunwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1000.png",
+  "edition": 1000,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Aya Sunwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes, when the soft light hits just right, I catch my reflection and think about how my slightly messy fur and those tiny scars tell stories older than a full moon in **Flufflopia**. The elders call this the “whisker-echo,” a sign of a life lived between gentle adventures and quiet resilience. Navigating this world without a fixed role feels like dancing on the edge of a breeze, neither grounded nor lost. Yet, there’s a strange comfort in knowing that the river of **MegaETH** pulses beneath these fields, guiding whispers and small deals in ways both invisible and vital. **Aya Sunwhisker** might not claim a title or tribe, but in this flow of moments, I find the freedom to shape my own tales, quietly threading between past and present like a soft shadow beneath the tall grass."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1000
+    }
+  ]
+}

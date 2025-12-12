@@ -1,0 +1,52 @@
+{
+  "name": "Bastien Fluffeau",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1902.png",
+  "edition": 1902,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Bastien Fluffeau"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight trickled through the leaves, warming the soft fur on my shoulders just enough to make me appreciate the simple quiet of this moment. The worn patch on my sleeve reminds me I’m not chasing any fixed job today, just wandering through thoughts tangled like the roots beneath my feet. **Bastien Fluffeau**, I think, and wonder if my distant ancestors ever imagined a life where votes for curious causes and tiny favors travel unseen on the **MegaETH** network, like whispered secrets between the trees. Without a tribe tying me down, it’s sometimes a gentle ache ,a curiosity about where I truly belong, though I’ve learned to find peace in leaving space for whatever comes. The light catches the shimmer in my eyes, a little wild but steady, like this moment that feels quietly full of possibility."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1902
+    }
+  ]
+}

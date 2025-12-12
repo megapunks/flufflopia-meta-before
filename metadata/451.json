@@ -1,0 +1,52 @@
+{
+  "name": "Leela Festivalear",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/451.png",
+  "edition": 451,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Lipstick Rose-Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dream Lady"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Sad Curve"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Leela Festivalear"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Soft light bounces off my worn shoes, scuffed from countless wanderings through the tucked-away groves of **Flufflopia**. My ears twitch at the faint hum, a digital echo of the **MegaETH** network that buzzes somewhere far above the burrowed nests and flowering meadows. I sometimes wonder if my ancestors, who sketched their lives in roots and shadow, would marvel at the gleam of the tiny crystal nestled in my fur, a trinket locals call a “moonbeam spark” for its flicker under the dawn. Though I drift without a title or tribe, like a leaf on the wind, there’s a quiet joy in this endless roam ,a pulse as alive as any **Festivalear** beating to its own sky-bound rhythm. My soft, slightly messy fur might not declare much, but in the shimmer of a shared glance, stories spring up ,of old roots, new roads, and a world that’s a little bigger every day."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 451
+    }
+  ]
+}

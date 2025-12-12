@@ -1,0 +1,52 @@
+{
+  "name": "Olli Flitzler",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3566.png",
+  "edition": 3566,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "TheGuy-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Slate Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Olli Flitzler"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The wind tugged playfully at my slightly messy fur while I hopped through the soft moss patches of Flufflopia, a place that still makes me wonder about the trails my ancestors once followed long ago. Sometimes I catch myself comparing the messy tufts around my ears to those stories, though at heart I’m just **Olli Flitzler**, a wanderer without a tribe or fixed job, feeling the quiet hum of the **MegaETH** network ripple through the world like a secret whisper. My days are sprinkled with light jobs and odd favors, and though my eyes sometimes glimmer with hesitation, I like to think they reflect the curiosity and hope I carry with me. I’m no fancy rabbit, but the small digital tokens I collect and trade in $MEGA give me a kind of freedom ,whatever tomorrow looks like, I bet I’ll be ready for it, hopping straight into the unknown."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3566
+    }
+  ]
+}

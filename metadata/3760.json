@@ -1,0 +1,52 @@
+{
+  "name": "Ming Riverlight",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3760.png",
+  "edition": 3760,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "ROUGE Lady- Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Warm Sharp Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ming Riverlight"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the sunlight catches my slightly messy fur reminds me that even on the busiest days, there’s a quiet somewhere inside me I can always find. They call me **Ming Riverlight**, though I never really settled in one place to earn any tribe’s name. Wandering through Flufflopia, I carry an easy smile but sometimes feel that silent tug between the freedom I crave and the roots I never got to know. Most days, I dabble without a fixed job, hopping between little odd jobs here and there, letting the city’s rhythm decide my pace. My amber eyes catch reflections of the flickering neon and old wooden signs that paint a story of this place ,how the future and past twist with each other. Once, my grandfather whispered tales of ancient burrows beneath the earth, but now I’m more tuned into the quiet hum of the **MegaETH** network beneath Flufflopia’s streets, trying not to lose myself in its buzzing chaos. Some might say I’m a wanderer without a cause, but for me, every moment spent outside is an unspoken pact with what’s possible."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3760
+    }
+  ]
+}

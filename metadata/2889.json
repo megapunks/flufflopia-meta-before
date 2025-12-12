@@ -1,0 +1,52 @@
+{
+  "name": "Yuri Frostwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2889.png",
+  "edition": 2889,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Yuri Frostwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Warm sunlight slipped through the cracked window, catching the soft shimmer of my grey fur and making my whiskers sparkle like tiny icicles. Sometimes I catch myself staring out, wondering if the restless bounce in my chest comes from the way my ancestors used to roam wide fields, or just the city’s hum beneath my paws. Being **Yuri Frostwhisker** without a proper tribe feels like carrying two worlds ,one of silent snow and calm, the other pulsing with the daily hustle of passing paws and quiet deals done in fractions of **ETH**. My faded scarf might not say much about where I belong, but it’s cozy enough to remind me I’m the one writing my own path. I heard once from the older rumors that even the legendary **MegaPunks** had moments of doubt before they hit their stride, and it’s oddly comforting knowing I’m in similarly uncertain company."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2889
+    }
+  ]
+}

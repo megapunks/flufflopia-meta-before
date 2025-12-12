@@ -1,0 +1,52 @@
+{
+  "name": "Aki Rainstreet",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4449.png",
+  "edition": 4449,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Aki Rainstreet"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The spring breeze tangled softly through my slightly messy fur as I perched on the edge of a worn fence, watching the light ripple across the small creek below. Sometimes I imagine the whispers carried by the water are echoes from distant ancestors, reminders of a time when rabbits like me felt tied to vast burrows and ancient traditions, yet here I am, in a world that dances around endless new paths ,no fixed job, no tribe, just the quiet pulse of the moment. My amber eyes reflect a patchwork of curiosity and caution, the kind that keeps me gently stepping around sharp truths but never quite losing the hope of something more. In Flufflopia, even the smallest exchange feels alive, like when someone’s wallet buzzes softly with a few fractions of **ETH** through the **MegaETH** network, a gentle thread sewing together folks who don't always fit neatly anywhere. I might just be **Aki Rainstreet**, a soft, drifting soul free from labels, yet every day I find little fragments of belonging in the hum of those digital connections and the rustle of new beginnings."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4449
+    }
+  ]
+}

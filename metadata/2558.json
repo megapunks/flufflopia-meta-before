@@ -1,0 +1,52 @@
+{
+  "name": "Robin Frostmeadow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2558.png",
+  "edition": 2558,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "TheGuy-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Slate Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Frostmeadow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft brush of early sunlight warmed the tip of my nose as I sat by the meadow’s edge, paws tucked under my chest like a secret. Somehow the quiet of this place, far from the hum of the **MegaETH** network pulses, made the thin silver flecks in my pale fur seem more like a family heirloom than just a weird pattern. I could almost hear the whispered stories of rabbits who came before me, those who never bothered to settle down or find fixed jobs and just roamed, hopped, and nibbled wherever the wind led them. Even without a tribe to call my own, **Robin Frostmeadow** carried a certain stubborn spark  , maybe it’s the same one that keeps me chasing fleeting shadows instead of certificates or titles. Somehow that restless spirit feels just right in a world wired for smooth transactions and promises paid in fractions of **$MEGA**. Sometimes I wonder if this constant shifting is just the way my ancestors carved their freedom out, or if it’s all just me, trying to find a place that feels less like dust and more like home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2558
+    }
+  ]
+}

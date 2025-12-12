@@ -1,0 +1,52 @@
+{
+  "name": "Pixel Iontrail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4103.png",
+  "edition": 4103,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sailor Fuko girl- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "No Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Pixel Iontrail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Rain slicked the worn cobblestones as I hopped through the quiet alleys of **Flufflopia**, my pale, slightly tousled fur damp and clinging to my frame. There’s something about this city that hums just beneath the surface, a buzzing pulse like the faint fizz of the **MegaETH** network when I dip into the archives for forgotten tales. I’m **Pixel Iontrail**, usually drifting without a fixed goal ,sometimes a street musician, other times just a shadow in the busy market corners. Even though I carry no tribe, the stories etched into my whiskers whisper of long-lost burrows and ancient paths, hints of an old life that don’t quite fit the world I navigate today. My amber eyes scan the streets, catching reflections of a world that’s equal parts hopeful and tangled, just like me."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4103
+    }
+  ]
+}

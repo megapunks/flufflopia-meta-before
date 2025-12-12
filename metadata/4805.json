@@ -1,0 +1,52 @@
+{
+  "name": "Mei Crossinghop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4805.png",
+  "edition": 4805,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Voidrunner-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mei Crossinghop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The loose strands of fur around my ears catch the breeze just right, making me wonder if anyone else notices the little details that make me, well, me. I like to think that the mix of soft brown and cream in my coat whispers stories of where I’ve come from, even if I don’t belong to a **tribe**. Sometimes, when I’m hopping through the quiet meadows of **Flufflopia**, I imagine my ancestors watching me, their echoes tucked away beneath my paws and in the way I stare a little too long at the shimmering lines of the **MegaETH** network scrolling on my cracked holo-screen. Without a fixed job, I’m free to wander, but part of me wonders if drifting forever means missing out on a place that truly feels like home. Like maybe one day, I’ll find a path that’s mine alone, stitched together from the soft threads of all my restless leaps."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4805
+    }
+  ]
+}

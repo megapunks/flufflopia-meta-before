@@ -1,0 +1,52 @@
+{
+  "name": "Reem Pyramidstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1002.png",
+  "edition": 1002,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Reem Pyramidstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of leaves underfoot always brings me back to a strange mix of comfort and restlessness. My fur, a bit tousled from chasing shadows on the edge of the meadow, catches the last golden light, proof that even something as simple as a morning stroll can feel like a quiet rebellion. Floating somewhere between knowing where I come from and where I’m headed feels strangely fitting when you’re someone like **Reem Pyramidstep**, a wanderer without a tribe but never truly alone. I don’t have a fixed job; instead, there's a gentle rhythm to how I move through the day, trading stories and small favors in exchange for a warm smile or a handful of fresh clover. Sometimes the world’s chatter hums on the **MegaETH** network, a digital breeze that carries whispered agreements and new friendships. It’s not every day you find a place where ancestral tales linger in the twilight but today, that soft pull feels just right."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1002
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Jamie Highrise",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1336.png",
+  "edition": 1336,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Winter's Tale-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Classic Edge"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jamie Highrise"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds have been piling up all afternoon, but that just suits me fine. There’s a kind of comfort in the gray when you’ve been bouncing around Flufflopia with a coat as softly tousled as mine. They call me **Jamie “Fuzzyfeet” Highrise** around here, a nickname I earned from my habit of squeezing into the tightest rooftops where even the nimblest squirrels hesitate to tread. Most days I drift without a fixed gig, chasing the buzz of the **MegaETH** network or trading a few $MEGA tokens for a snack, though I’m often more interested in the stories the city hums through its alleys and treetops. My wide amber eyes catch fragments from both old folk tales whispered down generations and the fresh, pixelated dreams of now. Sometimes I wonder if my ancestors ever imagined this patchwork world we call home, alive with digital flickers beneath the natural rustle of leaves. But for today, I’m content perched above the streets, wings of moss curling around my feet, watching the rain blur the edges of Flufflopia and dreaming of where my scattered paws will land next."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1336
+    }
+  ]
+}

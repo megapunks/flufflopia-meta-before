@@ -1,0 +1,52 @@
+{
+  "name": "Haru Sakuraflop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4799.png",
+  "edition": 4799,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Haru Sakuraflop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft glow of the lanterns around the village square flickers like distant stars, and while my slightly awkward hops tend to draw curious glances, there's a familiar comfort in this quiet stretch of grass. Among the twisted branches of the ancient whisper-trees, thoughts of my tangled, coffee-colored fur make me chuckle ,some say it’s the Flufflopian version of a starry cloak, a nod to ancestors who once listened to the wind for guidance. I’m **Haru Sakuraflop**, someone without a fixed path, but with a restless heart that finds magic in the mundane, especially when I watch the new generation chase the glowing trails of the **MegaETH** network's tokens on their handheld screens.\n\nSome days, the stories of the legendary **MegaPunks** drift through our village fireside tales like an ember of hope, reminding me that luck and daring can shape a world. Wearing my favorite patchwork vest, stitched by a friend who believes it’s a \"cloak of quiet chances,\" I find myself caught between old whispers and new dreams. The city lights may never reach us here, but in our little corner of Flufflopia, every small gamble in life feels like a leap with a thousand tiny paws behind me, cheering for the next roll of fate."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4799
+    }
+  ]
+}

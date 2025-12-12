@@ -1,0 +1,52 @@
+{
+  "name": "Echo Radiantcore",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4020.png",
+  "edition": 4020,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "The Dude-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "High Arch Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Echo Radiantcore"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of my slightly messy white fur feels like a quiet rebellion against the polished hustle of this day in **Flufflopia**. I watch my reflection flicker in the shop window, those uneven brown eyes catching a streak of sunlight, telling stories I don’t always know how to tell myself. Sometimes I wonder if being part of no fixed tribe or job leaves me floating too far from roots that could ground me. Yet the hum of the **MegaETH** network, barely audible but always there, reminds me that even freelance wanderers like me are woven into the city’s pulse. My name is **Echo Radiantcore**, though no one asks much about it when I hop to the next odd job or quiet afternoon. It’s strange, feeling both untethered and utterly known in a place where history whispers through fields my ancestors might have once run free across, but the future always taps on my shoulder."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4020
+    }
+  ]
+}

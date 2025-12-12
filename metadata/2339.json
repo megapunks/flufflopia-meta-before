@@ -1,0 +1,52 @@
+{
+  "name": "Alon Breezejump",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2339.png",
+  "edition": 2339,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Voidrunner-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Alon Breezejump"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filtered through the soft layers of my slightly messy fur as I settled under the old oak tree. Sometimes, I catch myself wondering what the ancestors of **Alon Breezejump** would say about my wandering life, no fixed tribe to call home, just drifting among pockets of friends and fleeting odd jobs. Most days, the quiet hum of the **MegaETH** network weaving through our barter system feels like the pulse of Flufflopia ,small fractions of $MEGA exchanged for kindness or help, never loud but always there. I wear my favorite faded scarf when the wind picks up around my ears, and those deep brown eyes of mine catch every subtle shift in light or mood. It’s not always easy living untethered, but there’s a soft joy in being a puzzle piece that fits wherever it wants for a moment, even if the shape changes every day."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2339
+    }
+  ]
+}

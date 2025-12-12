@@ -1,0 +1,52 @@
+{
+  "name": "Rahul Moonpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/476.png",
+  "edition": 476,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rahul Moonpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The tip of my ear twitches as the warm breeze carries the scent of fresh clover through the air, a quiet reminder that even without a fixed role or tribe, **Rahul Moonpaw** still belongs somewhere. My slightly messy fur catches the sunlight just right, making me look like I wore last night's dreams on my skin. These days, I find myself wandering near the old market where whispers of **MegaETH** payments hum softly beneath the chatter. It feels strange, like a blending of old instincts and new rhythms, tuning to the pulse of a world that’s half remembered and half invented. Sometimes, that feeling of being untethered turns into a kind of freedom. Other times, it leaves me wondering whether I should chase something more steady, or just keep floating in the quiet in-between moments. Either way, I’m still figuring out how to be **Rahul** without losing the parts of me my ancestors once carried."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 476
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Aria Nightport",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4195.png",
+  "edition": 4195,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Gothic Girl - Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Arch"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Aria Nightport"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the morning light slips through the curtains makes my long ears twitch with a mix of comfort and restlessness. Today, like most days, I wander without a fixed job, drifting between odd jobs and quiet moments, though some call me **\"Shadowtip\"** because of the faint black splash at my tail's tip ,an old gift from ancestors I rarely think about but whose spirit lingers in every hop I take. Balancing the small joys with that whisper of past and an uncertain future feels like chasing a carrot just beyond reach. My soft fur still carries hints of nightfall, and while the world buzzes around me with tech-tinged chatter, even the gentle flows of **MegaETH** reminders into tipping jars on street corners, I stay grounded here, in this cool in-between. Some days I nearly forget if I’m chasing coins or just the freedom to lose myself in the quiet glow of dusk where everything feels possible again."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4195
+    }
+  ]
+}

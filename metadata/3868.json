@@ -1,0 +1,52 @@
+{
+  "name": "Alex Bunreich",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3868.png",
+  "edition": 3868,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Alex Bunreich"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft twitch of my whiskers and the worn patch on my left ear always remind me how much I’ve roamed since leaving the quiet burrows of my ancestors. Being **Alex Bunreich**, a rabbit with no fixed job in **Flufflopia**, means mornings rarely start the same way twice, especially when my slightly messy fur still clings to blanket threads from a too-short nap. Today, I was chasing a curious scent alongside a busy market street when I realized the world here hums to a rhythm that feels both chaotic and comforting. Sometimes it’s hard to shake the pull of the old ways, but my quick paws keep me rooted in the now, exploring forgotten alleys and the digital buzz of **MegaETH** quietly intertwining with our daily scurries. I guess I’m a little like those elusive **MegaPunks** ,always on the move, never quite boxed in, figuring out where I fit between the past’s quiet shadows and this city’s electric pulse."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3868
+    }
+  ]
+}

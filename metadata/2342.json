@@ -1,0 +1,52 @@
+{
+  "name": "Mikael Breezejump",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2342.png",
+  "edition": 2342,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mikael Breezejump"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filters through the tall grass, catching on the edges of my slightly tousled fur, the way an old map catches light, hinting at roads I might never travel. The city feels distant when I watch the world this way, a soft murmur beneath the quiet rhythm of my legs as I hop along. Sometimes, I wonder if my lack of a tribe makes me less tethered or simply lonelier beneath the wide sky. **Mikael Breezejump** isn’t much by design ,just a wanderer with no fixed job, no clear role, and eyes that catch more than colors, reflecting the faintest hints of ancestors who probably ran these plains long ago. The trick is not to be weighed down by not belonging, but to find little moments of belonging in the fleeting warmth of a sunbeam or the gentle rustle of a nearby bush. The gentle hum of transactions on the **MegaETH** network floats through town like a steady current, a quiet reminder that even without roots, I am part of something larger, like a whisper in the endless chatter of **Flufflopia**."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2342
+    }
+  ]
+}

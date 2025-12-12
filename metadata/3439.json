@@ -1,0 +1,52 @@
+{
+  "name": "Ning Dragonstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3439.png",
+  "edition": 3439,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ning Dragonstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft jingle of tiny bells sewn into the hem of my coat keeps me company as I wander through the fields, reminding me of a time when my ancestors called the wind their oldest friend. My long, slightly messy fur is the kind that city rabbits say is “woven from cloud fluff,” a compliment I wear quietly, even if I prefer the wild woods to crowded marketplaces. The digital hum of the **MegaETH** network flickers in the background of Flufflopia’s chatter, making small trades drip like dew through the cracks of the day, yet no one really knows where I land  , without a tribe, I’m a ghost amid flock songs. Being **Ning Dragonstep** without fixed ties means learning how to balance the pull of home and the lure of something unnamed, a soft dance between the past stitched into my bones and the restless echo of tomorrow’s footprints in the soft earth."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3439
+    }
+  ]
+}

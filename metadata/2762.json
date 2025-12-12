@@ -1,0 +1,52 @@
+{
+  "name": "Klee Breezejump",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2762.png",
+  "edition": 2762,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Voidrunner-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Klee Breezejump"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight sifted softly through the leaves, brushing against the worn edges of my faded jacket, the same one I've had since I crisscrossed Flufflopia in search of something real. Sometimes I catch my reflection in a quiet pond and wonder how my slightly messy fur betrays the calm I try to carry inside. **Klee Breezejump** has no tribe, no fixed job, but I carry the weight of wandering like a slow pulse, like the distant hum of the **MegaETH** network that folds into every transaction and favor here. It’s strange to think that my ancestors once thrived on tradition and rhythm, yet here I am, learning how to blend soft footsteps with the unpredictable dance of this bustling world. The bright eyes I see in the mirror remind me I’m still here, still jumping forward, even if I don’t know exactly where I’ll land."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2762
+    }
+  ]
+}

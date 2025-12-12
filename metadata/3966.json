@@ -1,0 +1,52 @@
+{
+  "name": "Nova Stardust",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3966.png",
+  "edition": 3966,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nova Stardust"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Shadows danced across the worn cobblestones as I adjusted the tattered scarf that has long been my signature, a little like a whisper from the past ,locals call it my \"moondust veil,\" a nod to old Flufflopian tales about stardust trails left by wandering rabbits. Nights like this in **Flufflopia** make me feel caught between two worlds: the wild freedom of my ancestors and the tangled web of city dreams I hop through now. Sometimes when I stare into my soft, pale eyes, I catch a flicker of the constellation patterns that once guided my kin, but these days, I’m more tangled up in figuring out how to earn enough **ETH** for the next month rather than following celestial maps. There’s a quiet thrill in being **Nova Stardust**, a rabbit with no fixed tribe, no strict path ,just the endless chase after whatever spark flickers just beyond the horizon."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3966
+    }
+  ]
+}

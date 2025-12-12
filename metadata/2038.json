@@ -1,0 +1,52 @@
+{
+  "name": "Hugo Rivière",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2038.png",
+  "edition": 2038,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Hugo Rivière"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft twitch of my whiskers catches the scent of rain just beyond the horizon, a quiet promise that the day’s chase for pocket-sized fortunes will soon be washed clean. Wearing my usual slightly rumpled jacket, the one folk from **Flufflopia** call the “moth-tail cloak” because of the way it flutters when the wind picks up, I ponder how many tiny **$MEGA** tips might land in my pocket before dusk. Trading favors and stories around the chipped wood of the market’s busiest stall, it sometimes feels like I’m more a collector of moments than a seeker of wealth. My eyes, a tender shade of autumn gold, reflect the glint of old **MegaETH** ledgers tattooed in the hum of this place ,ancestors who never owned much but wove hope deeply into their steps. Floating somewhere between the shadow of their careful paths and my own restless wanderings, I keep moving, soft-footed and alert for whatever adventures might bloom with the next breath of wind."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2038
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Anaïs Duval",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2242.png",
+  "edition": 2242,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Anaïs Duval"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fingers twitching with the faintest buzz of anticipation, the morning light catches in the delicate silver loop dangling from my ear, a little sparkling nod to the old roots even if most don't know where the curious “windflowers” of my lineage once danced. The soft roughness of the faded blue scarf wrapped loose around my neck is a comfort against the chill, a reminder that my **name, Anaïs Duval**, carries a rhythm between past and present in this sprawling Flufflopia meadow. I’m no staunch keeper of the old tales, more a wanderer without a fixed job or clan, but that half-remembered echo of the ancestors hums quietly beneath my easy steps as I roam. Today feels like a day where anything could catch the breeze, maybe even the luck that whispers about the daring ones who shaped this world, those legendary players known as **MegaPunks**. It’s funny how just a glance in a shop window, with my unevenly brushed fur and those bright eyes, can make me feel woven into the unfolding scroll of this place, part mischief, part mystery, all my own."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2242
+    }
+  ]
+}

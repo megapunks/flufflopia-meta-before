@@ -1,0 +1,52 @@
+{
+  "name": "Sabine Frostmeadow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4288.png",
+  "edition": 4288,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sabine Frostmeadow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft weight of a worn denim jacket hangs on my shoulders while the early light catches my grayish-blue eyes just right, making them look a little sharper than usual. Sometimes I wonder if those eyes remind me of my long-past meadow-bound ancestors or if they’re just a quirk of my strange heritage. Being **Sabine Frostmeadow** means drifting between moments, never quite tied down by a proper title or tribe in this sprawling world. I don’t have a fixed job, but I do have a knack for finding quiet corners where I can trade odd favors for a few fractions of **$MEGA**  , nothing flashy, just enough to feel the pulse of the **MegaETH** network humming in the background. Today, I’m chasing something simple: the warmth of a sunbeam through the mess of city streets, and maybe, just maybe, a little peace without feeling rushed."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4288
+    }
+  ]
+}

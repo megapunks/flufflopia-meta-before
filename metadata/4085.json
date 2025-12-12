@@ -1,0 +1,52 @@
+{
+  "name": "Rex Comettail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4085.png",
+  "edition": 4085,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "ROUGE Lady- Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Warm Sharp Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rex Comettail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the light hits my slightly messy fur this morning makes me wonder if I’m channeling that old Flufflopian saying about “moonbeams tangled in a rabbit's whiskers.” It’s funny how something so simple can remind me I’m not just **Rex Comettail**, the wanderer without a fixed nest, but also a bearer of those quiet stories passed down by ancestors who once roamed these fields with steady purpose. Today, the weight of having no official tribe feels a little lighter because of that ,a soft tether to a bigger tale that never truly slips away, even as I drift between odd jobs and the odd promise of running errands for the cryptic MegaPunks who dabble in the wild world of **ETH** tokens. Out here, in the gentle hum of Flufflopia’s twilight, I’m learning that sometimes belonging is less about labels and more about the bright flickers you choose to follow, even if it’s just the shine reflected off a worn strap on my shoulder bag."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4085
+    }
+  ]
+}

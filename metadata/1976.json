@@ -1,0 +1,52 @@
+{
+  "name": "Talia Moonflake",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1976.png",
+  "edition": 1976,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Talia Moonflake"
+    },
+    {
+      "trait_type": "Story",
+      "value": "When the sun slants low enough to cast that perfect golden glow through the leaves, I sit by the brook and twirl my little silver bell ,a tiny thing, but the old Flufflopians called such trinkets **“moon whispers”**, said to catch secrets carried on the breeze. Dressing in the soft hues that match my fur, a gentle swirl of cream with the occasional messy patch of ash-gray, I sometimes wonder if people see more than just a wandering soul. **Talia Moonflake** isn’t tied to a tribe or a fixed job, which means some days feel like floating through stories I almost understand. There’s a part of me kin to those ancient fluffleforebears, who believed every hop could lead to a new chapter; others embrace the tight weave of the **MegaETH** network and rush faster than a paw can scurry, but me, I hold a quiet place in between ,chasing coins in the form of $MEGA tokens sometimes but more often, chasing the soft hum of the wind and the feeling that maybe, just maybe, the next end of the trail is where I’ll find my true rhythm."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1976
+    }
+  ]
+}

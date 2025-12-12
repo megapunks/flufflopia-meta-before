@@ -1,0 +1,52 @@
+{
+  "name": "Haru Arcadewhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4472.png",
+  "edition": 4472,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Haru Arcadewhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds blurred softly outside my little window, and the faint twitch of my tousled ear reminded me how little I’d accomplished today as **Haru Arcadewhisker**, wandering dreamer of the wandering kind. I pulled my worn gray jacket closer, thinking about how the flicker of blue in my eyes never quite matched the dull light of the day. Without a fixed job, every morning feels like a blank page with scribbles from old tales about distant kin, though the past often whispers louder than the present. Sometimes, I catch myself scrolling through stories of the **MegaETH network**, feeling a pull to something bigger, a world digital and bright ,yet here I sit, nose pressed against worn wood, wondering if these fleeting moments of quiet can ever stretch into something meaningful."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4472
+    }
+  ]
+}

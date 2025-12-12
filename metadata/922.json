@@ -1,0 +1,52 @@
+{
+  "name": "Amira Mirageflop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/922.png",
+  "edition": 922,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Gothic Girl - Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Arch"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Amira Mirageflop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The light catches the soft fluff around my ears just right as I hop through the sun-dappled glen, wondering if anyone notices how the faint trembling in my paws betrays the calm I try to wear. Life without a fixed role is a curious thing in **Flufflopia** ,sometimes freeing, other times lonely. The glittering glimmers in my eyes come from nights spent watching codes flow in the **MegaETH** network, where whispers of the future float like sparks, even though I’m not a coder myself. My fur might be a little ruffled from all the running, and my clothes a bit too casual for some, but it suits the way I see the world: soft edges over sharp lines, curious meanderings instead of straight paths. There’s a quiet tug from a past I never met, hinting at a tribe I might have belonged to, but for now, I’m just **Amira Mirageflop**, chasing small mysteries and big dreams under a sky that never quite looks the same twice."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 922
+    }
+  ]
+}

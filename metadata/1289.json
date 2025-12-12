@@ -1,0 +1,52 @@
+{
+  "name": "Sadie Alleyburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1289.png",
+  "edition": 1289,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sadie Alleyburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The worn edges of my favorite jacket catch the light as I hop through the tangled underbrush, the sunlight filtering down just right to show the faded green patches and a few stubborn stains from past adventures. Sometimes it feels odd, living far from anything resembling a tribe, especially when the chill in my whiskers reminds me of the long journeys my ancestors took across open fields, their stories stitched quietly into my bones. Here, in the quiet corners of **Flufflopia**, I’m just **Sadie Alleyburrow**, a wanderer without a fixed job, tracing forgotten trails and sketching the odd flower. The buzzing of the **MegaETH** network hums softly on my pocket device, a reminder that even in these wild spots, the world keeps spinning fast and strange. I guess I’m okay with the way both old roots and new tech tangle up in the fur I’ve got ,soft and a little messy, just like me."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1289
+    }
+  ]
+}

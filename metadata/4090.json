@@ -1,0 +1,52 @@
+{
+  "name": "Aria Iontrail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4090.png",
+  "edition": 4090,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Marinie Quinn- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Joker"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Aria Iontrail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The wind tousled my fur just enough to remind me I wasn’t anywhere near the ancient burrows my ancestors once called home. Sometimes I feel like a wanderer with no fixed place, drifting through the edges of **Flufflopia** without a tribe or a map. There’s a freedom in that, though, a kind of blank canvas to paint whatever story I want. My eyes mirror the gentle brown soil of the forest floor, and my soft, slightly messy fur often catches bits of leaves or dust, like souvenirs from my daily wanderings. I don’t hold a steady job ,sometimes I trade stories, sometimes berries or small crafting goods ,but I keep a little jingle of **ETH** saved for rainy days. It’s strange, really, living between the old traditions and this shuffle of new digital currency tales, but maybe that’s my long-term rhythm, somewhere in between the past and the wild now."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4090
+    }
+  ]
+}

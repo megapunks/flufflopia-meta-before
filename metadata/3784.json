@@ -1,0 +1,52 @@
+{
+  "name": "An Neonfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3784.png",
+  "edition": 3784,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "An Neonfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The breeze tugged softly at my cotton shirt the way it always does here in **Flufflopia**, like a quiet reminder that no matter how far my thoughts wander, this place has settled deep inside me. My fur isn’t as sleek as some might expect; the edges curl with a well-loved softness, and my big, curious eyes catch shadows and light bouncing from the cobblestones beneath where I sit. I never had a fixed job, just little gigs here and there, totaling a few fractions of **$MEGA** that trickle in through the **MegaETH** network without fuss. It’s funny how those tiny sums, barely worth a mention, still matter when you’re patching together a day without a clear path. Sometimes I wonder if my ancestors, those bold ones who lived before me, felt this same fuzziness ,caught between who they were and the life they could chase in the ever-moving hum of a world that doesn’t stop for anyone. But for now, I’m just **An Neonfur**, patchwork heart and all, leaning into the comfortable swirl of uncertainty that feels like home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3784
+    }
+  ]
+}

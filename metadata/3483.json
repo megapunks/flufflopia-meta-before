@@ -1,0 +1,52 @@
+{
+  "name": "Fang Cloudtail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3483.png",
+  "edition": 3483,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Vintage Beauty"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Fang Cloudtail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The edges of my soft, slightly tousled fur catch the morning light as I watch the tiny data streams flicker through the air, like shimmering threads in some invisible web. Out here in the quiet corners of **Flufflopia**, where no single tribe claims me, I’m just **Fang Cloudtail**, a wanderer with nothing fixed but the rhythm of my own paws. I don’t hold a job that ties me down, but there’s a strange peace in watching stories and deals pass silently through the **MegaETH** network, the way it connects everyone without shouting. Sometimes I wonder if my ancestors, hopping through wild meadows, ever imagined a world where value slips through digital echoes instead of between paw and paw. My eyes flick to the horizon, a hint of something restless in them, a whisper that maybe belonging is less about where you come from and more about where you quietly decide to stay."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3483
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Kara Boatleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2607.png",
+  "edition": 2607,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kara Boatleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Warm sunlight filters through the leaves as I let my fur settle, the soft dust clinging to my paws reminding me how much of **Flufflopia** still feels uncharted for someone like me. Sometimes, the loose tufts around my ears catch the breeze, and I think about how much I’ve drifted from the stories my ancestors might have whispered about hopping under starlit skies. Not tied to any tribe or fixed job, there’s a restless kind of freedom in that. I’m **Kara Boatleaf**, just a rabbit with a curious heart and a few small dreams tucked beneath this slightly messy fur. Today, I scrounged some wildberries and traded a few slight favors with travelers passing through; the world spins fast here, and whispers about how the earliest **MegaPunks** changed everything always make me smile. One day, maybe, my little adventures will add a new page to our tangled, soft history."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2607
+    }
+  ]
+}

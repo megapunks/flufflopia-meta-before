@@ -1,0 +1,52 @@
+{
+  "name": "Galina Glacierwhisk",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3033.png",
+  "edition": 3033,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Galina Glacierwhisk"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the soft sun filtered through those thin, messy tufts of fur always made me wonder if my ancestors ever dreamed of something as simple as warmth on a quiet afternoon. Sitting beneath a broad leaf, my paws fiddled absentmindedly with a small ledger where I tracked bits of **ETH** earned here and there ,nothing steady, no fixed job to call my own ,but the freedom felt like a quiet rebellion. Even in **Flufflopia**, a place buzzing with all kinds of chatter and deals, sometimes I just like being **Galina Glacierwhisk**, a rabbit who isn’t chained by tradition or tribe, only by the gentle rhythm of life itself. The faint glow of the **MegaETH** network humming far away feels like a pulse under the city’s skin, reminding me that even without a crowd to claim, I’m part of something bigger."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3033
+    }
+  ]
+}

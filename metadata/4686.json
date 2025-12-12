@@ -1,0 +1,52 @@
+{
+  "name": "Mei Shrineleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4686.png",
+  "edition": 4686,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sailor Fuko girl- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dream Lady"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mei Shrineleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun filtered softly through the petals of a nearby bloom, casting dappled light over the worn edges of my favorite satchel ,a hand-me-down, tufted with stories from long before I wandered into this part of Flufflopia. My soft whiskers twitched as a breeze teased loose strands of fur that never quite obeyed, earning me the neighborhood joke about having “the windswept look of a wandering sprite.” There’s something about the quiet hum of the **MegaETH** network pulsing invisibly beneath the city’s streets that feels like a secret lifeline, even when I don't have a fixed job or clear path. Sometimes I think my restless heart holds echoes of ancestors who thrived in the old woodlands beyond, yet here I am, **Mei Shrineleaf**, caught between the call of those wild roots and the whispers of a future I have yet to shape. The world feels wide, and my little hops through it are a restless dance of trying to find where I belong."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4686
+    }
+  ]
+}

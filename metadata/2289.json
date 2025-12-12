@@ -1,0 +1,52 @@
+{
+  "name": "Lina Duval",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2289.png",
+  "edition": 2289,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lina Duval"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The early morning light traced soft patterns on my worn leather jacket, the one I grabbed without thinking when I stepped out of my tiny, cluttered flat in Flufflopia. My fur, still a bit messy from sleep, itches under the collar, but it’s part of me, like the quiet restlessness that’s been bouncing around since I stopped chasing long shadows cast by some ancestral burrow I’ve never seen. Skipping from one odd job to the next is the rhythm now, without a tribe or title to cling to, but I keep a small balance of ETH tucked away, part of some tiny digital trust I share on the MegaETH network. I’m Lina Duval, and even if I don’t have a big plan, I hold that small spark of hope in my eyes ,maybe today’s the day something clicks. Even if it’s just a laugh with a passerby or a strange new deal fading into the city’s hum, Flufflopia’s edges feel less sharp when I’m moving through them in my own rhythm."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2289
+    }
+  ]
+}

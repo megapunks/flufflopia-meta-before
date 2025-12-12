@@ -1,0 +1,52 @@
+{
+  "name": "Arya Moonpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/195.png",
+  "edition": 195,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "No Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Arya Moonpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Warm sunlight filters through the leaves, catching the flecks of silver in my fur just right. The quiet of the morning always feels like a secret held close, and yet somewhere far back in the thrum of my mind, I sense the restless spirit of my ancestors ,those wanderers who never stopped moving, always chasing some horizon. Today, though, the only chase is for the soft patch of clover beside the brook where I can collect a few fragments of $MEGA to trade. No fixed job pins me down, and maybe that’s a gift wrapped with a little confusion. They call me **Arya Moonpaw**, a wanderer in the heart of **Flufflopia**, a place alive with whispers of old legends and subtle echoes of the **MegaETH** network that keeps our tiny world humming. Sometimes, I wonder if anyone feels this blend of quiet hope and untethered weight the way I do ,or if I’m just a small rabbit with slightly messy fur and a restless dream too loud for the peaceful fields."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 195
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Romain Marceau",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2040.png",
+  "edition": 2040,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Romain Marceau"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Eyes half-lidded beneath a soft eyebrow twitch, the sunlight hits just right on my slightly messy fur, making the beige and cream tones dance quietly. Somewhere between wondering if tossing another pebble into the creek will bring back echoes of old stories from my ancestors and figuring out if I can finally land a small gig, I find myself drifting with a curious calm. The truth is, the lack of a fixed job in **Flufflopia** gives me a restless freedom, one that flips between hope and a pinch of unease, but you learn to roll with it. Every little favor or trade here, even the tiny votes that ripple through the **MegaETH** network, feels like a handshake from a friend I haven’t met yet. I can’t help but think about how the legendary **MegaPunks** moved this city, how their daring spirit still twinkles in the eyes of every soft-footed wanderer like me. **Romain Marceau** doesn’t have all the answers, but figuring out which way the wind blows is half the fun when you don’t belong to a tribe or a routine."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2040
+    }
+  ]
+}

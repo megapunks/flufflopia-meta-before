@@ -1,0 +1,52 @@
+{
+  "name": "Arne Driftleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/945.png",
+  "edition": 945,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Rich Kid-PlayBoy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Long Curve"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Arne Driftleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun was just past its peak when the soft breeze tousled the light fuzz around my ears, making me think of the long shadows my ancestors used to chase in the fields beyond Flufflopia. My whiskers twitched with a curious mix of restlessness and hope, the kind that nags when you don’t quite know where your next carrot will come from. Being **Arne Driftleaf**, a rabbit without a fixed job or tribe, means I wander through the lilac meadows and cobblestone paths with a kind of loose purpose, listening to old tales and new whispers. My worn, olive-green vest has pockets stuffed with tiny treasures collected along the way ,bits of flint, smooth river stones, and once, a token worth a few fractions of **$MEGA**, slipped to me during a shared project vote on the **MegaETH** network. These little moments of connection remind me that even without a clan, I’m part of something quietly thriving beneath the surface. Sometimes I catch my own amber eyes reflecting in the river and wonder how much of the past still flows through me, and how much I get to choose with every hop forward."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 945
+    }
+  ]
+}

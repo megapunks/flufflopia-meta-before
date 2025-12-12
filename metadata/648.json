@@ -1,0 +1,52 @@
+{
+  "name": "Lavanya Lotusflop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/648.png",
+  "edition": 648,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dream Lady"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lavanya Lotusflop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of the wildflowers brushing past my whiskers always feels like a quiet conversation only I can hear. My fur tends to catch stray bits of dandelion fluff by midday, a reminder I’m not worried about looking perfect ,just cozy in my messy little world. Sometimes, I wonder if my ancestors ever imagined a place like **Flufflopia** where hopping between ideas is as easy as chasing rabbits under moonlight. Here, without a formal tribe to lean on, I float between odd jobs and moments of daydream, a soft ambiguity I could never escape even if I tried. The gentle hum of the **MegaETH** network threads through the evening air like a lullaby, linking small hopes and tiny wins for many of us pawing our way forward. Some days, I catch myself thinking about the **MegaPunks**, those brave few who dared to carve paths where none existed before, like ancestors of a new kind, and it feels like a wink from history telling me to take my leaps anyway."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 648
+    }
+  ]
+}

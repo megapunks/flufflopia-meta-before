@@ -1,0 +1,52 @@
+{
+  "name": "Rae Tidehopper",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2561.png",
+  "edition": 2561,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rae Tidehopper"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun warmed the tips of my long ears as I lounged beneath a sprawling clover patch, my fur still a little tousled from last night’s restless sleep. It’s funny how the world around **Flufflopia** is always bursting with color and bustle, but I find solace in these quiet corners, where the only thing twitching might be a curious beetle or maybe my own pink nose. My eyes catch the shimmer of the distant digital glimmers ,there’s talk of some new shift on the **MegaETH** network that could mean big changes, though all I really want is a decent carrot and a slow stretch. The truth is, wandering without a set role feels like a blessing and a puzzle all at once. Sometimes I wonder what my ancestors, those savvy burrowers of an old tribe, would say about this loose rhythm I follow, no rules to hold me down, just the soft unpredictability of each day. Maybe that’s why I keep my small satchel filled with little treasures ,a smooth pebble here, a crinkled map of secret paths there. It’s all part of being **Rae Tidehopper**, trying to catch the breeze and hop into whatever comes next."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2561
+    }
+  ]
+}

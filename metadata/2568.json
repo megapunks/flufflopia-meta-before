@@ -1,0 +1,52 @@
+{
+  "name": "Basti Sunshore",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2568.png",
+  "edition": 2568,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Basti Sunshore"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Cloudy skies suit the way my thoughts drift today, soft and slow like the patches of fur I sometimes find tangled near my neck. It’s not about where I come from that pins me down, but the simple threads of now ,I’ve been wandering without a title or tribe to call home, just Basti Sunshore, figuring out the small rhythms of being me. Sometimes the gentle hum of the **MegaETH network** in the background reminds me silver coins and **$MEGA tokens** hover in the ether, promising futures I’m not sure I’m chasing. Though I shuffle through life with no fixed job, there’s a quiet joy in the in-between, like seeing my own reflection in a puddle on a muted day and thinking, yeah, that scruffy little rabbit’s got stories yet to tell."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2568
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Cosmo Nightport",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3985.png",
+  "edition": 3985,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Cosmo Nightport"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight flickers off my patchy gray fur, making me look like a dopey shadow rabbit they call **Twilight Flicker** around the neon-lit alleys of Flufflopia. Somewhere between chasing glowing MegaPunk sprites and trading tiny favors through the **MegaETH** network, I'm always squinting through those big, jittery eyes of mine, wondering if my restless paws belong anywhere at all. Some days I feel like a patchwork of stories from long-forgotten burrows, my ancestors’ whispers tangled up with the soft hum of glowing screens and the hiss of hoverboards zipping past.\n\nI never had a tribe to call home, and that’s fine by me. The city gives me enough names and none of them stick except maybe that nickname  , it’s part joke, part badge, like a compass for this soft misfit wandering through endless circuit-lit nights. I’m not chasing tokens or quick trades like the others, though I do owe a few fractions of $MEGA here and there to friends who trust my scattered luck. What really counts is the pulse beneath it all, the unspoken network of glances and shared quiet moments that keeps me guessing if belonging means more than just a map or a label."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3985
+    }
+  ]
+}

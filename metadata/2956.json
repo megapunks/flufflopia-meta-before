@@ -1,0 +1,52 @@
+{
+  "name": "Alina Howlingwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2956.png",
+  "edition": 2956,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Alina Howlingwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That crinkled corner of my favorite scarf always reminds me of the wind stories my grandparents told, back when the soil still hummed with old magic. Sometimes, a soft breeze carries whispers typed in the pulses of the **MegaETH** network, and I try to catch them like fireflies in a jar ,though my life in the open meadows of **Flufflopia** is far from those tangled digital webs. My name is **Alina Howlingwind**, a wanderer with slightly tousled fur and eyes that flicker like twilight stars, often chasing the next sunbeam for no fixed reason. It’s this drifting spirit that keeps me alive between moments, even as the distant echoes of ancestors ripple through the rustling grass beneath my paws. The world shifts fast, but in this quiet wandering, I find myself lingering on the line between what echoes behind and the stories I’m yet to weave ahead."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2956
+    }
+  ]
+}

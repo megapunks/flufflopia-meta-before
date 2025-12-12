@@ -1,0 +1,52 @@
+{
+  "name": "Mason Billboardtail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1740.png",
+  "edition": 1740,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mason Billboardtail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the soft breeze tangles the edges of my slightly messy fur just right, and for a moment, I forget the quiet itch behind my eyes. There’s this odd patchwork feeling settling in ,part restless wanderer, part hopeful dreamer ,shaped by the long-forgotten trails my ancestors hopped through, though I rarely think much about tribe or legacy. In the middle of a sun-dappled clearing, I traced patterns in the dirt, wondering if my worth could ever be anything more than drifting softly through **Flufflopia** with no real anchor. Even the faint glow of **MegaETH** weaving through the air like invisible threads can’t quite cure the feeling that I’m holding on to something that might just slip away. My green eyes, sharp and curious, flick up to the sky as if trying to catch a token of belonging on the breeze, but for now, I’m just **Mason Billboardtail** ,a soft-undefined rabbit, learning to fold the past and present into something a little more mine."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1740
+    }
+  ]
+}

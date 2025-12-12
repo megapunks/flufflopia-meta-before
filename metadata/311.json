@@ -1,0 +1,52 @@
+{
+  "name": "Vikram Riverjump",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/311.png",
+  "edition": 311,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Vikram Riverjump"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds slid lazily over the sun, casting soft shadows on my slightly messy fur as I nibbled the last carrot I found in a forgotten corner of **Flufflopia**. That dark ring around one eye, the locals call it a \"moon’s wink,\" always makes strangers guess my story twice. Some say that's the mark of a dreamer, and maybe they're right. I’m **Vikram Riverjump**, hopping from chance to chance, never tied down by the usual rabbit roles. The whispers about my ancestors leaping through ancient forest tales sometimes stir in me a longing to belong, yet I also crave the freedom of carving out my own path. Lately, I've started dabbling in the shadows of **MegaETH**, curious about the strange webs woven by glimmering tokens like **$MEGA** that others chase like wild butterflies. Somewhere between lantern-lit hops and bright-eyed wonder, I’m learning that the courage to be untamed is a story worth jumping into."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 311
+    }
+  ]
+}

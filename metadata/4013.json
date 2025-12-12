@@ -1,0 +1,52 @@
+{
+  "name": "Quill Hullrunner",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4013.png",
+  "edition": 4013,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Quill Hullrunner"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The old dirt path felt familiar beneath my paws, scraped and loose from too many footsteps, but it still whispered secrets only a wanderer like **Quill Hullrunner** could hear. My coat, slightly ruffled and tinged with stray flecks of twilight gray, caught the fading sun just right, reminding me of the stories my ancestors might have told by firelight long ago. No fixed tribe claims me, no steady job pins me down, but there’s freedom in that. Sometimes I imagine the lost networks and cities of **Flufflopia** flickering in the distance, their shimmer like the rare $MEGA token I once glimpsed in a trader’s dream. That sort of quiet magic stirs in my chest as I hop between patches of clover and wild mint, wondering where to land next and how many chances I’ll get to make the world a little softer in my own wandering way."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4013
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Robin Cloudridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/541.png",
+  "edition": 541,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Rich Kid-PlayBoy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Long Curve"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Cloudridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Always chasing the sun across the soft hills of **Flufflopia**, those long, lazy afternoons fuel my dreams more than any carrot ever could. The gentle tug of my slightly messy fur brushes against the breeze like whispers from ancestors who once raced these fields under the same sky, though I’m no stranger to the tangled edges of city life. I find myself wandering between moments of nothing and everything, no fixed path yet far from lost. Sometimes I think my gaze is just a little too bright to be from around here, like it’s carrying echoes of **Robin Cloudridge’s** wild heart, refusing to settle in the quiet comfort of familiarity.\n\nWhen I pull on my favorite scruffy vest ,locals say it’s the “shadow weave” of dusk, a nod to Flufflopians’ love for the twilight hours ,it’s less about hiding and more about blending my restless soul with the world I roam. A rumor around town calls me a part-time dreamer, part-time wanderer, and yes, maybe that’s true, especially with a few coins jingling in my pocket from last night’s game on the **MegaETH** network. But really, it’s that soft itch of something bigger that keeps me sprinting, hoping one day I’ll catch the horizon’s smile before it vanishes behind another cloud."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 541
+    }
+  ]
+}

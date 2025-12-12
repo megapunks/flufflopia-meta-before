@@ -1,0 +1,52 @@
+{
+  "name": "Nadia Dateburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/718.png",
+  "edition": 718,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nadia Dateburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the soft twitch of my whiskers feels like a secret signal from the past, a faint echo of my ancestors’ forests in **Flufflopia**. They never had to worry about internet signals or glitchy connections on the **MegaETH** network, but here I am, juggling a worn-out satchel, my slightly messy fur dappled with dust, and a random app that tracks **$MEGA** tokens on my phone. Not having a fixed job means I’m a collector of odd moments, a gatherer of tales, and sometimes a reluctant dreamer. I’ve learned to embrace the delicate blur between old instincts and new pixels, and every evening when the city lights glow amber, I remind myself that being **Nadia Dateburrow** isn’t about having a clear path ,it’s about hopping forward anyway, with a curious heart and tired feet."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 718
+    }
+  ]
+}

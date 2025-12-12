@@ -1,0 +1,52 @@
+{
+  "name": "Mila Frostwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3412.png",
+  "edition": 3412,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mila Frostwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds drifted lazily over the soft, dusty path where my paws tread, a little worn from too many afternoons wandering Flufflopia’s hidden corners. The faded blue patch on my ear, a mark from when I was younger and more reckless, always makes me smile ,even when my fur feels a bit scruffy from the breeze. Sometimes I catch myself wondering how those old tales of my ancestors, who raced through wildwood shadows, fit into my quieter days, chasing small joys instead of big adventures. Being **Mila Frostwhisker** with no fixed job feels like a blessing and a gentle puzzle all at once, especially here where everyone respects a bunny who knows when to pause and listen. My favorite moments are those unplanned conversations beneath the rustling leaves, where the idea of a bustling city fades and the soft glow of our lives blooms quietly ,almost like a secret token of calm in a world that spins faster than any **MegaETH** transaction."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3412
+    }
+  ]
+}

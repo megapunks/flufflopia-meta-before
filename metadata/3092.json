@@ -1,0 +1,52 @@
+{
+  "name": "Misha Frostcliff",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3092.png",
+  "edition": 3092,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Misha Frostcliff"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rumble of my worn boots on the cobblestones is the only soundtrack I need while I wander through the early mist that blankets **Flufflopia**. Sometimes when the fog gets thick enough, I swear it feels like I’m slipping through the veils of time, brushing past shadows of those ancient rabbits who once called these hills home. My fur, a little tousled this morning from a restless sleep, almost camouflages with the grey mist. Somehow, having no fixed job in this city gives my thoughts room to roam as freely as my feet, though I still catch myself wondering if I’m meant for something bigger. I clutch a small, scratched pendant that was handed down from a distant relative ,a subtle reminder of roots I rarely talk about anymore. Mornings like this, I’m just **Misha Frostcliff**, unscripted and unhurried, caught between the whispers of my past and the quiet pulse of the present. Even the faint buzz of the **MegaETH** network, passing by unnoticed, is a distant hum compared to the heartbeat of the earth beneath my paws."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3092
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Arya Lotusflop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/581.png",
+  "edition": 581,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Arya Lotusflop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the sunlight hits the soft brown fur around my ears always makes me pause, like a quiet reminder that even in the busiest moments, I belong to something gentle. Today, as **Arya Lotusflop**, I wandered through the wild meadows outside my little nook, my curious green eyes catching every flutter and shimmer. I don’t have a set job or a tribe, but the freedom feels good ,sometimes a little too good, like I’m still searching for a place to anchor my restless heart. My ancestors might have had clear roles, but I sketch my own path here, trying to stay open to whatever comes without losing myself in the process. \n\nI almost giggled when I spotted a glint from my worn bracelet, a small keepsake tied to the early days of the **MegaETH** network buzz that touched even our quiet world. It’s funny how something so technical can spark stories in a soft soul like mine. The meadow hums with life, and in this moment, I’m both lost and found, holding onto dreams that float as lightly as the petals in the breeze around **Flufflopia**."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 581
+    }
+  ]
+}

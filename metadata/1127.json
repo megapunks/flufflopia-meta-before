@@ -1,0 +1,52 @@
+{
+  "name": "Amira Palmshade",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1127.png",
+  "edition": 1127,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "TheGuy-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Slate Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Amira Palmshade"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight warms the faded cotton shirt clinging to my fur as I sit beneath the low boughs, sorting through scraps from forgotten picnics and the occasional half-eaten carrot I pick up on a whim. The little everyday treasures remind me I’m neither tied down to a tribe nor locked into one identity in **Flufflopia**. Even without a name etched in stone, **Amira Palmshade** feels rooted enough in this soft, sprawling world where the **MegaETH** network hums quietly in the background, keeping tiny debts and favors balanced between old friends and strangers. Flicking a stray lock of fur from my eyes, I think of my long-term hope not to be just a shadow of those who came before me but to carve out a place that feels true, gentle, and just a little bit wild."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1127
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Kim Silberohr",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4826.png",
+  "edition": 4826,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kira Kira- Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kim Silberohr"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Always feels a little strange looking down at my paws and realizing how the sunlight hits my soft, grey fur just right, making me wonder if anyone else notices the subtle shimmer. In this quiet moment, I think about how different life is from the bustling tales of my ancestors, yet here I am, wandering through the winding paths of **Flufflopia**, no fixed job anchoring me but plenty of restless curiosity pushing me forward. My optic-shade-tinted eyes often catch reflections from the nearest screens where some folks collect **MegaPunks** or juggle their ETH coins, but me? I prefer chasing small, unpredictable joys and stories that no blockchain could ever hold.\n\nThere’s this gentle hum in me, a mix of peace from fleeting moments and a nudge of insecurity about what I’m really meant to do. Some days I catch myself almost wishing I belonged to a sturdy tribe or had a clear role to claim. Yet as **Kim Silberohr**, moving softly through the layers of this softly humming cityscape, maybe the freedom to drift without maps or expectations is my own kind of inheritance, one that’s mine to explore on my own uncharted terms."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4826
+    }
+  ]
+}

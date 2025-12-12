@@ -1,0 +1,52 @@
+{
+  "name": "Lina Lapointe",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2072.png",
+  "edition": 2072,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Chili-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lina Lapointe"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of leaves outside the window reminds me of quieter mornings back in **Flufflopia**, where my ancestors once hopped through dew-soaked fields long before cities took over. Watching the sunlight dance through my slightly tangled fur, I think about how different life is now without a fixed job to shape my days. My faded jeans and loose shirt don’t scream importance, but somehow they’ve become my armor in facing the endless buzz of the **MegaETH** network, where a single $MEGA token can change your path overnight. Sometimes I wonder if I’m just drifting or if this undefined space is exactly where I’m meant to be, a soft spot in a world that never stops racing. **Lina Lapointe**, me, caught somewhere in between the stories of generations and the promises of digital futures."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2072
+    }
+  ]
+}

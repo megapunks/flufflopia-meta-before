@@ -1,0 +1,52 @@
+{
+  "name": "Inga Winterfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2459.png",
+  "edition": 2459,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Inga Winterfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the sunlight catches the wild stripes of my fur makes me feel like a tiny flash of color darting between the trees. As **Inga Winterfur**, some tech-heads around Flufflopia jokingly call me **“Code Hopper,”** probably because I can’t sit still when a new blockchain project like the **MegaPunks** drops. I don’t have a fixed job, which suits me fine since I’m more about chasing moments than routines. My eyes, sharp and alert, reflect a bit of my restless spirit, always wondering if there’s a path to something unexpected ahead. Sometimes I feel the pull of old stories from distant relatives who lived closer to the earth, but I’ve made my own kind of rhythm here in this lively city, moving with the current while still racing with my own beat."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2459
+    }
+  ]
+}

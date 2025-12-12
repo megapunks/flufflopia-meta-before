@@ -1,0 +1,52 @@
+{
+  "name": "Mico Harborbun",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2450.png",
+  "edition": 2450,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mico Harborbun"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft blur of the forest floor beneath my paws feels like an old friend, even if the world beyond is always buzzing with new signals from the **MegaETH** network humming quietly in the background. Somehow, my slightly messy fur, the kind the elders call “wild whisper locks,” catches the dappled sunlight just right, reminding me I’m part of something both timeless and fleeting here in **Flufflopia**. I never fit a neat tribe or settled into a fixed role, which leaves me tangled in a curious mix of freedom and unease ,watching others trade coins in $MEGA while I weave stories no ledger can hold. Sometimes I envy those who carry ancestral markers, yet I find comfort knowing my path is stitched from moments only I can claim."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2450
+    }
+  ]
+}

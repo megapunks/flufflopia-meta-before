@@ -1,0 +1,52 @@
+{
+  "name": "Rae Boatleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2475.png",
+  "edition": 2475,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Lipstick Rose-Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Sad Curve"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rae Boatleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filters softly through the fluffy canopy, casting dappled shadows across the worn leather patch on my left ear ,what the old timers in **Flufflopia** call a \"whisper of the wind,\" a mark said to carry the spirit of wandering ancestors. My days drift between the gentle chaos of marketplace chatter and those quiet moments when I watch the creek twisting past the wildflowers. The lack of a fixed job suits me fine, though sometimes a flicker of doubt nips at my confidence, like a shadow beneath the dappled light. People recognize me as **Rae Boatleaf**, the rabbit who blends into the flow, neither tied to one task nor one tribe but somehow still woven into the community’s soft hum. There’s an odd comfort in knowing that even as the hum of **MegaETH** pulses faintly through the city like a secret heartbeat, my own path is stitched by small choices, simple interactions, and the stories I gather along the way."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2475
+    }
+  ]
+}

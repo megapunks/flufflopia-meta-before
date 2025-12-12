@@ -1,0 +1,52 @@
+{
+  "name": "Alon Sunshore",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2422.png",
+  "edition": 2422,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Alon Sunshore"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filters through the tall grass, warming the soft fur around my ears just right, reminding me why they call me **Alon Sunshore**, the **Silverstripe Hopper**. I twitch my nose, catching the faint scent of wild clover mixed with the subtle hum of the **MegaETH** network humming nearby ,it’s strange to think that out here, away from any city bustle, there’s a web quietly keeping track of tiny favors and old promises. My light green eyes wander back to the worn leather satchel slung over my shoulder, the only thing that hints at my restless spirit. No tribe binds me, no fixed job pins me down, but sometimes I wonder if my ancestors, those careful burrowers who once mapped every root and stone, would chuckle at how loosely I live. Life’s a curious walk, and I’m just trying to find my rhythm in it, hopping through patches of sun and shadow alike, a wanderer in a world that remembers everything ,even if I’m too distracted to forget."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2422
+    }
+  ]
+}

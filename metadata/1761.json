@@ -1,0 +1,52 @@
+{
+  "name": "Liam Parkbench",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1761.png",
+  "edition": 1761,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Liam Parkbench"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the sunlight catches my scruffy fur makes me think I should probably groom a bit more, but there’s a comfort in this slight messiness that feels like home. Sitting on the cracked sidewalk of **Flufflopia**, my eyes wander over the colorful stickers plastered on the old café window ,small goats, vintage robots, and endless references to the old **MegaETH** network that somehow still hums under everything, like a secret pulse in the city’s veins. I don’t have a fixed job or a tribe to call my own; that’s just part of being **Liam Parkbench**, a soft sort of wanderer who’s never quite settled but never truly lost either. Maybe my ancestors ran burrows far from here, but now, I prefer the quiet chaos of these open streets, where a few fractions of $MEGA can buy you a cup of hope and a moment to breathe. There’s a restless kind of calm in not belonging, a strange freedom that feels like the best kind of home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1761
+    }
+  ]
+}

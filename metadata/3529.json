@@ -1,0 +1,52 @@
+{
+  "name": "Zhen Jadeleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3529.png",
+  "edition": 3529,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Zhen Jadeleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The faint rustle of leaves outside my burrow always stirs a mix of longing and quiet pride in **Zhen Jadeleaf**. My eyes catch the dappling sunlight filtered through the branches, reminding me how the whispers of our ancestors still live in the way my fur carries that soft, almost silken glow ,what we in Flufflopia call the \"Moonlit Veil.\" Without a fixed job, wandering feels natural, but sometimes I wonder if my life will ever anchor like the roots of the great elder tree in the meadow. Even though I’m not bound to any tribe, this wandering injects a restless melody into each day, chasing faint echoes of old stories passed down beneath the silver stars. Some days, I pause to glance at the digital shimmer of the **MegaETH** network flickering on my cracked pebble device, wondering whether the $MEGA token might somehow tether me to a new kind of future ,or if I'll always just be a soft-footed blur against the forest floor."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3529
+    }
+  ]
+}

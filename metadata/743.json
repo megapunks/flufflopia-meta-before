@@ -1,0 +1,52 @@
+{
+  "name": "Kari Coldstream",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/743.png",
+  "edition": 743,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "TheGuy-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Slate Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kari Coldstream"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Warm sunlight flickered through the soft tufts of my slightly messy gray fur as I traced the delicate patterns of a worn leather satchel ,the one my grandfather carried before me. In Flufflopia, they say a bag like this holds more than just crumbs and little trinkets; it’s called a “Nest of Whispered Paths,” a reminder that our past always tugs at our paws even when we hop toward something new. Sometimes I wonder if my restless heart belongs anywhere at all or if it's just the echoes of my ancestors nudging me to find a place where I can finally settle. Being **Kari Coldstream** without a tribe feels like balancing on a slender vine, especially when everyone around talks about legacy and lineage like it’s an anchor. Between small jobs and fleeting friendships, I’m stitching together my own story, quietly watching the shimmering lines of the **MegaETH** network light up the horizon like distant fireflies ,promises of connection in a world that’s always moving too fast."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 743
+    }
+  ]
+}

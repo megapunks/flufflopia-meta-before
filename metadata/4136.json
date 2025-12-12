@@ -1,0 +1,52 @@
+{
+  "name": "Vega Iontrail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4136.png",
+  "edition": 4136,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Manga Girl"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Vega Iontrail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds drifted lazily over the quiet meadow as I traced my paw through the soft earth, feeling the cool touch beneath my slightly tousled fur. Everyone always says a rabbit’s life is simple, but there’s something more tangled inside me ,like I’m juggling roots from an old country I barely remember. Here in **Flufflopia**, I’m just **Vega Iontrail**, a wanderer without a fixed job, drifting between moments like they’re the last fresh clovers of spring. My blue eyes catch glimmers from the distant tech glow of the **MegaETH** network, hinting at a world that’s part magic, part machine ,but for now, my mind is caught between the gentle hum of the digital buzz and the soft thump of my own heart, trying to find a place that feels exactly like home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4136
+    }
+  ]
+}

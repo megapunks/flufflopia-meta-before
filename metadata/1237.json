@@ -1,0 +1,52 @@
+{
+  "name": "Robin Valleyflop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1237.png",
+  "edition": 1237,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Valleyflop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of grass underfoot is the only soundtrack I need while sorting through my thoughts, tangled like the slightly messy fur around my ears. Sometimes I wonder if my days would feel less aimless if I had a proper title, but being known only as **Robin Valleyflop** suits me just fine ,no fixed job or tribe to tie me down in **Flufflopia**. The world buzzes with whispers of the **MegaETH** network and the clever moves of the **MegaPunks**, those legendary rabbits who dared to rewrite the rules of chance and fortune. Even if I’m not one of them, their boldness nudges me gently, reminding me that maybe my own kind of luck is just a few hops away."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1237
+    }
+  ]
+}

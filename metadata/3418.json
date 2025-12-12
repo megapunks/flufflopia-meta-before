@@ -1,0 +1,52 @@
+{
+  "name": "Cai Towerpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3418.png",
+  "edition": 3418,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Cai Towerpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch myself blinking slower than usual, wondering if my slightly tousled fur makes me look too tired or just comfortably offbeat. The gentle hum of the **MegaETH** network whispers through Flufflopia's air, a reminder that even without a fixed job, there’s a pulse beneath this city’s quirky surface. It’s like me, no tribe to call my own but still moving through the crowd as **Cai Towerpaw**, quietly weaving my own patchwork of moments and connections. Not everyone gets why I drift instead of settle, but the weight of ancient paws in my veins reminds me that maybe wandering keeps me rooted in a different way, like following a path only I can feel beneath the bustling lights and soft shadows."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3418
+    }
+  ]
+}

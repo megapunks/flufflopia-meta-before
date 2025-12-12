@@ -1,0 +1,52 @@
+{
+  "name": "Céleste Morel",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2311.png",
+  "edition": 2311,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Céleste Morel"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The slight twitch of my whiskers matches the rhythm of my thoughts as I watch the soft sunlight spill over my worn satchel, a gift from an old friend in **Flufflopia**. The way the light bends around the faded fabric reminds me of stories whispered by my ancestors, tales where rabbits like me once raced endlessly through vast woods, now replaced by buzzing digital trails. The spark in my deep hazel eyes often flickers between the calm of quiet meadows and the endless possibilities of the **MegaETH** network weaving subtly through our lives, where even small favors earn a few fractions of $MEGA without a fuss. My tangled tufts of ear fur, what the locals call “thistle’s kiss,” make me feel like I’m part of something larger, something between the past and the soft hum of the present, lingering in the spaces where I still search for my own place."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2311
+    }
+  ]
+}

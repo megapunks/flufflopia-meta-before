@@ -1,0 +1,52 @@
+{
+  "name": "Beta Radiantcore",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2888.png",
+  "edition": 2888,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Beta Radiantcore"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the softness of my fur feels like a small rebellion against the sharp edges of the world around me. Everyone expects so much from someone with my name, **Beta Radiantcore**, as if I’m meant to shine brightly every moment of every day, but honestly, most mornings I just want to curl up and listen to the hum of the **MegaETH** network syncing in the background. There’s this quiet comfort in knowing that my eyes, the kind that catch light and make me look like I’m hiding a secret, have ancestors who once trusted the wild forests more than the glow of screens. I’m wandering through a city that never really asked for a roadmap, carving my own path with no fixed job because sometimes it’s the not knowing that feels most like home. My slightly messy fur makes me look like I’ve been caught in an adventure ,or maybe just a breeze ,and that’s exactly what I’m chasing here."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2888
+    }
+  ]
+}

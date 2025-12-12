@@ -1,0 +1,52 @@
+{
+  "name": "Pooja Rainstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/323.png",
+  "edition": 323,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Pooja Rainstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds shift lazily above, matching the slow rhythm of my paws as they bury into the soft earth of Flufflopia’s sprawling meadows. The sunlight catches the slight tuft of dampness behind my ears ,a telltale sign of last night’s drizzle, which my old clan used to call the “whisper of rain ancestors.” Sometimes I wonder if my feet remember those stories better than my heart does, especially since I drift through days without a fixed calling, chasing little joys wherever they bloom. Today, I’m chasing bright-eyed ideas that flicker between the daisies and the quiet buzz of the **MegaETH** network humming invisibly beneath our paws. I carry no titles, no tribe badges stitched on my frayed vest, just the weight of curious dreams and a fur coat dusted with the soft dirt of the land. In a way, I’m both lost and found ,an echo of times past with the simple task of making the moment stretch, sparkle, and maybe, just maybe, bloom into something lasting. **Pooja Rainstep** wanders, but isn’t wandering ,just unfolding."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 323
+    }
+  ]
+}

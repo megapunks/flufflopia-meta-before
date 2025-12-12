@@ -1,0 +1,52 @@
+{
+  "name": "Sora Shinytail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4854.png",
+  "edition": 4854,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sora Shinytail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Soft sunlight warmed the tips of my slightly messier-than-usual fur while I perched by the edge of a quiet stream, watching ripples chase each other like restless thoughts. Life without a tribe isn’t what I imagined, but **Sora Shinytail** has learned to find comfort in small freedoms ,no fixed job means I can wander Flufflopia’s hidden corners, tracing the whispers of my ancestors in the rustling leaves. My eyes, a calm shade of hazel, often catch glimpses of the **$MEGA** token chatter bubbling through the marketplaces nearby, but it feels more like background noise to my simple days spent collecting wild berries or sketching maps that only I seem to follow. Sometimes I wonder how much of my past is tied to the bustling world of **MegaETH**, and how much I’m just carving a quiet, hopeful path all on my own."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4854
+    }
+  ]
+}

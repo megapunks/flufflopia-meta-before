@@ -1,0 +1,52 @@
+{
+  "name": "Kim Weidenfell",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/47.png",
+  "edition": 47,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kim Weidenfell"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of leaves feels like a comfort I didn’t realize I needed today, a small reminder that even in a world as quick and shifting as **Flufflopia**, some things remain steady. My slightly messy fur catches the afternoon light just right, enough to notice but not enough to impress. I’m not chasing any long-term ambitions, just figuring out the next step without much of a plan, which suits me fine. Somehow, between tuning into the subtle hum of the **MegaETH** network and watching the distant echoes of those legendary **MegaPunks**, I feel a quiet pride ,that old spark in the city still pulses through my veins, even if I’m just Kim Weidenfell, a soft-spoken rabbit trying to find my way in a world that often seems too loud. Maybe that’s enough."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 47
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Adrien Lambert",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2193.png",
+  "edition": 2193,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Street Ballad-Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Adrien Lambert"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Cold morning air tickled the tip of my nose as I tugged my threadbare jacket a little tighter, my pale brown fur still damp from last night’s rain. It’s funny being **Adrien Lambert** without a tribe or a fixed job in **Flufflopia**. Sometimes it feels like I’m just a blur blending into the city’s soft hustle, neither fully here nor anywhere else. The sky always looks a little softer over this place, but that invisible itch to belong lingers, probably a fuzzy echo from long-ago ancestors who thrived within tight-knit warrens and moonlit gatherings. I don’t chase **ETH** or hold much sway with any high-tech crowd, just enough to scrape together a bit of $MEGA now and then when the tides are right. Still, when I meet someone whose eyes catch the same restless hum, I realize this kind of drifting is its own kind of freedom here, under the delicate fluff and quiet promise of another uncertain day."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2193
+    }
+  ]
+}

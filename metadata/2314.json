@@ -1,0 +1,52 @@
+{
+  "name": "Clara Marceau",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2314.png",
+  "edition": 2314,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Lipstick Rose-Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Manga Girl"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Sad Curve"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Clara Marceau"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes when I stare at my reflection, I catch the way the light plays with the softness of my fur, that little tuft above my ear never quite lying flat, like it has its own stubborn mind. It’s a small, unruly detail but somehow feels like a secret signature of **Clara Marceau** ,not polished, just honestly me. Life here in **Flufflopia** can blur into long stretches of quiet days, but there’s this subtle thrill in the air whenever someone mentions the **MegaETH** network humming just beneath our paws, keeping everything connected while we’re busy hopping through the moment. I don’t hold down a fixed job, which puzzles some, but I like moving through the world with subtle curiosity, letting the day decide where I end up. Sometimes, though, a deep tug reminds me of the whiskers of the ancestors I never met, whispers of a past that lived without all these shiny tech threads creeping through our roots. It’s a gentle pull between what was and what now carries me, and maybe that’s where my own story always starts ,caught between these breaths of old and new."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2314
+    }
+  ]
+}

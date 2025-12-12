@@ -1,0 +1,52 @@
+{
+  "name": "Saga Stargaze",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1677.png",
+  "edition": 1677,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Chili-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Saga Stargaze"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The flicker of moonlight caught in my chestnut fur as I leaned against the old wooden fence, feeling the cool night breeze tug softly at my whiskers. Around me, the quiet of **Flufflopia** wrapped tight like a familiar quilt, but my thoughts wandered to the restless pulls of no fixed place to call work or home. I'm **Saga Stargaze**, someone who drifts between odd jobs, chasing little sparks of joy wherever they flicker. My bright, uneven eyes ,one a faded hazel, the other a steady green ,mirror the soft contradictions I carry, as though my ancestors left echoes in my veins but I’m still carving out my own path. Tonight I’m thinking about whether I should finally take a shot at the new art commission paying in **ETH**, or just spend another evening losing myself in the slow rhythm of the city's shadows. Somewhere between the past and this shimmering little world, I guess I’m searching for a place that feels like mine."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1677
+    }
+  ]
+}

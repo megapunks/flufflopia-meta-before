@@ -1,0 +1,52 @@
+{
+  "name": "Rene Montbunny",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1874.png",
+  "edition": 1874,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rene Montbunny"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Watching the sun dip below the dandelion fields, part of me wonders if any of my distant kin ever dreamed of something as ordinary as this moment. Barely bothered by the breeze twisting through my slightly messy fur, I tugged my worn jacket tighter around my tall frame, pockets jingling with a few leftover coins. Life without a fixed job keeps me restless but free, juggling small gigs here and there in **Flufflopia** while keeping an eye on the shifting tides of **ETH** values ,something I’d never expected to care about when I first left. This soft, undefined feeling of belonging nowhere yet everywhere chips away at me during quiet nights, but it’s also the pulse that drives **Rene Montbunny** forward, curious and unpredictable in a world that never stops moving."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1874
+    }
+  ]
+}

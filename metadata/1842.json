@@ -1,0 +1,52 @@
+{
+  "name": "Romain Beaumont",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1842.png",
+  "edition": 1842,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Romain Beaumont"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Cloudy eyes keep drifting to the fading light outside my little hideout. Nobody calls me **Romain Beaumont** unless they’re in trouble or want a story about the wild fluff years ago, back when my ancestors hopped through fields unseen by city critters. Nowadays, I’m more known as **“The Patchwork Hopper”**, thanks to the odd spots of silver fur breaking the usual soft brown ,proof of too many close scrapes in this dizzying town. Driftwood and old yarn compose my makeshift jacket, soaked in the scent of the woods but stitched with tales of urban nights. I like to say I’m just a wandering soft spot in this tangled life, no tribe, no fixed job, just some quiet moments piecing together what’s lost. Sometimes I log in to the **MegaETH** network, watching the stories in the pixel hustle under a new name, feeling maybe one day my paws will grab a slice of $MEGA coin to call my own. But tonight, it’s about quiet steps, cloudy eyes, and the steady heartbeat of this restless **Flufflopia**."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1842
+    }
+  ]
+}

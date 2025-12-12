@@ -1,0 +1,52 @@
+{
+  "name": "Soraya Sandpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/997.png",
+  "edition": 997,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Soraya Sandpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That soft rustle of dry leaves underfoot is the closest thing to a morning alarm in **Flufflopia**, where the sun peers shyly between the thickets and the world feels anything but rushed. I trace my paw along the worn edges of my favorite scarf, the one my grandma called the \"sand-dancer’s whisper,\" a nod to our family's long-buried desert tales. These moments hold me steady even though I have no fixed place to land ,no tribe to claim, no city roots to anchor my restless soul. My reflection in the brook offers a glimpse of my slightly messy fur and wary amber eyes, always tuned to the currents of this bustling land and the subtle hum of the **MegaETH** network far above.\n\nSometimes I wonder if the scattered hopes I carry around are just echoes of old stories or if they might one day shape a new path. People around here say the open road sings differently to someone like me, one without a tribe, but I like to believe it’s just another way to dance with the wind. The rust on my scarf and the shimmer in my eyes are proof enough that even without a fixed role, a rabbit can learn to own the unpredictable, crafting a soft kind of courage in the heart of **Flufflopia**."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 997
+    }
+  ]
+}

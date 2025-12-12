@@ -1,0 +1,52 @@
+{
+  "name": "An Silktrail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3862.png",
+  "edition": 3862,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "An Silktrail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the sunlight bounces off my tufted ears makes it hard to tell if it’s just a good hair day or if I really am the fastest hare in **Flufflopia**. Folks around here call me **“Silky Strider”**, mostly because my fur tends to tangle in the wildflower fields where I spend my mornings. I never stick to one job long; hopping between little gigs keeps the rhythm light and my thoughts free. There’s a quiet part of me that wonders if I’m running away from something ,maybe the echoes of my ancestors who chased myths rather than butterflies. Still, nothing beats the buzz I get tracking tiny scents through the dew, knowing every hop is a small rebellion in this ever-turning world powered by the **MegaETH** rhythm pulsing softly beneath us. Even if I don’t quite understand the digital hum as much as some, the shine in my moss-green eyes tells the story of a rebel with a sparkle, just trying to find her own path in a city wired for the future."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3862
+    }
+  ]
+}

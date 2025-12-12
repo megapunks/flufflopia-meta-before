@@ -1,0 +1,52 @@
+{
+  "name": "Sami Meadowstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/83.png",
+  "edition": 83,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sami Meadowstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filters soft through the leaves, warming my slightly tousled fur as I chase shadows in the fields beyond my small clearing. Somehow, the day feels both endless and fleeting, like the whispers of my distant ancestors who once roamed these lands with steady paws and wild hearts. The worn strands of woven bark around my neck mark me as **Sami Meadowstep**, a wanderer untethered by any tribe but tied to every story this world holds. Sometimes I imagine the busy hum of the city where the **MegaETH** network hums quietly beneath cobblestones, a subtle promise that even fleeting moments get woven into time’s fabric. My bright eyes catch a glint on a patch of clover, and for a moment the weight of uncertain paths feels a little lighter, as if the earth itself is rooting me gently forward."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 83
+    }
+  ]
+}

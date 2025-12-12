@@ -1,0 +1,52 @@
+{
+  "name": "Chloé Fluffeau",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2024.png",
+  "edition": 2024,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Chloé Fluffeau"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds drift lazily across the soft blue, and I’m sprawled across the patchy grass, wondering if my tangled fur will ever look less like I wrestled a windstorm. Somehow, it’s become part of my charm ,or so I tell myself as **Chloé Fluffeau** from no particular tribe. Jumping between odd jobs feels like riding a breeze here in **Flufflopia**, with no one to pin me down and no fixed title to call my own. The occasional twinkle in my amber eyes helps me meet curious souls, especially when I mention dabbling with the **MegaETH** network, though I’m better at chasing stories than chasing coins. Sometimes, I imagine what my ancestors would think of this free-flowing life, trading long-term stability for the endless sky and the thrill of new paths each morning."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2024
+    }
+  ]
+}

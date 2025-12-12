@@ -1,0 +1,52 @@
+{
+  "name": "Leela Lanternhop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/246.png",
+  "edition": 246,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Leela Lanternhop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft weight of the worn sunhat slipping over my slightly messy fur reminds me how easily the world leans on expectations. Sometimes, I sit in the shade of a clover patch, wondering if my constant wandering really makes me **Leela Lanternhop, the restless soul of Flufflopia**, or just a blur to others who expect a settled life. The sparkle in my chestnut eyes shifts when I think of those old family tales, whispered hints of ancestors who found meaning in roots and rituals while I chase fleeting pockets of inspiration. A few coins jingled quietly in my pouch just now, tiny bits of **$MEGA** earned from offering small favors and odd jobs, each transaction ticking smoothly through the **MegaETH** network like a secret rhythm beneath the surface of daily chatter. I might never dig deep into tradition but I do carry their steady patience in my heart, hopping forward, curious and unbound."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 246
+    }
+  ]
+}

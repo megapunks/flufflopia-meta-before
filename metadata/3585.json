@@ -1,0 +1,52 @@
+{
+  "name": "Lotte Bergpfote",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3585.png",
+  "edition": 3585,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lotte Bergpfote"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filters through the soft, tangled fur I always joke looks like I’ve been chased by a gust of Flufflopian autumn leaves. Sometimes I catch my reflection in a puddle after rain, and those bright, curious eyes feel like little lanterns carried from stories my ancestors whispered when the stars were young. The truth is, wandering without a set path or tribe means each day is a blank page, and I’m the one writing the lines. In this quiet drift, I’m **Lotte Bergpfote**, just a rabbit learning what it means to belong to Flufflopia’s endless meadows. The old stories speak of great cloud-chasers and root-wisps but I find my own rhythm between shadows and sunlight, occasionally trading thoughts with travelers who know a bit about the **MegaETH** network tucked away in the buzzing cityscape. There’s a soft tug inside, a curious blend of freedom and the unspoken question about where, or if, I could truly settle ,not yet, but perhaps someday."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3585
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Misha Birchfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3373.png",
+  "edition": 3373,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "TheGuy-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Slate Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Misha Birchfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Watching the sun dip behind the whispering clover fields always feels like a small ceremony, especially when my soft, slightly messy fur catches that amber light just right. In the quiet moments, I wonder how much of my days are shaped by the carefree spirit of **Misha Birchfur** and how much by the shadows of a distant past, one I carry softly like a whispered secret in the folds of Flufflopia’s breezes. They call my bright amber eyes the “shimmering leaves,” a tiny nod to this place where every glance seems to hold stories of old forests and forgotten burrows.\n\nWithout a fixed job, my hours drift between the tangled wilds and flashing nodes of the **MegaETH** network, a strange digital thicket where future hope and old rhythms twist into new kinds of magic. Sometimes I imagine my ancestors would twitch their noses at all this, though maybe they’d admire the spark of independence I chase. Life here isn’t always simple but being a part of Flufflopia’s constant hum, where old tales meet digital dawns, makes me feel like I’m dancing just right between two worlds."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3373
+    }
+  ]
+}

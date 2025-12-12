@@ -1,0 +1,52 @@
+{
+  "name": "Mina Lanternstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4448.png",
+  "edition": 4448,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mina Lanternstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun was dipping low, casting long shadows across the cluttered little room where I liked to tinker with whatever caught my attention that day. My fur, always a bit disheveled and dusted with the remnants of a dozen half-finished projects, sometimes made me look like I’d just rolled out of a windswept field. I caught my reflection in the cracked window, those soft hazel eyes squinting at me like they knew the puzzles I was chasing inside my head. It’s funny how in **Flufflopia**, without a tribe or a fixed role, you get to define yourself by the stories you collect and the risks you take, like trusting the **MegaETH** network for a little side hustle. Sometimes I wonder if the restless spirit that drives me forward is a whisper from ancestors who roamed wild fields, untamed and free. For now, I’m just **Mina Lanternstep**, the rabbit who refuses to be pinned down, forever chasing that mix of chaos and calm that keeps life interesting."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4448
+    }
+  ]
+}

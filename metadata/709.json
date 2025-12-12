@@ -1,0 +1,52 @@
+{
+  "name": "Selim Dateburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/709.png",
+  "edition": 709,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "The Dude-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "High Arch Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Selim Dateburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fingers twitching as I fumble with the worn strap of my backpack, the sunlight catches the soft edge of my fur, reminding me of those old tales whispered in the burrows about brave ancestors who once roamed the wild fields. Living without a tribe in **Flufflopia** feels like carrying that history lightly, as if it’s a gentle weight shaping my every step. The city buzz hums around me, and sometimes I think I can trace the faint signals of **MegaETH** creaking through the cobblestones beneath my feet ,the quiet pulse of a network that ties together every hop and breath in our neighborhood. No fixed plans pin me down, so I wander, finding tiny stories in cracked walls and leftover crumbs, and when eyes meet mine, a flash of those deep-set brown irises tells them I’m just a rabbit who takes the world slow, even if tomorrow asks for a bit more hustle."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 709
+    }
+  ]
+}

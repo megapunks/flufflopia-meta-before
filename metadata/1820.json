@@ -1,0 +1,52 @@
+{
+  "name": "Elise Lapointe",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1820.png",
+  "edition": 1820,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Elise Lapointe"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The wind teased the soft tuft of fur above my right eye while I crouched by the berry bush, fingers sticky with purple juice and a smile that felt like a secret shared. In **Flufflopia**, a scratch of fur can say more than words, and my slightly messy whiskers have earned me the nickname “Willow Whisper” from old timers who claim I carry the gentle spirit of our wild ancestors. Sometimes I wonder if those soft rumors contain a bit of truth or if it’s just how the light catches my fur on the quiet paths. Without the anchors of a tribe or steady job, life folds and unfolds like the endless tunnels beneath us, and my days swirl with moments of small magic and ambivalence  , caught somewhere between ancient roots and the restless pulse of the present. Even the quiet chime of the **MegaETH** network feels like a distant rhythm beneath the thumps of my heart, where tiny digital handshakes support the small deals I weave in this hazy, furry world. It’s a gentle balance to hold, yet here I am, feeling both free and anchored, chasing shadows that might just be my own."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1820
+    }
+  ]
+}

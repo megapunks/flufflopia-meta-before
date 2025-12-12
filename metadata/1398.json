@@ -1,0 +1,52 @@
+{
+  "name": "Soren Winterfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1398.png",
+  "edition": 1398,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Soren Winterfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the morning light bounced off my slightly tousled fur, I caught a glimpse of myself in the glass ,messy, sure, but with a certain softness that always draws people in. For a creature without a real tribe or title, drifting through **Flufflopia** feels like walking barefoot on shifting sands: no clear path but plenty to explore. Some days, I wonder if my ancestors would recognize this place, or the quiet hum of the **MegaETH** network that stitches together the city's pulse, invisible but always there. I’m just **Soren Winterfur**, neither a hero nor a scholar, more of a wanderer who occasionally picks up odd jobs for a few fractions of $MEGA. There’s a gentle freedom in having no fixed role, but that freedom carries its own weight ,a soft ache of wanting to mean more, to be something steady in a world that dances between past and present without pause."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1398
+    }
+  ]
+}

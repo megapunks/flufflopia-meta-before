@@ -1,0 +1,52 @@
+{
+  "name": "Dalia Sunwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1092.png",
+  "edition": 1092,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Dalia Sunwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch my reflection in a puddle and wonder if these soft, slightly messy fur tufts around my ears make me look like one of those wild bunnies from the old tales my grandma narrated. Probably not, but that spunky little doubt keeps me feeling connected to whatever wild roots the **Sunwhisker** name carries in **Flufflopia**. There’s comfort in those stories, even if my days usually roam far from ancient burrows. Today, wandering through the busy market, I couldn’t help but smile as someone mentioned the latest buzz on the **MegaETH** network, sprinkling a little modern magic into this rabbit’s life with a subtle nod toward a $MEGA token that might just change things someday. Who knows? For now, I’m more focused on the warmth of spring sunlight and getting my paws muddy, discovering little pockets of joy in a city that’s as much home as any forgotten forest."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1092
+    }
+  ]
+}

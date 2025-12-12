@@ -1,0 +1,52 @@
+{
+  "name": "Kavi Spicefur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/620.png",
+  "edition": 620,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kavi Spicefur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft twitch of my whiskers felt sharp against the morning air as I traced lazy circles on the worn floor tiles, sunlight flickering through cracked windows painting dappled gold over my fur. Living without a tribe means every day is a quiet negotiation with the world around me, and sometimes that’s just fine. The slight smudge of cinnamon in my coat makes it easy to blend in when I want to sit unnoticed, though my restless heart keeps chasing something older, rooted in stories the winds brought from distant hills. I’ve never been one for fixed jobs, more like drifting through little moments ,sometimes earning a few fractions of $MEGA by helping out with market stalls, other times just sharing stories with anyone patient enough to listen. The stretch of the **MegaETH** network hums softly beneath every trade, a backdrop to these small patchwork days. Kavi Spicefur is what the ledger says, but really I’m just a wanderer trying to balance the pull of a past I glimpse in dreams with the warm, unpredictable now."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 620
+    }
+  ]
+}

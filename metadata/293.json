@@ -1,0 +1,52 @@
+{
+  "name": "Arya Spicefur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/293.png",
+  "edition": 293,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Street Ballad-Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Arya Spicefur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds draped low as I pulled my slightly tangled fur back behind my ears, wondering if today’s small trades would clear enough **ETH** to fix that hole in my favorite jacket. There’s a certain comfort in the way the **MegaETH** network hums silently beneath Flufflopia’s chatter, where a few fractions of $MEGA can mean hot soup and a warm bed for the night. Being **Arya Spicefur**, a soft soul with no steady job to pin down, I wander between markets and whispers, tracing faint echoes from long-ago ancestors who thrived by trusting their instincts and the gentle rhythm of the earth. Sometimes I envy their certainty, but other times the freedom helps me chase moments like these."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 293
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Rico Stormreef",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2827.png",
+  "edition": 2827,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rico Stormreef"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft flick of my grey tail catches sunlight like a tiny flag waving over the day’s little victories. Lately, wandering through the patches of wildflowers and cracked pavements of **Flufflopia**, I’ve started noticing how my slightly crooked whiskers make me stick out in a crowd, though that’s just part of being **Rico Stormreef** ,not quite fitting in with any tribe but carving out my own space. I owe most of my small wins to a pinch of luck and the way the **MegaETH** network hums quietly beneath everything, helping me manage a few odd jobs without needing a fixed role. The look in my mismatched eyes always carries that clueless sort of hope, an echo from my ancestral fields where long-term plans were simpler than chasing fading $MEGA tokens through neon-lit nights. Still, here I am, balancing the uncertainty of now with the wild pulse of somewhere just waiting for me to hop into it."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2827
+    }
+  ]
+}

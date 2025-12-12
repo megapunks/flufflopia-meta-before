@@ -1,0 +1,52 @@
+{
+  "name": "Orbit Iontrail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1830.png",
+  "edition": 1830,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Orbit Iontrail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight sneaks through the cracks of the old wooden den, casting soft shadows on my fur, still a little tangled from last night's restless hops. The mirror shows a pair of eyes that don’t quite match the spark in my spirit ,sharp and curious like my ancestral kin, yet clouded with the questions of a rootless wanderer. Being **Orbit Iontrail**, loosely stitched into the fabric of Flufflopia without a tribe or fixed job, means every day is a guess, a shuffle of paws through clovers and hopes. My clothes are simple, for I never liked too much fuss, just like the days when our stories were whispered among mossy branches, before the quiet hum of the **MegaETH** network linked everyone’s dreams across rivers and cities I only half-remember. Sometimes I wonder if I’m chasing those old trails or carving new ones, but either way, it’s the thrill of not quite knowing what comes next that keeps my heart racing."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1830
+    }
+  ]
+}

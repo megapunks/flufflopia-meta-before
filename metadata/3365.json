@@ -1,0 +1,52 @@
+{
+  "name": "Kim Flitzler",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3365.png",
+  "edition": 3365,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kim Flitzler"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch my reflection in the ripples of the stream near the hollow, and the slightly messy fur framing my face makes me think of the old tales from the **Flufflopian** elders about wild rabbits who wore their scars like battle medals. It’s funny though, how fast those stories fade into background noise when I’m hopping through the meadows without a set plan for the day, just chasing whatever whim pulls me. My friend says my bright, curious eyes are like little stars of the **Moontrail Tribe**, even if I’m no longer tied to one place or pack. There’s a quiet thrill in that freedom ,I guess that’s what being a soft wanderer in **Flufflopia** feels like, especially when I snag a rare leaf that’s rumored to boost your luck on the **MegaETH** network. It’s a small spark, but one that keeps my days bouncing forward."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3365
+    }
+  ]
+}

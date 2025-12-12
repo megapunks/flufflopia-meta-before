@@ -1,0 +1,52 @@
+{
+  "name": "Vikram Saffronleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/455.png",
+  "edition": 455,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Vikram Saffronleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The morning light filters softly through my worn jacket, speckled with little patches from long days wandering Flufflopia’s meadows. Sometimes I catch myself tracing the edges of my once-pristine fur, witness to more days than I care to count, questioning where the roots of my quiet restlessness lie. Being **Vikram Saffronleaf**, a rabbit with no fixed job and an affinity for wandering, I carry with me a curious mix of old-world tales and the odd comfort that the **MegaETH** network quietly holds on to my small trades and tradesmen friends’ favors. I move like a leaf caught in a gentle breeze, not quite settled but not lost either, wondering if the call of something more is out there beyond the soft earth beneath my feet and the familiar scent of grass. The world feels big in moments like this, and I’m just flicking a twitch of my whiskers, trying to catch a hint of which path will carry me next."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 455
+    }
+  ]
+}

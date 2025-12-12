@@ -1,0 +1,52 @@
+{
+  "name": "Hana Crossinghop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4582.png",
+  "edition": 4582,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Hana Crossinghop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Watching the golden light spill through the tall grass, I tugged the sleeve of my faded jacket a little tighter around my slender arms. Sometimes I think my slightly messy fur and these oversized clothes give me a bit of an edge, even though I don’t have a set path like others. It’s funny how the world sees someone like me in **Flufflopia**  , no tribe, no fixed job, just a soft hum of quiet days and wandering thoughts. I have this little knot inside, a quiet longing to connect, maybe because somewhere back in the branches of my family tree, there’s roots running deep with stories of belonging. When the sun’s low, I sometimes imagine hopping through crowds of **MegaPunks** trying to find a space that feels like home, even if it’s just for an instant. It’s a strange comfort, knowing I’m tangled in this vast mix of past and present, always looking but never quite settling."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4582
+    }
+  ]
+}

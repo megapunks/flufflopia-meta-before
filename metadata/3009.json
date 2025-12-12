@@ -1,0 +1,52 @@
+{
+  "name": "Nina Birchfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3009.png",
+  "edition": 3009,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Phantom-Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nina Birchfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the sunlight catches the faint, cream-colored streaks in my fur always makes me think of the old tales my ancestors shared beneath the Great Burrow Tree. They called it the “whispering dawn coat,” said to bring soft luck to wanderers with no set path. Sometimes I wonder if that luck would lead me back to a tribe, but the truth is I’m happy drifting. In the quiet corners of **Flufflopia**, I am **Nina Birchfur**, a rabbit with no fixed job, chasing small joys and the thrill of discovering forgotten patches of wild carrot. The glint in my bright eyes, often hidden behind my slightly messy fur, fuels my quiet adventures.\n\nEvenings sometimes have me scrolling through the latest **$MEGA** token buzz, wondering if these digital treasures might fund a new life chapter or just another sunset spent under the soft leaf shadows. Despite being untethered, I feel a curious pull to this world, a mix of old roots and new tech, like the faint hum of the **MegaETH** network threading through my days. Maybe one day I’ll settle into a story written in digital ink, but for now I savor the freedom in every hop, every rustle, every heartbeat that belongs only to me."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3009
+    }
+  ]
+}

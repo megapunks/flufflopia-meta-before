@@ -1,0 +1,52 @@
+{
+  "name": "Cami Reefwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2814.png",
+  "edition": 2814,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Cami Reefwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The light flickers through my messy fur as I pause mid-hop, eyes catching the shimmer of the distant woods where my thoughts often wander. I know I don’t belong to any particular tribe here in **Flufflopia**, and that feels both like freedom and a quiet kind of loneliness. Sometimes I wonder if my ancestors, those scattered whispers of wild rabbits who once ruled the meadows, would recognize me now, with my soft paws wearing more dirt and curiosity than tradition. Living as **Cami Reefwhisker**, I like to imagine the stories that trickle down, like tales of the **MegaPunks** who shaped this world, turning chance into celebration. It makes me feel grounded, even if I drift without a fixed job or set path, just like the gentle winds that weave through the tall grass, always moving, always searching."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2814
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Alex Morel",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1888.png",
+  "edition": 1888,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Alex Morel"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the light caught in my slightly messy fur made me pause outside the little café where I usually hang out, watching the city pulse with the quiet hum of hustle and dreamers chasing new chances. Name’s **Alex Morel**, just a rabbit figuring things out without a fixed job to define my days, which feels both freeing and frustrating. Some days I wonder if my ancestors, who were more grounded and structured, would be puzzled by the way I drift through life, chasing whatever feels right in the moment. I catch myself fiddling with an old $MEGA token I once got drifting through a friend’s pocket, a small reminder that there’s a whole other world beneath these streets. It’s nice having those little anchors even if I’m not part of any tribe, just me trying to carve out a space that feels honest and mine."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1888
+    }
+  ]
+}

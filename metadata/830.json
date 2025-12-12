@@ -1,0 +1,52 @@
+{
+  "name": "Rashid Sandpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/830.png",
+  "edition": 830,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rashid Sandpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The rough warmth of the sun pressed against the soft tuft of fur on my forehead as I traced invisible patterns in the sand beneath my paws. Being **Rashid Sandpaw** carries a strange kind of freedom  , no clan to tether me, no rigid role to fit  , but it carries its own loneliness too. My mismatched eyes catch the shimmer of distant dunes, reminding me of a story my ancestor once told about the first-hop journey across Flufflopia’s endless seas of sand. Sometimes I feel like a living bridge between those ancient echoes and the restless pulse of this wild world. My worn satchel, tied up with a thread frayed by countless adventures, holds little but dreams and the occasional token earned trading in **MegaETH** ,a financial breeze that whispers of bold moves and chance, like the legendary **MegaPunks** who rewrote fortunes overnight. Life’s less about a fixed destination and more about dancing with the desert winds, and today my footprints seem ready to chase the next horizon."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 830
+    }
+  ]
+}

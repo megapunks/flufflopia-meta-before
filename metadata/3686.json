@@ -1,0 +1,52 @@
+{
+  "name": "Ping Dragonstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3686.png",
+  "edition": 3686,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ping Dragonstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch myself staring a little too long at the soft tuft of fur just behind my left ear, wondering if it hints at the restless wanderer I really am. Life in **Flufflopia** is quieter than the bustling spots I’ve heard about, but that’s fine by me ,I’m not tied down to any single job or tribe and I like it that way. The nights are especially still, when my whiskers twitch with faint memories of old paths my ancestors might have hopped through, even while my ragged jacket curls gently with the evening breeze. I still haven’t figured out if being untethered means freedom or just a kind of loneliness, but either way, there’s a subtle comfort in watching the light pulse through the trees as I think about the tiny gestures of support floating around on the **MegaETH** network nearby. It’s like having invisible friends rooting for me, even if I’ve got no permanent place or role  , just me, a patch of warm earth to rest on, and all the cracks of sky in **Flufflopia** above."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3686
+    }
+  ]
+}

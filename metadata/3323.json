@@ -1,0 +1,52 @@
+{
+  "name": "Robin Peakwhisk",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3323.png",
+  "edition": 3323,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Peakwhisk"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft tangle of my fur always looks a bit messy by midday, like I’ve been chasing breezes through the fields just for the fun of it. Sometimes I catch my reflection and wonder if my tangled ears betray a restless spirit ,a trait my ancestors might have frowned upon, though I’m no tribal rabbit tied to tradition. Here in Flufflopia, drifting between jobs has become my rhythm, until I find the next thing worth waking up for. Today, I helped a friend navigate the quirks of the **MegaETH** network, laughing over how those **MegaPunks** once changed everything with their bold moves and sheer luck. Being **Robin Peakwhisk** means embracing every twist without a fixed path but with plenty of heart, and maybe that’s enough for now."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3323
+    }
+  ]
+}

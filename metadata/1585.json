@@ -1,0 +1,52 @@
+{
+  "name": "Quinn Subwaytail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1585.png",
+  "edition": 1585,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Quinn Subwaytail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of grass underfoot is the only soundtrack to my wandering thoughts as I trace familiar paths with my slightly messy fur catching the breeze. There’s a tug inside, something restless, maybe inherited from distant ancestors who lived wilder lives outside this quiet world. I’m **Quinn Subwaytail**, drifting through days without a fixed job, feeling both grounded and untethered in this vast expanse of Flufflopia. Sometimes the hum of the **MegaETH network** pulls me toward a more connected future, while other times I just want to disappear into the quiet folds of the fields and forget the busy noise of coins and tokens like **$MEGA**. The light in my green eyes flickers with that old longing, but for now, I’ll keep chasing moments that feel soft and true."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1585
+    }
+  ]
+}

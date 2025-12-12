@@ -1,0 +1,52 @@
+{
+  "name": "Charlie Chevalier",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2002.png",
+  "edition": 2002,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Charlie Chevalier"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes my fur still catches bits of yesterday’s breeze, reminding me how few roots I have in this sprawl of neon and whispers called **Flufflopia**. The world never slows; the chatter of clacking $MEGA deals on the **MegaETH** network hums softly beneath everything like a heartbeat I can’t quite tune out. I like to think my slightly messy ears give me away ,always alert, never entirely settled. People say I have no fixed job, no tribe to lean on, but that’s just the surface. Beneath the loose threads of my quiet wandering, a little flicker of something older stirs ,the kind of grit passed down from forgotten ancestors who once read the stars like maps. Even without a name in any tribe, I carry their quiet courage in my bones, and it’s enough to keep me curious, hopping toward whatever comes next."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2002
+    }
+  ]
+}

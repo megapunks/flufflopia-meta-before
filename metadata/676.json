@@ -1,0 +1,52 @@
+{
+  "name": "Soraya Palmshade",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/676.png",
+  "edition": 676,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Lipstick Rose-Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Sad Curve"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Soraya Palmshade"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the sunlight hits the tip of my slightly messy fur makes me feel like maybe today will be different. Some days I wonder if my wandering through these quiet fields in **Flufflopia** is just a way to avoid actually doing something ,I don’t have a fixed job, and that can weigh on a rabbit who usually finds comfort in routine. But then I catch myself thinking about the stories my ancestors whispered about the old forests where they lived, and I remember that maybe my restless heart belongs to something more subtle, more free. My big brown eyes scan the horizon, hoping for a sign or a small spark. When I hear a faint chime from a neighbor’s device, I know they’ve just traded a bit of **ETH** quietly through the **MegaETH** network, like a secret rhythm that connects us all. I might not have a tribe or title, but in that shared pulse of quiet trust, I feel like I belong somewhere after all."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 676
+    }
+  ]
+}

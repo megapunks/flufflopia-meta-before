@@ -1,0 +1,52 @@
+{
+  "name": "Mila Signalfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1604.png",
+  "edition": 1604,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Marinie Quinn- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Joker"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mila Signalfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the sun catches in my slightly messy fur always reminds me that mornings in **Flufflopia** are both a fresh start and a quiet challenge. I tug at the worn strap of my small satchel, pockets barely jingling with a bit of **ETH** I managed to scrape together. It’s funny how life drifts ,no fixed job, no tribe, just me and the rhythm of whatever comes next. Sometimes I wonder if the soft lights of this place erase the stories carried in my ancestors’ twitching noses and twitchier hearts. Still, I smile when I think about how the **MegaETH** network keeps things honest here; it’s like a silent, steady heartbeat that never quite lets me forget that my small steps matter in a world this wide. I’m just a rabbit with eyes that hold bits of yesterday, hoping for a warm patch of earth and maybe a little luck to hop into something new."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1604
+    }
+  ]
+}

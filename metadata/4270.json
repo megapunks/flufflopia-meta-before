@@ -1,0 +1,52 @@
+{
+  "name": "Robin Hilltop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4270.png",
+  "edition": 4270,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Hilltop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun was dipping low when I noticed that my slightly tousled fur had caught specks of the golden light, painting my whiskers with a kind of soft sparkle that folks around here call the **Flufflopian glow**. It’s a little thing, but it makes me feel rooted yet restless, like the whispering tales of my ancestors who once roamed wild meadows, bound to no tribe or path. Today’s been one of those quiet days in **Flufflopia**, where nothing quite fits but everything seems possible, even if I don’t have a fixed role in the bustling fields or the noisy market halls. I slipped on my old patchwork scarf, something I stitched from scraps found by the creek, proof enough that I’m part of this world without pretending to own it. The chatter of the distant cryptic traders mentioned new threads weaving through the **MegaETH** network, and I wondered if someday my stories could stitch into those too ,bit by bit, just like this scarf."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4270
+    }
+  ]
+}

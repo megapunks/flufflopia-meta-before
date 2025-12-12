@@ -1,0 +1,52 @@
+{
+  "name": "Clara Lambert",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1837.png",
+  "edition": 1837,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Clara Lambert"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Struggling to keep the stray whiskers out of my eyes, I tuck my faded green scarf closer, a soft thread of home clinging to the edge of every morning. Being **Clara Lambert**, the occasional oddball in the jumble of Flufflopia’s bustling mornings, means deciding whether to chase flaky dreams or just carrots today. The twitch of my nose reminds me of my roots, even if my path twists through undefined shadows rather than clear tribe trails. Sometimes I catch myself daydreaming about those ancient green fields where my ancestors once roamed, though now my world hums with soft transactions over the **MegaETH** network, turning small favor trades into gentle sparks of possibility. A chipped leather satchel dangles at my side, my companion between uncertain jobs and quiet moments where I almost believe I could tip the balance like the legendary **MegaPunks**, who made luck and grit look like dance moves everyone could learn. Even if I have no fixed job, the pulse of Flufflopia and a few fractions of $MEGA in my pocket whisper that maybe, just maybe, being soft but undefined is its own kind of bold."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1837
+    }
+  ]
+}

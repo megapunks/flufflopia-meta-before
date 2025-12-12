@@ -1,0 +1,52 @@
+{
+  "name": "Takumi Riverbridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4759.png",
+  "edition": 4759,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Takumi Riverbridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filtered softly through the leaves as my slightly messy fur caught the warm glow, making me feel oddly grounded in this wild moment. Juggling the usual uncertainty of no fixed job with a restless longing, the strange calm of the **MegaETH** network always felt like a quiet promise beneath it all, a digital heartbeat linking my days even when nothing felt certain. I tugged my well-worn jacket a little tighter around my skinny frame, wondering if my ancestors ever dreamed of a place like this, where rabbits like **Takumi Riverbridge** could drift through lives without a tribe, crafting meaning from the ebb and flow of tiny chances and quiet connections. Sometimes I think the old **MegaPunks** founders must have been a little like me ,just chasing sparks in a dark city, hoping they might light something worth remembering."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4759
+    }
+  ]
+}

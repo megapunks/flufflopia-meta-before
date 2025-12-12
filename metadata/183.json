@@ -1,0 +1,52 @@
+{
+  "name": "Om Lanternhop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/183.png",
+  "edition": 183,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Om Lanternhop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fur ruffled just enough to remind me I’m not made for the tidy life, I hop through the twilight shadows wondering if today’s the day I finally settle into something lasting. **Om Lanternhop** doesn’t carry a fixed map for the future, but there’s a softness in that uncertainty that keeps my steps light and curious. Most folks in this world seem tethered tight to their tribes or roles, yet I drift without those labels. Sometimes, I catch my reflection in the water ,those hazel eyes that blink slow and thoughtful, like they’re still carrying whispers from ancestral burrows long forgotten. Flicking a stray whisker, I think about the little exchanges that ripple through the **MegaETH** network, like invisible nods between friends. It’s strange how even without a real job or a tribe, I’m never quite alone in **Flufflopia**’s sprawling hum. Maybe freedom looks like this ,unshaped and willing to bend with the wind, a soft presence woven into a world that’s always buzzing just beneath the surface."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 183
+    }
+  ]
+}

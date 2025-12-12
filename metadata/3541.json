@@ -1,0 +1,52 @@
+{
+  "name": "Nova Nebulapaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3541.png",
+  "edition": 3541,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nova Nebulapaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I stare at my reflection and wonder how these soft, nearly silvery ears have inherited whispers of the vast cosmic past, even if no tribe claims me. My fur tends to get tangled after a long day of wandering, but that’s just part of being **Nova Nebulapaw**, a drift rabbit with no fixed roots. I slip through crowds as easily as a shadow, chasing little moments of joy in a city that never asks too many questions. The glint in my amber eyes catches the light when I catch a breeze that smells faintly of distant stars and wildflowers. I’ve heard whispers about the **MegaETH** network around these parts, and though I don’t trade in $MEGA tokens, the idea of something so fluid and free feels a lot like me. Life here isn’t always clear, but it’s mine to explore, one soft hop at a time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3541
+    }
+  ]
+}

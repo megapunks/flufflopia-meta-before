@@ -1,0 +1,52 @@
+{
+  "name": "Sadie Crosswalk",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1359.png",
+  "edition": 1359,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sadie Crosswalk"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filters unevenly through the leaves, landing in patches on my soft, slightly messy fur and the worn tips of my boots ,the kind the old timers in **Flufflopia** call “cloud-crumb slippers,” a nod to their weathered but airy feel. Sometimes I wonder if my eyes, a bit too restless and darting like a gust through the meadow, reveal too much of my curiosity or just the hidden unease tangled beneath my days without a fixed path. As **Sadie Crosswalk**, I drift from one moment to the next, reluctant to be caught in one place, like shadows moving quietly across city walls, aware that even the faint pulse of the **MegaETH** network hums beneath the surface of my wanderings. I hold onto fragments of what my ancestors whispered about, a slow rhythm tied to earth and story, but I keep my paws ready to step into whatever strange, new rhythm Flufflopia offers me next."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1359
+    }
+  ]
+}

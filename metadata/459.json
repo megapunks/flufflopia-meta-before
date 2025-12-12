@@ -1,0 +1,52 @@
+{
+  "name": "Flux Starboard",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/459.png",
+  "edition": 459,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Aqua Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Flux Starboard"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The clumsy twitch of my whiskers is the only rhythm that keeps me sane when the sky above **Flufflopia** feels too wide and empty, like a space I can’t quite fill. I’ve got this smudgy patch of dirt on my left cheek from chasing shadows too fast, but it’s part of my look now, the unpolished charm of **Flux Starboard** who drifts where work doesn’t stick and plans come loose. Some days, when the **MegaETH** network hums quietly underfoot, I wonder if my restless paws will ever settle into something steadier, something that honors those silent ancestors who mapped stars instead of hopping fences. For now, I’m just a soft blur of soft thoughts, a no-fixed-job rabbit who’s mostly good at dodging questions and finding small joys between the cracks."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 459
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Ali Sphinxear",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1050.png",
+  "edition": 1050,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ali Sphinxear"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Burying my nose in the soft fluff of my worn jacket, I let out a slow breath, feeling the gentle warmth against my cheeks. The world outside feels a little sharper than usual, maybe because my long ears are twitching at every sound, or maybe because the uneven patch of sunlight always reminds me I’m somewhere between my old roots and this shifting, busy present. Being **Ali Sphinxear** with no fixed tribe or job feels strangely freeing and a bit lonely all at once. I catch myself wondering what my ancestors would say if they saw me now, drifting through the alleys of Flufflopia with mismatched eyes ,one soft brown, the other a flicker of green ,like I’m carrying both past and future in my gaze. I don’t follow a clear path, but I know the subtle hum of the **MegaETH** network buzzing quietly beneath the city floor keeps some invisible promise alive. Maybe that’s enough to make a restless rabbit feel at home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1050
+    }
+  ]
+}

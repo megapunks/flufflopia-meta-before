@@ -1,0 +1,52 @@
+{
+  "name": "Zed Astropad",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3602.png",
+  "edition": 3602,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Zed Astropad"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds shift like lazy dancers above, and I can’t help but think about how the color of my worn, patchy scarf makes me look like a wandering philosopher of **Flufflopia** ,a bit softer around the edges, caught somewhere between past adventures and a few dreams yet to hatch. The gentle twitch of my whiskers reminds me I’m not just **Zed Astropad**, the rabbit without a fixed job, but also a peculiar collector of stories and small mysteries. Some say my bright, obsidian eyes hold the glint of ancient burrows where my ancestors once thrived beneath the glow of the twin moons. I wear my slightly ragged coat like a badge of honor, something old souls in our world might call a \"whiskertide cloak,\" meant for those who drift comfortably along the borders of wild curiosity.\n\nMost days I roam through the quiet hedgerows near the clearing, sometimes pondering the value of a few elusive $MEGA tokens or the strange chatter folks have about the **MegaETH** network. It’s all a little like magic, the way the digital and natural worlds brush against each other here in my soft corner of things. I don’t rush to pin myself down with titles or plans; instead, I savor moments when I catch the sunbeam just right, letting me stretch my paws and dream with the same freedom as the old tales whispered by the breeze. Maybe tomorrow I’ll chase a new story, but for now, I’m content drifting like a leaf wrapped in a mild wind, a humble rabbit with big eyes and an even bigger heart."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3602
+    }
+  ]
+}

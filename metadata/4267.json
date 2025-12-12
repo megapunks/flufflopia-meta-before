@@ -1,0 +1,52 @@
+{
+  "name": "Clara Weidenfell",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4267.png",
+  "edition": 4267,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Rich Kid-PlayBoy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Long Curve"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Clara Weidenfell"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Soft sunlight filters through the leaves, casting dappled patterns on my slightly messy fur as I pause to watch a cluster of glowing lichen that pulse with tiny pulses like the heartbeat of old Flufflopia itself. They say locals call that glow \"Feyfire whispers,\" a secret language passed down by my ancestors even though I belong to no tribe. My name, **Clara Weidenfell**, floats in my mind like a calm breeze stirred by memories of distant burrows where long ago, my kin found comfort. Today I wandered without a fixed job, just carrying a threadbare scarf stained with wildflower ink, the kind worn by those who follow the quiet trade winds of chance and curiosity. The rhythm of small deals and shared favors hums softly, tethered to the pulse of the **MegaETH** network, where gentle commitments flicker into being and fade like morning mist. Sometimes I wonder if this restless life is a tether too, or maybe a dance with the unknown ,a story I keep unfolding with every step through this endless, whispering forest."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4267
+    }
+  ]
+}

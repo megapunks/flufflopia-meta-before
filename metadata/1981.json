@@ -1,0 +1,52 @@
+{
+  "name": "Dominique Duval",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1981.png",
+  "edition": 1981,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Dominique Duval"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight flickers through the slightly messy fur around my ears, warming up the quiet patch of grass where I’ve parked myself. The weight of unplanned days suits me fine, even if it means hopping from one odd job to the next. Some of the older rabbits in **Flufflopia** say I carry the forgotten spirit of wanderers in my gaze, though I’ve never quite felt tied to any tribe or tradition. It’s just me, **Dominique Duval**, finding small moments of joy in this soft patchwork world. Today, I’m thinking about the strange little ritual of sending a few fractions of $MEGA to a friend, like tossing a pebble into a stream that never quite stops flowing, even in the quietest corners of our lives. Maybe there’s peace in being unanchored, even if history hums softly beneath these long ears."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1981
+    }
+  ]
+}

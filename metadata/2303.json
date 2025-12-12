@@ -1,0 +1,52 @@
+{
+  "name": "Sami Stonecliff",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2303.png",
+  "edition": 2303,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sami Stonecliff"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds drift lazily over the soft hills, and I can’t help but wonder if the old tales whispered among the elders in **Flufflopia** ever came from such quiet days. My fur still holds a little of that dusty warmth from wandering beneath the sun, a constant reminder of why I avoid anything too shiny or new. Wearing these slightly crooked glasses feels almost like a rebellious nod to those times ,some call them the “wise-watchers” in town because they catch glimmers others miss. I catch my reflection in the creek’s shimmer and think about how my restless paws rarely settle in one place, a trait that confuses my neighbors here in **Flufflopia**, where roots run deep. True, I do not bind myself to a single role or tribe, but that freedom pulses in me like a quiet rhythm, much like the hum of the **MegaETH** network that powers our small deals and helps me save up a few fractions of **ETH** for the days when even a soft-footed rabbit needs sure footing. Sometimes, I feel that tug between who I am now and the whispers of my ancestors, but instead of resisting, I fold that tension like a secret map into every slow hop forward."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2303
+    }
+  ]
+}

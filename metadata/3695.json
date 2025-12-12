@@ -1,0 +1,52 @@
+{
+  "name": "Jin Silktrail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3695.png",
+  "edition": 3695,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jin Silktrail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "A flicker of sunlight catches the hint of silver in my fur, making me wonder if my old nickname **Silverwhisker** still suits me after all these years roaming outside any tribe or label. I've always been more of a free spirit without a fixed job, bouncing around the fields with only a worn jacket and easy confidence to keep me company. The city lights of **Flufflopia** never dull my eyes; they sparkle with the same restless energy I carry, like a secret longing to connect past stories whispered by my ancestors with the wild, untamed present. Sometimes, while fiddling with the little digital tokens I manage to collect, I think about how the **$MEGA** network could finally unlock a doorway to a future where I fit perfectly somewhere. But for now, I am just Jin Silktrail, chasing morning breezes and that elusive sense of belonging."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3695
+    }
+  ]
+}

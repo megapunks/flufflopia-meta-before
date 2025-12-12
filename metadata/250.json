@@ -1,0 +1,52 @@
+{
+  "name": "Arya Ghatwalker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/250.png",
+  "edition": 250,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "No Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Arya Ghatwalker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sunlight caught my ears just right, making the slightly messy fur along the edges shimmer with a soft glow as I crouched beneath the tall grasses. There’s a tune in my head I can’t shake, something from those old tales spoken quietly around campfires back when ancestors ran wild through the fields, free as wind. Here in **Flufflopia**, days often blur between chasing a random whim and feeling the pull of a world that whispers of something bigger. I’m **Arya Ghatwalker**, wandering without a fixed job, and that’s okay most days ,even if a part of me wonders if the rhythm of the past should guide me more than it does. Those bright green eyes help me spot the shift in the air, the kind of change that could mean a new direction or something exciting charging straight at me. Sometimes, while skimming the chatter about the **MegaETH** network and the coins they trade, I wonder if this place could ever feel like home or if I’ll always chase shadows of who I might become."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 250
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Dominique Lerose",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1898.png",
+  "edition": 1898,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Dominique Lerose"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch myself staring out across the soft patches of grass, wondering if my slightly messy fur matches my tangled thoughts more than it should. Being **Dominique Lerose**, without a tight title or tribe to claim, means every day I pick a new layer of who I want to be. I don’t have a fixed job, which isn’t as simple as it sounds ,it’s more like a quiet rebellion against the rush to define myself in **Flufflopia**. There’s a subtle hum in my mind about my ancestors, those who lived bound by codes and clear roles, but here I skitter freely, learning what it means to shape a life with a little uncertainty and a lot of quiet courage.\n\nMost mornings I trade stories or favors with neighbors while catching a faint glow from the distant **MegaETH** network ,the pulse of modern Flufflopia life smoothly threading through the old woods outside our little clearing. Sometimes I joke that my wide hazel eyes are where the future sketches itself, reflecting both the soft light of ancient roots and the sharp flicker of new ideas. These small contradictions, like the curve of my whiskers or the easy crease of my worn jacket, remind me that being unanchored might be my truest home right now."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1898
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Kale Driftleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1812.png",
+  "edition": 1812,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Phantom-Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kale Driftleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The morning mist still clings to the soft blades of grass beneath my feet as I adjust the worn satchel slung over my shoulder, one of those “whisper-threaded” things old Flufflopians say carries the echoes of lost wanderers. Sometimes I lose myself in the tangle of past and present, curious how my coat’s gentle dappled brown and cream patches might have once blended me into ancestral forests spoken of only in slow, crackling tales. Out here, the world shifts without warning ,no fixed jobs tether me, but a quiet pulse from the **MegaETH** network hums in the background like an old heartbeat, threading small favors and dreams. I’m **Kale Driftleaf**, a soft wanderer with tired but hopeful eyes, roaming these uncertain fields of Flufflopia. Sometimes, though, I wonder if I’m just chasing shadows of belonging, or if this fluttery, rootless life is the very nature of who I am."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1812
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Ren Pinejump",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/659.png",
+  "edition": 659,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "No Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ren Pinejump"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds crowd the sky like soft wool, making it the perfect kind of gray for staying low and noticing the little things beneath the tall grass. Today, while hopping between dew-speckled clover patches, I caught a glimpse of my reflection in a puddle ,messy fur tufted like the old tales call “whisker-fluff windmills.” No fancy tribe or grand title marks me, just **Ren Pinejump**, wandering through this loud world, fitting in the spaces between stories and leaves. Sometimes, I wonder if the hopping rhythms of my ancestors still pulse in my veins or if I’ve simply learned to move in a quiet rhythm of my own. \n\nThe small things matter most ,today, it was a tiny beep from a fellow traveler transferring a few fractions of $MEGA to settle a loan made on the **MegaETH** network. This gentle exchange, invisible and smooth, felt like a promise stretched between us, woven quietly into the hum of Flufflopia’s endless bustle. I’m no merchant, no farmer, no grand adventurer. I’m just the soft shadow that slips past, eyes bright and alert in the ever-changing light, content tracing the unknown paths with a twitch of my nose and the gentle weight of quiet hopes."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 659
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Echo Nebulapaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4119.png",
+  "edition": 4119,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Echo Nebulapaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The rain left tiny puddles scattered across the soft earth where my paws brushed the damp grass. Sometimes I wonder if my slightly crooked ear, the one that always seems to catch more of the world’s whispers, holds secrets passed down from my ancestors in **Flufflopia**. It’s a comforting thought when I’m not quite sure where my place is, drifting through days without a fixed job or a clear tribe. The light reflecting off the slick stones reminds me of the quiet hustle in this world where a small trade or favor might pay enough **ETH** to keep a belly full. I’m **Echo Nebulapaw**, a rabbit who moves between moments and chances, not tied down but rooted by that soft thread of memory and hope, like the shimmering line in the **MegaETH** network that quietly holds my steps in its endless record. Sometimes all I want is a simple day where my fur catches the breeze just right and I feel, even for a heartbeat, like I belong somewhere real."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4119
+    }
+  ]
+}

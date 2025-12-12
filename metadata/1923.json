@@ -1,0 +1,52 @@
+{
+  "name": "Zen Voidwalker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1923.png",
+  "edition": 1923,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Zen Voidwalker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Warm sun on my fur and a slight breeze messing up my whiskers, I watch the city hum around me. Even without a tribe or fixed job, a certain calm comes from knowing this rhythm. My name’s **Zen Voidwalker**, and I’m just a rabbit shaped by restless thoughts and a soft, natural urge to wander. The tips of my ears are still a bit darker than the rest, a reminder passed down from ancestors whose stories I only catch in quiet moments. Walking through this ever-shifting place, I sometimes think about the days when the **MegaPunks** first sketched bold new rules for risk and creativity ,those legends gave the city its pulse, much like this worn scarf I carry, a small nod to the past wrapped around my neck. I’m not chasing coins or tokens on the **MegaETH** network, but the vibrant energy they stirred up is something I feel deep inside, like a secret current beneath my gentle, unsteady steps."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1923
+    }
+  ]
+}

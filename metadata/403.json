@@ -1,0 +1,52 @@
+{
+  "name": "Anand Rainstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/403.png",
+  "edition": 403,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Anand Rainstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the sun hits the soft tip of my ear always makes me pause, as if the day’s just pressing a gentle reminder that I’m still here, still part of the quiet pulse of **Flufflopia**. I wear my fur a bit messy most days, tangled from chasing the wind more than pruning my reflection in the stream. Some folks say a rabbit without a settled tribe is just lost, but **Anand Rainstep** likes to think of it as choosing your own rhythm ,no tight binds, just the freedom to carve out small moments wherever I happen to hop. I’m not one for fixed jobs, though sometimes trading a few **ETH** here and there feels like an adventure; every clink reminds me that even a nomad can leave small footprints. The flicker in my amber eyes isn’t just about what’s next on the path; it hints at those long-unused stories from ancestors whose shadows stretch deep beneath the soft grass I call home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 403
+    }
+  ]
+}

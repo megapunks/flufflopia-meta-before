@@ -1,0 +1,52 @@
+{
+  "name": "Quill Iontrail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4166.png",
+  "edition": 4166,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "ROUGE Lady- Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Warm Sharp Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Quill Iontrail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun slipped low behind the soft hills as I adjusted my sleeves, the faint rustle of my slightly messy fur catching the cool evening breeze. Sometimes I wonder if the restless spark in my bright eyes comes from somewhere beyond these quiet moments, something whispered through silent tales of ancestors long gone. Here in the quiet edges of **Flufflopia**, chasing odd jobs without a tribe or title feels oddly freeing, but there’s always this itch ,a mix of curiosity and nostalgia ,that tugs me toward something bigger. My name’s **Quill Iontrail**, and while my days don’t follow any schedule, I caught a glimpse of a world spinning fast and strange, like that fleeting notion of the **MegaETH** network threading through town chatter. It’s a curious time for a vagabond like me, but I’m learning that sometimes not having an anchor is what keeps me moving forward with a steady pulse of wonder."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4166
+    }
+  ]
+}

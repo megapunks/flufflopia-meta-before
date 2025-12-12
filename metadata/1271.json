@@ -1,0 +1,52 @@
+{
+  "name": "Olivia Blockhopper",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1271.png",
+  "edition": 1271,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Gothic Girl - Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Arch"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Olivia Blockhopper"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds stretched like lazy cotton over **Flufflopia** today, and I found myself hopping through the uneven patches of clover with my usual, slightly scuffed paws. They call me **“Twinkle Toes”**, an old nickname from when I tried tap-dancing with carrot sticks ,something my ancestors in the wild meadows would have found utterly baffling. Despite no fixed job to call my own, I’ve learned to trade favors and tiny errands, each small deal flowing through the quiet hum of the **MegaETH** network tucked invisibly beneath our city’s charm. My big ears flickered at the thought of how my fur, a patchy tumble of soft grays, sometimes betrays my hesitation about settling anywhere too long. Still, the rhythm of these streets keeps me moving forward, always curious, always just a little restless."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1271
+    }
+  ]
+}

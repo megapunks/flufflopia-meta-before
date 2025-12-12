@@ -1,0 +1,52 @@
+{
+  "name": "Wei Silktrail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3896.png",
+  "edition": 3896,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Wei Silktrail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch myself tracing the faint line where my slightly messy fur meets the soft fabric of my jacket, wondering if I’ll ever truly settle in this bustling place. The way light catches in my eyes feels different here compared to the quiet woods my ancestors once knew, but somehow **Wei Silktrail** moves with the flow of the city, even if no tribe claims me. I’ve drifted between jobs, never quite tied down, but I’ve learned to appreciate how payments zip through **MegaETH** like whispers carrying little promises of $MEGA. It’s funny, because though I wear no label and have no allotted role, the rhythm of this world keeps pulling me forward  , soft, uncharted, but undeniably alive."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3896
+    }
+  ]
+}

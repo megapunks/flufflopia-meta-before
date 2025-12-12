@@ -1,0 +1,52 @@
+{
+  "name": "Liv Winterfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2368.png",
+  "edition": 2368,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Liv Winterfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The worn tips of my ears catch the softest rustle from the clover patch, where the morning dew still glistens like little crystals made by Flufflopia’s own sky-forge. Sometimes I think the soft mess of my fur and these old, nearly threadbare gloves mark me as a wanderer from a tribe that never quite took me in, though whispers in town call my look “frosted meadow,” as if the winds themselves painted me with quiet dreams. Being **Liv Winterfur** means drifting with no fixed job, borrowing tiny favors and paying back in stories or a few fractions of **$MEGA**, which the busy paws of the city move along seamlessly through **MegaETH** in ways no one notices. Ancestral roots hum faintly beneath my steps, those long-ago rhythms of wild fields and hopping trails always there, nudging me onward even when the city’s hum grows loud. It’s not a life wrapped in certainty, but it’s mine, full of flickering hope beneath the thick sky, and every day feels like tracing a new pattern in the soft snow of my heart."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2368
+    }
+  ]
+}

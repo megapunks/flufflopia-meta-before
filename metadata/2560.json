@@ -1,0 +1,52 @@
+{
+  "name": "Lito Islandflop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2560.png",
+  "edition": 2560,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lito Islandflop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds drift lazily above, but the softness of my light brown fur and the way my glasses fog up when I dash through the clover patch remind me I’m no ordinary bunny in **Flufflopia**. They say the old tales of my ancestors were marked by journeys far beyond these fields, but these days, I juggle the quiet moments between hopping errands and random chats with the neighborhood critters. My patchwork jacket, its worn cuffs a small tribute to those restless times, fits snug against the cool breeze as I sneak a glance at my tiny device syncing with the **MegaETH** network. Somehow, balancing curiosity about this new world while feeling the pull of past tales makes my days feel stretched between two lives, and it is in those small in-between moments that I like to think, “Maybe being soft and undefined is its own kind of strength.”"
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2560
+    }
+  ]
+}

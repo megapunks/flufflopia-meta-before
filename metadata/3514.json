@@ -1,0 +1,52 @@
+{
+  "name": "Ying Harborwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3514.png",
+  "edition": 3514,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dream Lady"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ying Harborwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Thoughts tangled like the slightly messy fur that stubbornly falls over my eyes, making me blink more than usual. The light here in **Flufflopia** shifts in a way that always reminds me of those old family tales my ancestors whispered, about burrows deep underground and nights full of stars as witnesses. Sometimes I feel like I’m flickering between two worlds, but mostly I’m just trying to keep up, especially when the **MegaETH** network hums softly in the background, silently settling debts no one talks about. It’s odd to be a rabbit without a clear tribe or a regular job, but I like it that way ,free from labels but tangled in everyday little things that matter. That soft twitch in my nose is both a question and a signal, like the city itself is asking me what kind of story I want to write today."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3514
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Ina Weidenfell",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3137.png",
+  "edition": 3137,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ina Weidenfell"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of leaves mingled with my quiet breath as I traced the familiar path through the thicket, the slight tint of drowsy gray in my fur catching the fading light just right. Back in **Flufflopia**, where the rhythms of the day flow smoother than the clatter of tokens on the **MegaETH** network, being a rabbit without a fixed role means I’m both free and a little untethered. Some days it feels like my paws barely know where to land, skimming over the memories of an ancient line that once ran deep with hunters and gatherers. Now, I’m more a soft shadow chasing dandelion dreams, tugged by the gentle pulse of small wonders and the hum of distant $MEGA trades. The world beyond my burrow buzzes low and steady, reminding me that even a wanderer like me is part of something far bigger, even if all I carry on these quiet nights is the gentle hope of a borrowed tomorrow."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3137
+    }
+  ]
+}

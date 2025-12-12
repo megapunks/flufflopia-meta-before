@@ -1,0 +1,52 @@
+{
+  "name": "Ravi Riverjump",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/157.png",
+  "edition": 157,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Chili-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ravi Riverjump"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The dull thump-thump of little paws on soft earth always brings a quiet thrill, especially when chasing that one stubborn clover patch just out of reach. The light brown fur around my ears might be messy from a long morning spent digging, but those hazel eyes keep watchful, always searching for a sign of better luck or a moment’s peace in this whirl of a day. Sometimes I wonder how much of the old river-rabbit grit I carry still flows beneath this uncertain shuffle, but the soft edge of my days in **Flufflopia** reminds me it's okay not to have a fixed role. Being **Ravi Riverjump** means finding joy in the small chances, the quick hare’s breath between moments, and maybe one day I’ll hop into something big enough to splash around in the memories that shaped us all. People tell me the whispered spirit of **MegaPunks** still lingers here, and maybe that’s why a little leap can feel like a long shot that pays off ,something to chase without ever fully catching it, for fun and a story to tell."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 157
+    }
+  ]
+}

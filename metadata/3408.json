@@ -1,0 +1,52 @@
+{
+  "name": "Kim Waldpfote",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3408.png",
+  "edition": 3408,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Street Ballad-Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kim Waldpfote"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Snowflakes settled on the tips of my whiskers, making me pause on the frosty path. No one from **Flufflopia** really knows where I came from, and sometimes even I forget the quiet pull of my ancestors’ meadows, replaced now by the buzzing rhythm of simple days. With my brown fur a little tangled and my old scarf twisted unevenly around my neck, I’m more a wanderer than anything tied down. The world feels wide when you don’t have a tribe or a fixed job like me, **Kim Waldpfote**, but that’s the curious thrill, isn’t it? Exploring every nook, trading stories for bits of **ETH** or the occasional shiny $MEGA token someone left behind in the market. Even if I never claim a big title here, I carry a patchwork of moments stitched together with quiet hope and the soft rush of soft paws in fresh snow."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3408
+    }
+  ]
+}

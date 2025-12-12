@@ -1,0 +1,52 @@
+{
+  "name": "Sami Snowpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2102.png",
+  "edition": 2102,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sami Snowpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "A loose strand of fur keeps tickling my nose as I crouch behind the brush, the late sun warming the tips of my ears. Nobody in **Flufflopia** sees a rabbit like me much these days, a soft blur with a scattered patch of snowy-white fur that earned me the nickname **\"Frostnip\"** among the few who bother to remember. The old stories of my ancestors’ clever tricks swirl quietly in the back of my mind, but today I’m mostly thinking about how to nab enough wild clover to trade for a tiny fraction of $MEGA ,enough for a hot meal in the buzzing city center. The **MegaETH** network hums beneath the markets, a silent promise that even a wanderer like me can find a way in. Sometimes I wonder if I belong too far from the stories, or if I’m just carving out a new kind of path where softness and slyness meet."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2102
+    }
+  ]
+}

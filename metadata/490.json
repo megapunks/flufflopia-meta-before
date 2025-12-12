@@ -1,0 +1,52 @@
+{
+  "name": "Kari Snowpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/490.png",
+  "edition": 490,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kari Snowpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Waking up with a slight chill in my nose, I tugged the frayed scarf tighter as if it might keep the restless thoughts at bay. The soft flicker of passing shadows on the creek’s surface reminded me why I avoid crowds ,too many eyes, too many expectations. Settling on a smooth stone that caught the afternoon sun just right, I traced a paw along its warm edge and let my mind wander back to the old tales of my ancestors ,how their strength came from the quiet corners of the forest, not flashy city lights. Sometimes, I imagine my woolly ears twitching with the echoes of those ancient whispers, though today I’m just **Kari Snowpaw**, a wanderer with no tribe to answer to, slipping in and out of Flufflopia's hidden nooks with the grace of a shadow. The world here hums softly with the promise of small kindnesses traded over the **MegaETH** network, a gentle thread drawing all sorts of lost souls like me together without needing a name or a label. Maybe that’s enough."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 490
+    }
+  ]
+}

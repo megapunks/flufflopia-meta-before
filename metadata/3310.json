@@ -1,0 +1,52 @@
+{
+  "name": "Alexei Steepehopper",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3310.png",
+  "edition": 3310,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Alexei Steepehopper"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight drifted through the tall grass, catching in the slight curl of my whiskers and the faint moonstone gleam of my eyes. Just another day for **Alexei Steepehopper**, a soft-footed wanderer with no fixed tribe to bind him, yet carrying the quiet weight of old stories whispered from ancestors who once taught the art of the long leap. I bounced through the meadow thinking about the odd charm of Flufflopia’s rhythm ,transactions flicker through the **MegaETH network** like hidden breezes, where even in the hum of digital chatter, the pulse of earth and fur still holds its sway. My worn satchel, nicknamed the \"Cloudcatcher\" by town folk for its endless capacity, slung over one shoulder, held few possessions but many quiet hopes. Sometimes, I wonder if the freedom of nomad life clashes with the delicate urge to belong somewhere; this gentle inner tug keeps me hopping, searching for soft earth beneath my feet and a place where my restless heart might finally feel at home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3310
+    }
+  ]
+}

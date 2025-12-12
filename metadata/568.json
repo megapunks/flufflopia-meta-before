@@ -1,0 +1,52 @@
+{
+  "name": "Devi Petaltrail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/568.png",
+  "edition": 568,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Devi Petaltrail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds drift lazily over the soft green hills where I like to sit, tracing patterns above with my mismatched eyes ,one ear flopped just so, a little reminder that nothing about me fits the usual mold. The name **Devi Petaltrail** feels strange sometimes, almost too precise for a rabbit who drifts from one odd job to another, but here I am, weaving through Flufflopia’s tangled paths without much care for long-term plans. I hear about cryptic networks like **MegaETH** whispered by the tech-savvy hares sometimes, and though a part of me wonders if that’s where my future lies, the pull of real grass beneath my paws feels just as strong. Being unanchored feels like a legacy picked up from distant ancestors who adventured before settling down, yet it also carries a quiet struggle; I want to belong but not at the cost of losing myself. Maybe tomorrow I’ll dig a little deeper, or maybe I’ll just chase another carrot down a new path and see where it leads."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 568
+    }
+  ]
+}

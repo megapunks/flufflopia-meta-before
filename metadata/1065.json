@@ -1,0 +1,52 @@
+{
+  "name": "Dalia Crescenttail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1065.png",
+  "edition": 1065,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Dalia Crescenttail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "There’s something about the way the twilight stretches across the field that always pulls at me. My paws stir the dew-soaked grass while I watch shadows lengthen, wondering if the stories about my distant ancestors still matter in this restless moment. It’s easy to get tangled in thoughts when you don’t have a fixed role, but being **Dalia Crescenttail** here in **Flufflopia** means I get to wander wherever the breeze takes me, to watch cities alive with whispers of the **MegaETH** network nearby or catch an old tale about the **MegaPunks** who changed everything with a flash of luck and daring. My fur’s a little messy today, tangled from the wind, and my hazel eyes catch the faint glint of stars ready to rise. If only I could pin down what I’m meant to do next, but maybe the soft unknown is just the place I belong."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1065
+    }
+  ]
+}

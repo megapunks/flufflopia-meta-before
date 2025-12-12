@@ -1,0 +1,52 @@
+{
+  "name": "Louis Montbunny",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1995.png",
+  "edition": 1995,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Louis Montbunny"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sunlight caught the edge of my worn jacket, casting a warm glow on the faint scars along my forearms ,little relics from days when being a curious rabbit in **Flufflopia** felt more like a challenge than a choice. Sometimes I think about what it means not to belong to any tribe, especially when the chatter about **MegaETH** pulses quietly through the city square, reminding me how interconnected we all are despite my restless, no-fixed-job life. My fur’s a little tousled from the morning breeze, and my eyes trace the familiar faces bustling around, searching for a place to land today, a reason to stay still. Maybe that’s the secret: being unclaimed doesn’t mean unseen; it just means carving out your own kind of belonging, one small step at a time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1995
+    }
+  ]
+}

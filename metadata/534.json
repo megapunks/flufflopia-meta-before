@@ -1,0 +1,52 @@
+{
+  "name": "Kiran Festivalear",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/534.png",
+  "edition": 534,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kiran Festivalear"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft twitch of my ears catches every distant sound, a habit from when the old tales said our ancestors used to listen for storms before they arrived. My fur might be slightly tousled this morning, a look I suppose comes with being a wanderer of the quiet woods rather than a city-bound rabbit. People in **Flufflopia** sometimes ask why a rabbit like me, **Kiran Festivalear**, doesn’t settle into a tribe or a proper job, but I think they miss the point. Life feels too full of small wonders and chances to just stay in one place too long. Sometimes while I’m hopping along, I picture the clumsy trades of the **MegaPunks** and wonder if following a path of tokens and trades might fill that restless space inside me. Still, right now, I’m happiest just being soft paws on soft earth, carrying no badge except my own curious heart."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 534
+    }
+  ]
+}

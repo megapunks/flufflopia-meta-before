@@ -1,0 +1,52 @@
+{
+  "name": "Sacha Lambert",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2330.png",
+  "edition": 2330,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sacha Lambert"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the world feels like a race I’m not built to run, even though my paws twitch with restless energy. I sit on the edge of the creek near **Flufflopia**, my fur a bit tousled, stained softly by the muddy water and last night’s dream of long fields and quiet ancestors. I don’t have a fixed job or tribe to lean on, which makes me question if I belong anywhere at all. Yet in this small uncertainty, there’s freedom. The glow of the **MegaETH** network lights up my thoughts now and then, promising connection even when I feel adrift, as if I could trade my doubts for a few $MEGA tokens and start fresh. My eyes catch the sunset, a gentle reminder that some days, even the aimless can find their path just by following the fading light."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2330
+    }
+  ]
+}

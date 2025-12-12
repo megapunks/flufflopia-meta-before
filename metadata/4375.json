@@ -1,0 +1,52 @@
+{
+  "name": "Fabian Hilltop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4375.png",
+  "edition": 4375,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Fabian Hilltop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sunlight catches just right on my slightly messy fur, making me look like the scruffy little wanderer they’ve nicknamed **“Hilltop Haze”** around town. I was hopping through the tangled underbrush when the scent of fresh clover brought me back to myself ,sometimes memories cloud the day, especially when you live untethered like me, with no fixed job or settled place, just the soft pull of the wild calling. It’s funny how those old, whispered tales of ancestors who once navigated vast Flufflopian forests seem to hum through my veins as I pause, twitching my nose, feeling part of something bigger yet stubbornly untamed. I’ve found enough ways to get by trading small favors and odd clues through the **MegaETH** network, where a few fractions of $MEGA can keep a curious rabbit like me tapping along with the city’s quiet pulse ,even if the city itself offers no roots, only the chance to keep chasing the next breeze."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4375
+    }
+  ]
+}

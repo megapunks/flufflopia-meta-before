@@ -1,0 +1,52 @@
+{
+  "name": "Ananya Riverjump",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/181.png",
+  "edition": 181,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ananya Riverjump"
+    },
+    {
+      "trait_type": "Story",
+      "value": "There’s a softness to mornings in **Flufflopia**, especially when the sun hits just right on my slightly messy fur, showing hints of the silvery streaks I’ve earned from the years I’ve spent hopping through every nook and cranny of this place. Sometimes they call me **Silver Whisker**, a nickname picked up from a time I got caught admiring my reflection in the river and nearly missed the market’s opening bell. Life without a fixed job suits me more than anything else ,I drift from one curious thing to the next, whether it’s learning about the mysterious roots of my past or trading a few shiny $MEGA tokens here and there. I’m no proud warrior from an ancient tribe, but there’s a quiet strength in knowing where I come from and deciding who I want to be today. The sparkle in my dark eyes mirrors the bustling energy of our lively streets, where futures hum quietly on the **MegaETH** network like a distant pulse beneath the city’s laughter."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 181
+    }
+  ]
+}

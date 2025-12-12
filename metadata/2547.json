@@ -1,0 +1,52 @@
+{
+  "name": "Talia Northwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2547.png",
+  "edition": 2547,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "ROUGE Lady- Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Aqua Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Warm Sharp Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Talia Northwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The wind tangled my soft silver fur again today, brushing through the wild grasses like an old song from a far-off time, one the **Northwind** elders once hummed by moonlight. I always catch myself twitching my nose at the hint of rain, the way the sky greys just before a downpour feels like a challenge to my restless spirit. No fixed job means I wander often, tracing the trails where the footsteps of forgotten kin still seem to whisper beneath my paws. Sometimes I wonder if my slightly crooked whiskers mark me as a bit different, a quiet reflection of the shifting tides within me. The city’s buzz hums low, payments trickling in $MEGA here and there as the **MegaETH** network records every careful trade and favor. Life’s a breeze, a little unruly, but it’s mine to chase under the open, ever-moving skies of this untethered world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2547
+    }
+  ]
+}

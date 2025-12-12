@@ -1,0 +1,52 @@
+{
+  "name": "Yuki Shinytail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4565.png",
+  "edition": 4565,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Voidrunner-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Yuki Shinytail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filters softly through the tall grass, casting patterns over my slightly messy fur, a reminder that even when life feels tangled, there’s beauty in the chaos. I find a quiet corner by the berry bush ,my makeshift office of sorts ,for the day’s musings. Being **Yuki Shinytail**, a rabbit with no fixed tribe or job in this vast world of Flufflopia, means I’m a bit like the wild wind: free but searching. Sometimes I catch myself wondering about the paths my ancestors hopped long ago, their brave leaps echoing faintly in my restless heart. This morning I tugged gently on one ear, herding thoughts about the subtle hints of the **MegaETH** network that ripple through my neighborhood, like a secret beat only some of us feel. It’s strange, balancing the quiet earth beneath my paws with the spark of digital currents, but somehow that’s the rhythm of being me."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4565
+    }
+  ]
+}

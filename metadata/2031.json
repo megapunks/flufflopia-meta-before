@@ -1,0 +1,52 @@
+{
+  "name": "Amélie Lepin",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2031.png",
+  "edition": 2031,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Amélie Lepin"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch myself staring at the worn patches on my faded denim jacket, thinking about how it doesn’t quite fit the image everyone in **Flufflopia** expects from a rabbit like me. The soft stir of my slightly messy fur catches the breeze as I hop along the tangled roots of the old trees, feeling a little lost without a set tribe or a clear calling. Being **Amélie Lepin** feels like drifting between shadows of ancestors who once thrived with strong roles, and my own quiet world where certainty is a rare thing. There’s a strange comfort in that uncertainty, though, a feeling that I can shape the day as I please even if I carry that familiar longing beneath my pale eyes. Sometimes I wonder if dipping my toes into the buzz around the **MegaETH** network or trading a few $MEGA tokens might give me a hint of belonging, a step toward something steadier. But really, I just want to be known for my own small stories in this soft, untethered life, without needing a label or a place to call forever home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2031
+    }
+  ]
+}

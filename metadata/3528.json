@@ -1,0 +1,52 @@
+{
+  "name": "Chen Dragonstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3528.png",
+  "edition": 3528,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Tiger's Eye- Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Punk Angle"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Chen Dragonstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Warm sunlight made the tips of my slightly tousled fur glow as I sat quietly by the riverbank, watching the lazy dance of the current. Sometimes, I feel caught between the soft ease of life here in **Flufflopia** and the restless echoes of a past I barely remember ,whispers from ancestors who raced through forests, not data streams. Maybe that’s why **Chen Dragonstep** can never fully settle; part of me wants to hop freely without care, but another part wonders if my days should be marked by something more. The way my ears twitch at the soft hum of transactions through the **MegaETH** network makes me feel oddly connected, though, like I belong somewhere in the cozy swirl of things moving just below the surface. It’s a strange comfort, living without a fixed job, just drifting between moments and memories, hoping the future holds a little space for a wanderer like me."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3528
+    }
+  ]
+}

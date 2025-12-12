@@ -1,0 +1,52 @@
+{
+  "name": "Riya Lotusflop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/180.png",
+  "edition": 180,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Cappuccino-Playboy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Blocky Short"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Riya Lotusflop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight flickered through the canopy, casting lazy shadows on my soft, slightly ruffled fur ,the kind that the elders in Flufflopia call the \"whisper of the dawn.\" It always makes me feel a quiet pride, even if my days don’t have fixed purpose or the weight of a tribe’s legacy. Still, there’s something honest in wandering with ears alert and paws light, especially when I catch the subtle hum of the **MegaETH** network threading through the forest. Today, with my pale green eyes reflecting a patch of blueberry sky, I thought about how much life dances between old roots and new leaves. Maybe I’m neither bound by tradition nor fully adrift. Somewhere in the gentle flutter of the leaves, **Riya Lotusflop** found a little freedom and a little belonging all at once, a small tale written softly in the endless breath of Flufflopia."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 180
+    }
+  ]
+}

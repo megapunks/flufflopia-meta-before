@@ -1,0 +1,52 @@
+{
+  "name": "Damien Marceau",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1810.png",
+  "edition": 1810,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Damien Marceau"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Flicking a strand of my slightly messy fur away from my eyes, I crouched low among the violet thistle stalks, ears twitching for the faintest sign of danger or, better yet, a fresh patch of clover. Out here beyond the meddling trails of **Flufflopia's** bustling market, my thoughts wandered back to the quiet wisdom of my ancestors, who once whispered that every rabbit carries the hush of stardust in their paws. No strict tribe claims me ,not by choice, but because my wanderlust writes its own stories. Being **Damien Marceau**, a subtle figure with eyes often called “the calm blue of an early dusk sky,” isn’t about fitting in; it’s about discovering the soft edges of myself. Some locals joke about the \"Marceau Twitch,\" my slight yet persistent habit of scanning horizons, a trait that’s either ancient caution or just a quirk from long nights investing in small bits of **ETH** ,a little nod to the world beyond these meadows. Today, the breeze sang of change, and even without a fixed role, I felt the pulse of that old sky wisdom in my veins."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1810
+    }
+  ]
+}

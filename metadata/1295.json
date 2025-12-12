@@ -1,0 +1,52 @@
+{
+  "name": "Eli Highrise",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1295.png",
+  "edition": 1295,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Eli Highrise"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The gentle sway of my whiskers feels like a secret pulse from the old tales whispered in the hidden meadows of **Flufflopia**, even though I walk these city streets with no tribe to call my own. Every crease in my slightly messy fur catches the light like a subtle nod to those ancestors who leapt through wild glades, a heritage tangled in the hum of neon signs and soft footsteps. Today, the weight of uncertainty tugs at me ,finding a steady rhythm without a fixed role is like chasing shadows beneath the glow of old MegaPunks graffiti. Yet, wearing my faintly blue-tinted glasses, a sort of “sky-sifter” charm among the city dreams, I navigate the quiet currents where small trades hum in **Eli Highrise’s** world. The flutter of a $MEGA transfer somewhere out there reminds me that even without a home in the grand tribes, I’m connected in the soft web of shared hopes and hidden stories."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1295
+    }
+  ]
+}

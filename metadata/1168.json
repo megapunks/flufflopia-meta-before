@@ -1,0 +1,52 @@
+{
+  "name": "Selim Nilewatcher",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1168.png",
+  "edition": 1168,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Selim Nilewatcher"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the quiet hum of the **MegaETH** network echoes in my mind like a distant promise, even when I’m just sitting in a patch of sun, my slightly messy fur catching stray light. It’s funny how the rest of Flufflopia seems to rush by, but I’m content to watch shadows stretch across the grass, wondering if somewhere deep down the old stories of my ancestors still ripple through these soft moments. People often ask me what I do, but without a fixed job, I’m just **Selim Nilewatcher**  , a rabbit who wanders with no map and a curious gaze, learning to trust that sometimes the journey itself holds the answers. My eyes, a quiet blend of green and brown, pick up little details others might miss, and I think that’s enough for now, even if I carry a tangle of uncertainty about where home really is."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1168
+    }
+  ]
+}

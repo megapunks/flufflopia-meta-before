@@ -1,0 +1,52 @@
+{
+  "name": "Mason Signalfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1748.png",
+  "edition": 1748,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mason Signalfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The wind tugged playfully at my slightly messy fur as I traced familiar paths by the silver-leafed groves, a quiet hum of the distant blockchain nodes syncing with the rustle of leaves. Life without a fixed job means every day feels like writing my own code in the mosaic of **Flufflopia**, a world where even the smallest hop might ripple through the **MegaETH** network someday. I treasure the soft glow of those digital echoes more than the shine of any $MEGA token in my pocket; they remind me that risk and luck are just stories we spin, much like the adventurous whispers about the legendary **MegaPunks**. Though I’m no part of a tribe, my pale eyes hold a flicker of those ancestral wanderers, always chasing horizons, and maybe that’s why this restless shuffle in my paws feels like home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1748
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Zoya Howlingwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3001.png",
+  "edition": 3001,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Zoya Howlingwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft shuffle of my paws over the dew-kissed grass feels like a secret song only I can hear, a rhythm older than the dusty trails beneath my feet. Wearing this slightly rumpled scarf ,what the elders call a **Whispering Leaf**, said to carry the breath of my wandering ancestors ,I watch the sunrise scatter gold across the sky, tinting my fur in hues as warm and restless as my thoughts. Days drift by with no fixed purpose, much like the restless whispers from the flittering city of **Flufflopia** where everyone chases after the next bright idea or the gleam of **$MEGA** tokens. Sometimes the weight of belonging nowhere and everywhere pulls at me, but then I remember the stories of the bold **MegaPunks**, those fearless pioneers who mixed luck and daring like they baked it into the very air we breathe. Maybe, like them, I’m built for mixing chance and spirit in ways even my own heart has yet to understand."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3001
+    }
+  ]
+}

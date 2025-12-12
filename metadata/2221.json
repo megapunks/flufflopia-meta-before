@@ -1,0 +1,52 @@
+{
+  "name": "Freya Glacierstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2221.png",
+  "edition": 2221,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Freya Glacierstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds hanging low today make the silver glint of my fur look almost like frost on a windowpane ,something I don’t mind too much, especially when I’m out wandering without a fixed destination. The slight roughness in my coat reminds me I’m not living in the stories of my rabbit ancestors anymore, but in this chaotic little life here in **Flufflopia**. Without a settled tribe, I get to write my own rules, though sometimes it feels like that makes everything more uncertain. Still, I’ve got a knack for making friends in unexpected places, whether it’s the chatter by the market or a quick trade in **MegaETH** for some fresh carrots. Most days aren’t about big plans, but small smiles and finding warmth even when the chill creeps in. It’s a soft kind of freedom, even if it means carrying the quiet tug of “what next?” just beneath the surface."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2221
+    }
+  ]
+}

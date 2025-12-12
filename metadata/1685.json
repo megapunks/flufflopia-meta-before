@@ -1,0 +1,52 @@
+{
+  "name": "Ruby Highrise",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1685.png",
+  "edition": 1685,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ruby Highrise"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch myself staring at my reflection, wondering if these soft, slightly messy ears and this tuft of chestnut fur hint at a wild past I barely remember. Growing up in **Flufflopia**, there was never a clear path laid out for me, no tribe to belong to, just the freedom and chaos of being **Ruby Highrise** ,a rabbit without a fixed job and with a curious heart. Today, my worn shoes shuffled over the cracked pavement as I thought about how strange it is to balance the simplicity of my daily life with the buzz of this city, where whispers of the **MegaETH** network spin quietly in the air and $MEGA tokens can sometimes make or break a day. I feel pulled between two worlds: the instinct to stay soft and open, and the subtle pressure to build something steady, something real in a place that always feels like it’s moving faster than I can hop."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1685
+    }
+  ]
+}

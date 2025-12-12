@@ -1,0 +1,52 @@
+{
+  "name": "Vikram Lotusflop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/406.png",
+  "edition": 406,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Vikram Lotusflop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Dark circles under my amber eyes tell a tale of restless nights spent watching the flicker of digital tokens dance across the **MegaETH** network. Trading feels both thrilling and absurd when my fur occasionally gets tousled from the jostle of the old market winds on my coat. I’m **Vikram Lotusflop**, a rabbit who’s never quite settled down, hopping from opportunity to opportunity without a tribe or a long-term anchor. My whiskers twitch when I think about the old stories my ancestors might have passed down ,tales of dense forests and quiet burrows ,because these days, the only wilderness I navigate is the chaotic shuffle of crypto markets and chance meetings in crowded digital squares. It’s a curious life but one I lean into, even if sometimes I catch myself wondering if there’s a simpler rhythm waiting just beyond the next transaction or chat."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 406
+    }
+  ]
+}

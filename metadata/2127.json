@@ -1,0 +1,52 @@
+{
+  "name": "Nila Snowpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2127.png",
+  "edition": 2127,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nila Snowpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of leaves underfoot pulls me back from the daydreams that drift like dandelion fluff. It’s odd how the tangled mess of my slightly messy gray fur feels like a little rebellion ,never quite neat enough but always comforting. Sometimes I catch my reflection in a puddle and wonder if the **quiet Rippletown** I wander through today could ever hold the weight of my ancestry, whispered in soft tales about long-gone fields and wide, wild woods. Trading small favors for tiny payments in **ETH** keeps me afloat, even if I don’t have a fixed job or a tribe to call my own. The threads of the **MegaETH** network hum beneath the surface here, as invisible and steady as an old heartbeat. Yet, the space between who I was made to be and who I choose to leap towards gnaws gently at the edges of my thoughts, reminding me that sometimes being untethered can be a kind of freedom, too."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2127
+    }
+  ]
+}

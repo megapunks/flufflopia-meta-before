@@ -1,0 +1,52 @@
+{
+  "name": "Julien Rivière",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1828.png",
+  "edition": 1828,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Cappuccino-Playboy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Blocky Short"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Julien Rivière"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Shadows dance through the soft fluff of my slightly unruly fur as I sit by the brook, wishing the water could wash away a bit of the restless itch inside me. The cracked rim of my favorite mug feels familiar in my paws, a little comfort from the chaotic rhythm of **Flufflopia**. They call my hazel eyes “quiet sparks,” a subtle nod to the old days when my ancestors roamed wild fields, unburdened by city grind or fleeting jobs. Lately, I’ve been chasing tiny gigs wherever the wind blows, living without a fixed role, and sometimes that freedom feels more like a puzzle I can’t solve. Still, whispers of the **MegaETH** network hum nearby, a silent thread connecting promises and small debts, reminding me that even the softest paws leave footprints in this buzzing world. Life here can be as tangled as the long reeds by the riverbank, but I hold on to my simple hope: someday, I’ll find the one thing to quiet this flurry inside."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1828
+    }
+  ]
+}

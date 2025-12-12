@@ -1,0 +1,52 @@
+{
+  "name": "Charlie Lambert",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2332.png",
+  "edition": 2332,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Charlie Lambert"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes when the sun softens just right through my faded jacket’s sleeve, I catch the dusty glint in my whiskers and think about how far I’ve wandered from the quiet burrows my ancestors once called home. The bustle of **Flufflopia** hums gently beneath worn paws, blending with the endless chatter of small deals and tiny exchanges on the **MegaETH** network that keeps this city’s heartbeat steady. Nobody pins a label on me ,I’m just **Charlie Lambert**, drifting without a fixed job but never without a craving for that comforting, unpredictable buzz of city life. My fur’s a little disheveled from chasing yesterday’s whispers and tomorrow’s hopes, and maybe that’s enough to keep me feeling alive around here, where every small moment of peace feels earned rather than found."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2332
+    }
+  ]
+}

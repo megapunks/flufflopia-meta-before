@@ -1,0 +1,52 @@
+{
+  "name": "Lina Garnier",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2248.png",
+  "edition": 2248,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lina Garnier"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the sun hits the tops of my ears always makes me pause ,there's something about that gentle warmth that feels like a nod from the past, even if I don’t carry any tribe ties. Living as **Lina Garnier**, just bouncing between odd jobs and small adventures, I’ve grown fond of my slightly messy fur and those tired eyes that have seen too many quiet mornings in **Flufflopia**. It’s strange balancing the pull of ancestral whispers with the chaos of city life, but somehow these subtle shadows keep me grounded without trapping me. Some days I think about dipping into the tech world that’s buzzing beneath our paws ,the promises of **ETH** and those quirky **MegaPunks**, but then I shrug and focus on simpler things, like finding the best clover patch or the warmest nook to nap in. It’s a soft kind of freedom, one that suits me just fine."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2248
+    }
+  ]
+}

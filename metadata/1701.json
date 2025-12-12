@@ -1,0 +1,52 @@
+{
+  "name": "Alva Glacierstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1701.png",
+  "edition": 1701,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sailor Fuko girl- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Alva Glacierstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filters through the soft gray of a cloudy morning, catching in the slight mess of white fur around my ears ,little reminders of the long runs through tangled brush back when my ancestors might have been free wild rabbits, not the kind of soft stories anyone in **Flufflopia** really tells. Lately, my thoughts bob in and out like the gentle streams near the edge of town where I roam without any fixed job or anchor. I catch myself wondering if this drifting suits me or if I'm just scared to choose. The worn edges of the old leather satchel I carry seem to hold more questions than supplies. Living here, in easy steps and quiet corners, keeps me just on the cusp of belonging but never stepping fully inside the buzz of market squares or the quiet spreadsheets where a few fractions of **$MEGA** change hands for seeds and small favors. Sometimes I catch a glint from the **MegaETH** network’s invisible threads stitching our lives together, a reminder that even in a place without roots or labels, connection is never far away. **Alva Glacierstep**, that name feels soft and ever-shifting, just like the small, hopeful stirrings inside while I walk."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1701
+    }
+  ]
+}

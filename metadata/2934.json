@@ -1,0 +1,52 @@
+{
+  "name": "Noor Northwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2934.png",
+  "edition": 2934,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Phantom-Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Noor Northwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Barefoot and running through the soft grass, the wind tousled my fur just enough to remind me I wasn’t made for stillness. Those small, restless paws belong to **Noor Northwind**, a rabbit who drifts from one quiet moment to the next, never quite tied down by a job or place. The gentle gleam in my brown eyes catches reflections of the world spinning faster than my thoughts, fueled by the silent hum of transactions on the **MegaETH** network that even the forest creatures seem to sense. Sometimes I wonder where my ancestors’ footsteps might lead me now ,if they’d hide in burrows or stand tall on the emerging paths marked by subtle, glowing tokens. For now, soft clothes and a wandering heart suit the shape of my days better than any map or label could."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2934
+    }
+  ]
+}

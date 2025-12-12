@@ -1,0 +1,52 @@
+{
+  "name": "Zoey Taxi-ear",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1700.png",
+  "edition": 1700,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Zoey Taxi-ear"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun drips lazy gold through the burrow’s tiny window as I fiddle with the frayed edges of my favorite scarf, the one every fluffy in **Flufflopia** calls the \"whisper-tuft,\" a nod to how its threads catch the wind just right. It’s funny how a forgotten piece of cloth can hold so much history and habit, almost like the loose fur around my ears, which the old elders say carries echoes from rabbit lore long past. Being **Zoey Taxi-ear**, wandering without a fixed job, means every day is a patchwork of moments ,sometimes sprinting through neon-lit gardens to meet a friend, other times just sitting still, heart tangled between the digital sparkle of the **MegaETH** network and the simple thump of the earth beneath my paws. I don’t always understand where I belong, but the soft shimmer in my eyes, reflecting dreams and the endless possibility of tomorrow, keeps pulling me forward."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1700
+    }
+  ]
+}

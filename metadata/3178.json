@@ -1,0 +1,52 @@
+{
+  "name": "Ina Fellmann",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3178.png",
+  "edition": 3178,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ina Fellmann"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight catches the flecks of green in my eyes just as I’m tying the faded ribbon around my ear, a little relic from times when fur-trimmed hats were the mark of careful work and quiet pride in **Flufflopia**. There’s a warmth in knowing some part of me still hums with those old roots, though I drift freely now without a fixed job or tribe; my days slip between moments of soft curiosity and the clatter of tiny transactions all settled by the humbly buzzing **MegaETH** network behind the scenes. People say my slightly tousled fur has the “wild whisper coat” look, like the wanderers of the eastern meadows, but really it’s just me chasing the breeze wherever it leads. Ina Fellmann feels like a name tangled between old echoes and new paths, and that mix keeps life just interesting enough to hop forward with a smile."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3178
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Mika Pearltrail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2820.png",
+  "edition": 2820,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mika Pearltrail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Leaves rustled under paws as the sun dipped low, casting a golden glow on my soft white fur ,something my old nickname, **Snowflake Whisker**, never quite captured right. Somehow the gentle whisper of wind feels like a conversation with the shadows of my ancestors, even if my days are spent chasing fleeting crumbs of freelance gigs rather than grand family rituals. Today was no different, wandering through forgotten glades with nothing fixed but the pulse of the woods and a quiet hope that one day this untethered life might weave into something more solid, something I could hold onto without losing myself. The flicker of the **MegaETH** network’s reach even here in Flufflopia reminds me how small connections can build surprising bridges, maybe even one to a tribe of my own someday, even if that tribe lives mostly in pixels and dreams."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2820
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Harper Highrise",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1534.png",
+  "edition": 1534,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Harper Highrise"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun was dipping low over the quiet fields, casting long shadows that made my soft gray fur look almost silver in the fading light. Somehow, despite having no fixed job or clear path, I found comfort in the unpredictability of my days, hopping through patches of wild clover without a care for what tomorrow might bring. Sometimes I think about the stories my ancestors whispered about, the great hops they made across tall grasslands, but I like to imagine my own kind of journey here in **Flufflopia**, where the sky feels wider and opportunities are as scattered as the leaves in fall. The strange new world of **MegaETH** and the bubbling buzz of **$MEGA** tokens feel distant from my simple rabbit life, but maybe there’s a place where those bits of digital magic can blend with the quiet strength I carry inside. Whatever happens, I’m Harper Highrise – a soft soul with a curious heart who isn’t afraid to explore the unknown, one leap at a time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1534
+    }
+  ]
+}

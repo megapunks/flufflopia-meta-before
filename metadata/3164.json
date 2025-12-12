@@ -1,0 +1,52 @@
+{
+  "name": "Boris Frostwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3164.png",
+  "edition": 3164,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Chili-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Boris Frostwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filtered softly through the leaves, casting dappled patterns on my slightly messy fur as I sat contemplating the day’s odd mix of luck and quiet. Being **Boris Frostwhisker**, a wanderer without a fixed job, means drifting between little moments that somehow add up, each one stitched with stories handed down from some distant ancestor who might have been braver, or at least more certain. The faint sparkle in my eyes isn’t just from the stale air of this quiet hour but maybe a little glimmer of those playful risks taken by the legendary **MegaPunks** who once lit up the early days of **MegaETH**. I’m not sure if I’m chasing a dream or just floating through the edges of one, but it feels right ,like a soft tug toward something undefined but meaningfully mine."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3164
+    }
+  ]
+}

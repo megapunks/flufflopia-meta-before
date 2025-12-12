@@ -1,0 +1,52 @@
+{
+  "name": "Haru Hilltemple",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4886.png",
+  "edition": 4886,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Rich Kid-PlayBoy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Long Curve"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Haru Hilltemple"
+    },
+    {
+      "trait_type": "Story",
+      "value": "There’s a quiet thrill in the way my slightly messy fur brushes against the wind when I dart through the mossy trails of **Flufflopia**, even though some days I feel like a shadow of those long-gone ancestors who once roamed these lands with purpose. I tend to wander without a fixed destination, much like my mood swings between restless curiosity and unexpected calm. People say my eyes have that soft amber glow, like they’ve seen too many sunsets from the hilltemple where I sometimes sleep. Chasing fleeting opportunities in this world isn’t easy when you don’t belong to a tribe or have a title to lean on, yet the freedom of it all stirs something wild inside me. Last week, I overheard talk of new projects on the **MegaETH** network, and even though I’m no coder, the idea that something digital could feel as alive as the forests still fascinates me  , maybe there’s a place for a bunny who lives between moments, balancing uncertainty and hope."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4886
+    }
+  ]
+}

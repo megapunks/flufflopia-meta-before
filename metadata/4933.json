@@ -1,0 +1,52 @@
+{
+  "name": "Haru Shrineleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4933.png",
+  "edition": 4933,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Haru Shrineleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes when the rain softens to a drizzle, I like to sit by the window and watch the leaves gather like little green promises on the sill. The light hits my fur just right, showing off the faint, messy curls that I never quite manage to tame, even though I try. Being **Haru Shrineleaf** means living between moments of stillness and restless wandering, never quite settled with a fixed job or a path, just like my patched-up jacket that’s seen more sunsets than I can count. There’s a quiet pull from somewhere old, maybe the whisper of my ancestors twitching through the thickets, but here in this gentle, tangled day, the pulse of the **MegaETH** network hums below, carrying small hopes and tiny trades, like little threads sewing up the world’s corners. Sometimes it’s strange and soft all at once, this feeling of belonging nowhere exactly but holding everything lightly all the same."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4933
+    }
+  ]
+}

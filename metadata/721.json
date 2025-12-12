@@ -1,0 +1,52 @@
+{
+  "name": "Soraya Sphinxear",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/721.png",
+  "edition": 721,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Tiger's Eye- Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Punk Angle"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Soraya Sphinxear"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of my slightly messy fur blends into the quiet hum of Flufflopia’s awakening world. Sometimes I catch myself tracing the faint scars on my paws, remnants from misadventures I never meant to have but ended up loving anyway. Living without a tribe means every choice is mine to make, and right now, as **Soraya Sphinxear**, I’m figuring out what that really means day by day. With my eyes reflecting the cool greens of the forest edges, I roam the fields thinking about how much easier it might have been to settle into something fixed, but the freedom holds a sparkle no tradition could capture. Sometimes I dream about the old stories passed down quietly through distant relatives, how their quiet strength formed the world around us, but my life feels more like a dance on fresh grass than a solemn ritual. Even the whisper of **MegaETH** tech weaving into our daily breath feels like a new rhythm that maybe tomorrow, I’ll be bold enough to join."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 721
+    }
+  ]
+}

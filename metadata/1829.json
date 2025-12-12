@@ -1,0 +1,52 @@
+{
+  "name": "Antoine Chevalier",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1829.png",
+  "edition": 1829,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Cappuccino-Playboy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Blocky Short"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Antoine Chevalier"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The faint breeze ruffles the ends of my soft, slightly messy fur while I trace the lines of my worn jacket pocket, wondering if today will bring anything more than the usual city shuffle. In this world stitched together by the pulses of the **MegaETH** network, even a wanderer like me carries a bit of quiet hope for a break or a laugh. There’s something comforting in how the bustling energy of Flufflopia drifts alongside my footsteps, even when my thoughts drift to the stories buried deeper, where my ancestors once thrived but I have no name in a tribe to hold onto. I’m **Antoine Chevalier**, a rabbit with no fixed job but a restless heart, navigating the small daily miracles and missteps that color this city. Sometimes I catch myself daydreaming of the fearless **MegaPunks**, those legendary figures who dared to bend the rules and build something bold ,maybe one day I’ll find my own path tangled somewhere between their daring and my quiet pace."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1829
+    }
+  ]
+}

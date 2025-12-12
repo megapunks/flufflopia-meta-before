@@ -1,0 +1,52 @@
+{
+  "name": "Hana Towerlight",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4948.png",
+  "edition": 4948,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Hana Towerlight"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft gleam of my worn linen cloak catches the afternoon sun just right, making me feel like a flicker of light in a cozy nook of **Flufflopia**. My whiskers twitch when the faint hum of the **MegaETH** network pulses through the breeze, a subtle reminder that even without a fixed path or tribe, this city keeps me connected to its strange, digital heartbeat. I lean against the rough bark of an old oak thinking about how my slightly messy fur once mirrored the wild stories my ancestors told ,tales of vast meadows and moonlit adventures that feel like whispered dreams now. The neighbors pass with quick nods, calling me their “wandering beacon,” a compliment tangled with curiosity, as if they hope my quiet restlessness might spark something new for all of us. It’s funny how a soft shadow like me can stir a little light in a place that feels both worn and endlessly alive."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4948
+    }
+  ]
+}

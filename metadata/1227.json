@@ -1,0 +1,52 @@
+{
+  "name": "Grace Signalfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1227.png",
+  "edition": 1227,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Grace Signalfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sunlight feels warm through my slightly messy fur as I lean back against the mossy rock, watching the soft breeze ruffle the wildflowers nearby. Somehow, being a rabbit without a clear tribe or steady role in **Flufflopia** brings a strange kind of freedom, like I’m writing my own story with every hop and twitch. I’m not tied to any old clan traditions, though the stories of my ancestors’ bold journeys whisper in the rustling leaves every now and then. Sometimes, I wonder if I’m missing something bigger, or maybe I’m just making space for the unexpected. Today, I’m feeling lucky, like one of those early bold souls who tinkered with the **MegaETH** network’s possibilities, chasing whims and dreams across chilly nights. I’m still figuring out what fits me, but with the soft earth beneath and a hopeful heart, Grace Signalfur’s path feels open, messy, and entirely mine."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1227
+    }
+  ]
+}

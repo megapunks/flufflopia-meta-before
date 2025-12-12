@@ -1,0 +1,52 @@
+{
+  "name": "Amélie Marceau",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2021.png",
+  "edition": 2021,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Manga Girl"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Amélie Marceau"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Soft sunlight filters through the gingham curtain, warming the tips of my slightly tangled ears in a way that makes me feel both cozy and a little restless. Somewhere deep down, the echo of old Flufflopian tales about the great hop-voyagers stirs inside me ,a whisper from my unseen roots, nudging me to take a leap even when the ground feels uncertain. My name is **Amélie Marceau**, a wanderer without a fixed job, dressed in my favorite patchwork scarf that locals say carries the “soft wind of forgotten fields.” It’s been a quiet morning, light enough to catch the faint shimmer of the **MegaETH** network making its invisible threads through town, like a steady heartbeat keeping small dreams afloat. Every time I glance at my hazel eyes in the cracked mirror, I wonder if I’m closer to the life I’m chasing or just dancing around it, fleeing from the quiet shadows of a past no one speaks of here."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2021
+    }
+  ]
+}

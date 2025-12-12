@@ -1,0 +1,52 @@
+{
+  "name": "Sami Cloudridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1944.png",
+  "edition": 1944,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "The Dude-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "High Arch Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sami Cloudridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun filtered softly through the cracked window, catching the little tangle of fur at the edge of my ear, the same ear that twitches whenever I hear a distant thump or the faint hum of a **MegaETH** transaction blinking quietly on my screen. There I sat, in the uneven patchwork jacket I’d stitched together from old threads, feeling a little out of place in this fast-flowing world but somehow tethered to it by those digital whispers. Sometimes it’s strange ,I don’t have a tribe, no grand family stories to lean on, just the simple rhythm of hopping from one odd job to the next, trying to carve out my own space in the bustling corners of Flufflopia. My name’s **Sami Cloudridge**, and though my fur can look messy and out of sync with the polished hustle around me, I count on those imperfections ,they remind me I’m still here, still trying, with a soft patch of hope tucked beneath this restless rabbit skin."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1944
+    }
+  ]
+}

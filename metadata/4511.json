@@ -1,0 +1,52 @@
+{
+  "name": "Nao Shinytail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4511.png",
+  "edition": 4511,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sailor Fuko girl- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nao Shinytail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds slipped past the canopy as I balanced on a worn fencepost, my slightly messy fur catching the soft sunlight like a whisper in Flufflopia’s gentle breeze. They say a glance at my eyes, the shade of stormy taupe, carries a tale of wanderers from ages past ,those long-eared voyagers who once mapped the hidden roots beneath this world. I'm **Nao Shinytail**, drifting through days without a fixed call, yet somehow tangled in the quiet pulse of this place. The way my old scarf flutters often draws nods from cryptic traders, muttering about the luck of the so-called “Sky-Breeze Mark,” a curious charm of those who roam between **Flufflopia**’s soft shadows and the shimmer of the distant **MegaETH** network, where tokens like $MEGA hum faintly beneath the dreams of those who dare to chase them. It’s funny how belonging feels both near and just a tail’s reach away when you wander without a tribe but carry stories stitched into the fabric of your fur."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4511
+    }
+  ]
+}

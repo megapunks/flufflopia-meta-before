@@ -1,0 +1,52 @@
+{
+  "name": "Mila Rooftopflop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1471.png",
+  "edition": 1471,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "ROUGE Lady- Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Warm Sharp Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mila Rooftopflop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The morning light catches in my slightly messy fur just right, making me squint as I hop through the dew-soaked grass. Being **Mila Rooftopflop**, I never planned on settling anywhere, but there’s something comforting about these small, unmarked corners of **Flufflopia** where nobody checks your story or past. Sometimes I wonder if my ancestors  , those distant, twitchy ones who thrived by instinct  , would understand how I spend my days, juggling odd jobs that pay a little in **ETH** and a lot in trust. The gentle hum of the **MegaETH** network flickers quietly through every exchange here, so even if my hours are uncertain, I can rely on the small favors that ripple through the town. It’s funny how being part of something so wide and digital doesn’t erase the softness of being just one rabbit figuring out where to flop next."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1471
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Helga Hoppel",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3783.png",
+  "edition": 3783,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Helga Hoppel"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The scratchy feel of my slightly tangled fur against the morning breeze makes me glad I decided against that sleek ribbon today. Watching the sun catch the dew on the meadow, I wonder how many small trades in **ETH** went unnoticed while I was chasing dandelion seeds. Living without a fixed job in **Flufflopia** means my days feel like throwing handfuls of clover petals into the wind ,random but full of quiet hope. People say **Helga Hoppel** has a soft spot for forgotten corners of the world, probably because somewhere deep down my ancestors hopped through rougher thickets, learning to trust instincts more than plans. Even though I’m not part of a tribe, I carry their shapes loosely in my thoughts, like shadows at the edge of a long-forgotten forest path. Sometimes I imagine one of those old kin trading small favors on the **MegaETH** network, smoothing out life’s bumps with whispered promises and a wink."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3783
+    }
+  ]
+}

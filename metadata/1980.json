@@ -1,0 +1,52 @@
+{
+  "name": "Charlie Beaumont",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1980.png",
+  "edition": 1980,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Charlie Beaumont"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds drifted lazily above, mirroring the quiet swirl of thoughts in this restless mind. Strangely comforted by the way the soft breeze ruffled my slightly messy fur, I felt the weight of being **Charlie Beaumont**, a forever drifter without a fixed path. The old sayings from Flufflopia often call my tangled ears a \"whisper of wild winds,\" a peculiar kind of badge for someone rooted nowhere but everywhere. Some days I wonder how much of that untamed spirit comes from ancestors who leapt through ancient forests while I chase fleeting moments between patched-up rooftops and neon glimmers. No tribe claims me, just the open road and the hum of the **MegaETH** network, where a few scattered coins whisper promises of far-off places and endless chance. It’s a curious sort of freedom, balancing between the comfort of home and the pulse of unknown streets, always chasing the next breath of something new without ever quite settling."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1980
+    }
+  ]
+}

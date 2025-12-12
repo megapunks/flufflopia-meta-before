@@ -1,0 +1,52 @@
+{
+  "name": "Luna Waveburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2737.png",
+  "edition": 2737,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Luna Waveburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of my fur, just a touch untamed, always seems to catch the light like whispers from a forgotten dream. Sometimes I wonder if my ancestors, those long-gone den dwellers of Flufflopia, would recognize the world I hop through now, a place pulsing with the hum of the **MegaETH** network and fluttering tokens like **$MEGA** drifting through the breeze. I’m Luna Waveburrow, no tribe, no fixed job, just a wanderer with eyes as wide and serene as the shimmering lakes beneath our twin moons. People say my look is like “new tide curls before dawn,” a saying from the old storytellers that makes me smile whenever it brushes past my thoughts. Life flows unpredictable, but I glide through it with a quiet confidence, always chasing that next ripple of possibility."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2737
+    }
+  ]
+}

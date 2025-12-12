@@ -1,0 +1,52 @@
+{
+  "name": "Anja Stargaze",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1780.png",
+  "edition": 1780,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Anja Stargaze"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of leaves underfoot and the faint glow of the morning sun through my slightly messy gray fur always remind me of how simple moments like this make up my days in **Flufflopia**. Sometimes when I’m alone near the brook, I trace the faint lines of old markings hidden on my paws ,forgotten hints of a time when my family’s roots stretched deeper into the wild forests, before life here got so... unpredictable. Even without a tribe to anchor me, I carry that quiet weight and the freedom it gives. Watching the shimmer in my eyes reflected back from the water makes me think about how I wander without a fixed direction, but maybe that’s part of being **Anja Stargaze**, a rabbit who moves with the shifting winds and finds her way by the stars. A whisper here and there about the **ETH** market goes over my head mostly, though I hear the others talk of $MEGA tokens like treasure; I guess my treasure is just the next patch of clover or the sky tonight when the world seems wide open."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1780
+    }
+  ]
+}

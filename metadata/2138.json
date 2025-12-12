@@ -1,0 +1,52 @@
+{
+  "name": "Nanuq Pinejump",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2138.png",
+  "edition": 2138,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sailor Fuko girl- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "No Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nanuq Pinejump"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight slips through the leaves, catching on the faint shimmer of my fur that some in **Flufflopia** call the \"Moonlit Tangle,\" a nod to my slightly messy curls and quiet nature. I lean against the gnarled bark, daydreaming about the old tales buried in family whispers ,of ancestors who roamed wild and free under endless starlit skies. The wanderer in me feels restless, caught somewhere between the simple joy of hopping through fresh clover patches and the weighty hope stirring in my chest. Without a tribe or a fixed path, life spreads like a newly grown meadow. Sometimes I wonder if my unpredictable journeys might someday map the edges of our world, or maybe just my own small corner of it. Watching a group of fluffy MegaPunks hop by on the **MegaETH** network’s edge, I imagine them coded perfectly, yet lacking the soft warmth of dirt underfoot, something even the slickest tokens can’t buy. Being **Nanuq Pinejump**, the soft explorer, means every step is my own story to shape."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2138
+    }
+  ]
+}

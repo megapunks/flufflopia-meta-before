@@ -1,0 +1,52 @@
+{
+  "name": "Lumen Voidwalker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4279.png",
+  "edition": 4279,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lumen Voidwalker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The rain slicked the fur along my ears, making the pale patches stand out sharper than usual while I darted through the tangled underbrush. **Lumen Voidwalker** doesn’t really have a permanent job, but there’s something freeing about slipping through shadows and over roots without a fixed trail. Some days, I wonder if the restless energy inherited from forgotten ancestors is why I never quite settle. The soft hum of the **MegaETH** network from a distant flickering device reminded me that even in this quiet solitude, the world was wired and connected, though I preferred feeling like a wild glitch in the signal. My slightly messy fur and streak of gray felt less like flaws and more like badges of a life lived between moments, always just on the edge of the next unpredictable step."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4279
+    }
+  ]
+}

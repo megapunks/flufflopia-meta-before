@@ -1,0 +1,52 @@
+{
+  "name": "Alex Marceau",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1984.png",
+  "edition": 1984,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Alex Marceau"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun slipped low behind the candy-colored bushes, casting long shadows over the patch of clover I call home. Clutching my worn messenger satchel, I felt the familiar itch of restless paws and fur, as if the wind itself whispered stories of ancestors who beat their paths across endless meadows. Somewhere between the last soft leaf and the first star, I caught glimpses of my own reflection in the creek ,a rabbit with slightly scruffy ears and eyes mirroring the quiet hum of **Flufflopia**, a town that never fully felt like a cage. I bear no tribe, an outsider’s badge that flutters awkwardly but boldly in my chest, and the loose threads of a no-fixed-job life weave together with the unexpected promise of small favors traded for a few fragments of **$MEGA**. Like an old saying from the wind-whispers goes, \"Even the softest fur writes the longest trail,\" and maybe, just maybe, today I’d leave my mark somewhere no one would forget."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1984
+    }
+  ]
+}

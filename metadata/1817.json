@@ -1,0 +1,52 @@
+{
+  "name": "Tavi Stargaze",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1817.png",
+  "edition": 1817,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Pale Fairy-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Faint Marks"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Tavi Stargaze"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Drifting in the soft wash of late afternoon light, I watched the trembling leaves and wondered if my slightly messy fur caught the same gentle breeze. The quiet hum of the **MegaETH** network flickered through the small gadgets I carried, though I wasn’t much for tech myself ,probably a leftover trait from some distant ancestor who valued simpler things. Sometimes I feel unmoored, without a tribe or a fixed role, just weaving through the quiet corners of **Flufflopia**, searching for a place that feels like home. My name is **Tavi Stargaze**, and even if my jobs change with the seasons, my curious eyes always seek the shimmer in the everyday, the soft warmth beneath all the fleeting moments. It’s not about chasing coins or tokens like $MEGA, but savoring the little sparks that make life glow enough to keep going."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1817
+    }
+  ]
+}

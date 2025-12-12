@@ -1,0 +1,52 @@
+{
+  "name": "Elsa Stormburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/841.png",
+  "edition": 841,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Gothic Girl - Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Arch"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Elsa Stormburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds drift lazily above the patch of clover where **Elsa Stormburrow** lounges, her slightly messy fur catching stray beams of sunlight. No fixed job means her days aren’t packed with the usual bustle, but sometimes that feels like both a gift and a weight. She likes to think her wandering spirit has a bit of the old Flufflopia lore in it, a hint of her ancestors who roamed wild and free before cities claimed the meadows. Flashing a glance at the faint glimmer on her wrist from a simple device syncing up to the **MegaETH** network, she grins softly. Coin chasing isn’t her game though ,**Elsa’s soft undefined role** is more about watching stories unfold than writing them herself. Still, sometimes she wonders if settling down would dull the lively spark in her teal eyes or if it’s just part of who she is to drift between moments like a leaf on the breeze."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 841
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Devi Saffronleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/243.png",
+  "edition": 243,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Devi Saffronleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes it feels like the world is made just for hopping through patches of sunlight, but here in **Flufflopia**, things are always a little more tangled. I’m **Devi Saffronleaf**, and even without a fixed job or a tribe to lean on, I find comfort in the gentle flutter of leaves brushing my ears and the faint hum of the **MegaETH** network weaving quiet connections beneath our fur and whiskers. My coat tends toward a little messiness, a bit like the scattered thoughts about who I’m supposed to be if I’m not defined by a title or a past I didn’t choose to claim. That same messy fur hugs my ribs when I pause, wondering if there’s more to a life unfurled on soft grass and quiet streets. Sometimes I catch my reflection in puddles, realizing I’m a patchwork of forgotten roots and fresh hopes, and maybe that’s enough to keep hopping forward."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 243
+    }
+  ]
+}

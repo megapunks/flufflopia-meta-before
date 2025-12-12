@@ -1,0 +1,52 @@
+{
+  "name": "Robin Frostmeadow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4372.png",
+  "edition": 4372,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Frostmeadow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft tangle of fur along my ears always catches the early sunlight just right, like a quiet signal that today might hold a little magic. Out here in the fields beyond **Flufflopia**, I’m just **Robin Frostmeadow**, no grand tribe or title to claim, but I move with the steady calm of a rabbit who's learned to find comfort in the slow parts of the day. Sometimes I think about the long lives my ancestors lived underground, tucked away where everything was old and constant, but here I am chasing tiny moments of freedom above ground, sounding almost human with the wild hope that maybe this time the wind will bring something new. The faded patch on my jacket, a remnant from when I briefly traded goods around town, reminds me that although I drift without a fixed job, I’m woven into something bigger, a quiet contributor to the patchwork of **Flufflopia’s** restless heart."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4372
+    }
+  ]
+}

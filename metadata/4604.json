@@ -1,0 +1,52 @@
+{
+  "name": "Miko Subwaybun",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4604.png",
+  "edition": 4604,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Miko Subwaybun"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes my day drifts like the soft gray fur along my neck, barely noticed but always there. Wandering through the blurred edges of Flufflopia’s bustling paths, I’m just **Miko Subwaybun**, a quiet nobody who’s never clung to one job long enough to call it my own. The worn sneakers I wear have seen better days, just like my attempts to pin down what really makes me tick in this city stitched together by the silent pulse of the **MegaETH** network beneath its streets. I catch myself wondering if the restless spirit in my bright eyes comes from some forgotten ancestor who ran wild beyond these tunnels, or if it’s just me, always chasing a feeling without knowing what it means to truly settle down. But maybe that’s okay ,maybe the thrill is in the chase, even if the prize never quite shows up."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4604
+    }
+  ]
+}

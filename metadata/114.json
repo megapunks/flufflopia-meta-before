@@ -1,0 +1,52 @@
+{
+  "name": "Alex Steinhopp",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/114.png",
+  "edition": 114,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Alex Steinhopp"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Shadows lengthen over the worn pavement as I adjust the slightly crooked scarf around my neck. Living without a fixed job means mornings like these are a little unpredictable, but also free ,free enough to chase that quiet feeling when the buzz of **MegaETH** fades into the background. The soft brush of my fur, just messy enough to catch the light, reminds me of those unwritten rabbit tales passed down by ancestors who knew how to survive by wit and patience. Even though I don’t belong to a tribe, drifting through this ever-churning world feels like its own kind of journey, one where the lines between belonging and solitude blur. Somehow, it’s comforting knowing I’m **Alex Steinhopp**, a soft soul in this sprawling place, always figuring out where to hop next while keeping an eye on the faint glimmers of $MEGA that sometimes fall into my path."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 114
+    }
+  ]
+}

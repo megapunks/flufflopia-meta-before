@@ -1,0 +1,52 @@
+{
+  "name": "Lina Lerose",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1970.png",
+  "edition": 1970,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Marinie Quinn- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Joker"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lina Lerose"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Watching the sunlight scatter through the leaves always pulls me back to those quiet moments when my fur still smelled like fresh earth and adventure. Somehow, balancing the unpredictability of no fixed job blends with the way my slightly messy white whiskers twitch when a new idea sparks in my mind. Sometimes, I wonder if the old tales from the first bold **MegaPunks** reached their peak because they danced with fortune the way I try to every day, chasing small wins on the **MegaETH** network. Even though I’ve never belonged to a tribe, there’s a freedom in weaving my own stories here, under the wide skies of **Flufflopia**, where every hop feels like a fresh chance to discover something soft, wild, and true."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1970
+    }
+  ]
+}

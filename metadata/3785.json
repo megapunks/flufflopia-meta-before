@@ -1,0 +1,52 @@
+{
+  "name": "Jie Towerpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3785.png",
+  "edition": 3785,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Rich Kid-PlayBoy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Long Curve"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jie Towerpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft thinning of evening light always makes me rethink how much my worn-out scarf says about me, even though it was just a snagged find by the riverbank. They call it the “Cloudtrail Wrap” around Flufflopia for the way it clings like mist to bare branches. It feels a little like my own quiet rebellion ,I drift without a tribe, no fixed job to tie my paws, just a patchwork of stories and small gigs scattered across the fields. Sometimes I catch myself wondering if the restless itch in my chest echoes an ancient call from those shadowed ancestors whose names got whispered on breezy nights. My name, **Jie Towerpaw**, seems too solid for the soft blur of the life I lead, but it grounds me. Even as I hop between patches of clover and forgotten paths, the subtle hum of the **MegaETH** network in the background reminds me that the world is stitched with invisible threads, one small token of $MEGA at a time, connecting all kinds of wanderers like me."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3785
+    }
+  ]
+}

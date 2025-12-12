@@ -1,0 +1,52 @@
+{
+  "name": "Robin Summitbun",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3187.png",
+  "edition": 3187,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Summitbun"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sunlight felt soft on my fur today, warming the slightly tousled edges that always give away how little sleep I managed last night. Sometimes I catch my reflection in a puddle and wonder what my ancestors, those wild hops roaming the forests, would think of my life here, grappling with the unpredictable hustle of each day. Living without a fixed job, just drifting where curiosity takes me, makes each moment a little uncertain, yet surprisingly free. When I tapped the screen to lend a few fractions of **$MEGA** to a street artist, I realized how even in this chaotic cityscape, everything feels connected, like invisible threads on the **MegaETH** network quietly weaving our stories together.\n\nSometimes the constant choice to belong nowhere and everywhere weighs heavily, but I’m the **Robin Summitbun** who’s comfortable in that emptiness. My amber eyes, a bit too sharp for a daydreamer, watch the ever-shifting crowd, always wondering if today might finally be the day something sticks. No tribe claims me, no title defines me, but that restless freedom gives me a strange kind of peace ,a feeling only someone like me could understand."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3187
+    }
+  ]
+}

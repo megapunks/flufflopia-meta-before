@@ -1,0 +1,52 @@
+{
+  "name": "Mila Billboardtail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1433.png",
+  "edition": 1433,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mila Billboardtail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The fluff on my ears always catches stray bits of clover, which I guess makes me look a little messy, but that’s just how **Mila Billboardtail** rolls when she’s wandering through dappled sunlight. Sometimes I think about how my great-grandwhiskers might have scurried through burrows deep under mossy hills, far from the clicks and hums of **MegaETH** nodes syncing life’s quiet moments around us. Without a tribe or steady role, I drift between odd jobs ,not that I mind; it suits the soft chaos in my mind. There’s this little tug sometimes, like I’m in between the old world of twitchy twitchers and this fast track of exchanging small favors for a fraction of **$MEGA** or a friendly nod online. I’m just a rabbit with a slightly crooked nose and eager eyes, figuring out how to hop through life on my own terms."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1433
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Nao Riverbridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4735.png",
+  "edition": 4735,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kira Kira- Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nao Riverbridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of leaves beneath my paws always carries a quiet kind of comfort, even if the world around me feels a bit uncertain. Sometimes I catch my reflection in a puddle and wonder whether these slightly tousled ears and my patchy fur are more than just random. They say in **Flufflopia** that a rabbit’s look holds whispers of old tales, the shadows of ancestors who knew the forest paths like their own hearts. It makes me feel like a little bridge between then and now, even if I have no clear tribe to claim or fixed job to pin down my days. Sometimes I dream of weaving together bits of the past with the free-floating now, like a soft melody no one wrote but everyone hums.  \n\nMoney isn’t much of a worry today, especially with a few fractions of $MEGA floating quietly in my pocket, like tiny tokens of trust shared by unseen hands on **MegaETH**. Cotton-soft and yet rooted to the pulse of this world, that’s how I like to think of myself ,**Nao Riverbridge**, carrying softness through the mesh of time, gently reminding everyone that even without a title or tribe, there’s still a story eager to bloom from the smallest leaf to the widest horizon."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4735
+    }
+  ]
+}

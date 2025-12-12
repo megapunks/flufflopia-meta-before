@@ -1,0 +1,52 @@
+{
+  "name": "Yuki Hilltemple",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4878.png",
+  "edition": 4878,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sailor Fuko girl- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Yuki Hilltemple"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The curious itch behind my whiskers is almost as persistent as the questions folks in **Flufflopia** ask me while I wander through the fields. Wearing this slightly faded green vest makes me feel ready for anything, even if today I’m just juggling thoughts about whether I should finally start learning about that mysterious **MegaETH** network everyone keeps whispering about. It’s funny how my short, soft fur catches the sunlight just right, reminding me that, though I roam without a defined tribe, my roots still hum quietly beneath the surface. Sometimes I catch myself daydreaming about the long-term stories my ancestors might have left behind while I tentatively carve out my own path ,one that might not have a fixed job but always demands a little stray courage and a lot of curiosity."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4878
+    }
+  ]
+}

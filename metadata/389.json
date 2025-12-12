@@ -1,0 +1,52 @@
+{
+  "name": "Rakesh Festivalear",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/389.png",
+  "edition": 389,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Aqua Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rakesh Festivalear"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight flickers off the softly tangled fur I’ve been nursing since the dawn, a shade darker than most rabbits in **Flufflopia**. It earned me the nickname **Twilight Whisker** among friends, which never fails to make me chuckle. Today, though, my mind dances around the quiet worry of not having a fixed job. The rhythm of the **MegaETH** network hums in the background like a pulse beneath the bustling town, and I've been dabbling in small deals just to catch a few fragments of $MEGA. Sometimes I wonder if those ancestors who roamed open fields knew this kind of uncertain sway, balancing freedom with a pinch of anxiety. But here I am, fur dusted with morning dew, eyes glinting with a spark that feels equal parts hope and restless ambition."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 389
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Rhea Hullrunner",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3986.png",
+  "edition": 3986,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rhea Hullrunner"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The light catches the soft shine in my fur, a little more tousled than usual, like I’d been running through a patch of wildflowers without a care. It’s funny how the quiet corners of **Flufflopia** feel part sanctuary, part stage, where I can hide from the buzz of the **MegaETH** network transactions humming faintly in the background. I trace patterns in the dirt with my paws, thinking how none of it really defines me ,not my lack of a fixed job or the way my thoughts wander between past and present. The fleeting sparkle of **$MEGA** tokens flickering across the horizon reminds me that even in a world buzzing with progress, some part of me, the part my ancestors might have recognized, still just wants a place to sit quietly. **Rhea Hullrunner** doesn’t carry titles or ties, but maybe that’s the point. There’s freedom in the in-between, wrapped up in something as simple and complicated as just being."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3986
+    }
+  ]
+}

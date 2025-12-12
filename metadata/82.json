@@ -1,0 +1,52 @@
+{
+  "name": "Lars Flitzler",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/82.png",
+  "edition": 82,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lars Flitzler"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rumble of the **MegaETH** network pulses through the city like a quiet heartbeat, reminding me that even without a fixed job, I’m plugged in ,part of something bigger. My slightly messy fur catches the late afternoon light, reflecting the endless sky here in **Flufflopia** where I wander without a tribe or title. Some days, I wrestle with feeling untethered, like my ancestors who carved out their lives with strict paths and legacies. Yet, there’s something freeing about my loose routine, pocketing a few fractions of $MEGA from odd favors or helping out neighbors with small, meaningful tasks. The gleam in my eyes might seem vague compared to those who wear uniforms or badges, but inside burns the quiet confidence of **Lars Flitzler**, a soft undefined soul who’s learning how to thrive on his own terms."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 82
+    }
+  ]
+}

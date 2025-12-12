@@ -1,0 +1,52 @@
+{
+  "name": "Robin Frostmeadow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4618.png",
+  "edition": 4618,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Frostmeadow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch myself tracing the worn stitches on my favorite scarf, thinking how it’s just like the old tales whispered in **Flufflopia** about the \"sly mists\" that make the air here a little thicker with dreams. My fur’s always a bit tousled, the kind of soft mess that city wind and sudden dashes through the thickets leave behind, but it’s my badge of belonging. The glint in my eye, a mix of curiosity and that restless spirit, tells more about **Robin Frostmeadow** than any words could. People say my days are as scattered as leaves in autumn, no fixed job pinning me down, just flitting from one idea to the next, slightly tethered to the pulse of the **MegaETH** network’s hum far off in the background. Sometimes I wonder if my ancestors, slow-footed guardians of open fields, would see me as a dreamer or just someone lost in city lights, but for now, my path is mine to unravel, one soft step at a time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4618
+    }
+  ]
+}

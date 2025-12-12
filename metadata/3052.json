@@ -1,0 +1,52 @@
+{
+  "name": "Ilya Riverice",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3052.png",
+  "edition": 3052,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ilya Riverice"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch my reflection in a sunlit puddle, and all I really see is the same soft, patchy fur that’s been a part of me in **Flufflopia** since forever. Maybe some distant ancestor hopped these fields longer than memory stretches, but today, all I’m trying to do is figure out how to keep moving when I don’t have a fixed place or job to claim as mine. My eyes drift toward the old trading post, where whispers float about **MegaETH** humming in the background of a deal I probably won’t make. Ilya Riverice isn’t about flashy winnings or quick tokens, though. It’s the quiet moments in-between ,feeling the gentle tug of hope and the weight of uncertainty ,that make this wandering life feel real, even if the path is fuzzy and unpinned like my slightly messy fur."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3052
+    }
+  ]
+}

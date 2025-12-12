@@ -1,0 +1,52 @@
+{
+  "name": "Haru Towerlight",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4635.png",
+  "edition": 4635,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Haru Towerlight"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of my slightly messy fur feels like a quiet rebellion against the tidy world around me. Every day I tread the winding paths of Flufflopia with the kind of careless charm that earned me the nickname **“Twinkle-Toes”**, even if I’m not exactly a dancer. Sometimes I think my wide, curious eyes reflect a longing for something bigger, a whisper from the ancient tales my ancestors might have told under starry skies. I have no fixed job, which suits my drifting soul just fine, but I’m always tangled in small schemes and fleeting friendships that keep life interesting. The pulse of the **MegaETH** network hums in the background, a subtle beat that smooths the flow of exchanges and tiny favors between neighbors. It’s funny how the legends of the **MegaPunks** sometimes slip into my daydreams, their stories sparking a flicker of boldness that feels just right for someone like me, a little rabbit named **Haru Towerlight** who’s still shaping their own spotlight."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4635
+    }
+  ]
+}

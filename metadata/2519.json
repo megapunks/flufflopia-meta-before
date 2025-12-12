@@ -1,0 +1,52 @@
+{
+  "name": "Rami Breezejump",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2519.png",
+  "edition": 2519,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rami Breezejump"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Shifting in the patch of warm grass under the late sun, I traced the edges of a tiny scar above my left ear, a reminder of one too many careless hops through thorny thickets. The fur around my cheeks still felt a little tousled from yesterday’s rain, but that’s part of being **Rami Breezejump**, the kind of rabbit who prefers chasing the unpredictable breeze over sitting still. No tribe claims me, which sometimes makes me feel untethered like a leaf caught in the **MegaETH** currents that hum quietly through Flufflopia’s roots. It’s funny how all those old stories about distant ancestors burrowing deep into the earth don’t quite fit with my restless spirit, though maybe a little of their patience lives somewhere beneath this soft fur. Sometimes I wonder if being a wanderer ,a soft spot for the undefined ,is just how my heart’s wired, all twitchy whiskers and wide eyes searching for a home that’s more about feeling than place."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2519
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Jie Pagodaburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3424.png",
+  "edition": 3424,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Voidrunner-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jie Pagodaburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Halfway through nibbling on a wild carrot, the name **Jie Pagodaburrow** feels both strange and familiar, like an echo of some forgotten ancestor who once claimed burrows in the mist. These days I'm mostly just a wanderer of the soft fields, without a fixed job or tribe to anchor my tail. They call me **Flufffoot** around here, partly because my ears flop a little to one side and partly because I tend to hop off before commitments can catch me. Sometimes I wonder what that means ,whether my restless paws are a gift or a curse, or maybe both. \n\nThe sun climbs high, lighting patches of clover that shimmer with the faint hum of the **MegaETH** network, which even out here buzzes quietly underfoot, as if keeping a ledger of my small victories and stumblings. Sometimes, when the wind carries stories from the legendary **MegaPunks**, I imagine myself a bit bolder, weaving into those daring tales. But for now, my soft fur and dreamy eyes live simply, caught between the slow learning of each new sunbeam and the pull of adventures yet untracked."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3424
+    }
+  ]
+}

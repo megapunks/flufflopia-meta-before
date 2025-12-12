@@ -1,0 +1,52 @@
+{
+  "name": "Haru Moonlantern",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4470.png",
+  "edition": 4470,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Haru Moonlantern"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes, the way my fur fluffs out when I’m deep in thought feels almost like a shield, a gentle barrier between me and the buzzing world outside. I wander Flufflopia's quieter groves, my eyes catching light that makes the brown in them flicker gold, much like my own mixed feelings about belonging. People often ask about my path since I don’t have a fixed job, but as **Haru Moonlantern**, I’ve come to cherish the freedom in that uncertainty. My days drift between small kind acts and exploring forgotten corners, always curious about whether my roots ,something vague and unclaimed ,pull me toward old traditions or if I’m meant to craft something entirely new. Even in this transient life, there’s a steady glow I hold close, as if the whispers of an unseen tribe flicker beneath my calm exterior, urging me onward without demands. Some nights, while scrolling through the latest updates on the **MegaETH** network, I wonder if the future I glimpse there might one day feel as familiar as the soft breeze brushing through the tall grasses here."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4470
+    }
+  ]
+}

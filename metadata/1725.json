@@ -1,0 +1,52 @@
+{
+  "name": "Sam Billboardtail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1725.png",
+  "edition": 1725,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sam Billboardtail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight slants through the tall grass, catching in the faint silver streaks woven through my otherwise soft brown fur. Sometimes I think those hints of gray are reminders from my ancestors, whispering that even a wanderer without a tribe has roots worth honoring. I’m **Sam Billboardtail**, known around here mostly for drifting between odd jobs, trading little favors and moments of trust. My big, round eyes catch the light differently depending on the hour, a flicker that keeps me guessing and guessing keeps me moving, especially on days when the weight of having no fixed path feels like a knot in my chest. The **MegaETH** network’s quiet hum underpins every small deal I make, a sort of silent ledger that guards my reputation better than any old family name ever could.\n\nJust yesterday I found myself staring at a faded sign from a time when city names mattered more than wandering souls. That’s when the thought hit me: maybe being a soft undefined creature is my kind of freedom. Today I’m just a rabbit with slightly messy fur and a hesitant smile, navigating through stories of others while carving out my own in this vast world. The city’s shadows and bright corners feel like an invitation to keep moving forward, even if the past is a quiet echo I catch in moments when the wind shifts just right."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1725
+    }
+  ]
+}

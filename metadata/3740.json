@@ -1,0 +1,52 @@
+{
+  "name": "Hui Riverlight",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3740.png",
+  "edition": 3740,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Hui Riverlight"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of grass underfoot feels different today, somehow heavier, like the weight of quiet expectation pressing down. Sometimes I catch my furry reflection in the pond and wonder about the stories carried in these eyes, the way their warm brown hides more than just present thoughts. Moving between the sparse crowds, I’m just **Hui Riverlight**, a wanderer with no fixed job, more of a shadow bobbing through the folds of Flufflopia than a defined path. Even without a tribe, there’s a small pulse inside that draws from whispered legacies of ancestors whose paws mapped the wild before the city’s softly glowing lines reached this spot. Wearing my favorite slightly rumpled vest, I weave through these streets, occasionally nodding at someone involved in the upcoming launch on the **MegaETH** network, curious but never tangled too deep in that shiny world. Today feels like the kind of day when maybe, just maybe, I’ll trade being a nobody for a moment in the light."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3740
+    }
+  ]
+}

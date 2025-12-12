@@ -1,0 +1,52 @@
+{
+  "name": "Kaisa Northwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2933.png",
+  "edition": 2933,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kaisa Northwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That patch of sky visible through the leaves is the only thing keeping me grounded today, even if I’m called **the Cloudhopper** for my fondness for old, wild tales about fluffy creatures flying free in the ancestral fields far beyond Flufflopia. My slight curl of gray fur twitches with every new breeze while worn shoes shuffle softly on the mossy ground. My eyes, a shade lighter than the usual brown around here, catch every flutter and shadow as I wander without a fixed destination. Sometimes the digital hum of **the MegaETH network** drones faintly in my ears when I lean close to the village edge, reminding me that this world is wired for more than just old stories and forest whispers. I like to think I’m just a soft wanderer with no fixed title, but maybe somewhere deep down, the spark of those long-gone firery ancestors keeps me restless, a silent promise that I’ll hop a little farther and dream a little bigger."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2933
+    }
+  ]
+}

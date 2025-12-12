@@ -1,0 +1,52 @@
+{
+  "name": "Artem Birchfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3201.png",
+  "edition": 3201,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Gothic Girl - Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Arch"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Artem Birchfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Light catches the soft curve of my ear as I twitch nervously, staring down a patch of clover that looks juicier than any I’ve nibbled before. The fur around my nose is still a little messy from the morning chase, but it's part of the look that helps me blend into the shadows here in **Flufflopia**. There’s no official tribe I belong to, which sometimes feels like I’m just patching together pieces of my own story, but it also means I get to write the rules as I go. I’ve always been a bit of a wanderer, more curious about exploring different burrows than settling down into a routine. The other day, someone mentioned the **MegaETH** network and how it’s changing how deals happen even out here. Didn’t fully get it yet, but I think my knack for spotting the juiciest treats and the safest paths could come in handy once I crack that code. With eyes that stay alert for both danger and opportunity, I’m chasing something bigger than just dinner."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3201
+    }
+  ]
+}

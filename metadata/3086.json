@@ -1,0 +1,52 @@
+{
+  "name": "Lev Frostwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3086.png",
+  "edition": 3086,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lev Frostwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Cold mornings in **Flufflopia** always catch me by surprise, even with my thick fur and clumsy scarf wrapped around my neck. The tiny tremble of my whiskers still tells me that the chilly air carries something from the old world, like a whisper of the long hops my ancestors made through forgotten meadows. Walking through town feels different today; the usual soft crunch of dew-soaked grass underfoot merges with the quiet hum of the **MegaETH** network, where every small favor and token of trust floats nearly invisible like a gentle breeze. As **Lev Frostwhisker**, I’ve never been tied down by a tribe or steady job, but that freedom brings its own kind of ache. Sometimes I wonder if my restless spirit is a gift or a burden, especially when the evening settles and I feel more like a shadow than a rabbit with purpose. Still, those bright, curious eyes of mine keep searching for the next quiet adventure or simple kindness to carry me a little further through this soft, sprawling world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3086
+    }
+  ]
+}

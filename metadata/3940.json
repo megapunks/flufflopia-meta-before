@@ -1,0 +1,52 @@
+{
+  "name": "An Jadeleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3940.png",
+  "edition": 3940,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "An Jadeleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun slipped low behind crooked branches as I hopped through the thicket, my fur a little tousled from chasing shadows. Nothing fancy, just me, **An Jadeleaf**, with my favorite green scarf half caught on a twig and those soft hazel eyes that sometimes betray a longing for quieter days. Life here doesn’t pin me down with titles or labels, so I drift between odd jobs and little moments of peace, never quite settled but never lost either. There’s an odd comfort knowing the old stories of my ancestors were whispered in these woods, but my feet are planted in the now, where someone just handed me a few fractions of $MEGA for last night’s help fixing a trader’s cart, all thanks to the subtle hum of the **MegaETH** network threading through our daily hustle. Maybe someday I’ll figure out what kind of rabbit I want to be, but for today, I’m just a patch of warmth against the cool evening breeze."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3940
+    }
+  ]
+}

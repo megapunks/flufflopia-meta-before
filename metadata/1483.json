@@ -1,0 +1,52 @@
+{
+  "name": "Jay Blockhopper",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1483.png",
+  "edition": 1483,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jay Blockhopper"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Grass still damp with morning dew, I scampered through the wild tangles near the edge of **Flufflopia**, ears twitching to the soft croon of waking birds. There’s an easy rhythm to this that my city-born paws sometimes miss; my fur, more rumpled than neat today, tells tales of restless nights spent chasing uncertain dreams instead of buried carrots. Some days, the quiet shadows of my past whisper through twitching whiskers ,the old clan ways clouded, yet strangely familiar, like watching ripples in water without touching them. As **Jay Blockhopper**, a rabbit with no fixed job or tribe, the freedom of a wanderer’s path feels just right, even if it means chasing fleeting chances on strange trails. I caught a glimpse of a glowing screen from a nearby burrow buzzing with chatter about the latest **$MEGA** token drop, wondering if these tiny bursts of digital magic might open new burrows for dreamers like me ,or just chase me further from roots I never fully claimed."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1483
+    }
+  ]
+}

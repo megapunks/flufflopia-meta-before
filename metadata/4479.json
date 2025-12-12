@@ -1,0 +1,52 @@
+{
+  "name": "Hina Alleyecho",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4479.png",
+  "edition": 4479,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Hina Alleyecho"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes it feels like the soft blur of my slightly messy gray fur hides more than my thoughts. Wandering through the quiet fields just beyond **Flufflopia**, I chew on a patch of clover and wonder how much of my past is woven into these gentle hills. The wind carries whispers from ancestors who never had a fixed path or tribe to call their own, just like me, the restless **Hina Alleyecho**. There’s a strange comfort in that uncertainty that others don’t always get, even if it means sketching out a life with no solid job to anchor me today.\n\nCity life has its moments too. When I’m back near the small gathering spots, those occasional nods about the new **MegaETH** network in town make me grin softly. I may not trade in the latest $MEGA tokens, but knowing those streets buzz with possibility makes me feel, somehow, connected and ready for whatever steps I choose next. Maybe one day I’ll settle down, or maybe the wind will keep pulling me forward, but for now, I like being the rabbit with no roadmap, just this quiet confidence shaping my way."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4479
+    }
+  ]
+}

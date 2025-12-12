@@ -1,0 +1,52 @@
+{
+  "name": "Robin Summitbun",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3364.png",
+  "edition": 3364,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Summitbun"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft twitch of my nose caught the faint scent of wild carrots beneath the emerald canopy, that familiar scent mixing with the distant hum of the **Nova Thicket** market crowd. I pulled the worn edges of my cloak tighter, its faded green threadwork still holding echoes of the long-lost **Summitbun** clan’s old forest rites, though I’ve wandered far from their shadow. My bright amber eyes, often called \"sunfire sparks\" by the elders of Flufflopia, scanned the patchwork stalls where traders whispered about the latest trickles on the **MegaETH** network, and I wondered how a wanderer like me might one day spin tales worth more than just the occasional carrot coin. It’s a curious knot ,feeling untethered yet tied to stories older than the hills, wondering if my next step will lead to finding something steadier or just another breeze to chase."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3364
+    }
+  ]
+}

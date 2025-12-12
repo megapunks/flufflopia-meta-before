@@ -1,0 +1,52 @@
+{
+  "name": "Nikolai Snowburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3389.png",
+  "edition": 3389,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Starborn-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nikolai Snowburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun was just breaking through the frost, catching the tips of my whiskers and making my pale fur glow in a way that earned me the nickname **Snowflake** among the few friends scattered across these fields. Sometimes I stare at the soft, messy fur around my ears and wonder if my ancestors, those wildfluff whisperers, ever felt this out of place ,too soft to fight, too shy to shout. But floating through the quiet hum of **MegaETH** transactions that lace through daily exchanges, I find a little peace in trusting that even whispers mean something. No tribe claims me, and no job pins me down; I drift like a shadow, looking for a reason to settle besides the chill and the thrum of sparse ETH trickling into my pockets. Maybe tomorrow I'll brave the village again, hoping to trade a slice of clover cake or a smile for a hint of connection."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3389
+    }
+  ]
+}

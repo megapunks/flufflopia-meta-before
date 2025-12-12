@@ -1,0 +1,52 @@
+{
+  "name": "Nao Hilltemple",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4891.png",
+  "edition": 4891,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nao Hilltemple"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft sunlight was slipping through the leaves just right, catching the slight tousle of my grayish fur that never quite sits obediently ,something that always makes me smile when I catch that little wildness in the mirror. It’s not exactly polished, but it fits the way life rolls in **Flufflopia**, where things are never too rigid or planned. There’s a certain ease in drifting from one day to the next without a set title to hold, even if sometimes I wonder if that rootless feeling nags from the old stories passed down quietly in my veins. Small trades and favors get logged on the **MegaETH network**; a little bit of **ETH** exchanged here and there keeps community trust alive, though I’m far from any tribe or fixed path. Sometimes that freedom feels like the softest breeze, and other times I catch myself itching for a story that’s bigger than just me."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4891
+    }
+  ]
+}

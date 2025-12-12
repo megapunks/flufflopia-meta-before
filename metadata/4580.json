@@ -1,0 +1,52 @@
+{
+  "name": "Heidi Bergpfote",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4580.png",
+  "edition": 4580,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Rich Kid-PlayBoy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Long Curve"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Heidi Bergpfote"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The loose strands of fur around my ears catch the light just right as I sit by the old willow, legs tucked beneath me. Sometimes I wonder what my ancestors would think of this strange new world where everything hums quiet and instant through the **MegaETH** network, even the smallest favors between neighbors. It’s odd being a rabbit with no real tribe to call home, no solid role to hang my hat on. I’m just **Heidi Bergpfote**, drifting through soft days and city nights in Flufflopia, waiting for a purpose that feels right. My eyes, a bit too bright maybe, catch the flicker of glowing markets where folks deal their $MEGA in exchange for handmade trinkets. I don’t have a fixed job; instead I watch the rhythm that ties us all, soft yet steady, like the breeze that carries the scent of fresh clover across this patch of earth. Maybe my place is in the spaces between, quietly stitching stories with gentle paws and a restless heart."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4580
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Mei Shinytail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4495.png",
+  "edition": 4495,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mei Shinytail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight caught in the faint shimmer of my silver fur as I strolled past the wildflower patches, feeling that restless tug to explore more than just the familiar fields. Even though I drift across Flufflopia without a fixed home, there’s something grounding about the soft, quiet hustle of the **Flufflopian Clan** in town ,like the ancient whispers of my ancestors brush against my ears whenever the breeze rolls in. Some days I catch myself wondering if the old rhythms still shape me or if I'm making my own path, one hesitant hop at a time. My bright amber eyes, always peering for a new adventure, reflect the odd mix of wanderlust and comfort found only here, in the heart of **Mei Shinytail’s** wandering world. The little joys of the day ,biting into a crisp carrot or chatting with the local traders about the latest on the **MegaETH** network ,remind me even a rabbit without a mapped future can still hold onto dreams."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4495
+    }
+  ]
+}

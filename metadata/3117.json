@@ -1,0 +1,52 @@
+{
+  "name": "Sasha Silentpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3117.png",
+  "edition": 3117,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "TheGuy-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Slate Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sasha Silentpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sunlight warmed my fur just right, though my slightly messy ears twitched at every rustle in the bushes. Walking through the quiet glades of **Flufflopia**, I often caught myself drifting into daydreams about long-term roots my ancestors left behind, even if my life unfolds without the steady rhythm of a tribe. I’m **Sasha Silentpaw**, and drifting between odd jobs gives me the freedom to skitter where I want. Today, feather-light steps took me past a group of new techies chatting about the latest craze involving the **MegaETH** network and some kind of shiny $MEGA token. Half-listening, I felt that familiar tug between embracing this fast-moving world and honoring the soft stillness that’s always been part of who I am. It’s that quiet edge inside me I’m learning to live with, mixing the past’s gentle pull with whatever comes next."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3117
+    }
+  ]
+}

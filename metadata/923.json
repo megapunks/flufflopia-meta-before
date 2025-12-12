@@ -1,0 +1,52 @@
+{
+  "name": "Noura Crescenttail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/923.png",
+  "edition": 923,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Noura Crescenttail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft twitch of my long ears feels louder than usual today, maybe because the morning haze hasn’t quite lifted from my mind. Catching glimpses of my reflection, I notice how the pale fur around my eyes hints at restless nights not spent dreaming of my ancestors’ fields but wondering if I’ll ever find a steady path in **Flufflopia**. There’s no tribe to call my own, no fixed job marking my days, just this loose feeling that maybe, somewhere between the lore whispered by the wind and the buzz of the **MegaETH** network's quiet hum, I’m piecing together what it means to be **Noura Crescenttail** ,a soul weaving her story from fragments, a soft spot for the unpredictable, wrapped in slightly messy fur and hopeful eyes."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 923
+    }
+  ]
+}

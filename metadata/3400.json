@@ -1,0 +1,52 @@
+{
+  "name": "Sasha Riverice",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3400.png",
+  "edition": 3400,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sasha Riverice"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft evening light catches the faded streaks in my fur, making my usual slightly messy look feel somehow deliberate today. As **Sasha Riverice**, wandering through the quiet trails of Flufflopia, I’m always chasing that mix of calm and chaos that keeps me from settling too firmly into any one place or role. There’s no tribe that binds me, and honestly, I lean into that freedom ,even when the quiet moments make me wonder about the roots I left behind long ago. I’ve been patching together odd gigs here and there, never fully claiming a title but always somehow connected to the pulse of the community, especially when a few fractions of $MEGA come through as thanks for lending a paw or a kind ear. Sometimes it feels like the **MegaETH** network remembers each small thing I do better than I do, quietly turning my little life into a story that’s just mine to shape."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3400
+    }
+  ]
+}

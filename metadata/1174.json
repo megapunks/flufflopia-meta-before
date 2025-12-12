@@ -1,0 +1,52 @@
+{
+  "name": "Tariq Nilewatcher",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1174.png",
+  "edition": 1174,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "The Dude-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "High Arch Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Tariq Nilewatcher"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way my fur looks when the sun hits it just right, a little tousled like I haven't had time for a proper grooming, reminds me of wandering through the wild roots of **Flufflopia**’s oldest forests, even if I’m miles away from them. I never quite settled into any one role, so people call me a drifter, though I like to think of myself as an observer, quietly stitching together moments like a soft, patchy quilt. Sometimes when I’m sitting near the edge of the market, watching the flicker of coins passing hands ,mostly **ETH** these days ,I catch myself wondering about my ancestors and the long trails they might have followed to get here. No fancy tribe ties, just a simple rabbit named **Tariq Nilewatcher** with steady brown eyes that have learned to see past the hype and into what really matters beneath the surface. It’s a strange mix, but it fits me just fine."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1174
+    }
+  ]
+}

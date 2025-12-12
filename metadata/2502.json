@@ -1,0 +1,52 @@
+{
+  "name": "Neo Waveburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2502.png",
+  "edition": 2502,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Neo Waveburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the soft hum of the **MegaETH** network in the background feels like a reminder of everything I don’t quite fit into. My fur is a little uneven from scraping through thickets yesterday, and the faint blue in my eyes shutters between hope and doubt when I think about the traders in the city who trust only the latest tech and deals. As **Neo Waveburrow**, I drift through Flufflopia’s quieter corners without a fixed tribe or clear role, which means my days are a patchwork of odd jobs and fleeting friendships. There’s something freeing in not belonging, though the absence of a long-term anchor sometimes pulls at the edges of my heart, whispering echoes from ancestors who thrived in packs and communities.\n\nI wear a worn vest, loose enough to move fast but snug enough to hide small, secret pockets for an occasional handful of $MEGA that might stack up before the next day. The city’s rhythm is soft but relentless, and while I’m no key player in its grand plans, I like to think my small moves, quick exchanges, and quiet nods weave a little of my own story into its fast spin. The world’s noisy with promises and subtle ties, but just for a moment, sitting beneath a flickering lamp post, the restless pulse of Flufflopia feels almost like home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2502
+    }
+  ]
+}

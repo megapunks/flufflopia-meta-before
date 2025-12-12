@@ -1,0 +1,52 @@
+{
+  "name": "Leela Lotusflop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/563.png",
+  "edition": 563,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Leela Lotusflop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fingers twitching in the soft grass, the sunlight catching the faded turquoise of my old scarf, I wonder if anyone else notices how the edges fray like the stories my ancestors left behind, scattered yet whispering. Breaking from the quiet hum of the day, a ripple of chatter about a new feature on the **MegaETH** network briefly pulls my attention, but it’s just background noise ,something flowing alongside my softer purpose. I’m **Leela Lotusflop**, the rabbit without a fixed job, wandering through moments that feel stitched together more by feelings than plans. Sometimes I think about catching the gaze of the world with brighter eyes instead of these tired green ones that have seen too much, yet I wouldn’t trade this unease ,it’s part of the patchwork that keeps me curious, alive, and ever just on the edge of what might come next here in Flufflopia."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 563
+    }
+  ]
+}

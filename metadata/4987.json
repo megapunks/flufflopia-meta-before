@@ -1,0 +1,52 @@
+{
+  "name": "Suzume Arcadewhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4987.png",
+  "edition": 4987,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Suzume Arcadewhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of my slightly messy fur brushing against the morning breeze always reminds me why I wander without ties in **Flufflopia’s** slower corners. Sometimes I catch my reflection in a puddle ,those glimmers of twilight in my eyes look like the old stories say belong to the Moon-carved Lineage, even if I carry no tribe to claim it. My little woven pouch, a gift from a friend who swears it’s stitched with the light of the first dawn, jingles faintly with a few fractions of **ETH** from a quiet trade on the **MegaETH** network; it’s odd how those silent pulses keep this world spinning while no one really notices. I drift through days without a fixed job yet feel the weight of countless wanderers’ hopes, wrapped in the gentle comfort of small, unpredictable moments ,curious whether the next one will lead me closer to who I really am or farther into the unexpected wilds of my own making."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4987
+    }
+  ]
+}

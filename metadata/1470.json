@@ -1,0 +1,52 @@
+{
+  "name": "Jordan Billboardtail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1470.png",
+  "edition": 1470,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jordan Billboardtail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the soft morning light catches the faint silver streaks in my fur, a little reminder from my ancestors that even the quietest souls carry history within them. Out here in **Flufflopia**, days blur between chasing sunbeams and tinkering with gadgets that might someday change how the world works, though right now I’m mostly just figuring out how to keep my worn shoes from falling apart mid-hop. It’s funny how the people I meet don’t ask about tribes or grand stories; they just know me as **Jordan Billboardtail**, the rabbit who’s a bit all over the place without a fixed job to define him. Life’s unpredictable, but there’s a calm somewhere in not being tied down. Sometimes I catch glimmers of the new age when someone mentions the **MegaETH network**, and I think maybe one day I’ll take my luck and turn it into more than just loose change in **ETH**. For now, though, the sky is alive with possibility, and I’m learning to hop along just fine."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1470
+    }
+  ]
+}

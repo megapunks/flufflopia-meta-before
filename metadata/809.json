@@ -1,0 +1,52 @@
+{
+  "name": "Adel Mirageflop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/809.png",
+  "edition": 809,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Adel Mirageflop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That worn-out patch on my left ear sometimes catches the sunshine just right, making me grin like I’ve got a secret no one else knows. All these little marks remind me I’m **Adel Mirageflop**, a rabbit who never really settled into a tribe or fixed job here in Flufflopia. Sometimes I wonder if my restless paws come from a distant ancestor who hopped across endless fields, chasing horizons instead of carrots. I spend most days wandering soft mossy paths and trading whispered stories with whoever crosses my way, just trying to find a rhythm that fits this tangled city life. My eyes, a shade of hazel that leans toward curious amber, scan every nook for a slice of kindness or a spark of mischief. There’s something comforting about knowing the **MegaETH** network hums quietly in the background, like a silent promise that the world is bigger, more connected than the patch of earth beneath my paws. Life here doesn’t need fixed plans, just the courage to follow the wind."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 809
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Oleg Icepaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2932.png",
+  "edition": 2932,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Oleg Icepaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight skitters through the swaying leaves as I adjust my worn leather satchel, the one stitched with threads from an old wool scarf my grandmother gave me ,the kind folks in **Flufflopia** say brings calm to restless paws. My fur still carries the soft hint of snowmelt, a quiet reminder from my hidden roots in the northern meadows despite my life drifting without the safety net of a tribe. Sometimes when I catch my reflection, those wide eyes with a spark of mischief feel like a secret between me and the world, daring me to carve a path where none existed before. Trading small trinkets and stories at the market or tinkering with parts for gadgets that might someday connect me to the **MegaETH** network, I weave through the city’s hum with a restless heart that’s part wanderer, part dreamer. I’m just **Oleg Icepaw**, a rabbit chasing the shapes of tomorrow while holding a quiet nod to where I came from, a whisper of forgotten songs beneath each step."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2932
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Axel Nightport",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4037.png",
+  "edition": 4037,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Aqua Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Axel Nightport"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft weight of dusk settled over my fur as I twirled the frayed edge of my late grandfather’s scarf, a quiet relic from a past shaped long before I drifted into this unanchored life. Somehow, the faint shimmer in my pale grey eyes seemed to catch the last rays better today, maybe because I’d finally stopped pretending that having no fixed job meant I was lost forever. Out here, balancing odd gigs and small favors paid in $MEGA, I’m **Axel Nightport**, and even if the city doesn’t claim me like a tribe or a title, I’m carving out my own place just fine. The rumors bounce through the **MegaETH** network, soft whispers about me being the rabbit who doesn’t belong anywhere but feels oddly at home in the messy hum of everything. It’s a strange comfort, like a half-finished hop towards something still waiting beyond the bend."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4037
+    }
+  ]
+}

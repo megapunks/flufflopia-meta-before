@@ -1,0 +1,52 @@
+{
+  "name": "Orbit Orbitwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4171.png",
+  "edition": 4171,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Cappuccino-Playboy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Blocky Short"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Orbit Orbitwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch myself tracing the soft edge of my slightly messy fur in the reflection of a dew-soaked leaf, wondering if the countless generations that ran free before me ever paused to think like this. Slipping through the quiet underbrush of **Flufflopia**, my paws barely stir the earth yet carry the weight of small, unspoken hopes ,I’m **Orbit Orbitwhisker**, a wanderer without a fixed path, carrying the echo of a past tribal rhythm that no longer beats in my veins. The world hums with the gentle pulse of the **MegaETH** network, settling tiny debts and favors while my thoughts bounce like sunbeams chasing shadows on my whiskers. Some days feel like chasing whispers, others like catching them, but today's certainty is in a small, green sprout poking from the dirt, a reminder life keeps threading new stories through the old."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4171
+    }
+  ]
+}

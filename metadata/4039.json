@@ -1,0 +1,52 @@
+{
+  "name": "Vega Starboard",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4039.png",
+  "edition": 4039,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "ROUGE Lady- Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Aqua Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Warm Sharp Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Vega Starboard"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The morning light caught the fringe of my soft fur just right, making the slightly untamed strands look like little whispers of yesterday’s dreams. Sometimes I wonder if being **Vega Starboard** means balancing more than just a twitchy nose and quick feet ,it’s about finding a rhythm in a world that doesn’t always follow one. No tribe claims me, no job pins me down, so I drift in the spaces between moments, watching leaves fall and buttons click on the **MegaETH** network as townsfolk trade their $MEGA for goods or favors. My eyes, the kind that catch every sliver of story around me, sometimes trace back to echoes from the ancestors who lived stories not so different from mine. They were wanderers too, maybe just with fewer shoes but the same curious heart pulling them forward."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4039
+    }
+  ]
+}

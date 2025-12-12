@@ -1,0 +1,52 @@
+{
+  "name": "Dima Birchfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3376.png",
+  "edition": 3376,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Phantom-Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Dima Birchfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight flickers across the soft waves of my slightly messy brown fur as I rummage through the wildflowers near the old oak, wondering if today will finally be the day I make something stick. There’s no set job for a rabbit like me in **Flufflopia**, just constant little gigs and the hope that the next find will cover more than just a nibble or two. Sometimes the weight of it all presses down, especially when thoughts drift to the tales my ancestors whispered about living with a tribe, a sense of belonging that’s always felt just out of reach. But spelling out my own path, however uncertain, feels quieter and strangely freeing. Maybe one day I’ll snag enough **ETH** to stop chasing shadows ,but for now, I’m just Dima Birchfur, wandering the edges of this world with no neat labels stuck on."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3376
+    }
+  ]
+}

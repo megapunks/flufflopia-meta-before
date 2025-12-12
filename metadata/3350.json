@@ -1,0 +1,52 @@
+{
+  "name": "Alex Mondtal",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3350.png",
+  "edition": 3350,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Tiger's Eye- Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Punk Angle"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Alex Mondtal"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun was dipping low when I found myself watching the blades of grass flicker like tiny amber flames. My fur, a bit tousled from running through the wild patches of Flufflopia, caught the light in subtle shades of soft brown and cream. There’s something about these quiet moments that puts into perspective the restless itch of having no fixed place to belong, no steady tribe to call family. Still, the gentle hum of the **MegaETH** network buzzing faintly through the nearby burrows reminded me that connection doesn’t always need tradition. I’m **Alex Mondtal**, a wandering soul in this vast, patchwork world, exploring who I am beyond the comforting scripts of ancestry. Maybe tomorrow I’ll stumble into a new story or meet someone who understands this quiet state between belonging and becoming. For now, the rhythm of my simple paws on soft earth keeps me grounded, even when my thoughts race ahead."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3350
+    }
+  ]
+}

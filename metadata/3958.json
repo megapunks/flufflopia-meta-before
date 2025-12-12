@@ -1,0 +1,52 @@
+{
+  "name": "Orion Hullrunner",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3958.png",
+  "edition": 3958,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Orion Hullrunner"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun flickers through the leaves, casting playful shadows that dance along my slightly messy fur, and it reminds me why wandering feels right even when the world wants me to settle down. Being **Orion Hullrunner** out here, with no tribe to count on but a curious smile tucked away, means every day is a new chance to find who I want to be. No fixed job weighs me down, just the soft pull of the forest and a restless heart that sometimes wonders about the long-lost paths my ancestors once took. The faint hum of the **MegaETH** network sometimes buzzes in the distance, a hint of the wider world just beyond my paws, promising adventure and maybe a new story to run after tomorrow."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3958
+    }
+  ]
+}

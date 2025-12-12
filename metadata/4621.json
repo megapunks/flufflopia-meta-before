@@ -1,0 +1,52 @@
+{
+  "name": "Nao Towerlight",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4621.png",
+  "edition": 4621,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Cappuccino-Playboy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Manga Girl"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Blocky Short"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nao Towerlight"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight caught the amber flecks in my eyes as I nibbled on a stray tuft of grass, wondering if the quiet moments always felt this thin, like they were stretching too far between breaths. The soft rustling around me was the only proof of life nearby ,well, that and the faint hum of the distant **MegaETH** network, a reminder that the world is spinning fast even here in my little patch of calm. My slightly rumpled fur shows that I don’t fuss over appearances much; I’m more tangled up in feeling out where I belong now. Without a tribe, it’s easy to drift between places, tasks, and stories, never quite tied down but always a little curious. **Nao Towerlight**, they call me, though it sounds more like a name picked from an old book than the label for someone chasing life one careless hop at a time. Balancing the whispers of my unseen roots with the flutter of new connections can make any day feel like a puzzle. Still, when the wind tousles my ear a particular way, I swear I can almost hear the soft laughter of ancestors urging me to keep going."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4621
+    }
+  ]
+}

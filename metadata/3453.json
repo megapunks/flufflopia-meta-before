@@ -1,0 +1,52 @@
+{
+  "name": "Fei Bridgewhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3453.png",
+  "edition": 3453,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Fei Bridgewhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The softness of my worn cloak brushes against the morning dew as I hop cautiously through the tangled roots framing Flufflopia’s moss-covered edges. My whiskers twitch whenever the breeze carries scents of the past ,old tales from ancestors whispered under starlit skies, reminding me that even a wanderer like **Fei Bridgewhisker** wears the quiet weight of history in her heart. Around my neck, a silver charm shaped like a curled leaf catches the dawn light, a keepsake from those who first tread this land, often called \"the sigh of the first bloom\" among locals. Life without a tribe feels like liminal space, neither root nor branch, and sometimes I wonder if my restless spirit belongs only to the stories recorded in the **MegaETH** network, where memory lives on long after fur fades. Yet, drifting without fixed ties unlocks endless paths, and between the scattered fields and bustling market whispers, I chase small errands paid in bits of **ETH**, each one a fragment of belonging sewn into my ever-unfolding tale."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3453
+    }
+  ]
+}

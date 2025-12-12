@@ -1,0 +1,52 @@
+{
+  "name": "Sable Stardust",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3768.png",
+  "edition": 3768,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sable Stardust"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the light filters through the leaves makes my speckled fur shimmer a little more today, like the ancient forest spirits whispered tales just for me. Carrying a satchel patched with bits of old parchment and woven thread, I often find myself lost between moments, wondering if my restless heart belongs to the soft hum of now or the distant echoes of those who traced paths before me. The handful of $MEGA I earned from helping neighbors tends to clink quietly in my pocket, reminders of small kindnesses living side by side with the vast, tangled web of the **MegaETH** network that keeps Flufflopia pulsing. As **Sable Stardust**, a name that seems to shimmer like the hint of dusk sky in my amber eyes, I drift between soft jobs, never tied down, living under the gentle shadow of unclaimed roots while chasing those endless, unfurling tales whispered just beyond the next hill."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3768
+    }
+  ]
+}

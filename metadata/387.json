@@ -1,0 +1,52 @@
+{
+  "name": "Robin Peakwhisk",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/387.png",
+  "edition": 387,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Peakwhisk"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Dark eyes caught the shimmer of a lost coin buried in the grass, a quiet reminder that the world beyond Flufflopia was filled with strange allure and wild chances. It’s funny how the little moments make up the mess of days ,a tuft of my slightly messy fur brushing against the wind, a loose thread on my cloak, whispers of ancestors who ran free but never worried about yards or fences. Being **Robin Peakwhisk**, a wanderer with no tribe to tie me down, means I’m always caught between the thrill of drifting and the comfort of roots I barely remember. The rumors about the **MegaETH** network float through taverns and tree hollows, but I’m more interested in the stories they tell than any tokens they promise. Sometimes, that tension ,the pull to belong somewhere, and the urge to stay wild ,feels like a soft, secret battle inside me, like the way my coat blends shyly into shadows but shines golden when sunlight hits just right."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 387
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Dana Dunehopper",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1096.png",
+  "edition": 1096,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Cappuccino-Playboy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Blocky Short"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Dana Dunehopper"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filters through the leaves, catching on the freckled patch of fur by my ear and making me squint against the brightness. The world feels a little too sharp today, almost like it’s daring me to slow down. Being **Dana Dunehopper** without any tribe ties isn’t always simple ,no steady job means I wobble between odd gigs and hours spent staring at the sky, wondering if my ancestors ever felt this restless in **Flufflopia**. My worn sneakers are dirty from darting between crumbly rocks and chatting with friends in the market square, where whispers of the **MegaETH** network swirl alongside tales of the newest **MegaPunks** collectors. I don’t chase tokens like everyone else, but there’s a quiet part of me that wonders if having something fixed, a true emblem of belonging, might settle the fluttering in my chest. For now, I’m content to hop along, gathering bits of life harder to put in a ledger but richer all the same."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1096
+    }
+  ]
+}

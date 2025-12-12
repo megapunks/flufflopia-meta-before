@@ -1,0 +1,52 @@
+{
+  "name": "Rowan Billboardtail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1257.png",
+  "edition": 1257,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Tiger's Eye- Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Punk Angle"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rowan Billboardtail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft brush of my slightly tousled fur against the morning breeze feels like a quiet reminder that some things don’t need fixing, even if my thoughts wander to where I might be headed next. Scattered leaves crunch beneath my paws as I balance a small satchel slung over one shoulder, carrying what little I’ve managed to gather in this corner of **Flufflopia**. There’s a pull to keep moving, even if the path isn’t clear, because with no fixed job and only the occasional charm from trading small favors, today might yet bring a little slice of something better. Sometimes I catch myself wondering how much of the old rhythms of my distant ancestors echo in me now, tucked beneath the soft coat and curious eyes. It’s funny how the whispers of **Rowan Billboardtail** feel more like a companion than a label, a quiet presence amid the hum of the **MegaETH** network where tiny deals and tokens flow like hidden streams, and I’m just riding the current, hoping it leads somewhere worth remembering."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1257
+    }
+  ]
+}

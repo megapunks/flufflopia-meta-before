@@ -1,0 +1,52 @@
+{
+  "name": "Alina Snowburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3113.png",
+  "edition": 3113,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "TheGuy-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dream Lady"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Slate Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Alina Snowburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Every morning, the soft glow of dawn scrapes against my ears like a gentle reminder that another day in **Flufflopia** demands a new kind of hustle. My fur might look tousled, like I just rolled out of a mossy bed, but that's the signature charm some call the \"Snowburrow shuffle,\" a little nod to my humble roots. There’s a silent itch under my whiskers though ,balancing the freedom of no-fixed-job life while feeling the silent pull of a past I barely remember, a legacy whispered from fur to fur yet never claimed. Sometimes I imagine those ancestors were grand explorers, and somehow that spirit keeps me twitching my nose, hunting for bright moments, even if they’re just scattered **ETH** coins hidden around the burrow. It’s not the easiest path, but in Flufflopia’s gentle chaos, I’m learning that no roots means you get to decide which stories grow."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3113
+    }
+  ]
+}

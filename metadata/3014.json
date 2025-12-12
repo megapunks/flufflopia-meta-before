@@ -1,0 +1,52 @@
+{
+  "name": "Vera Frostcliff",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3014.png",
+  "edition": 3014,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Vera Frostcliff"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds gather slowly above, soft as the messy fur on my shoulders, reflecting the quiet whirl inside me. I’m skipping stones over the mossy creek, each plunk a small victory in a day that feels stubbornly ordinary. The world around me hums with the steady pulse of **Flufflopia’s** gentle rhythms ,neighbors chatting quietly, the distant beep of the latest **MegaETH** transaction marking a sale at the market. Though I wander without a fixed job, there’s a freedom in that, like the breeze curling through my loose, unbraided fur and wide, curious eyes. Sometimes I catch a flicker of those old tales from my ancestors, whispers about survival and steadfastness buried like roots beneath my soft exterior, reminding me that even without a tribe, I carry a quiet strength within.\n\nSitting back on my haunches, I clutch a tiny pebble from the creek bed, thinking about all the paths ahead. They don’t always fit neatly into plans or maps, but in this unpredictable dance of daily life, I find small joys and soft purpose. Something about being untethered, yet connected by the invisible threads of community and the promise of connection feels right. I still wonder if one day I’ll need to choose a tribe or a role to settle in, but for now, my name ,**Vera Frostcliff** ,is enough, a whisper against the sprawling freedom of **Flufflopia**’s quiet fields."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3014
+    }
+  ]
+}

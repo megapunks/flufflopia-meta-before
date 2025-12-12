@@ -1,0 +1,52 @@
+{
+  "name": "Rohan Chaiwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/525.png",
+  "edition": 525,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rohan Chaiwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Paws tapping lightly on cobblestones, I’m tracing the sun’s last rays slipping through the fluttering leaves, wondering if this restless feeling will pass. I keep my coat a little untamed, like my days ,sometimes messy, sometimes quiet ,just enough to remind me I’m not from some neat little burrow, but a pale streak among the shadows. Being **Rohan Chaiwhisker** means more than just blending in ,it’s carrying the ghost of wanderers, even if I never joined a proper tribe. I don’t have a fixed job, which is fine, but part of me still aches for something steady, something to root my twitching whiskers to the ground. The faint hum of **the MegaETH network** in the background reminds me that even in this loose, ever-changing world, connections build quietly beneath the surface ,like the seeds I scatter without always seeing them grow. Some days, that’s enough to keep my heart thumping steady."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 525
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Noor Northwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2520.png",
+  "edition": 2520,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Noor Northwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That worn patch on my left ear has seen more sunrises than I care to count, a little badge locals in **Flufflopia** call the \"Dawn Whisper.\" It’s funny how something so small can anchor an entire morning ,reminding me of the soft breezes that used to ruffle my fur when I was just a sprightly youngster with no clue what path to chase. Some days, the winds bring whispers about the old tales, about outlandish ancestors who once shaped this land, but I’m no grand storyteller. I wander from grove to glen with no fixed role, just a hopeful soul threading moments together. People often mention how my quiet confidence mirrors the eager pulse beneath our city’s hum and jokes about my emerald-green eyes ,\"like flakes of forest dawn,\" they say ,keep them guessing. Every now and then, I peek at the subtle shimmer of **$MEGA** tokens blinking on my worn wristband, a nod to the newest age even a free spirit like me can’t quite escape. Some say that being untethered here is rare, but I like it that way. That’s just **Noor Northwind**, drifting kindly where the daylight lands."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2520
+    }
+  ]
+}

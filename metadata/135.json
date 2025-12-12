@@ -1,0 +1,52 @@
+{
+  "name": "Sami Evergreen",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/135.png",
+  "edition": 135,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sami Evergreen"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Soft sun filters through the leaves, catching on the faint dust of a well-worn backpack I carry everywhere, a reminder that roots never need to dig too deep to hold you. My fur is a little tousled, more from chasing shadows than any grand plan, but it fits the uncharted rhythm of days as a wanderer in **Flufflopia**. I’ve never been tied down to a tribe or a steady job, which lets my mind drift sometimes, wondering if the whispers of my ancestors still ripple through the cool evening breeze. My bright eyes sometimes flick to the flickering lights of the **MegaETH** network notifications buzzing softly on my portable screen, a strange connection to a digital world that feels both foreign and oddly like home. Even with no claimed place, I carry the quiet hope that someday a path will wiggle out of the tall grass, leading me to where I belong without losing the freedom I learned to love."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 135
+    }
+  ]
+}

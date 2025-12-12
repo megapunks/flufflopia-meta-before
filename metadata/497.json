@@ -1,0 +1,52 @@
+{
+  "name": "Rex Nightport",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/497.png",
+  "edition": 497,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Aqua Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rex Nightport"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds rolled in just as I noticed a slight twitch in the old pocket watch my grandfather left me, its brass casing worn smooth from years of use. There’s something grounding about running my paws over its surface, especially when this world feels as fleeting as the flicker of a candle in the breeze. Being **Rex Nightport** without a fixed tribe means I slip through corners of Flufflopia unnoticed, wearing a loose shirt that hides my slightly messy grey fur and lets me blend into quiet cafes and windy docks. Sometimes I wonder if the gentle hum of the **MegaETH** network nearby, ensuring small exchanges of $MEGA, is like a distant echo of long-gone ancestors trading stories rather than goods. While I’m not tied down by any job or clan, there’s a quiet comfort in knowing this mix of old and new shapes the days I take my steps, uneven but sure."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 497
+    }
+  ]
+}

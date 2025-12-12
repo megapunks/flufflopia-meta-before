@@ -1,0 +1,52 @@
+{
+  "name": "Kenta Riverbridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4598.png",
+  "edition": 4598,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kenta Riverbridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun warmed my fur just right as I perched on the edge of the brook, watching tiny currents ripple over smooth stones. Felt like a good day to let thoughts wander, even though my slightly messy fur was reminding me I hadn’t cared much for a proper brush this morning. I’m **Kenta Riverbridge**, and while I don’t belong to any tribe or pack, the quiet flow of the water nearby is almost like a bond, a whisper from ancestors who knew these lands before the world plugged into the smooth hum of the **MegaETH** network. It’s funny how daily life hums along with that digital pulse ,small favors, tiny payments in $MEGA ,like invisible threads connecting us all without any fuss. Some days, I wonder if I’m chasing echoes of something more settled, but today I just enjoy the ease of no-fixed-job freedom. Maybe later I’ll hop into the marketplace and barter a few fresh carrots for a story or two, the way old rabbits did back when the forests ruled the hills."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4598
+    }
+  ]
+}

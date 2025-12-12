@@ -1,0 +1,52 @@
+{
+  "name": "Tanya Moonstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3181.png",
+  "edition": 3181,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Tanya Moonstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Shuffling through the crowded marketplace with my worn-out satchel swinging by my side, I can’t shake the feeling that something’s missing. The soft fur around my ears tends to get tangled from all the wandering, but it’s just part of being **Tanya Moonstep**, no-fixed-job vagabond of these restless days. People here on the **MegaETH** network often brag about their latest $MEGA trades or the flashy tech they’ve snagged, but me? I’m still chasing those quiet moments of connection, the ones my ancestors whispered about beneath starlit groves. My pale eyes catch a glint from a hidden stall corner where old tales and new possibilities blend. Maybe today, I’ll find a piece of that faded magic to stitch back into my patchwork life."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3181
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Kou Alleyecho",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4842.png",
+  "edition": 4842,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kou Alleyecho"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes when the sun spills through the cracked window of my little loft, I catch my reflection and barely recognize the soft, slightly messy fur around my ears and the tired but curious spark in my eyes. It’s hard to pin down who I am in **Flufflopia** where no tribe claims me, no fixed job defines me. I wander through the day like a leaf on the breeze, sometimes helping out at the market or running errands, always feeling that whisper of ancestral longing in my bones yet fiercely protective of my quiet, unclaimed freedom. A few friends joke that I should invest in **MegaPunks**, but I’m more interested in living the moment, balancing the pull of old roots and the push of the sprawling, bustling city around me. It’s not always easy being **Kou Alleyecho**, but the soft uncertainty feels natural. Just me and my thoughts, uncovered and calm, moving through whatever tomorrow brings."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4842
+    }
+  ]
+}

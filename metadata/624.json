@@ -1,0 +1,52 @@
+{
+  "name": "Riya Ghatwalker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/624.png",
+  "edition": 624,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Lipstick Rose-Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dream Lady"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Sad Curve"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Riya Ghatwalker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The cool breeze brushed through my slightly tousled fur, reminding me of the open fields my ancestors once roamed, but here in **Flufflopia**, things are different now. Riya Ghatwalker, a wanderer without a fixed role, I slip between the busy streets and quiet corners, never quite settling but always observing. My eyes, a quiet shade of brown, often catch the flicker of digital ads for the **$MEGA** token, making me wonder how much of this bustling world depends on those invisible chains. Sometimes I think about what it means to belong, even without a tribe or title, and how my soft footsteps carry not just me but echoes of a past that still feels like a whisper beneath the city's hum."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 624
+    }
+  ]
+}

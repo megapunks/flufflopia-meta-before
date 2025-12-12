@@ -1,0 +1,52 @@
+{
+  "name": "Ning Jadeleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3555.png",
+  "edition": 3555,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ning Jadeleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Not every rabbit sees the world from the inside of a burrow, but I do, perched quietly with my soft yet slightly messy fur catching the morning light. Sometimes I catch myself wishing I had a solid title, a tribe to call my own, but being **Ning Jadeleaf**, a drift-in-of-fluff from no fixed tribe, means freedom and a touch of loneliness. Today, though, has that familiar buzz ,almost like the pulse of **MegaETH** threading hope through my paws as I hop between gardens and secret corners of Flufflopia, searching for the next little adventure or a stray carrot. Some say the tales of **MegaPunks** spun through our fluff-carved alleys are just stories, but when luck feels close enough to nibble on, it makes wandering so much sweeter. The green of my eyes, the floppy tilt of my ears, every bit of me hums a quiet question about where roots really should grow."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3555
+    }
+  ]
+}

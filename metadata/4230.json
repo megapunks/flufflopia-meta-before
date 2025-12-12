@@ -1,0 +1,52 @@
+{
+  "name": "Nova Signalflare",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4230.png",
+  "edition": 4230,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nova Signalflare"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Shadows from the nearby bushes flicker as I twitch my nose, savoring the soft earth beneath my paws and the cool breeze ruffling my slightly messy fur. Something about the way the early light wraps around my tangled whiskers makes me feel like **Nova Signalflare**, the dusk-dusted dreamer someone once called **“Sparky Ears”** for the faint shimmer of silver streaks caught in my fur as night falls. I don’t have a tribe or fixed path to follow, but wandering these woods, chasing glimmers and quiet thoughts, feels like an echo of where my ancestors once wandered too. A quick hop, pause, and a glance at the glimmering horizon remind me of the bold spirit that still flickers here ,kind of like those legendary players, the **MegaPunks**, who shaped luck and risk in ways that still inspire a little spark in me. Living close to the forest’s edge, I carry both the restless hush of the wild and a soft craving for stories that weave nature and chance into every step I take."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4230
+    }
+  ]
+}

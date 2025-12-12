@@ -1,0 +1,52 @@
+{
+  "name": "Haru Crossinghop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4752.png",
+  "edition": 4752,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sailor Fuko girl- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Haru Crossinghop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of my fur beneath the moonlight always feels like a secret handshake from my ancestors, those old whisperers of the **Flufflopia** meadows where stories drift like dandelion seeds. Leaning against the rough bark of an ancient tree, my bright eyes catch the faint glow of the distant **MegaETH** nodes flickering like fireflies in the dark. I never thought a rabbit with no fixed job could find a rhythm in this swirling digital pasture, yet here I am, juggling quiet moments and fleeting tokens of fortune in this vast, buzzing world. Someone once called my slightly messy coat “the morning breeze caught in twilight,” and maybe that’s true ,because every day holds its weight in the gentle uncertainty of where my paws might hop next."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4752
+    }
+  ]
+}

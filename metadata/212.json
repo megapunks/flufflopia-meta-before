@@ -1,0 +1,52 @@
+{
+  "name": "Ishaan Riverjump",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/212.png",
+  "edition": 212,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ishaan Riverjump"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Waking up with the sunrise, the soft shimmer in my pale lavender eyes always reminds me why I’m called **Ishaan Riverjump**, though most friends just stick to **Ripple** ,a nickname for how my slightly messy fur bounces as I bound through the dew-drenched grass. There’s a strange peace in wandering without a set destination, no tribe to call home and no fixed job tying me down. Some days I think about the ancestors who must have leapt through forests and streams before me, their rhythm somehow echoing in the quiet rush of the nearby river. Today, all the small trades I made online settled as smoothly as the light on the leaves, filtered through the ever-present hum of **MegaETH**, pushing the city's heartbeat ever forward as I scouted for the next patch of clover to nibble or a secret path to explore. Sometimes I wonder if the bold **MegaPunks** who rewrote the rules would smile at this soft-footed wanderer, floating in and out of the city's edges with nothing but a curious spirit and a pocketful of $MEGA tokens jangling quietly at my side."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 212
+    }
+  ]
+}

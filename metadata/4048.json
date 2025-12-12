@@ -1,0 +1,52 @@
+{
+  "name": "Vega Dockstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4048.png",
+  "edition": 4048,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Vega Dockstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of my lightly tousled fur feels like the pulse of Flufflopia itself, a reminder that even a wanderer like **Vega Dockstep** carries the rhythms of this world beneath her feet. I trace my worn paws along the edges of a forgotten garden, where whispers from my distant ancestors brush against the delicate petals blooming in twilight. There’s something quietly proud about how my amber eyes catch the fading light, reflecting the same spark that fuels the city’s invisible veins ,the **MegaETH** network humming softly beneath every trade and favor exchanged in hushed generosity. No tribe claims me, but the gentle stirrings of belonging weave through every soft step, as if the air itself recognizes a story still trying to find its place in Flufflopia’s tangled paths."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4048
+    }
+  ]
+}

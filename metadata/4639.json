@@ -1,0 +1,52 @@
+{
+  "name": "Yori Sakuraflop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4639.png",
+  "edition": 4639,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sailor Fuko girl- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Yori Sakuraflop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft glint of my slightly messy fur catches the afternoon sun just right, making me look like I wear a crown made of whispering winds ,at least, that’s what the old tails in **Flufflopia** say about rabbits with my shade. It’s funny how every patch of fur seems to carry silent stories from long before me, yet here I am, just **Yori Sakuraflop**, drifting without a fixed job, chasing moments instead of deadlines. People often ask why I look so calm while my thoughts bounce like leaves in a thunderstorm. Deep down, there’s a tug between the freedom of the wild and the pull of belonging somewhere solid, though I’ll never admit it out loud. At times, flipping through some scattered thread of lore about the **MegaETH** network feels like touching a bridge between what was and what might be, weaving my fluttering present with the pulse of countless futures."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4639
+    }
+  ]
+}

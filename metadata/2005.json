@@ -1,0 +1,52 @@
+{
+  "name": "Robin Snowridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2005.png",
+  "edition": 2005,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Snowridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Grass tickling my paws as I watch the sunset spill pinks and oranges over the hills, I can’t shake the feeling that something’s missing. Being **Robin Snowridge**, wandering without a fixed role, means each day is a mix of freedom and uncertainty. My fur, a bit tousled from the breeze, often betrays my restless spirit. I think about the stories whispered by my ancestors, those ancient whispers hinting at a time when rabbits like me held sacred jobs and tribes. Now, though, I float through **Flufflopia**, trading small favors and smiles, sometimes earning a few fractions of **ETH** quietly through the **MegaETH** network from kind souls who see the value in a soft heart and quick paws. There’s comfort in the loose rhythm of it, but sometimes it makes me wonder if settling into something more grounded would feel more like home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2005
+    }
+  ]
+}

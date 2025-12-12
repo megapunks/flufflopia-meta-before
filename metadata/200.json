@@ -1,0 +1,52 @@
+{
+  "name": "Runa Stargaze",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/200.png",
+  "edition": 200,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Runa Stargaze"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft flicker of evening light caught in my slightly messy fur as I watched the lazy flutter of leaves outside, trying to shake off the weight of another day without a fixed direction. Being **Runa Stargaze**, a bit of a wanderer in this sprawling world, means nights are often spent imagining the lives that pulse on the **MegaETH** network beneath our feet, humming like a quiet pulse through every deal and secret shared in the shadows. Sometimes it feels like my ancestors, though long gone, left behind a restless spark in me that refuses to sit still ,part of a story I carry without belonging to any tribe, no real anchor besides the curve of my own curiosity. \n\nI tug the worn sleeve of my jacket down over slender wrists and let out a small sigh. Running from the urge to settle, chasing some whispered promise that might make sense of these amber eyes that see more than I let on, both in this moment and in the stories buried deep beneath the surface. Maybe tomorrow I'll find a new place to belong, or maybe just a quiet corner where the world’s noisy buzz slows enough to hear myself think again. Either way, it’s oddly comforting to know that whether I earn a bit of **ETH** or just trade stories, the rhythm keeps going ,steady and oddly warm ,right under our feet."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 200
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Kaisa Snowpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1815.png",
+  "edition": 1815,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Street Ballad-Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kaisa Snowpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight slipped through the leaves, catching the edge of my slightly messy white fur just right, making it glow like a faint halo. There’s something about wandering without a fixed plan that feels true to me, even if it means pockets sometimes empty and stomach rumbling louder than I’d like. Life in **Flufflopia** isn’t about steady jobs or neat routines, and somehow that suits **Kaisa Snowpaw** better than any predictable rabbit path. My eyes, a soft shade of amber, catch the flicker of digital tags here and there from the passing crowd, whispers of the **MegaETH** network grounding this wild, free world to a pulse beneath the surface. Sometimes I wonder about the old stories my ancestors carried, about fields that never changed and simple days, but I think I’m made for this blend of chaos and quiet, somehow belonging everywhere and nowhere all at once."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1815
+    }
+  ]
+}

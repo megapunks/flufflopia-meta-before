@@ -1,0 +1,52 @@
+{
+  "name": "Yi Marketflop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3703.png",
+  "edition": 3703,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Gothic Girl - Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Arch"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Yi Marketflop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the world blurs a little when you’re squinting at the sun through tufted eyelids, wondering if the price of carrots just went up because of some decimal shift in **ETH** or if it’s just market jitters. Crawling out of the fluff and dirt with a slight wobble in my long ears feels like stepping into a story half told. There’s a kind of odd comfort in my worn patchwork jacket that’s always slipping a bit off my shoulder. It’s funny how **Yi Marketflop**, without a single fixed job or shiny title, still finds a rhythm out here among the churning chaos of deals and tall tales. The faint lines in my fur trace memories I never quite inherited, whispers of ancestors whose paws mapped hidden paths I’d never walk, but whose fleeting courage hums in the soft thrum of every heartbeat. If you ask me, the quiet undercurrent of the **MegaETH** network threading our days together feels like a second skin ,unseen but somehow real, like an invisible marketplace humming beneath the clatter of muffled paws."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3703
+    }
+  ]
+}

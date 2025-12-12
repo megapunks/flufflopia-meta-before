@@ -1,0 +1,52 @@
+{
+  "name": "Miko Shinytail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4713.png",
+  "edition": 4713,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Miko Shinytail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Something about the way the sunlight hit my ears today made me pause, as if my slightly messy fur was trying to catch a secret from the wind. Running around in **Flufflopia** without a fixed job means every day is a little wild, but that's the thrill. I’m **Miko Shinytail**, the kind of rabbit who doesn’t mind feeling a bit lost between what’s expected and what feels right deep down. My gray eyes caught the shimmer of a forgotten coin glinting in the dirt. Maybe it was leftover luck from those legendary **MegaPunks**, who somehow turned chance into a kind of magic everyone half believes in. There’s a strange comfort in not being tied to one place or one identity, even if part of me wonders what my ancestors would think of a life so free, yet so unanchored."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4713
+    }
+  ]
+}

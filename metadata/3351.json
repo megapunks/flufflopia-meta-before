@@ -1,0 +1,52 @@
+{
+  "name": "Sasha Mondtal",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3351.png",
+  "edition": 3351,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "No Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sasha Mondtal"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fog hung low this morning, curling around the soft whiskers of **Sasha Mondtal** just as she paused by the shimmering brook outside her tiny burrow. Her coat, a gentle swirl of cream and poppy orange, caught fragments of dawn light like scattered amber gems ,the kind old Flufflopians would say carried the warmth of ancient sun-rabbits woven into their fur. Though she drifted often without fixed purpose, toggling between fleeting jobs and long-winded daydreams, today her restless heart pulsed with a certain quiet thrill. Rumors were swirling about a new marketplace tied to the **MegaETH** network; a place where fortunes whispered past and future alike, and where even a softfoot like her might find a lucky break or two. As the wind tickled the downy tips of her ears, she imagined what the **MegaPunks** would say ,those daring pioneers who rewrote Flufflopian fate with nothing but grit and a sly grin. For now, Sasha was content to trace the old rabbit trails, her eyes bright with the kind of hope that never quite settles but always hums just beneath the surface."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3351
+    }
+  ]
+}

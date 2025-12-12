@@ -1,0 +1,52 @@
+{
+  "name": "Ruby Parkbench",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1434.png",
+  "edition": 1434,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ruby Parkbench"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The afternoon sun filters through the slightly messy fur at my ears as I juggle a rusty basket of wild carrots on my way to the central square. No fancy job pins my days down, just the soft rhythm of roaming and small bursts of inspiration. I sometimes catch myself wondering about the footprints left by my ancestor rabbits, how they might have thrived or stumbled here long before the **MegaETH** network knotted everything with unseen threads of trust and memory. My name, **Ruby Parkbench**, feels like a gentle anchor despite the flutter of restless moments. Today, I’ve paired my worn denim jacket with a faded scarf, the colors blending with the hints of green in Flufflopia’s open fields, as I nervously consider whether to finally trade a few fractions of **$MEGA** for a little gadget that might help me keep my scattered thoughts in one place. Balancing dreams with the everyday, I’m learning to trust the slow unfolding, even if the path forward feels unclear."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1434
+    }
+  ]
+}

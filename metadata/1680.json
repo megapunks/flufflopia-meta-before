@@ -1,0 +1,52 @@
+{
+  "name": "Talia Snowpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1680.png",
+  "edition": 1680,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sailor Fuko girl- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dream Lady"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Talia Snowpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft scrape of worn leather on my paws never fails to remind me how far I’ve wandered from the wild whispers of my ancestors, even if my slightly messy gray fur still carries the cool night air of those old forests. I tuck my head inside my favorite scarf as the city hums quietly around me, alive with the silent pulse of **MegaETH**, which somehow makes everything from café tabs to art trades feel like magic. People often ask why I don’t settle down with a proper job, but drifting through the mornings and afternoons as **Talia Snowpaw**, the ever-curious city hare, suits me perfectly. This city’s chaos and calm blend into my own rhythm, tangled with the soft hope that something wild still lives in these concrete shadows."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1680
+    }
+  ]
+}

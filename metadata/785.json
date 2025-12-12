@@ -1,0 +1,52 @@
+{
+  "name": "Dana Pyramidstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/785.png",
+  "edition": 785,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Cappuccino-Playboy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Blocky Short"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Dana Pyramidstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft crunch of dried leaves underfoot matched the gentle rhythm in my chest as I meandered through the sun-dappled glade, feeling the world tilt slightly like one of those old stories my ancestors whispered about under the velvet stars. My tuft of fur caught stray glimmers of gold, making my ears look like tiny lanterns glowing with Flufflopia’s morning light. People often say my gaze holds the calm steadiness of a river stone, but today it flickered with quiet excitement ,I was chasing a new day without a fixed job, the perfect canvas for a rabbit like **Dana Pyramidstep** who belongs to no tribe but moves with the flow. The whispers of **MegaPunks** played faintly in my mind, those legends who spun fortunes from chance and laughter, reminding me that luck, like the wildflowers I passed, pops up when you least expect it. It’s strange sometimes, this adventurous pause between the past tucked in my chest and the endless possibilities waiting just beyond the next hill."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 785
+    }
+  ]
+}

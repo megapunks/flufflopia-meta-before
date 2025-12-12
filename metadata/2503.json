@@ -1,0 +1,52 @@
+{
+  "name": "Riko Winterfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2503.png",
+  "edition": 2503,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Riko Winterfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The tangled threads of my slightly messy fur never bother me the way they used to when I roamed the hollowed woods of **Flufflopia** alone. Now, under the city’s glassy sky where the light hits just right, there’s a sparkle in my green eyes that whispers old tales, even if my days float between odd jobs and chasing sunshine pockets on cobblestone streets. Shadows of my ancestors linger like silent watchmen, but they don’t weigh down my steps; instead, they remind me that even a rabbit with no tribe, like **Riko Winterfur**, can find her place among the glowing neon vines and the hum of a distant **MegaETH** pulse. Some say my fur carries the “breeze-song” of quiet rebels here ,those who tiptoe between worlds, stitching present and past like soft twilight. It’s a strange kind of freedom, knowing the city hums in invisible rhythms, just as my heart quietly keeps counting the beats between old roots and new wings."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2503
+    }
+  ]
+}

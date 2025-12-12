@@ -1,0 +1,52 @@
+{
+  "name": "Zed Modulebun",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2277.png",
+  "edition": 2277,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Zed Modulebun"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun slipping behind tangled briars made the shadows stretch just like the stories Grandma used to whisper about our forest-bound ancestors. I adjusted the frayed edges of my patchy scarf, feeling the grit of a city day on my nose and in my whiskers. As **Zed Modulebun**, drifting without a fixed job or a tribe to call mine, each step feels like balancing a secret promise carried quietly on the **MegaETH** network ,small debts paid in kindness, favors, sometimes just shared smiles. My fur’s a little tousled, eyes a shade too curious to ever settle easily, but that’s what keeps the days interesting. The city might be buzzing under fading neon, but there’s still that soft hope threading through the streets, like I might just stumble into something better tomorrow."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2277
+    }
+  ]
+}

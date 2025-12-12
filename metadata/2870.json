@@ -1,0 +1,52 @@
+{
+  "name": "Nikolai Silentpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2870.png",
+  "edition": 2870,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nikolai Silentpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rumble of distant chatter seeps through the cracked window as I tune into the rhythm of my own quiet world. Flecks of dust dance lazily in the golden light, settling on my slightly tangled fur, a careless detail that somehow fits with the gentle vibe I try to carry everywhere. I don’t twist myself into a formal role; without a **tribe**, I drift but stay visible, like a shadow stretching across **Flufflopia’s** edge. I caught a whisper the other day, about these bold old-times they call **MegaPunks**, the kind who’d probably nod at a story like mine where luck and quiet moves write the chapters. Doesn’t bother me if people don’t see the restless pulse beneath my calm exterior, the tiny battles of wanting more while holding back. Sometimes, I toss a sliver of **ETH** on the network for a chance, watching the good fortunes float like soft clouds overhead, then settle back into the subtle silence only a rabbit with no fixed job can cherish."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2870
+    }
+  ]
+}

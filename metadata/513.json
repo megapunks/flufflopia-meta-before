@@ -1,0 +1,52 @@
+{
+  "name": "Amit Petaltrail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/513.png",
+  "edition": 513,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Amit Petaltrail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft weight of the worn messenger bag pressed against my side as I hopped quietly through the tall grass, the sun filtering through the leaves in dappled patterns that made me feel both seen and invisible. My ears twitched at every distant sound, not from fear but habit, a subtle echo of the quiet vigilance passed down from generations long before **Amit Petaltrail** started wandering the fields without a clear path or tribe. Sometimes I wonder if the restless part inside me, the part that refuses long-term plans or fixed roles, will ever settle ,though that’s probably why I’m here, in these gentle moments between bushed secrets and open sky. I ran a few errands today, trading small favors for bits of **ETH**, a subtle rhythm that keeps this loose, shifting life afloat. Everyone around me’s got their own way of plugging into the world, some in steady jobs or tightly knit clans, but me? I follow the twitch of my nose and the pull of the breeze, figuring out where the next step leads while my slightly messy fur catches sunbeams like tiny stolen moments."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 513
+    }
+  ]
+}

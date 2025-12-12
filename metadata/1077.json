@@ -1,0 +1,52 @@
+{
+  "name": "Yasmin Sandpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1077.png",
+  "edition": 1077,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Chili-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Yasmin Sandpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds drift lazily as I hop through the crunchy fallen leaves, my soft grey fur catching the autumn sunlight just right. Feet a little dusty from wandering too far, but that’s how days off go when you don’t have a set job like some of the other bunnies in **Flufflopia**. It’s funny, sometimes I wonder if my ancestors ever imagined the way life would twist for someone like **Yasmin Sandpaw**, neither tied to a tribe nor chasing prestige. That subtle freedom hums in the air, gentle but sharp, like the flash of my eyes watching the sun dip. The old timers still talk about the playful legends of the **MegaPunks** who shaped the **MegaETH** world, a time when chance and daring made everything shimmer a little brighter. Maybe in all this shuffle, I’m just gathering pieces of stories to stitch into my own quiet rhythm ,one pawstep at a time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1077
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Amor Waveburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2566.png",
+  "edition": 2566,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Amor Waveburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That moment when your soft gray fur catches the breeze just right, and you remember how your ancestors used to call it the “whisper of the cloud,” a sign you’re about to uncover something new. Lately, wandering through the tangled roots of Flufflopia without a tribe or a fixed job feels like holding a secret map no one else gets ,especially when your bright amber eyes catch the way sunlight dances on the moss. People say **Amor Waveburrow** carries the restless spirit of the old forest wanderers, though sometimes I wonder if the real challenge is just finding a place I can truly call home. The only constant in this patchwork world is the quiet hum of the **MegaETH** network spinning far above, something almost as mysterious as the long-forgotten trails my great-grandbunny once roamed. It’s funny how life can feel both rootless and deeply connected at the same time, like chasing a shadow that’s just ahead but always part of you."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2566
+    }
+  ]
+}

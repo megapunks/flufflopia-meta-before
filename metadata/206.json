@@ -1,0 +1,52 @@
+{
+  "name": "Amit Templeburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/206.png",
+  "edition": 206,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Amit Templeburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds drifted lazily over the patch of clover where I’d settled, my soft brown fur catching cool breezes that carried whispers of an old world ,one where burrows ran deeper and stories were told under starlit skies. Even without a tribe to call my own, there’s a quiet freedom in being **Amit Templeburrow**, a rabbit with no fixed job but plenty of curiosity. The slight flecks of sunlight on my whiskers made me think about the delicate balance between chasing tomorrow and rooting myself here. Flufflopia’s wide fields feel different from the legends I once heard, though sometimes those echoes pulse in my ears like the distant rhythm of the **MegaETH** network, quietly connecting this patchwork world. I’m learning to wear my days like my slightly messy fur ,unruly, maybe, but honestly mine ,and it suits me just fine."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 206
+    }
+  ]
+}

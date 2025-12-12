@@ -1,0 +1,52 @@
+{
+  "name": "Robin Peakwhisk",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4763.png",
+  "edition": 4763,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Peakwhisk"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch myself tracing the faint scars on my paws and wonder if my ancestors from the wild thickets of **Flufflopia** had fur as messy as mine does now after a day spent chasing down whatever curiosity clutches my attention. The way my eyes ,the kind that some say mirror the soft green leaves of spring ,light up when I find a patch of fresh clover could probably earn me a reputation as the laziest free spirit around, but that suits me fine. I’ve drifted between jobs without feathers or roots to hold me, and though folks sometimes tease me for it, I like the freedom. When the sky turns a shade of dusk that looks almost like the glow in a **MegaPunks’** token, I feel a kind of quiet thrill knowing the world keeps spinning, and maybe a little whisper from that vast network called **MegaETH** reminds me we’re all connected somehow, even if I’m just a rabbit with a dusty tail and bright eyes, hopping from whim to whim."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4763
+    }
+  ]
+}

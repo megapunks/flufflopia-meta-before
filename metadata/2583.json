@@ -1,0 +1,52 @@
+{
+  "name": "Neri Seafoamtail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2583.png",
+  "edition": 2583,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Neri Seafoamtail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun sets just right over the quiet fields where I like to wander, casting a warm glow that makes my fur, a bit tousled from the day’s breeze, look almost golden. There’s something about moving like this with no fixed plans that feels grounding, even if my thoughts drift to the whispers of my ancestors who once roamed wilder lands far from this calm. As **Neri Seafoamtail**, I’m no tribal leader or busy merchant, but a soft presence in this world, blending into the quiet rhythm of Flufflopia. Sometimes I catch myself watching the way the gentle hum of the **MegaETH** network pulses through our daily chatter, a reminder that even in my aimless moments there’s a thread of connection, a subtle dance of order beneath the surface. It’s odd how those bright patches of blue in my eyes always seem to pull me back to somewhere between places, between who I was and who I might become."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2583
+    }
+  ]
+}

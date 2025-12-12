@@ -1,0 +1,52 @@
+{
+  "name": "Drift Signalflare",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4156.png",
+  "edition": 4156,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Marinie Quinn- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Joker"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Drift Signalflare"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight sneaks through the cracks in my old jacket sleeves, catching on the few freckles dotting my nose as I fumble with the worn strap of my satchel. The city whispers stories in passing glitch signals and soft hums from the **MegaETH** network, reminders of a world both wired and wild. Sometimes, I think about those long-gone hopping clans, their echoes buried in the dirt between my toes. But here in this quiet moment, I’m just **Drift Signalflare**, a rabbit with no fixed job and eyes that know the comfort of a forgotten meadow, even if my patchy fur and scruffy whiskers stick close to the worn sidewalks. Trust moves like currency, slipping in and out of delicate transactions, and sometimes, that’s the only thing steady enough to hold onto."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4156
+    }
+  ]
+}

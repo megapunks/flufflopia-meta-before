@@ -1,0 +1,52 @@
+{
+  "name": "Cosmo ZeroG-flop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4821.png",
+  "edition": 4821,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Cosmo ZeroG-flop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Beneath my slightly messy fur, there’s always this restlessness that sticks harder than the morning dew. The way the light catches my whiskers and the dull gleam in my eyes reminds me that I’m no ordinary hop-along ,**Cosmo ZeroG-flop**, wandering without a tribe or a fixed path, just like the endless cosmic trails I imagine at night. Today, the cracked concrete underfoot feels alive, pulsing with the quiet hum of **MegaETH** transactions slipping past unnoticed, tipping favors and small jobs paid in little bits of **ETH** that keep this world turning. I tug my worn jacket tighter because the chill has nothing on the uncertain warmth of having no roots but a million routes. Somewhere deep inside, a flicker of my lost lineage whispers, but who needs ancient tales when every hop forward writes a new story?"
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4821
+    }
+  ]
+}

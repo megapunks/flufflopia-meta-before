@@ -1,0 +1,52 @@
+{
+  "name": "Riko Frosttail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1459.png",
+  "edition": 1459,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Riko Frosttail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight slants through the messy tufts of fur around my neck, making my pale eyes squint just a bit as I hop over the dew-wet grass. In **Flufflopia**, nothing stays still for long, and I, **Riko Frosttail**, drift through days without a set job or tribe, just chasing small joys and the quiet hum of the **MegaETH** network that pulses beneath cobbled stones and leaf-strewn paths. Sometimes in the soft hours before dawn, I wonder if my ancestors, the wise burrow-dwellers, ever dreamed of a world wired with unseen chains of trust and $MEGA whispers, but today all I care about is the wind teasing my ears and the taste of freedom that comes with unrooted days. The blue of my eyes catches flashes of the sky, far from any rush, soaking up moments before the city wakes."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1459
+    }
+  ]
+}

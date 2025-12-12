@@ -1,0 +1,52 @@
+{
+  "name": "Sami Peakwhisk",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4775.png",
+  "edition": 4775,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sami Peakwhisk"
+    },
+    {
+      "trait_type": "Story",
+      "value": "There’s something about the way the late sun hits my slightly messy fur that makes me feel lighter, like the weight of having no fixed plans just melts away. I’m Sami Peakwhisk, no ties to any tribe, just roaming wherever the day takes me, sometimes hopping between the crowded market stalls or lounging near the old willow on the edge of town where the breeze carries stories from long ago. The soft green of my eyes blends with the shade, making me almost invisible to the busy passersby who don’t notice how curious I am about all the little things tucked away in Flufflopia.\n\nMost days, I drift through odd jobs more out of fun than need, never quite settling but never running either. I hear whispers of the **MegaETH network** from some street traders, like a secret thread weaving the city’s future while I chase shadows. It’s funny how even without a formal role, this city shapes me with its rhythm and flavor, a quiet rhythm echoed in the soft thump of my paws on stone. Being untethered sometimes feels like carrying an old story knitted into my bones, something maybe my ancestors would understand better than I do now, but my own story keeps unfolding in these open fields and hidden corners where I belong."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4775
+    }
+  ]
+}

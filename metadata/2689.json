@@ -1,0 +1,52 @@
+{
+  "name": "Ilka Whitesummit",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2689.png",
+  "edition": 2689,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Winter's Tale-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Vintage Beauty"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Classic Edge"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ilka Whitesummit"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch myself tracing the faint scars beneath my soft grey fur, little badges from adventures I didn’t even know I was about to start. The way the morning light hits my whiskers reminds me that even without a set path, there’s comfort in the unknown. Wearing a threadbare jacket I found buried in an old chest feels like carrying a tiny piece of history, even if I’ve no tribe to call my own. The world listens differently when you move without a fixed role, whispering secrets in buzzing corners of the city and in the hum of the **MegaETH** network connecting everything. I’m Ilka Whitesummit, a rabbit who blends loose days with quiet dreams, juggling the pull of ancestral stories and the silent promise in every fresh step."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2689
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Misha Moonstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3058.png",
+  "edition": 3058,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Misha Moonstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight always hits my eyes funny first thing, making the blue in mine flicker a bit ,sometimes I swear it’s a trick of the **MegaETH** network that pulses through Flufflopia, casting strange shadows no one else seems to notice. Mornings like this, I catch myself tugging my soft gray fur back into place, feeling the small scuff on my worn jacket that’s been part of my daily scramble for whatever I can find to do. Nobody here really knows if I’m a worker or a wanderer, but **Misha Moonstep** likes it that way. Too many expectations come from the past ,tribes, noble lines, the whispered stories of ancestors who mapped the stars and the rivers ,but me? My feet just want to find new paths right here, in the clutter and hum of the city. Sometimes I imagine my reflection on a passing glass pane as a puzzle in progress, soft-edged but hopeful, like my days are quietly deciding what kind of rabbit I’ll be next."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3058
+    }
+  ]
+}

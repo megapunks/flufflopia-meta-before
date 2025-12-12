@@ -1,0 +1,52 @@
+{
+  "name": "Kavi Templeburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/278.png",
+  "edition": 278,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kavi Templeburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The rough edges of my slightly messy fur catch the sun as I hop along the meadow’s edge, thoughts swirling like the gentle breeze. Sometimes the weight of having **nofixedjob** in Flufflopia feels like chasing shadows, especially when I watch others trade promises and favors through the quiet hum of the **MegaETH** network. I’m **Kavi Templeburrow**, and while I’m not tied to any tribe or tradition, those faint echoes of ancient burrowers linger in my veins, reminding me that roots matter even when you roam free. My big brown eyes scan the horizon, not quite trusting the calm, but hopeful enough to keep moving. Being untethered has its own kind of freedom, even if some days it feels like I’m stitching a path from nothing but soft, restless dreams."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 278
+    }
+  ]
+}

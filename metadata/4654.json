@@ -1,0 +1,52 @@
+{
+  "name": "Clara Hoppel",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4654.png",
+  "edition": 4654,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dream Lady"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Clara Hoppel"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clutching the frayed edges of my favorite scarf, which has somehow survived more rainy days than I care to count, I catch a glimpse of my reflection in a cracked puddle. The pale freckles freckling my nose and the soft dirt smudges on my fur remind me that life outside the cozy burrows of **Flufflopia** is a bit messier than the stories my ancestors whispered beneath moonlit skies. Being **Clara Hoppel** means figuring out where I fit when I don’t really have a tribe to call my own, a no-fixed-job wanderer who drifts through local markets and quiet meadows, picking up odd favors tracked in the background hum of the **MegaETH** network. Some days I wonder if my restless heart is just chasing shadows, but then a subtle nod from a familiar face or the playful flick of my ears pulls me back, reminding me that in this patchwork world, belonging is stitched softly between moments, not declared all at once."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4654
+    }
+  ]
+}

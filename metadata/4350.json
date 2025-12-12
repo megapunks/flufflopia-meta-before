@@ -1,0 +1,52 @@
+{
+  "name": "Selina Frostmeadow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4350.png",
+  "edition": 4350,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dream Lady"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Selina Frostmeadow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds brushed softly against my fur as I sat near the old willow, fingers fiddling with the frayed cuffs of my jacket. Blue eyes reflecting nothing but quiet curiosity, I wondered if wandering without a tribe ever left a mark deeper than the fur on my shoulders. Being **Selina Frostmeadow** means living a little untethered, no fixed path, just the gentle ebb and flow of everyday moments brushing past like the trades settled in whispers on the **MegaETH** network. My whiskers twitched at the thought of ancestors who once thrived in tight-knit communities, their stories etched in old, worn maps that I only half-believe. Today felt different though; the city’s hum was softer, and maybe that was because, for once, I wasn’t waiting for something or someone. Just me and the slow dance of leaves underfoot, figuring out what belonging means when the world insists you make your own."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4350
+    }
+  ]
+}

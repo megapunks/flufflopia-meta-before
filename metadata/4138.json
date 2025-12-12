@@ -1,0 +1,52 @@
+{
+  "name": "Echo Dockstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4138.png",
+  "edition": 4138,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kira Kira- Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Echo Dockstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the sunlight hits the soft fur on my ears makes me wonder if someday I'll figure out what to do with this restless streak in me. Folks say **Echo Dockstep** always looks like they've just stepped out of a gentle breeze, with eyes the color of rain-soaked earth and a hoodie that’s seen better days, but I’m not in a hurry to settle. There’s no tribe or title that fits ,just long afternoons poking around digital markets, watching little blips and charts dancing on the **MegaETH** network like a coder’s secret language. Sometimes I imagine my ancestors, those quiet burrowers of Flufflopia, staring at screens trying to crack a code much like I do now, tangled somewhere between old roots and new pixels. The city’s got its rhythm, but I’m still tuning my steps to find where I belong in the shuffle."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4138
+    }
+  ]
+}

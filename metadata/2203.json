@@ -1,0 +1,52 @@
+{
+  "name": "Sami Alpenpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2203.png",
+  "edition": 2203,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sami Alpenpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Waking up with a furrowed brow beneath my tucked-in ears feels like carrying the weight of a thousand old Flufflopian legends wrapped in one soft, slightly messy patch of fur. People sometimes say my tuft shines like a flicker of dawn, calling it the “morning glow of the Whispering Woods,” but honestly, it just means I’m the kind of rabbit who can’t decide if the day’s worth chasing or hiding from. Living without a tribe means none of those ancestral scrolls bind me, but part of me wonders if that makes me lighter or lonelier. As **Sami Alpenpaw**, flitting from one small job to the next, I’ve found odd comfort in the ebb of the **MegaETH** network filtering through the chatter around me ,like distant echoes of a world that’s both fixed and endlessly shifting. I’m not sure what it means to forge my own path with no fixed frame, but with my amber eyes catching light and my sneakers scuffed from too many unknown streets, the only thing I’m certain of is that this is my kind of chaos to call home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2203
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Sami Meadowstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2225.png",
+  "edition": 2225,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sami Meadowstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fidgeting with the little pendant tied around my neck, a relic my ancestors called the \"Whisper Strand,\" I wonder whether my soft, grey fur makes me look like a shadow slipping through **Flufflopia’s** dappled glades or just a blur to forget. The silence of this morning feels different ,like the city is holding its breath, waiting for a clue only a wanderer without a fixed job could notice. Some days, feeling untethered is a quiet rebellion, especially when locals praise the daring of the **MegaPunks** who risked it all to change the way **ETH** flows in our markets. Watching their legacy, I hold tight to my own rhythm of steps, knowing that even a wanderer can leave prints in the soft earth beneath towering dreamwoods. The delicate mix of nerves and excitement washing over me tells an ancient truth: sometimes, the most meaningful journey isn’t about where you’re from but where your heart chooses to hop next."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2225
+    }
+  ]
+}

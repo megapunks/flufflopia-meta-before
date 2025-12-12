@@ -1,0 +1,52 @@
+{
+  "name": "Han Wallhop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3554.png",
+  "edition": 3554,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Han Wallhop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight flickers through the cracks in the wooden boardwalk where I like to sit and watch the world buzz by. The slight mess in my fur hints at a long trek through the tall grass, but I don’t mind. I’m **Han Wallhop**, just a rabbit trying to find his place away from the steady hum of everything and nothing. No tribe to call home, no solid job to clock in for, but a restless heart that sticks around long enough to feel the city’s pulse. There’s a softness in me that often clashes with the rough edges of city life, especially when I catch glimpses of old stories whispered from ancestors who hopped different paths. Some days, I wonder if holding onto those echoes keeps me grounded or tangled. Most of my days dissolve into wandering beneath the hum of the **MegaETH** network, a strange thread weaving futures I can’t quite catch, but sometimes it feels like the city and the soft pulses of the tokens floating nearby are promising something better, something I could chase too."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3554
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Hao Dragonstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3460.png",
+  "edition": 3460,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Hao Dragonstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight flickers through the leaves like tiny dancers, and somehow the shimmer matches the faint glint in my whiskers. Being **Hao Dragonstep** means more than hopping between these familiar thickets; it means carrying whispers of long-lost legends that my ancestors left behind, even if I’ve never belonged to a tribe. The way my slightly crooked ear catches the wind sometimes feels like a secret signal from those stories, reminding me I’m part of something bigger in **Flufflopia**. Some friends joke my soft gray fur looks like morning mist ,”the early fogs of the valley,” they say ,and maybe that’s why the city’s crowded edges feel less sharp to me. Without a fixed job, I drift through days piecing together small adventures, watching the glow of distant towers powered by the **MegaETH** network flicker like fireflies at dusk. Sometimes, when the chill bites a little too hard, I’ll count a few $MEGA tokens saved up from odd favors, dreaming of the day these sparks of magic turn into something lasting."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3460
+    }
+  ]
+}

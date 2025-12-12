@@ -1,0 +1,52 @@
+{
+  "name": "Robin Alpenpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2680.png",
+  "edition": 2680,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Alpenpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The morning light filters through the slightly crooked window, catching a glint in my ear where a faded green thread ties back a stray tuft of fur. Running through **Flufflopia**, I never really planned on sticking to one path or pit stop. This soft breeze brushing past my whiskers reminds me that my life isn’t meant to be pinned down like the old tribal tales scribbled in dusty scrolls ,those same stories echo faintly under my paws when night falls. Yet, sometimes I wonder if the restless stitches in my heart come from those ancestors who once navigated long journeys without a fixed home. I’m **Robin Alpenpaw**, a wanderer with no fixed job, and I carry a quiet hope that one day, this same wanderlust will weave itself into something steady, even if just a little.\n\nThe daily hum of merchants settling tiny deals on the **MegaETH** network drifts like distant music through the marketplace, where I sometimes exchange a few fractions of $MEGA for freshly picked clover or a scrap of parchment. My eyes, a soft shade of dawn sky, scan the crowd, not looking for much really, just a hint of something real. Maybe it’s the allure of connection or simply the comfort of a friendly nod from a stranger. Whatever it is, it pulls me forward in this endless dance between the past and what’s yet to come."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2680
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Anja Coldstream",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1686.png",
+  "edition": 1686,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Anja Coldstream"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The faint chill of dusk always settles in my fur like a whispered secret, making me pull my slightly messy coat tighter around my shoulders. I never quite outgrew the habit of folding into myself like the old **Coldstream** tales said our ancestors did, burrowing through snows and stories alike. Sometimes I wonder if that instinct is just a leftover echo, or if it’s something that shapes how **Anja Coldstream** walks through the sprawling wilds of Flufflopia, alone but oddly centered. When my eyes catch the glitter of the **MegaETH** nodes flickering faintly in the distance, their pulse reminds me of those legendary **MegaPunks** who spun risk into fortune, daring enough to rewrite the rules of chance long before I ever picked a path without a fixed job. It’s funny how these fragments ,old echoes, blinking networks, and my soft undefined evenings ,mingle like the wildflowers I sometimes press between pages of my journal, unclaimed yet fiercely alive."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1686
+    }
+  ]
+}

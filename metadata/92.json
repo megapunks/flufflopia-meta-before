@@ -1,0 +1,52 @@
+{
+  "name": "Sami Stormburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/92.png",
+  "edition": 92,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sami Stormburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filtered through the tall grass, painting delicate patterns over my soft, light brown fur  , the kind the old families in **Flufflopia** say looks like \"whispered wheat fields.\" The wind tugged gently at my slightly messy ears, a reminder of how restless I always feel, like a breeze forever caught between two worlds. Living without a tribe has its freedom but also a quiet ache for belonging. Some days I wonder if my ancestors hopped across the bigger meadows, laying tracks I might never follow. Today I wandered deeper into the clover patch, clutching the small gadget that connects me to the **MegaETH** network. It’s not a job or a title, but keeping pace with the endless flow of stories and tokens feels like my own kind of path  , the soft hum of possibility stitched into the fabric of this endless, leafy green world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 92
+    }
+  ]
+}

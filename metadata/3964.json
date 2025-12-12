@@ -1,0 +1,52 @@
+{
+  "name": "Orion Astropad",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3964.png",
+  "edition": 3964,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Cappuccino-Playboy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Blocky Short"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Orion Astropad"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Eyes flickering with the soft glow of twilight, I traced the worn contours of my favorite jacket, a faded green piece that no tailor’s hand could ever make as comfortable. Carrying no tribe or banner, just this humble coat and a restless spirit, **Orion Astropad** drifts through the bright hum of digital screens and whispered transactions, old echoes of my ancestors’ burrows twitching in my thoughts. No fixed job means no paycheck to count on, but that’s fine ,the small favors, the nods of thanks, the occasional digital tip in **$MEGA** on the **MegaETH** network all shape the rhythm of my days. Someone once told me a life like this is like chasing stars, but I’ve found it’s more about learning which ones stay bright when the city’s noise fades away."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3964
+    }
+  ]
+}

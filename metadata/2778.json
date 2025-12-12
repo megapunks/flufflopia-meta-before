@@ -1,0 +1,52 @@
+{
+  "name": "Torin Frosttail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2778.png",
+  "edition": 2778,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Cappuccino-Playboy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Blocky Short"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Torin Frosttail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way my ears catch the breeze makes me think of old tales whispered by ancestors long gone, even if my days here in **Flufflopia** rarely call for such grand stories. Every morning, I fluff out the slightly messy fur along my neck and check the small patch of white on my paw ,no special mark really, just something I suppose that makes me me. It’s funny, living without a fixed job means my days change like the seasons but not always as predictably. Sometimes I trade a few fractions of **$MEGA** on the quiet side of the **MegaETH** network just to keep the rent paid, other times I’m just wandering down to the market, watching life buzz by, feeling the soft pull of maybe belonging to a tribe somewhere, but also loving this loose freedom. Being **Torin Frosttail**, more than anything, feels like balancing on a thin twig ,steady enough to stand on but always ready to sway with whatever wind comes next."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2778
+    }
+  ]
+}

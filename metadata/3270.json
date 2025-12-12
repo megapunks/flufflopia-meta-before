@@ -1,0 +1,52 @@
+{
+  "name": "Sasha Steepehopper",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3270.png",
+  "edition": 3270,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sasha Steepehopper"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That soft twitch of my whiskers tells me the day’s just right for wandering ,no fixed plan, just the quiet hum of the world around me. Clambering over brambles with my slightly messy fur catching the breeze, I feel the pull between the calm of the moment and a restless nudge deep inside. Somewhere in the back of my thoughts, the echoes of my ancestors hint at a life built on steady paths, but here I am, **Sasha Steepehopper**, floating through the unknown of **Flufflopia** without a tribe to bind or a job to chain me down. There’s a simple thrill in that, even as I wonder if I’m chasing more than just fresh clover. Sometimes, when a small favour or tip comes my way through the gentle click of $MEGA transfers on the **MegaETH** network, I smile. It’s like a little signal from the pockets of this sprawling, buzzy world saying, “You belong ,even if you haven’t quite yet figured out where.”"
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3270
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Sahil Templeburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/475.png",
+  "edition": 475,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sahil Templeburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Wiggling my nose under the warm sun, I watch a few fallen leaves twirl like tiny dancers just outside the café where I sometimes trade small sketches for a bit of **ETH**. The slight curl of my fur catches the breeze, reminding me that my wiry little frame isn’t made for winter, but I’ve always found comfort in this kind of soft unpredictability. It’s funny how life in **Flufflopia** has me drifting between moments ,sometimes a hopeful artist, other days a quiet thinker ,without a tribe to call home. My name is **Sahil Templeburrow**, though it feels less like an anchor and more like a whisper from distant roots, a gentle echo of those who came before me. A few fellow patrons smile when they spot my patched-up jacket or the faint smudge of charcoal on my fingers, reminders that even in a place woven tightly with the pulse of the **MegaETH** network, there’s space for a soft-hearted rabbit still chasing the light."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 475
+    }
+  ]
+}

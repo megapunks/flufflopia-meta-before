@@ -1,0 +1,52 @@
+{
+  "name": "Noémie Montbunny",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1786.png",
+  "edition": 1786,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Noémie Montbunny"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft twitch of my ears catches the whisper of rain against the window, and I can’t help but think about how much I’ve changed. No more hiding behind the shy, twitchy bits of my fur ,well, not entirely ,but these days, **Noémie Montbunny** faces the world with a bit more steady hope, even if a stray tuft of white whiskers still reminds me of a softer past. Loose, comfortable clothes are my armor ,they help me feel grounded, especially when the city hums its quiet rhythms and I’m out here juggling odd jobs and the weight of expectations I never quite signed up for. There’s something about the way the **MegaETH** network hums quietly under everything, a gentle promise that no deed slips into the shadows, and that feels strangely reassuring in a world where I’m still figuring out where I belong.  \n\nI guess sometimes I catch myself longing for the simplicity my ancestors must have known, back when life didn’t spin in webs of code or change with the latest flutter in the digital breeze. Yet here, underneath these soft, slightly messy fur strands and the echo of old stories, lies a rabbit who’s ready ,not yet certain but trying ,to make her own mark without losing that tender flicker of wonder. The quiet streets know me now, not as one fixed role or label, but as a restless spirit trying to blend the past’s calm with today’s endless moments of surprise."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1786
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Carlo Reefwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2356.png",
+  "edition": 2356,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Voidrunner-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Carlo Reefwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Leaves crunch beneath my feet as I wander past the old willow where my fur sometimes catches stray threads, a reminder that I’m not exactly polished like some of the sharp-suited bunnies I see in **Flufflopia’s** glass towers. It’s funny, this patchy mess of light brown fur I sport, with one ear always a little floppier than the other, making me look like I’m half-daydreaming or just a bit lost. No tribe claimed me, and that’s fine because I’m a free spirit ,no fixed job, no strict path to follow. My days are spent jumping from one cozy little café to the next, sometimes coding tiny smart contracts on the **MegaETH** network or quietly trading a few $MEGA tokens. There’s a gentle tug inside me though, a soft echo of ancestors who once lived through much wilder days before the city lights tamed this land. But I guess even without a tribe, I’m making my own kind of home here, one slightly messy whisker twitch at a time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2356
+    }
+  ]
+}

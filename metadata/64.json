@@ -1,0 +1,52 @@
+{
+  "name": "Clara Hasenberg",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/64.png",
+  "edition": 64,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Clara Hasenberg"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That moment when your ears catch the tiniest rustle in the grass and your heart skips just enough beats to remind you you’re alive. I’ve learned to listen carefully in **Flufflopia**, especially as someone like me, **Clara Hasenberg**, who doesn’t really fit into any one tribe or job. My fur always looks a little ruffled, not because I’m untidy but because I’m out running around, chasing small adventures or darting through crowds. The soft sunlight filtering through the trees makes my eyes feel warmer, but sometimes they betray a quiet longing for something deeper ,maybe a connection to the ancestors who once thrived in wild meadows far from here. No one says it aloud, but part of me still wonders how much of my story is stitched into the land versus the buzzing excitement of the **MegaETH** network I occasionally tap into. Balancing those parts of myself is like threading a carrot through a maze, but it’s the path I’ve chosen, one hop at a time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 64
+    }
+  ]
+}

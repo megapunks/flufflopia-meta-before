@@ -1,0 +1,52 @@
+{
+  "name": "Layla Dateburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/960.png",
+  "edition": 960,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sailor Fuko girl- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Layla Dateburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That twitch of my nose always gives away my mood before words do, a little habit from my grandmother’s stories that called it the “whisker whisper.” Today’s twitch is full of mischief because while most rabbits run from the buzz of the **MegaETH** network humming softly through Flufflopia, I find comfort in its shadows, weaving through names and deals like a secret thread no one else seems to notice. My fur might be a tad tousled, but it’s that rough-edged look ,locals say it’s “dawn-chased fluff” ,that suits my restless spirit perfectly. I don’t belong to any tribe or fixed job, and maybe that’s why I can’t stop chasing the shimmer of possibility in every corner of this place, even if it means sometimes feeling just a little lost inside the hum of the city. If my eyes hold a wanderer’s glint now, it’s because somewhere deep inside, the echo of ancient burrows still calls to me, a reminder that even the softest feet leave marks on the earth."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 960
+    }
+  ]
+}

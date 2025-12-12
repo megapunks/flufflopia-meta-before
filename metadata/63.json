@@ -1,0 +1,52 @@
+{
+  "name": "Robin Weidenfell",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/63.png",
+  "edition": 63,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sailor Fuko girl- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "No Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Weidenfell"
+    },
+    {
+      "trait_type": "Story",
+      "value": "There’s something oddly comforting about the way the sun hits my slightly messy fur when I sit on the cracked cobblestones of **Flufflopia’s** quiet alleyways. Most days, I don’t have a set job, and some might call that drifting, but it suits me just fine. Pockets of this city pulse with life that never quite match my slower rhythms. My gaze, a soft caramel, often catches the shimmer of the **MegaETH** network ticker on my worn, old tablet screen, sparking thoughts of my ancestors who hunted and hopped through wild forests without a care for ledgers or tokens. It’s a strange feeling, this quiet tug between the buzz of crypto coins like **$MEGA** and the soft hum inside me that just wants to disappear into the whispered stories of burrows and brambles. Still, there’s a little rebellion in me, in knowing I can choose both worlds and find freedom somewhere in the middle."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 63
+    }
+  ]
+}

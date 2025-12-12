@@ -1,0 +1,52 @@
+{
+  "name": "Aya Hilltemple",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4738.png",
+  "edition": 4738,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "ROUGE Lady- Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Warm Sharp Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Aya Hilltemple"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft twitch of my whiskers betrays the restless thoughts swirling beneath my calm gaze. My fur, a little tousled from a day spent wandering, catches stray rays of sunlight as I watch others trade favors on the **MegaETH** network, their quiet promises weaving through the buzzing air like an unseen current. Being **Aya Hilltemple**, without a tribe to anchor me, often feels like drifting ,free, yet a little untethered. Some days that feels just right, a chance to shape my own path beyond the old stories whispered about ancestors long gone. Other times, a small ache quietly blooms, a desire for belonging tangled with my soft-edged independence. My eyes, the color of sunlit moss, catch every detail in the bustling market, wondering if someday I’ll find a place that feels like more than just passing shadows in the light."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4738
+    }
+  ]
+}

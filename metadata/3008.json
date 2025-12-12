@@ -1,0 +1,52 @@
+{
+  "name": "Alex Hasenberg",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3008.png",
+  "edition": 3008,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sailor Fuko girl- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Alex Hasenberg"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds drift lazily over the tall grass as I adjust the worn leather strap of my satchel, feeling the soft weight of a sketchbook nestled inside. The tangled mess of my fur makes me look like I just rolled out of bed, but honestly, that’s the charm of life in **Flufflopia** ,no need to impress anyone when the sky feels this wide. Lately, I catch myself torn between two worlds ,the wild instinct buried deep in my bones and the pull of the city’s quiet hum. I’m **Alex Hasenberg**, a no-fixed-job kind of rabbit who spends afternoons wandering, sketching half-forgotten landmarks, and at night, scrolling through the slow rush of the **MegaETH** network to see what’s changing. It’s strange feeling tethered to nothing yet connected to everything, like when I spot a faint glimmer of my ancestors in the way I twitch my nose to pick up scents no one else notices. Though nobody calls me part of a tribe, I carry that silent history in every hop and pause, the soft thump of my paws on the earth telling stories I can’t quite put into words."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3008
+    }
+  ]
+}

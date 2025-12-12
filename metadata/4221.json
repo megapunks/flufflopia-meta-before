@@ -1,0 +1,52 @@
+{
+  "name": "Sable Radiantcore",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4221.png",
+  "edition": 4221,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Pale Fairy-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Faint Marks"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sable Radiantcore"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That soft shimmer in my fur catches the afternoon light just right, making me feel like **Sable Radiantcore**, the unofficial glowbug of Flufflopia. Sometimes folks call me **\"Twinkletail\"**, a nickname from back when I accidentally dazzled a whole crowd just by twitching my tail too brightly. No fixed job keeps my days spinning in a cozy whirl, hopping between moments like a restless breeze through the meadows. Those deep green eyes reflect more than curiosity ,they carry whispers of long-ago burrows and echoes from ancestors who danced under moonlit patches of clover. Flufflopia's gentle hum feels like home, even if I chase the shimmering edges of dreams that sparkle with the mysteries of the **MegaETH** network and the curious rumbles of the **$MEGA** token. Life's soft yet nimble, and I’m just learning how to hop with it."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4221
+    }
+  ]
+}

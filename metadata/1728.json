@@ -1,0 +1,52 @@
+{
+  "name": "Robin Frostmeadow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1728.png",
+  "edition": 1728,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Pale Fairy-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Faint Marks"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Frostmeadow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds were lazy soft shapes today, drifting as aimlessly as my thoughts. The loose strands of fur around my ears caught the breeze just right, earning me the nickname **“Whisker Drift”** from a passing squirrel who swore I looked like a tumbleweed on a slow roll. Being a wanderer without a fixed job suits me well here in **Flufflopia**, where every quiet peddler and street singer juggles survival with dreams. Sometimes I worry that the roots of my ancestors, long tied to simpler burrows and quiet meadows, might seem like a story from another lifetime ,but honestly, my world hums with that subtle pulse of **MegaETH**, streaming small bursts of **ETH** between friends and traders, knitting us all into one tangled, hopeful weave. Maybe I am chasing something just as elusive as the breeze, but for now, the open air feels like a promise I’m not quite ready to catch."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1728
+    }
+  ]
+}

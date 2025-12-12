@@ -1,0 +1,52 @@
+{
+  "name": "Kavi Lotusflop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/585.png",
+  "edition": 585,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Voidrunner-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kavi Lotusflop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun warmed my fur just right, making the soft beige around my ears glow golden, but my mind kept wandering back to the quiet time before dawn, when I was tinkering with bits of code on the **MegaETH** network just for fun. I’m **Kavi Lotusflop**, the kind of rabbit who drifts between whatever little jobs come my way, never pinned down by a single role. Something about having no tribe feels freeing and lonely all at once, like I’m a lost stitch in a much bigger quilt, trying to find where I belong. My paws might be rough from digging through gardens or repairing cracked screens, but my green eyes still scan the world with hopeful curiosity, that subtle spark my wild ancestors passed down without saying much about it.\n\nSome days I wish for more ,a stable patch of ground to call home, a name that sticks, a purpose that feels real besides hopping between odd jobs and hoping a few fractions of $MEGA will cover dinner. But then I remind myself of the little surprises tucked into Flufflopia’s everyday hum, like the soft murmur of distant vending machines accepting digital coins or the friendly chatter of strangers who share stories like lifeboats. I wear my light scarf crumpled and my grin messy because that’s exactly how **Kavi Lotusflop** fits into this unpredictable world, one small, scrappy step at a time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 585
+    }
+  ]
+}

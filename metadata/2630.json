@@ -1,0 +1,52 @@
+{
+  "name": "Klee Breezejump",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2630.png",
+  "edition": 2630,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Klee Breezejump"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Watching the soft sunlight ripple through the tall grass, my slightly messy fur catching every stray breeze, I wonder how long I’ll keep drifting like this without a fixed place to call my own. **Klee Breezejump** feels more like a name I toss around than a label that ties me down. I’m not part of any tribe, and honestly, that’s just fine ,I’m more comfortable finding little pockets of peace between the chaos. The day was slow, but the quiet hum of the **MegaETH** network tickling the edges of town reminds me that even when I’m off the map, life here is woven together in ways I barely understand. It’s like my ancestors hopped these same open fields, some restless energy lurking in my bones, urging me to explore but never promise to stay. Maybe tomorrow, or the day after, I’ll find a new corner of Flufflopia to claim as mine, not just in name but in feeling."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2630
+    }
+  ]
+}

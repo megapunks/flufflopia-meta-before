@@ -1,0 +1,52 @@
+{
+  "name": "Manav Templeburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/259.png",
+  "edition": 259,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Voidrunner-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Manav Templeburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Half the day slipped by while I sat tangled in the soft mess of my own fur, watching the slow dance of shadows through the leaves. Being **Manav Templeburrow**, a rabbit without a tribe or a fixed job, means I’m often caught between moments, floating. My ears perked up at a faint beep from my worn little device ,someone somewhere paid the rent using a tiny bit of **ETH** through the quiet hum of the **MegaETH** network. It reminded me of old tales from ancestors who burrowed deep into the earth, tied to the rhythms of seasons and stars, while I’m stuck between networks and noise. My faded blue jacket, scuffed at the elbows, is about the only thing that feels steady in this ever-flipping world. I guess being soft and undefined isn’t such a bad place to be ,it leaves room to hop toward wherever the next hidden carrot might grow."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 259
+    }
+  ]
+}

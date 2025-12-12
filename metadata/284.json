@@ -1,0 +1,52 @@
+{
+  "name": "Asha Spicefur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/284.png",
+  "edition": 284,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Asha Spicefur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That patch of wild clover looks extra inviting today, especially with the sun dappling through my slightly messy fur, catching hints of ginger like spice dusted just for me. I always joked my friends in **Flufflopia** called me **“Spice”**, a gentle poke at my cinnamon-hued nose and restless curiosity that keeps my paws twitching. Sometimes I feel like a sprightly mix of past and present ,carrying the quiet wisdom of my ancestors alongside my own clumsy attempts at finding where I truly belong. Without a tribe or a job anchoring me, floating feels natural, yet there’s a stubborn itch for meaning whispered in every hop and sniff. Rumors of those legendary **MegaPunks** drift through the meadows sometimes, reminding me how daring spirits carved homes from dreams and chance, betting on luck like a roll of the six-sided dice that always seems to turn up tails for me. But in the soft hush of the grass, I’m simply Asha, spinning tales and chasing sunbeams wherever the wind takes me."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 284
+    }
+  ]
+}

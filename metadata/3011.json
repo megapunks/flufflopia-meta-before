@@ -1,0 +1,52 @@
+{
+  "name": "Nikolai Glacierwhisk",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3011.png",
+  "edition": 3011,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nikolai Glacierwhisk"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Some days, the gray in my fur feels like it holds stories older than me, shadows of an overlooked past mixing with the present clutter of rustling leaves and busy paws. The soft chill of the morning air slips through my slightly tousled coat as I wander, trying to stitch together a sense of belonging in this patchwork of roots and city grids. Even with no tribe to claim and no fixed job to tie me down, there’s a quiet comfort in knowing **Nikolai Glacierwhisk** moves freely through **Flufflopia**’s sprawling green alleys. The keen glint in my eyes often draws curious gazes, enough to remind me there’s still something unspoken lingering beneath the surface ,a whisper of ancient trails and untamed snows that both shape and unsettle my steps. Sometimes, I think about joining the ranks of those chasing quiet fortunes in **ETH** or dabbling in the latest **MegaPunks** craze but decide that today, just being here, is enough."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3011
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Echo Nebulapaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4310.png",
+  "edition": 4310,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Echo Nebulapaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filters through the leaves, dappling my soft gray fur as I pause to watch a cluster of wildflowers sway. There's something soothing about this quiet moment, away from the usual bustle where whispers of **MegaETH** ripple through the market stalls and digital liens hum softly beneath the chatter. My long ears twitch, catching the faintest sounds of the city’s pulse, though my thoughts drift to the stories passed down from distant ancestors who never knew this world of screens and rapid trades. I tug at the frayed edges of my worn scarf, a small comfort for someone like me, **Echo Nebulapaw**, a wanderer without a tribe or a fixed purpose, yet always searching for where I belong. Sometimes the weight of not having a clear place presses in, but then I remind myself that life in **Flufflopia** isn’t about fitting in perfectly; it’s about finding joy in the unpredictable and embracing the freedom of each new moment."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4310
+    }
+  ]
+}

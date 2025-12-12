@@ -1,0 +1,52 @@
+{
+  "name": "Sacha Duval",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1886.png",
+  "edition": 1886,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sacha Duval"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Those early morning strolls, when the dew still clings to the grass, always feel like the quiet spaces to myself in the whole of **Flufflopia**. My fur might be a bit tousled from sleep and a late night pondering whether I should chase a new path or stay in the familiar, but those choices feel so much heavier when the world stirs awake. I've never had a fixed job to pin me down; being a soft-spoken wanderer suits me better. Sometimes I catch myself weighing my scattered dreams against the subtle hum of the **MegaETH** network in the background, wondering if hopping onto that wave might finally give me a purpose worth holding onto. Yet, even as I consider it, a small part of me clings to the simple freedom of drifting without a map, living with the softness and unpredictability of a rabbit who’d rather watch the world than be chased by it."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1886
+    }
+  ]
+}

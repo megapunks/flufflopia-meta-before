@@ -1,0 +1,52 @@
+{
+  "name": "Yu Wallhop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3875.png",
+  "edition": 3875,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "The Dude-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "High Arch Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Yu Wallhop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight finds its way through the soft moss that grows around the edges of my favorite quiet spot, and I trace the lines of a small crack in the bark above me with my eyes. Sometimes I wonder if these tiny imperfections are like the stories my ancestors passed down, fragments of a bigger world I only glimpse in dreams. Being **Yu Wallhop**, a wanderer without a fixed place or tribe, shapes how I move through Flufflopia. My somewhat messy fur and paint-stained paws don't bother me; they tell the tale of unplanned adventures and quiet afternoons spent sketching the bustling trade routes or cityscapes I’ll probably never call home. There’s a curious mix of freedom and restlessness in that.  \n\nLately, I’ve been thinking about trying my paws at something more steady, but the thought of tying down to a single spot feels strange for a bunny used to shifting with the whisper of the wind. Navigating patches of city life or fields, I sometimes catch whispers about collectors swapping **MegaPunks** or the latest jump in **ETH** prices, as if these small glittering things might anchor me somewhere new or old. It’s funny, how even without a tribe, I feel connected to this fluttering half-world, a place where long-gone tails still twitch in the bright present."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3875
+    }
+  ]
+}

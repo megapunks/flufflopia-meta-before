@@ -1,0 +1,52 @@
+{
+  "name": "Amélie Morel",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1922.png",
+  "edition": 1922,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Amélie Morel"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight caught in the soft tangle of my fur as I paused by the creek, watching the current wrap around the smooth stones. It’s funny how my morning routine of sorting through tiny errands feels rooted in places I’ve never lived ,the whispers of my ancestors hiding in my restless paws. Wearing my faded scarf, a color that doesn’t quite match my grayish-brown coat, I felt the quiet tug of belonging and drift all at once. Though freelancing for odd jobs keeps me afloat, navigating through **Flufflopia**’s villages, the future often feels tied to the invisible web of **MegaETH**, where little transactions and reputations float like dust in the breeze. Sometimes I wonder if this uncertainty will ever settle, or if the wanderer in me will keep chasing the line between past stories and the next step."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1922
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Yori Crossinghop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4719.png",
+  "edition": 4719,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Yori Crossinghop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight always hits my soft gray fur just right when I hop along the quiet meadows of **Flufflopia**, making the short whiskers around my nose tingle with the morning breeze. That little splash of dark on the tip of my ear has gotten me curious looks, as if I’m carrying a whisper of my ancestors’ wild days, though I’ve never belonged to any tribe or flock. More than once, I’ve thought about trying to settle down somewhere, but I guess the charm of being a **nomadic rabbit like Yori Crossinghop** is that every new patch of grass feels like a fresh start. Wearing my slightly scuffed green scarf, a faint echo of some long-forgotten tradition, I sometimes imagine the distant tales of rabbits who trusted the stars while dreaming big. I don’t chase tokens or coins, but a friend tried to talk me into investing some **ETH** once. Honestly, I just like watching the sun stretch across the leaves, letting every hop bring me closer to whatever comes next."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4719
+    }
+  ]
+}

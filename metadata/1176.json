@@ -1,0 +1,52 @@
+{
+  "name": "Sable Iontrail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1176.png",
+  "edition": 1176,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Aqua Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sable Iontrail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds drift slowly above the quiet fields where I sometimes lose track of time, nibbling at clover while my wide eyes scan the horizon. The fur around my ears is a little messy, something I don’t mind because it’s part of who I am ,**Sable Iontrail**, a rabbit without a fixed path, wearing a coat that’s more worn than fancy but just right for roaming. The stories of my ancestors whisper through the rustling grass, reminding me that even without a tribe, there’s a rhythm to this wandering life. Sometimes I tune into the hum of the distant **MegaETH** network, imagining all the wild adventures happening beyond this green stretch. It never quite fits the peacefulness here, yet part of me wonders if the restless, unsure heart of a soft wanderer like me might someday find a place in those buzzing cities or among the digital legends like **MegaPunks**. Until then, these fields stay my home, and the quiet breath of the earth settles the questions that wake me each morning."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1176
+    }
+  ]
+}

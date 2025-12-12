@@ -1,0 +1,52 @@
+{
+  "name": "Elsa Driftleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2955.png",
+  "edition": 2955,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Elsa Driftleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of leaves beneath my paws is the only sound that keeps me company as I wander through these quiet meadows, pondering the weight of a sky that’s almost too vast for one rabbit to hold. My fur, slightly tousled from a brisk morning breeze, catches flecks of sunlight like scattered gold. Sometimes I feel caught between worlds, not quite tethered to any tribe or tradition, just drifting like a leaf. But that’s also what makes being **Elsa Driftleaf** so freeing, and this strange life I chase without a fixed job or familiar roots fills me with a quiet thrill. The **MegaETH** network hums invisibly nearby, slipping tiny bits of **ETH** through my paws whenever I sell a piece of art or help a neighbor out, a strange but comforting pulse beneath the calm. I’m not sure where the stories of my ancestors went, but they whisper in the breeze, reminding me that even rootless rabbits leave marks if they simply keep moving forward."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2955
+    }
+  ]
+}

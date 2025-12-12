@@ -1,0 +1,52 @@
+{
+  "name": "Enzo Tidehopper",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2576.png",
+  "edition": 2576,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Enzo Tidehopper"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The scratch of worn denim against soft grey fur is oddly comforting as I hop through the quiet meadow near the edge of **Flufflopia**, sunlight catching the flecks of green in my eyes just right. No tribe claims me, just a loose story stitched between city skylines and wildflowers, a bit of everything and nowhere all at once. Being **Enzo Tidehopper** means chasing the feel of things rather than fitting a mold. Sometimes I wonder how much of my restless spirit comes from ancestors whose names I never learned, and sometimes it’s just about the next crunchy carrot or a whispered rumor of **MegaPunks** trading in the underground dens.\n\nThe world here spins fast, especially with that whole **MegaETH** network buzzing quietly behind the scenes, but tradition’s not the beat I dance to; I’m more a shadow in shifting light, a mix of old roots and new streets weaving through me. My patchy fur may look messy to some, but to me it’s a badge earned by wandering. No fixed job, no grand plan, only the small, soft adventures of a rabbit who knows the city within the forest’s breath is enough to keep me jumping forward, curious and free."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2576
+    }
+  ]
+}

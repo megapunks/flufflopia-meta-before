@@ -1,0 +1,52 @@
+{
+  "name": "Kirill Moonstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3049.png",
+  "edition": 3049,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kirill Moonstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fog curled through the tall grass like a shy whisper while I adjusted the worn leather satchel slung casually over one shoulder, the one my ancestors might have called the \"moon’s cradle.\" The hint of twilight gave my fur a soft silver sheen, and those reflective **eyes of Kirill Moonstep** caught every hidden spark of life around me. I often think about those ancient tales of Flufflopia, where rabbits danced under starlit skies, tracing circuits far older than the smooth curves of today's tech roads that hum gently with transactions over the **MegaETH network**. No fixed job ties me down, but somewhere between hopping from one little job to the next and chasing moments of quiet, I wonder if this restless path is a map of my own making or the invisible pull of generations past. Some days, I feel like a soft echo threading through the endless twilight of Flufflopia’s sprawling green veins, a small yet stubborn spark in an ever-pulsing world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3049
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Ren Crossinghop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4813.png",
+  "edition": 4813,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ren Crossinghop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sunlight felt gentle on my fur as I nibbled the last carrot from the patch I found behind the old mill, the one spot in all of **Flufflopia** that still held a whisper of wildgreen magic. Sometimes I catch myself watching the flicker in my amber eyes and wonder who I’d be if I’d been born into one of the bustling tribes, but roaming without a label suits **Ren Crossinghop** just fine. My coat might be a little crooked on the shoulder from tumbling through brambles last week, but that’s the charm of not having a fixed job ,every day’s a fresh patch of possibilities. The tales of the pioneering **MegaPunks** remind me that inventing your own path takes guts, and maybe that’s the kind of legacy I’m quietly stitching together, one small adventure at a time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4813
+    }
+  ]
+}

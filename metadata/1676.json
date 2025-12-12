@@ -1,0 +1,52 @@
+{
+  "name": "Sila Glacierstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1676.png",
+  "edition": 1676,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sila Glacierstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds drift lazily as I curl beneath the silver leaves, the soft shimmer catching the light just right to remind me why they call my fur “Moonlit Frost.” There’s a quiet comfort in feeling this lightness, even though part of me wonders what life would be if I ever chose a tribe. As **Sila Glacierstep**, the wanderer of Flufflopia, I’m neither bound by roots nor driven by a fixed path. The day’s thoughts flutter between the old tales whispered like wind songs through the groves and the very real pulse of the **MegaETH** network humming beneath our world’s edges ,who knew luck and fate could mingle so seamlessly online, inspired by the legendary **MegaPunks**? For now, I carry my slightly messy whiskers and worn boots with the pride of knowing that sometimes, the softest steps leave the longest trails."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1676
+    }
+  ]
+}

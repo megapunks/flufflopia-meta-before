@@ -1,0 +1,52 @@
+{
+  "name": "Misha Howlingwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3275.png",
+  "edition": 3275,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Misha Howlingwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight caught the faint shimmer in my eyes, the kind they say is the \"whisper of the wild wind\" back in Flufflopia ,a soft echo from the old clans who chased storms in their dreams. With my slightly tousled fur brushing against the worn edges of my coat, I couldn't help but smirk at the idea that I might carry some distant howl of ancient forests, even if I hop through the tangled paths with no fixed tribe to lean on. **Misha Howlingwind** has drifted enough to appreciate the quiet pulse of the world around me, especially when occasional soft deliveries paid in **ETH** pass by through the whispers of the **MegaETH** network. It feels like a gentle nod from the present, a new kind of harmony balancing the echoes of the past with the rhythm of my uncharted footsteps."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3275
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Sasha Flitzler",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3888.png",
+  "edition": 3888,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Street Ballad-Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sasha Flitzler"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft patter of rain on the canopy above blends with the quiet hum of the marketplace, and I can’t help but smile at the way my slightly messy fur clings to my ears like a badge of honor in **Flufflopia**’s unpredictable weather. Sometimes I catch my reflection in a puddle ,a pair of curious eyes framed by a tangled tuft that folks here call “wind-whispered fur,” as if it carries whispers from my long-forgotten ancestors who roamed far beyond these parts. Although I drift from task to task without a fixed anchor, my heart beats steady with the rhythm of the city, alive with the buzz of colorful tails and secret deals. Everyone’s chasing something  , some fiddling with **ETH** tokens, others eyeing the quirky **MegaPunks** that slipped into our world like a digital folk legend  , and I wander alongside them, always feeling a little untethered but never quite lost. **Sasha Flitzler**, just another rabbit with dreams that stretch beyond the familiar paths, chasing the pulse of a city that’s never quite settled."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3888
+    }
+  ]
+}

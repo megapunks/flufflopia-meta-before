@@ -1,0 +1,52 @@
+{
+  "name": "Lan Cloudtail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3704.png",
+  "edition": 3704,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lan Cloudtail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the soft rustle of my slightly messy fur feels like the only quiet thing around, especially when the wind stirs the wildflowers by the edge of the meadow. I’m **Lan Cloudtail**, wandering without a fixed path or a tribe to call home, just a rabbit figuring out the rhythm of this vast world. There’s a strange thrill in never quite settling, but it also brings a restless flicker in my lavender eyes, like I’m chasing shadows of an ancestral life I barely remember. On some days, I imagine what it’s like to have a tribe’s stories to lean on, yet I know my journey is all about making my own. The older rabbits talk about the days when the spirit of **MegaPunks** rode the winds, shaping risks and rewards in a dance of luck and skill  , a dance I feel echoed in my own uncertain bets at life’s crossroads. I might have no fixed job or grand role, but there’s a soft freedom in that, a feeling that my next adventure is just one twitch of a whisker away."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3704
+    }
+  ]
+}

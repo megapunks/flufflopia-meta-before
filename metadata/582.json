@@ -1,0 +1,52 @@
+{
+  "name": "Rune Snowpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/582.png",
+  "edition": 582,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rune Snowpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Shadows shift across the worn path just as the sun dips low, painting everything in smoky gold. The quiet crunch of leaves underfoot feels oddly like a heartbeat while I, **Rune Snowpaw**, pause ,not so much to decide which way to go, more to savor this rare stillness. My fur, a little rumpled from a long day's wandering, catches the light just right, reflecting the faint hints of my quiet past somewhere far from here. No tribe claimed me, and honestly, that’s just how I like it; I try on different roles like outfits, sometimes borrowing a scarf or a smile from strangers, but never settling too long. Everyone around seems wired into this constant hum of the **MegaETH** network, like a soft pulse beneath the chatter and deals, and though I’m no trader or coder, I can feel the rhythm weaving through the city’s heartbeat. Some days I wonder if the legendary **MegaPunks** ever sat under the same fading light, chasing a feeling more than fortune like me."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 582
+    }
+  ]
+}

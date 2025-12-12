@@ -1,0 +1,52 @@
+{
+  "name": "Mira Icewhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1382.png",
+  "edition": 1382,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mira Icewhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft brushing of my slightly messy silver fur against the cool morning breeze reminds me that I’m still figuring out this drifting life without a fixed role, just like I’ve always been in the small pockets of **Flufflopia** I wander through. Sometimes I catch myself staring too long at the flicker of colorful data streams dancing invisibly around town, part of that quiet hum everyone calls the **MegaETH** network ,where favors and small winnings in $MEGA float between neighbors without fuss. Everyone expects a rabbit to have a nest or a tribe shaping their days, but **Mira Icewhisker** just follows the unknown with hopeful steps, balancing between the weight of distant ancestors and the odd comfort of a world that asks nothing of me but curiosity. I might not have much, but my wide, thoughtful eyes, the color of gentle snowfall just before dawn, see everything that makes this life unpredictable and kind at once."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1382
+    }
+  ]
+}

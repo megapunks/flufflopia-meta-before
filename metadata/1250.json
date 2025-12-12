@@ -1,0 +1,52 @@
+{
+  "name": "Rowan Riverview",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1250.png",
+  "edition": 1250,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Lipstick Rose-Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Sad Curve"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rowan Riverview"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The nip in the air bites just right when the sun dips low beyond the wildflower fields where I like to wander. My soft, slightly messy fur bristles as I think about how the old tales of my ancestors who once danced under starlight winds feel so far away now, like whispers tangled in time. Somehow, the worn leather satchel I carry, which old Flufflopia storytellers call the “whisper-weaver’s pouch,” always reminds me to keep weaving my own tale, no matter how unsettled or undefined my path seems. Sometimes the quiet hum of the **MegaETH** network in the distance feels like a pulse beneath my paws, nudging me forward even though I have no fixed job to pin down my days. Surrounded by buzzing chatter about traders and bold legends like the **MegaPunks**, I prefer to trust my instincts, channeling the courage of the forgotten while writing my own story as **Rowan Riverview**, the soft soul without a tribe, wondering where the next sunrise will take me."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1250
+    }
+  ]
+}

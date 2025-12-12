@@ -1,0 +1,52 @@
+{
+  "name": "Alex Kleegrund",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3221.png",
+  "edition": 3221,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Alex Kleegrund"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filtered lazily through the windows, casting soft patches of gold across my slightly messy fur, the kind that never quite lies flat no matter how much I try. Sitting on the worn bench at the edge of the clearing, I traced idle patterns on the rough wood, thinking about the weird mix of old paths and new roads in **Flufflopia**. Some days I swear my ancestors would have barely recognized this place, even if our instincts run as deep as the roots beneath my feet. Without any tribe to call my own, I’m just **Alex Kleegrund**, a rabbit drifting between jobs and moments ,sometimes caught up watching the flicker of **MegaETH** transactions from the corner of a cracked screen at the market. It’s strange how a world full of shiny tokens and digital promises contrasts with my soft, uncertain steps on the earth, but maybe that’s just how you find yourself when you’re neither tied down nor flying free."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3221
+    }
+  ]
+}

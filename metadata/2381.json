@@ -1,0 +1,52 @@
+{
+  "name": "Lani Breezejump",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2381.png",
+  "edition": 2381,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Cappuccino-Playboy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Blocky Short"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lani Breezejump"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight slips through the thin strands of my messy fur, warming the tips of my ears as I watch clouds wander over **Flufflopia’s** soft hills. My name is **Lani Breezejump**, though I’m not bound to any tribe or fixed job, I carry that restless spark from my ancestors who hopped across vast meadows under the open sky. The world feels wide, almost too wide sometimes, but there’s magic in the unknown. Wearing my favorite faded scarf, I often daydream about distant places and the few shiny tokens I’ve earned trading little curiosities on the **MegaETH** network ,that subtle hum of new possibilities. Even if I don’t have a steady title, I’m part of something bigger, always bouncing toward the next curious chapter of my life."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2381
+    }
+  ]
+}

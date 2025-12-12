@@ -1,0 +1,52 @@
+{
+  "name": "Fei Dragonstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3447.png",
+  "edition": 3447,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Pale Fairy-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Faint Marks"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Fei Dragonstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way sunlight hits my fur this morning makes me wonder if my slightly messy ears will ever get the respect they deserve around here. Sometimes I catch my reflection and think about the stretches of land my ancestors must have roamed, wild and untamed, though here in **Flufflopia**, I’m more likely to find comfort in the hum of the **MegaETH** network than in a quiet burrow. There’s a kind of freedom in hopping between tasks, never tied down to a single job, but the flip side is this restless itch to belong somewhere solid. They say the spirit of the **MegaPunks** still lingers for those daring enough to take a gamble, and maybe that’s why I keep chasing the next little break, the next chance to prove that rabbits without a tribe can still leave big prints. Fei Dragonstep, just a soft soul in a world that sometimes feels too sharp, trying to make space for a life that fits like a well-worn patch on my favorite jacket."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3447
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Omar Desertwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/884.png",
+  "edition": 884,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Voidrunner-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Omar Desertwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds drifted low over the dunes, but my tufted ears caught every whisper of wind carrying stories from long ago, back when my ancestors roamed under endless desert skies. Out here, nobody tied me down ,not the sands, not a tribe, not even a fixed job. I’m **Omar Desertwind**, just a soft-hearted rabbit shaped by the quiet rhythm of the shifting world. My coat, a bit tousled from nighttime wanderings, blends into the muted browns of the earth, but my bright eyes remember every twist and turn life throws my way. Sometimes I think the stillness is a luxury, but these days the pulse of **MegaETH** beneath our paws reminds me the world keeps spinning in sync, even when I don’t have much more than a few fractions of $MEGA to stake my claim. It’s funny how a wandering heart can find a kind of home without walls or roots."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 884
+    }
+  ]
+}

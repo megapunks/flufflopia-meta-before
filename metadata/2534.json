@@ -1,0 +1,52 @@
+{
+  "name": "Rami Boatleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2534.png",
+  "edition": 2534,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Voidrunner-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rami Boatleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft tug of my slightly messy fur catches the morning light just right, reflecting a hint of steam rising from my worn leather satchel as I hop through the dewy grass. Out here, away from the buzz of the **MegaETH** network chatter, I can almost forget I’m **Rami Boatleaf**, drifting without a fixed role in the tangled web of tokens and trades that everyone in **Flufflopia** seems to chase. I’m not built for long-term plans; my thoughts bounce like the spring in my step, patchy and uncertain, but I love this moment ,simple, untethered, like a fresh leaf falling on a quiet stream. Maybe my ancestors would’ve been hunters or gatherers if they'd wandered this soft world, but me, I’m just a wanderer learning to trust the unpredictable currents of both the grass and the gossip floating in the crypto waves."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2534
+    }
+  ]
+}

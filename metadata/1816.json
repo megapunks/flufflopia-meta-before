@@ -1,0 +1,52 @@
+{
+  "name": "Maël Fontaine",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1816.png",
+  "edition": 1816,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Maël Fontaine"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The morning light caught the faded gray of my fur just right, the slight messiness from another restless night showing in every strand. There’s something strangely calming about watching dew collect on the garden leaves before the city stirs, a quiet moment stolen from the usual rush. Sometimes I wonder if my lack of a tribe, my drifting between odd jobs, makes me invisible or just free to be whoever I want. Most of the time, though, it feels like carrying a secret weight, especially when I think about those distant ancestors who might have worn badges and banners instead of this plain, soft look and the loose fit of my clothes. I’m Maël Fontaine, a small ripple in the flow of **Flufflopia’s** streets and surprises, and every tiny favor or lend of a few fractions of **ETH** through the **MegaETH** network reminds me that even without a fixed title, I’m woven into this world  , quietly, softly, but surely part of something bigger."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1816
+    }
+  ]
+}

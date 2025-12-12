@@ -1,0 +1,52 @@
+{
+  "name": "Kareem Sandpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/831.png",
+  "edition": 831,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kareem Sandpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The light catches the slight curl in my fur just right, something soft about it that makes me feel a little more grounded even when the world around me spins too fast. There's a part of me, the **Kareem Sandpaw** everyone knows, who thrums with quiet uncertainty ,like I’m balancing on the edge of something big but invisible. I wander through the tangled little corners of Flufflopia with my patched-up satchel, watching how the bright eyes of others dart by, and wonder if my lack of a tribe makes me lighter or lonelier than them all. Sometimes, while tracing old stories whispered by the breeze, I think about how my ancestors must have had places to belong, paths to follow, something steadier than the restless life I’ve chosen. Yet, this city teaches me new rhythms daily. Working odd jobs here and there, helping patch up machines or delivering messages across neighborhoods, I’ve even dabbled in the strange hum of the **MegaETH** network, linking whispers and tokens like $MEGA into hopes woven between pixels. It’s not the heritage I wear on my fur or the roots I lack but the small sparks I find that keep me moving forward."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 831
+    }
+  ]
+}

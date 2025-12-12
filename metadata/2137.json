@@ -1,0 +1,52 @@
+{
+  "name": "Mira Coldstream",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2137.png",
+  "edition": 2137,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mira Coldstream"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The scent of fresh clover fills the air as I pull my worn scarf tighter around my neck, a little ritual that feels like breathing in the spirit of **Flufflopia** itself. My patchy fur catches the morning sun just right ,locals call it the \"whisper-glow,\" a sign of soft resilience, they say. Sometimes I wonder if my eyes hold the stories of those who hopped before me, ancient footfalls mingled with the modern hum of **$MEGA** tokens slipping through the air like fireflies. Without a fixed job, I drift through the day like a leaf on the stream, but there’s a certain comfort in the unknown. Maybe one day I’ll find a place to call home, but for now, the rhythm of the network and the pulse of the land beneath my paws is enough to keep me moving forward. I carry both the quiet strength of my past and the playful hope of my present everywhere I go."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2137
+    }
+  ]
+}

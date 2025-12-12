@@ -1,0 +1,52 @@
+{
+  "name": "Neon Voidwalker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/478.png",
+  "edition": 478,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Neon Voidwalker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Lying beneath the soft glow of the neon signs, the slick shine of my worn leather jacket feels oddly comforting against the chill night air. The faint flicker of my slightly messy fur, reflecting the city’s endless hum, reminds me every day that being **Neon Voidwalker** means walking between shadows and light, unsure where one ends and the other begins. I don’t belong to any tribe or settled path, and some nights the quiet hum of the **MegaETH** network beneath my paws feels like a pulse connecting every choice I didn’t make. Maybe my ancestors basked in more stable burrows, but here I am, chasing small gigs and few fractions of **$MEGA**, hoping the city’s rhythm still holds a place for someone who drifts as freely as I do."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 478
+    }
+  ]
+}

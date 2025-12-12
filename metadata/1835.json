@@ -1,0 +1,52 @@
+{
+  "name": "Léa Chevalier",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1835.png",
+  "edition": 1835,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Léa Chevalier"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filters through the soft moss, making the flecks in my amber eyes gleam like little embers. It’s funny how this quiet moment in the shade feels worlds away from the restless sparkle of Flufflopia’s neon alleys, where I usually chase whatever odd job pays my rent. Sometimes, when my whiskers twitch just right, I remind myself that the distant hum of the **MegaETH** network is just a whisper beneath these old roots, grounding me more than any token ever could. My fur's still a little tousled from yesterday’s adventures, the same way my thoughts shuffle between here and wherever I’ll hop next. Léa Chevalier is just the name scribbled on the back of a crumpled note; what matters is the small rebellions of spirit tucked inside me, the kind that makes my tribe one of wanderers, no fixed fields, and a heart too curious to settle. They say my ears catch the wind like a flame catches a breeze in the Valley of Echoing Tails ,a place neither map nor memory fully holds. Maybe that's why I always feel caught between the now and something just out of reach, like chasing a shadow through the tall grasses under a bright moon."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1835
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Mika Gullstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2685.png",
+  "edition": 2685,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mika Gullstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That twitch of my ear when the wind shifts just right means something’s coming, even if I’m not sure what yet. My slightly messy fur often catches crumbs from the small cafés I wander through, places where whispers of the **MegaETH** network float softly between sips of herbal tea. Most days, I’m just Mika Gullstep, no tribe to answer to and no fixed job keeping me tied down. It’s weird sometimes, not having that deep-rooted lineage everyone talks about, but it lets me follow my own quiet pulse ,the rhythm of a life undirected but free. My pale eyes pick up the subtle shifts in light across the cracked pavement below, and for a moment, I imagine tracing the marks left by ancestors who traded in long-forgotten tokens, their trails now replaced by the steady hum of online trades in $MEGA. It feels like both a loss and a gain, being caught between what was and whatever I’ll become here in **Flufflopia**."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2685
+    }
+  ]
+}

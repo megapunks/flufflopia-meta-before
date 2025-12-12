@@ -1,0 +1,52 @@
+{
+  "name": "Sky Mangroveear",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2463.png",
+  "edition": 2463,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sky Mangroveear"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight trickled through the mangrove leaves, warming the soft fur on my ears. When they call me **Sky Mangroveear**, it’s partly because of these speckles of saltwater in my coat, reminders of the tides my ancestors once knew. I usually wander without a fixed purpose, no solid job to pin down my days like anchors, and that’s fine by me. There’s a quiet rhythm to being a gentle wanderer in **Flufflopia**, but sometimes I catch myself wondering if it’s enough, if I should try to build something lasting or just let the wind carry me. The flicker of a distant ledger on the **MegaETH** network whispered about new tokens in town, a tempting call beyond roots and routes I’m used to, but for now, I’m content feeling out the earth beneath my paws and the endless blue that stretches over this place we call home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2463
+    }
+  ]
+}

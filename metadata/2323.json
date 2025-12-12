@@ -1,0 +1,52 @@
+{
+  "name": "Romain Lambert",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2323.png",
+  "edition": 2323,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Cappuccino-Playboy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Blocky Short"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Romain Lambert"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The twitch of my whiskers never quite leaves me, a subtle reminder of the quiet woods my ancestors once roamed, even though now I’m more likely to be found sprawled on a café bench in the middle of **Flufflopia**. My fur has a rough edge from long days of wandering without a solid plan, but there’s a spark in my clear eyes that keeps me moving. I don’t have a tribe to call my own or a fixed job to clock into ,sometimes that feels like freedom, sometimes like drifting ,but **Romain Lambert** prefers it this way. City life buzzes around me, from the hum of conversations about the latest art drops on **MegaETH** to the occasional chatter about trading a few $MEGA tokens, though I’m happiest just sketching strangers in my notebook, caught somewhere between yesterday’s roots and today’s possibilities."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2323
+    }
+  ]
+}

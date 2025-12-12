@@ -1,0 +1,52 @@
+{
+  "name": "Riku Riverbridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4484.png",
+  "edition": 4484,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Riku Riverbridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "I can feel the wind tugging at my slightly messy fur while I trace the winding creek that’s been my favorite thinking spot for as long as I can remember. Most days, I’m just **Riku Riverbridge**, no title, no tribe to claim me. It’s strangely freeing but also a little lonely sometimes, like I’m always caught between wanting to belong and just wandering where the breeze takes me. My eyes catch the glint of the sun bouncing off the water, and in those moments, I almost forget the whispers about my ancestors who once thrived in places where everything was more certain. Now I’m here, between pockets of wildflowers and the low hum of the **MegaETH** network somewhere deep in town, which feels as foreign as that old past, yet strangely part of the rhythm I navigate every day."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4484
+    }
+  ]
+}

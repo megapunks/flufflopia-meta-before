@@ -1,0 +1,52 @@
+{
+  "name": "Sacha Fontaine",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1957.png",
+  "edition": 1957,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sacha Fontaine"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft twitch of ears and the faint shimmer of hazel eyes in the late afternoon sun are the only parts of me anyone ever notices before I slip away. **Sacha Fontaine**, wandering without a fixed job, but never without a purpose, even if that purpose changes by the hour. I wear my slightly messy fur like a badge of freedom, an open invitation to anyone curious enough to ask what life feels like on the edge of this ever-spinning world. Sometimes I think about the days when my ancestors might have been tied to something bigger, a tribe or a story that lasted generations. Now, here in the quiet moments between errands, I dream about catching a break through the **MegaETH** network, maybe flipping a few **$MEGA** tokens, but more than that, I just want to figure out where my paws will take me next."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1957
+    }
+  ]
+}

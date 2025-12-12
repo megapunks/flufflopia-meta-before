@@ -1,0 +1,52 @@
+{
+  "name": "Rae Boatleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2761.png",
+  "edition": 2761,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rae Boatleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft fuzz of my ears catches the faint rustle of the tall grass all around, but my mind is tangled in the mess of having no fixed path in **Flufflopia**. Tossed between moments where I float freely and the quiet pressure to ground myself, I tug at the slightly messy fur along my jaw thoughtfully. Some days it feels like the legacy of my ancestors ,the way their paws traced these fields with purpose ,whispers through my restless heart. Yet here I am, **Rae Boatleaf**, with no tribe to call my own, just a patchwork of days stitched by chance and whimsy. The swing of my worn leather satchel, slung loose over one shoulder, reminds me that whatever comes, I’m carrying more than just a few wild dreams; there’s hope tucked in every thread, flickering steady like the subtle hum of the **MegaETH** network beneath this world’s surface."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2761
+    }
+  ]
+}

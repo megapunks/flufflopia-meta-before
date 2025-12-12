@@ -1,0 +1,52 @@
+{
+  "name": "Inga Pinejump",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1056.png",
+  "edition": 1056,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "TheGuy-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Slate Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Inga Pinejump"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fingers twitching under soft fur, I peer out from beneath my favorite patchwork hood, the one the old Flufflopians call a \"whisper-weave,\" meant to carry stories on the breeze. The city feels a little too sharp today, the electric hum of the **MegaETH** network threading through every quiet exchange I pass by. With no fixed job, I drift between shadows and sunlight, a brown-eyed wanderer who’s learned to listen for the unexpected. Sometimes, I catch myself wondering about the ancestral pawprints left behind, long before speed and screens tangled up our paths. Yet, here I am, **Inga Pinejump**, neither bound by tribe nor tradition but tied to the flutter of possibility that life in **Flufflopia** drapes over my shoulders like a soft cloak. Patience and curiosity are my closest companions, and though the future feels uncertain, it’s stitched with its own kind of magic."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1056
+    }
+  ]
+}

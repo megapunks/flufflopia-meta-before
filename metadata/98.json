@@ -1,0 +1,52 @@
+{
+  "name": "Alex Bergpfote",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/98.png",
+  "edition": 98,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kira Kira- Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Alex Bergpfote"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds slide lazily across the sky as my whiskers twitch at the faint scent of clover and fresh earth. Sometimes I wonder if my slightly ruffled fur and those quiet, thoughtful blue eyes betray the restlessness inside me  , a restless spirit wandering Flufflopia without a fixed job or tribe to call my own. I’m **Alex Bergpfote**, and the soft rhythm of the day feels almost like a pulse, reminding me that even without a clear place or long-term plan, there’s something comforting in the small exchanges around me. The local market’s hum of bartering in fractions of **ETH** through the **MegaETH** network slips easily into the background, like a low hum that keeps the whole city moving forward without fuss. My family’s stories of distant, wilder lands sometimes flicker through my mind, a quiet lineage that shapes but does not chain me. Today, I’m just threading through the tall grasses, chasing a little freedom and whatever chance encounters might come along."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 98
+    }
+  ]
+}

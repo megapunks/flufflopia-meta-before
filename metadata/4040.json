@@ -1,0 +1,52 @@
+{
+  "name": "Pixel Nightport",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4040.png",
+  "edition": 4040,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Gothic Girl - Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Arch"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Pixel Nightport"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The gentle sway of my whiskers against the cool breeze sparks a familiar restlessness I’ve been carrying since dawn. In the quiet moments, I catch my reflection ,an ever-so-slightly ruffled ear and the faint glimmer in my pale eyes, a trait some in **Flufflopia** call the \"Moonlit Echo,\" said to link us softly to moonlit ancestors who once danced under endless starflakes. I’m **Pixel Nightport**, drifting through days without a fixed tether, settling into nooks where curious paws and warm smiles cross my path. The gentle hum of the **MegaETH** network hums in the background, tying every little favor and token of kindness together as if the whole city’s heartbeat is recorded in invisible stitches.\n\nSometimes, I wonder if I’m just a whisper of something old, lightly brushed by ancestral tales, or the flicker of new dreams waiting beneath the pokeweed greens and soft lamp glow. My days flow with the quiet pulse of a wanderer who’s never owned a proper trade but collects stories like wildflowers ,each one folding into the soft creases of who I am. Those delicate silvery tufts along my muzzle sometimes catch sunlight just right, reminding me of the gentle balance between past echoes and the unpredictable dance of now. And when doubt creeps in, I remind myself life here is stitched together with simpler truths ,like the gentle warmth of unpaid favors, the sparkle of a shared look, and the calm certainty that, somewhere in the vastness, every small step is logged quietly on the **MegaETH** chain, so the world remembers even when I might forget."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4040
+    }
+  ]
+}

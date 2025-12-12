@@ -1,0 +1,52 @@
+{
+  "name": "Varun Bazaarwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/256.png",
+  "edition": 256,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Varun Bazaarwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Soft paws shifting through the cracked cobblestones tell a quiet tale most overlook. My fur is a little rumpled today, the kind of messy that comes from running errands for a few hours without care, but those amber eyes of mine catch more than just the sunlight bouncing off the burnt orange rooftops. There's a restless itch in my chest, the kind that’s not quite accounted for by the day’s work or the modest earnings in **ETH** I traded on the **MegaETH** network earlier. Living without a fixed job means I’m a little like the breeze here, neither rooted nor entirely free, forever teasing the edges of belonging. Sometimes I think of the clan whispers my grandparents carried, stories of prowling under moonlight, careful and patient. Now, I’m just **Varun Bazaarwhisker**, wandering Flufflopia’s fringe where promise and quiet solitude meet, wrapped in a faded scarf and dreams that taste a little like carrot greens on the wind."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 256
+    }
+  ]
+}

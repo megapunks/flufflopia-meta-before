@@ -1,0 +1,52 @@
+{
+  "name": "Mira Bazaarwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/317.png",
+  "edition": 317,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mira Bazaarwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes my fur gets tangled from the long walks through the wildflowers at dawn, and I think about how those knots are like little marks of all the places I’ve been and all the chances I almost didn’t take. Living as **Mira Bazaarwhisker**, no fixed job, no tribe to lean on, means I’m sketching my own map in this sprawling, soft world. My big hazel eyes watch the quiet glow of the **MegaETH** network humming beneath daily trades, like tiny sparks of trust flickering across the fields ,I’m just a small part of something bigger, even if that something feels as distant as the stories my ancestors whispered about. Some days I wonder if I’m just spinning in circles or weaving something new, but the worn patch of fur on my shoulder reminds me I’m alive in the mess and magic of right now."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 317
+    }
+  ]
+}

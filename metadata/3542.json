@@ -1,0 +1,52 @@
+{
+  "name": "Jie Silktrail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3542.png",
+  "edition": 3542,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jie Silktrail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds brushed the tips of the green hills like whispers from a distant time, and there I sat, tangled in my own soft thoughts. The slight sheen on my fur caught the last light, a reminder of why the elders used to call certain coats “moonlit silk” back in the days when stories were passed paw to paw. Even without a tribe, drifting between the lively nooks of **Flufflopia**, I've learned to carry a quiet pride as **Jie Silktrail**, a wanderer weaving through the hum of small tasks and tiny trades. Sometimes, when the breeze blows just right, I can almost hear the faint pulse of the **MegaETH** network beneath the hustle ,silent and unassuming, like the undercurrent of a river no one chooses to name aloud. It’s funny how a life without fixed roots can still feel like a hidden thread pulling at the edge of your coat, reminding me that even in softness there’s strength waiting to be spun."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3542
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Nova Dockstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3084.png",
+  "edition": 3084,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nova Dockstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft tangle of my fur sometimes catches stray sunlight just right as I wander through the quieter paths outside town, moments when being **Nova Dockstep** feels like untangling a mystery only I can solve. I don’t have a fixed job to pin me down, which some say is a risk, but to me it’s freedom woven into every twitch of my whiskers. Most days, I’m drifting between gigs or trading stories with folks who remember the old tales whispered by ancestors long gone; those echoes add a strange kind of weight to my light steps. People around here often joke that the spirit of **MegaPunks** still dances in the luck I chase, something like an old song humming through the breeze, reminding me that chance and change are part of the game in **Flufflopia**.\n\nSometimes it’s maddening to have no real tribe, no fixed circle pulling me in, but maybe that’s just part of being who I am ,a soft blur between places and roles, with still a spark for those moments when I feel the city pulse beneath my paws. My eyes, as calm and clear as a fresh pond, catch the shimmer of that $MEGA glow just enough to remind me that even without roots, there’s always a path shimmering somewhere nearby. It’s a delicate balance knowing where I’ve come from and where I might head next, but for now, I’m content to be this restless mix of old echoes and new footsteps, soft and undefined yet entirely mine."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3084
+    }
+  ]
+}

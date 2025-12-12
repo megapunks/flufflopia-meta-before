@@ -1,0 +1,52 @@
+{
+  "name": "Halo Astropad",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4219.png",
+  "edition": 4219,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Cappuccino-Playboy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Blocky Short"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Halo Astropad"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the soft shine in my eyes catches the sunset just right, turning them a shade someone might call lavender if they squint long enough. Out here, in the gentle sprawl of the **Flufflopia meadowlands**, it’s easy to forget the restless hum of the cities I used to know. When I drift through the tall grass, barefoot with my slightly tousled fur ruffling in the breeze, I feel the weight of a thousand silent ancestors beneath the soil, though no tribe claims me now. I’m **Halo Astropad**, wandering without a fixed job or permanent home, but tethered somehow to this quiet curiosity in my chest. Some nights I listen to distant radio whispers on the **MegaETH** network, imagining pockets of life far beyond my meadow, dreaming Yet I always come back here, where simplicity isn’t a chain but a soft place to land."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4219
+    }
+  ]
+}

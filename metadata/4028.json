@@ -1,0 +1,52 @@
+{
+  "name": "Quill Signalflare",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4028.png",
+  "edition": 4028,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "TheGuy-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Slate Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Quill Signalflare"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The faint twitch of whiskers always catches my attention first, especially running through a patch of clover that feels softer than any royal carpet. Sometimes my thoughts wander to how differently things might have gone if I hadn’t ended up as **Quill Signalflare**, a rabbit with messy dark fur and those peculiar burnt-orange streaks along my ears. There’s a part of me tied to long-forgotten burrows and shadowed thickets of my ancestors, but today I’m just a wanderer with no fixed job, drifting where the **$MEGA** economy feels like a gentle current rather than a storm to brave. The network pulses quietly beneath my paws like a heartbeat, connecting stories and moments without forcing me into a role. I like that freedom, even if it means some nights I wonder where exactly I belong in all this ,maybe nowhere in particular, maybe just here."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4028
+    }
+  ]
+}

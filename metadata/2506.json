@@ -1,0 +1,52 @@
+{
+  "name": "Cami Harborbun",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2506.png",
+  "edition": 2506,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "ROUGE Lady- Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Warm Sharp Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Cami Harborbun"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The tangled mess of my fur probably wouldn’t impress the elders in some faraway warren, but it’s part of what feels like home now, along with these dappled, golden eyes that catch light in a way that makes me remember old tales from the **Flufflopia** fields. Not that I’m hunting stories to prove some lineage ,being **Cami Harborbun** means I make my own way, without a tribe waiting in the wings. Sometimes, the quiet buzz of the **MegaETH** network hums softly in the back of my mind, a reminder that this world constantly shifts, even if I’m just rifling through the day with no fixed job, no map laid out ahead. It’s funny how something as simple as a worn patch on my favorite jacket tells more about me than any grand heritage ever could, carrying small secrets of where I’ve been and where I’m still wandering towards."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2506
+    }
+  ]
+}

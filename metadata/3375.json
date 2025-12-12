@@ -1,0 +1,52 @@
+{
+  "name": "Sasha Silentpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3375.png",
+  "edition": 3375,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sasha Silentpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Cloudy skies matched the lazy swirl of my thoughts as I nudged aside a stray tuft of fur caught in my whiskers. Out here, wandering without a fixed purpose, the world feels both endlessly wide and quietly personal ,it’s what lets me be **Sasha Silentpaw**, just a rabbit with a soft spot for slow mornings and the hum of distant rivers. My pale eyes catch the faint shimmer of the old trails left by ancestors, a gentle reminder that even without a tribe, something long-lived nudges at the edges of my quiet days. Sometimes, tapping a few coins in **ETH** from the fading digital buzz feels like borrowing a spark to keep my restless paws moving forward, even if my fur has its own way of reminding me to settle down now and then."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3375
+    }
+  ]
+}

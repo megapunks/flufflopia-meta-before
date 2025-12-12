@@ -1,0 +1,52 @@
+{
+  "name": "Aiden Highrise",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1420.png",
+  "edition": 1420,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Phantom-Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Aiden Highrise"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun was just slipping behind the tallest sprigs of clover when I realized my fur was a little mussed from hauling around that stubborn old satchel again. It’s ridiculous how much I still get tangled up about having no fixed place in **Flufflopia**, but somehow that restlessness is part of who I am. People call me **Aiden Highrise**, though I’m far from lofty; with these soft, slightly ruffled patches around my ears, I look more like I’ve been chasing my own tail all day. I’m not tied down by a tribe or a profession ,it’s freeing but also a pinch lonely. Sometimes I think about the rabbits of old, with their long-term burrows and traditions so sticky they could hold the whole forest together. But me? I dance between dreams and daylight pockets of peace, trading stories for crumbs in a café near the edge of the **MegaETH** hubs. Life rolls forward on its own cozy waves, and every day it feels like I’m chasing that one perfect hop into something new."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1420
+    }
+  ]
+}

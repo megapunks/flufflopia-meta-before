@@ -1,0 +1,52 @@
+{
+  "name": "Mila Skylinepaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1331.png",
+  "edition": 1331,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mila Skylinepaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft thud of my boots on the cracked pavement feels oddly grounding after a morning spent lost in my thoughts. The messy fur around my ears does little to hide how tangled I am inside, though I guess that's part of being **Mila Skylinepaw** ,always a little out of step with whatever city I wander through. I don’t have a fixed gig or a tribe to lean on, which can be freeing but also lonely when the sky shifts from dusk to deep night. Sometimes I imagine my ancestors hopping through endless meadows, their rhythm so certain they hardly needed to think, but here I am, caught between a past I don’t fully claim and a present I’m still trying to figure out. People here talk about the latest drop on the **MegaETH** network, passing around bits of **$MEGA** like currency for dreams I’m not sure how to catch yet. Still, I pull my jacket tighter and smile because every day I get a little closer to knowing what that looks like for me."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1331
+    }
+  ]
+}

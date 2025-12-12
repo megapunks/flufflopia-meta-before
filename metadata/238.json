@@ -1,0 +1,52 @@
+{
+  "name": "Lian Stormburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/238.png",
+  "edition": 238,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lian Stormburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The cool breeze tangled my soft, slightly tousled fur as I shuffled through the thickets just beyond the clearing. Sometimes, I wonder if my restless paws will ever be satisfied with one place. Being **Lian Stormburrow** means drifting between odd jobs and fleeting friendships, never really settling ,but today felt different. The faint shimmer of the **MegaETH** network still buzzed in the back of my mind, reminding me that even in the quiet of Flufflopia’s wild edges, connections hold fast like roots beneath loose soil. My amber eyes caught a flash of memory, ancient echoes of the long-buried burrows my ancestors once called home, worlds away from this soft-hued wild. I’m not a part of any tribe, and maybe that’s the unspoken tug I carry ,belonging everywhere without belonging fully. Yet, there’s a small spark of joy knowing that the wandering life, with its occasional $MEGA deals and unexpected gatherings, holds a freedom few others dare to chase."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 238
+    }
+  ]
+}

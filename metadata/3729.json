@@ -1,0 +1,52 @@
+{
+  "name": "Fang Lanternstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3729.png",
+  "edition": 3729,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Fang Lanternstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds hung low as I sat fiddling with the worn edges of my jacket, the same one that never seemed quite to fit right but had become a part of me anyway. The soft tufts of fur around my ears kept catching stray leaf bits from my rambling through the woods near **Flufflopia**, where the sunlight always filtered just so through the trees. I’m no proud member of a tribe, no traditional path marked for me, but I do have my own rhythm, hopping from one odd job to another, often wondering if long-term stability is even for someone like **Fang Lanternstep**. The shimmer in my pale eyes flickered like the faintest promise of something more, a secret inherited from ancestors who lived wildly beneath ancient moons. Sometimes when the evening cools down and the streets glow under distant neon, I catch myself dreaming about the quiet hum of the **MegaETH** network, thinking maybe someday my own scattered coins of $MEGA might build more than just a day’s meal or a refuge from the rain. It’s strangely comforting knowing that the world moves forward even if I’m still figuring out how to move with it."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3729
+    }
+  ]
+}

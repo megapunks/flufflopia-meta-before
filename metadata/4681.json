@@ -1,0 +1,52 @@
+{
+  "name": "Akira Subwaybun",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4681.png",
+  "edition": 4681,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Akira Subwaybun"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That soft moment just before dusk when the city slows down leaves me with a quiet kind of hope, even if my fur is a bit ragged and my paws a little dusty from scavenging around the old market stalls. Everyone looks polished and dazzling on the **MegaETH** network feeds, but me, **Akira Subwaybun**, I’m more about the small things ,a dash of wildflower scent, a clumsy hop toward a forgotten crumb. No official tribe claims me, no fixed job to pin me down, and sometimes I wonder if that restless shadow inside came all the way from some long-lost ancestor racing under moonlit fields. I catch a glimpse in my dull eyes of a past that never quite lets go, but right now, I’m just a soft wanderer weaving through the city’s quiet hum, hoping someone might share a bit of **ETH** or just a story before the night folds in."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4681
+    }
+  ]
+}

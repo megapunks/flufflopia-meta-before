@@ -1,0 +1,52 @@
+{
+  "name": "Nico Waveburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2700.png",
+  "edition": 2700,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nico Waveburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the loose tufts of my fur catch the breeze just right, and for a moment, I forget the restless itch that nudges me forward. It’s funny how someone like **Nico Waveburrow**, who has no tribe to anchor him, can feel both rootless and wildly free all at once. I shuffled through the buzzing little market where small trades hum over whispered promises and quick glances ,not unlike those quiet exchanges on the **MegaETH** network that pulse beneath everyday life here. My soft brown eyes always wander with a certain curiosity, reflecting a past I barely knew but that lingers, like the scent of clover on damp dirt, reminding me where I came from without chaining me down. Being a rabbit without a fixed job, I wander the edges of the world with no clear map, but a million small adventures stitched together by the kindness of strangers, the weight of wildflowers in my pocket, and the slow reveal of who I might become."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2700
+    }
+  ]
+}

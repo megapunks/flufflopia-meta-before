@@ -1,0 +1,52 @@
+{
+  "name": "Mina Dateburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/863.png",
+  "edition": 863,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mina Dateburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "When the lavender sky melts softly into dusk, I find myself tracing the worn pattern on my favorite scarf, a gift woven from old tales whispered by the winds of **Flufflopia**. My fur still carries the slight tangle of today's adventures, as if each twist is a secret knot of the past mingling with the present. Nobody knows exactly where the trail of my quiet footsteps leads, since I have no fixed nest, no tribe claiming me, and sometimes that feels like floating between shadows and light. The weight of that **soft undefined** identity lifts briefly when I tap into the hum of the **MegaETH** network, each small transaction a pulse of belonging, even if it’s through the faintest ripple of $MEGA tokens exchanged by passing friends or curious trades.\n\nSometimes I wonder if my ancestors, those brave, burrowing souls, ever imagined a world where a rabbit’s day stretches across both the natural earth and this shimmering digital thread. My blinking grey eyes catch the sparkle of a nearby firefly, reminding me that even in changeless folklore, the small sparks of new stories are what keep the night alive. I may drift without a map, but beneath my soft fur beats the steady rhythm of curiosity, a quiet hope that maybe one day my patchwork life will stitch itself into something whole – part history, part today, and all mine."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 863
+    }
+  ]
+}

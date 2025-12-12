@@ -1,0 +1,52 @@
+{
+  "name": "Noor Winterfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1411.png",
+  "edition": 1411,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Street Ballad-Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Noor Winterfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft weight of the morning mist clings to my fur as I wrap my favorite worn scarf a little tighter and watch the quiet world wake up around me. Being **Noor Winterfur**, a wanderer without a fixed nest, means I spend hours just drifting ,sometimes by the glittering river, sometimes beneath the gossiping leaves ,wondering where I’ll land next. My eyes catch the faint shimmer of the old, forgotten **MegaETH** network from a cracked screen in a meadow hollow. It reminds me how roots can be invisible threads linking past and present, even when you don’t belong strictly to any tribe or tribe-like family. With my slightly ruffled silver fur catching the breeze, I feel the tug of all those stories I carry quietly inside but haven’t spoken out loud yet. It feels good to move forward, even if I’m chasing shadows in a world that’s too big to settle down in one place."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1411
+    }
+  ]
+}

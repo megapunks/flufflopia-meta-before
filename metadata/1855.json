@@ -1,0 +1,52 @@
+{
+  "name": "Louis Beaumont",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1855.png",
+  "edition": 1855,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Louis Beaumont"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sunlight slipping through the soft leaves always catches my eyes just right, making my brown fur glow with that “morning dew” shimmer so often whispered about in **Flufflopian** taverns. Out here, shuffling between garden patches and the quiet edges of the woodland paths, I sometimes wonder if I’m carrying a trace of some long-gone ancestor who believed that every twitch of a whisker could change the course of a day. Life without a fixed job leaves plenty of space for daydreams, though it can mean staring down my empty pockets when the rain clouds gather. Trading a few bits of **ETH** here and there on the side keeps the old treehouse habitable, even if my friends laugh about my habit of clinging to that quirky leather scarf ,”the Bindle’s Blessing,” the old-timers call it, claiming it’s good luck for a rabbit with nowhere to call home. Being **Louis Beaumont** in Flufflopia means dancing between the familiar and the unknown, carrying soft hopes alongside messy fur and quiet smiles."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1855
+    }
+  ]
+}

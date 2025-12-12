@@ -1,0 +1,52 @@
+{
+  "name": "Hina Subwaybun",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4570.png",
+  "edition": 4570,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Aqua Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Hina Subwaybun"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Ducking under a low beam in the crowded marketplace, a patch of soft sunlight caught the flecks of gray in my fur, whispering reminders of my unplanned scrambles through alleyways rather than any grand heritage I might pretend to have. The tiny leather satchel slung over my shoulder bounces when I dart, filled more with scribbled notes and odd trinkets than anything of real value. Being **Hina Subwaybun**, a wanderer without a fixed job in this whirl of city life, means learning to trust those fleeting moments ,like snagging a bit of **ETH** to pay for a quick snack or catching a rumor about some new **MegaPunk** art drop. Sometimes I wonder if the rabbits before me, unknown and uncounted in dusty tales, felt this restless too. My bright eyes scan for signs, but mostly I just chase the next feel of wind on my slightly messy fur, a quiet rebellion against the tidy world that tries to draw me in."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4570
+    }
+  ]
+}

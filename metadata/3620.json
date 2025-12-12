@@ -1,0 +1,52 @@
+{
+  "name": "An Lanternstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3620.png",
+  "edition": 3620,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Lipstick Rose-Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Sad Curve"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "An Lanternstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch myself staring at my reflection, my fur a bit tousled, ears always asking for a gentle scratch. Being **An Lanternstep**, I’ve never been one to stick around just one spot or job. Flufflopia’s endless fields and hidden nooks are my playground and my challenge, especially when the past whispers from my ancestors who settled here long before any digital buzz. I carry a faint pang of wondering if I’m to follow some grand path or just leap where the moment takes me. The soft glow from a cracked old lantern at my side and the worn leather strap across my chest remind me I've got a long way to go even after a day in the sun. Some nights, trading stories with a few loyal friends over a whirl of laughs, I remember the strange excitement our world is starting to feel, with whispered talks about the **MegaETH** network spinning in the background, hinting at futures no rabbit could’ve imagined before. Yet, here I am, just trying to keep my hopping steady, one step at a time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3620
+    }
+  ]
+}

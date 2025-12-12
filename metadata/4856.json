@@ -1,0 +1,52 @@
+{
+  "name": "Haru Riverbridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4856.png",
+  "edition": 4856,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Lipstick Rose-Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Sad Curve"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Haru Riverbridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight slips through the cottony fuzz that frames my ears, making me squint just a little as I consider whether today’s bloom of dandelions around Riverbridge Creek will be enough to barter for a warm sip of carrot stew. Even without a fixed job, being **Haru Riverbridge** means the world feels stitched together in gentle moments like these, where the echo of long-gone ancestors hums quietly beneath every hop and nibble. The soft smudge of dirt on my whiskers reminds me I’m not built for polished city life but for something more raw and real, a rhythm tied to roots rather than rigid schedules. The subtle hum of the **MegaETH** network pulses in the background, tucked into whispers of barter and exchange that keep Flufflopia spinning, not loud but indispensable as the breeze. Sometimes I wonder if I chase belonging too much or not enough, but today I’ll just keep my ears free and my paws light among the tall grass, tracing stories no one else tells."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4856
+    }
+  ]
+}

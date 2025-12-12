@@ -1,0 +1,52 @@
+{
+  "name": "Sonya Frostcliff",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3338.png",
+  "edition": 3338,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dream Lady"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sonya Frostcliff"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Ear twitching in the crisp air, I’d wandered farther than usual from the tangled briar patches where most rabbits stick close. My fur’s a bit tousled today, kissed by the morning breeze that carries whispers of old adventures from my ancestors, yet I’m not one to dwell there. Being **Sonya Frostcliff** means chasing little surprises between moments, never quite settled. Wearing my favorite worn scarf, something about how its fraying edges catch the light reminds me that even soft things can have a story worth telling. The quiet hum of **MegaETH** buzzing through the village's roots feels like an old friend’s murmur, settling debts I’d never notice but was grateful for anyway. Sometimes, I wonder if this restless heart of mine is more a gift or a curse, but for now, it keeps me hopping toward whatever’s next without looking back."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3338
+    }
+  ]
+}

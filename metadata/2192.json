@@ -1,0 +1,52 @@
+{
+  "name": "Kaisa Auroraflop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2192.png",
+  "edition": 2192,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Manga Girl"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kaisa Auroraflop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the sun filters through the leaves always pulls me back to thinking about my fur, the soft mix of grays that somehow never sit quite perfectly after a morning scramble through the brambles. Sometimes it feels like I’m still chasing tails from a past I don’t fully remember, even though **Kaisa Auroraflop** here tries to stay grounded in the quiet moments of today. I wander without a fixed role, drifting through small jobs and favors that ripple through the **MegaETH** network like gentle waves nobody needs to shout about. It’s strange how a little twitch of my whiskers or the tilt of my dusty ear can say more about my mood than any tale from my unclear past. Living this way means I’m always balancing between who I was and who I might become ,not tied to a tribe but still carrying a soft echo of it in the way I listen to the wind."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2192
+    }
+  ]
+}

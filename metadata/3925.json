@@ -1,0 +1,52 @@
+{
+  "name": "Axel Radiantcore",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3925.png",
+  "edition": 3925,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Axel Radiantcore"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the late afternoon sun hits my soft, speckled fur always makes me think of stories passed down by the old ones ,tales about how we all carry a spark of the wild, even when stuck in the maze of everyday chatter. Sitting by the trickling brook, I tug at the corner of my patchwork scarf, a little memento I stitched myself the other day, calling it my “flare of Flufflopia soul.” It’s funny how these tiny threads remind me that I’m not just any wanderer; **Axel Radiantcore, the quiet dreamer**, who drifts through this world with nothing fixed but a curious heart. I don’t have a tribe or a job to pin me down, though some say that walking without a goal is like chasing shadows. Still, there’s a freedom in floating from place to place, catching whispers about the legendary **MegaPunks**, who spun luck into adventure and left footprints that ripple through every whispered wish in Flufflopia. Someday, I’ll find a rhythm that fits all the scattered sparks inside me ,maybe then I’ll finally call it home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3925
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Robin Hilltop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2443.png",
+  "edition": 2443,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Hilltop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes, when the wind teases through my slightly messy fur, I catch myself drifting into thoughts about where I belong. The soft light dances through the patchwork streets of **Flufflopia**, reflecting in my bright eyes like little stars caught in a dream. The village has its own rhythm, murmurs of old tales turning like leaves, stories of hares who once raced across wild fields free of walls or worries. Yet here I am, **Robin Hilltop**, neither tied to a proud tribe nor bound by a fixed calling, just a wanderer clutching a modest token from the **MegaETH** network, a subtle thread connecting me to a larger world beyond these cozy hedgerows. Wearing my faded scarf ,locals joke it’s “the whisper of the elder winds” ,I feel the pulse of the present mixing with the echoes of my ancestors’ leaps. It’s a curious balance, feeling both part of this moment and always a step away, but that’s the beauty of being who I am in **Flufflopia** ,a soft spot amid the bustling thrum, a question with no fixed answer."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2443
+    }
+  ]
+}

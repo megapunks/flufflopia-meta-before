@@ -1,0 +1,52 @@
+{
+  "name": "Nyx Hullrunner",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1177.png",
+  "edition": 1177,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nyx Hullrunner"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Slipping through the tangled roots, a quick twitch of my whiskers tells me today’s adventure will be a quiet one in **Flufflopia**. My fur’s a little rumpled from the early breeze, but those hazel eyes of mine catch every shadow and shimmer around the winding forest paths like a natural radar. Being somewhat of a wanderer with no fixed role, I carve out moments just to exist ,sometimes chasing the thrum of the old stories my ancestors whispered in twitchy ears while others, I’m just chasing the scent of fresh clover or the faint buzz of the latest **MegaETH** news filtering in. You might say the freedom suits me, yet there’s a soft tug, the ache of wanting something more permanent, a rhythm beyond the restless pulse that defines **Nyx Hullrunner**. Still, I wouldn’t trade the unpredictability ,there’s a charm in living untethered, even if it means sometimes feeling like a shadow beneath the ever-bright glow of **Flufflopia’s** sparkling canopy."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1177
+    }
+  ]
+}

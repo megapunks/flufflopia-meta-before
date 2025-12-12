@@ -1,0 +1,52 @@
+{
+  "name": "Sonia Saffronleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/302.png",
+  "edition": 302,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Phantom-Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sonia Saffronleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of grass beneath my paws always reminds me how different life in **Flufflopia** is from the distant tales whispered by my ancestors about broad, wild meadows. I’m usually all over the place, no fixed job gluing me down, but today the warm sunlight catching the orange tips of my fur made me pause and just breathe it in. The mix of golden hues around me and the gentle chill on my whiskers feels like a secret invitation to slow down and appreciate the small things, even if my thoughts are spinning about some half-baked ideas involving the **$MEGA** tokens that’ve been floating around **Flufflopia** lately. I might not have a tribe, but somehow the freedom to wander without one feels like my own kind of belonging, even if a bit messy and uncertain, much like the streak of wild fur that always falls over my eyes no matter how much I try to tame it."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 302
+    }
+  ]
+}

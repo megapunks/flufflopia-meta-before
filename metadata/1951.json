@@ -1,0 +1,52 @@
+{
+  "name": "Nila Stormburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1951.png",
+  "edition": 1951,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nila Stormburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of my slightly messy fur feels like an echo of the wild paths my ancestors once ran beneath the whispering trees of **Flufflopia**. Sometimes, when the midday sun kisses my pale gray ears, I catch that old pulse of freedom, the kind that no neat burrow or bright city square can quite capture. Carrying a loose scarf made from faded petals, something the locals call a “dawntrail wrap,” I tuck it carefully under my coat, a quiet reminder of where I belong even if I wander without a tribe. Being **Nila Stormburrow** means I glide between moments, neither tied down by label nor by a fixed job, finding little adventures in the unnoticed corners of a world that still hums with the legend of the **MegaPunks** ,those daring pioneers whose boldness lets us share parts of life on the shimmering **MegaETH** network without losing the warmth of a real smile. The bigger question creeps in softly though ,whether staying untethered is a choice or a kind of comfort born from a fear of roots, but that’s a thought for quieter nights when the stars blink slow and steady."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1951
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Nyx Astropad",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3632.png",
+  "edition": 3632,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nyx Astropad"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Staring down at my worn-out sneakers, the dim glow of a nearby streetlamp flickers over the tangled fur around my ears. There’s always this restless tug in my chest, like the breeze whispering old tales from my ancestors who once roamed wild beyond the edges of **Flufflopia**. I never quite settled into one tribe or role, but floating between odd jobs feels like the right rhythm for **Nyx Astropad**. Today, I hustled through the marketplace, pockets light but hopes heavy, catching tiny streams of ETH flowing quietly through the background on the **MegaETH** network. Those **MegaPunks** whispers still linger around town, reminding me that even without a fixed path, bold moves can change everything. I glance up and smile, knowing that not belonging might just be the freedom I need to figure it all out."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3632
+    }
+  ]
+}

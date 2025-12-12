@@ -1,0 +1,52 @@
+{
+  "name": "Dima Icepaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3264.png",
+  "edition": 3264,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Rich Kid-PlayBoy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Long Curve"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Dima Icepaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Trudging through the damp grass with my slightly messy fur sticking to my skin, I kept wondering if sticking around the quiet meadows of **Flufflopia** was really my thing. Sometimes I feel like **Dima Icepaw**, the rabbit without a tribe, is just a whisper from some old roots tangled up in stories I barely remember. My light brown eyes catch the shimmer on the dew like scattered fragments of past and future colliding. No fixed job means no steady path, but there’s something freeing about it, even if the uncertainty gnaws a bit. I once heard a trader mentioning the **MegaETH** network, and I wonder if hopping into those digital trails would ever fit into my slow, sunlit days or if I’m just made for softer things, the kind you can touch and smell between forest shadows."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3264
+    }
+  ]
+}

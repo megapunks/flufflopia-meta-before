@@ -1,0 +1,52 @@
+{
+  "name": "Jordan Riverview",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1288.png",
+  "edition": 1288,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Winter's Tale-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Classic Edge"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jordan Riverview"
+    },
+    {
+      "trait_type": "Story",
+      "value": "There’s something about the way my ears twitch when the wind picks up near the river, like nature’s own signal that no matter where I bounce next, my thoughts always flow back home. Out here, with my slightly messy fur catching stray leaves, it’s easy to forget the old ways whispered by ancestors who once ran wild through endless fields. The city buzz around me, though quiet compared to the stories, keeps me grounded ,I don’t have a fixed job, just the freedom to explore and absorb every new scent or sound. Sometimes I wonder if chasing after a stream of **ETH tokens** in this sprawling urban web is just a modern trail, a new kind of migration for someone like **Jordan Riverview** trying to find balance. It’s strange how these new rhythms mix with the old blood in my veins, but they shape who I am, rooted but restless in this world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1288
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Arya Chaiwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/368.png",
+  "edition": 368,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sailor Fuko girl- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Arya Chaiwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filter through the cracked window, catching the slight fray in my favorite gray sweater and glinting off my unevenly trimmed whiskers. Somehow, the worn fabric feels like a reminder of all the long days wandering the paths between the mossy oaks where tales of old ancestors trace back to restless wanderers, never quite at home. As **Arya Chaiwhisker**, drifting without a tribe or a fix, there’s a comforting freedom tangled in this soft uncertainty. The hum of the **MegaETH** network runs softly in the background of the room, a quiet pulse that makes me feel connected even when my steps feel random. Sometimes I imagine the boldness of the **MegaPunks**, risk-takers who rolled the dice and rewrote the rules, and I realize maybe this waiting, this soft drifting, isn’t emptiness but a kind of readiness. Ready to hop when the luck finally lands in my lap."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 368
+    }
+  ]
+}

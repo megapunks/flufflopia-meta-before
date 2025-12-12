@@ -1,0 +1,52 @@
+{
+  "name": "Alex Marceau",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2329.png",
+  "edition": 2329,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Alex Marceau"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That moment when the soft warmth of sunset filters through my messy fur, I catch myself wondering if the old whisper of ancestors ever felt this tangled inside. The paws that once shaped tunnels far beyond here now hold uncertain steps through the ever-shifting flows of the **MegaETH** network, a labyrinth as tricky as any burrow. People around me call me **Alex Marceau**, though I like to think of myself as a quiet collector of small moments rather than a holder of any fixed title or tribe. Wearing a slightly worn jacket that creaks with every hop, I blend into the rhythms of Flufflopia’s soft streets, feeling the gentle tug between where I come from and who I’m slowly becoming. Somewhere between a glance at glowing screens paying out fractions of **ETH** and the chuckle of a stranger recalling the bold days of **MegaPunks**, I’m just trying to find my pace, shaky but steady, in this patchwork world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2329
+    }
+  ]
+}

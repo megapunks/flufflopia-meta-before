@@ -1,0 +1,52 @@
+{
+  "name": "Ava Riverview",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1693.png",
+  "edition": 1693,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ava Riverview"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The shine in my eyes sometimes catches the sunlight just right, making me look like I carry a little river’s sparkle wherever I hop. It’s a little trick of the light that folks around **Flufflopia** call “riverglint,” something they say reminds them I’m tied to the flow of stories and moments that weave this place together. Sure, the soft tufts of fur around my ears might get a bit tousled from wandering, but that’s just part of being **Ava Riverview**, always chasing a fresh breeze or new horizon. I float between odd jobs, never clinging to any long-term title, but my roots pull me toward something steadier ,even if the old tales of my ancestors, who once mapped the skies for their small tribe, feel miles away. Still, every little flip of coin on the **MegaETH** network whispers possibility, and sometimes I dream of turning those tiny chances into a wave big enough to ride."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1693
+    }
+  ]
+}

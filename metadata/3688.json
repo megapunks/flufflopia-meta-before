@@ -1,0 +1,52 @@
+{
+  "name": "Fei Pagodaburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3688.png",
+  "edition": 3688,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Fei Pagodaburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch myself staring at my paws, wondering how much they carry the echoes of my ancestors who once bounded through endless forests. The soft fur on my ears is usually a little tousled from naps in the dappled sunlight, but my eyes ,dark and curious ,linger on the edges of every shadow. Here in the quiet corners of **Flufflopia**, where no tribe claims me, I drift between small jobs and long, thoughtful breaks. People say there’s a rhythm to the city, something almost poetic, and I think that’s true, especially when I’m watching the dance of light on the cobblestones or hearing the distant buzz of the **MegaETH** network keeping the city’s heartbeat steady. Sometimes on slow days, I imagine how life might change if I dared to stake a claim or hustle more, but for now, the informal pace suits me. I’m a bit like a leaf on the wind ,definitely undefined by tribe or title ,but that uncertainty feels more like freedom than fear."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3688
+    }
+  ]
+}

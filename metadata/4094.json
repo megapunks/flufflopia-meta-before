@@ -1,0 +1,52 @@
+{
+  "name": "Rhea Iontrail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4094.png",
+  "edition": 4094,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Street Ballad-Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rhea Iontrail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filters through the leaves, casting soft patterns on the worn fabric of my jacket, a touch too big but perfect for hiding the slight messiness of my fur after a restless night. Walking through the patchwork fields that stretch beyond **Flufflopia’s** edges, I wonder if my ancestors found comfort in these same whispers of wind, even though I’ve left the idea of a settled **tribe** behind. Somehow, living without a fixed job feels both freeing and a little hollow, like chasing a carrot just out of reach. When I check the tiny device strapped around my wrist, the faint glow reminds me that even here, on the outskirts, the pulse of **MegaETH** networks hums quietly beneath the surface, like a modern heartbeat keeping pace with my own. It’s funny, feeling connected to this vast, invisible web and yet still searching for a footing that truly feels like mine."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4094
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Orbit Voidwalker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4134.png",
+  "edition": 4134,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Orbit Voidwalker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of leaves beneath my paws always pulls me back to the quiet corners of the forest where I feel most... undefined. Some mornings I catch myself staring at my slightly messy cream-colored fur and wondering if there's more to becoming than just wandering. **Orbit Voidwalker** is a name I carry lightly, without the burden of a tribe or fixed path. I roam through days not marked by schedules but by moments  , the curious hum of traders exchanging small fractions of **$MEGA**, the steady, unseen trust in the **MegaETH** network that’s quietly stitching our world’s stories together. There isn’t a tribe to call my own, but there’s a subtle lineage in my slow, deliberate hops, a whisper of wild ancestors who once knew the stars like old friends. Some days I feel caught between the pull of those roots and the endless possibilities waiting on the horizon, but that’s where I like to live  , somewhere soft, undefined, and completely mine."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4134
+    }
+  ]
+}

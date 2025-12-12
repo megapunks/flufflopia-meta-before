@@ -1,0 +1,52 @@
+{
+  "name": "Sky Pearltrail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2644.png",
+  "edition": 2644,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Gothic Girl - Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Arch"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sky Pearltrail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun warmed the tips of my slightly messy ears as I nibbled on a stray clover, feeling a quiet tug between the slow rhythms of now and whispers of my ancestors’ long journeys. Straying from any known tribe, I’ve grown used to carving out this loose, wandering way through Flufflopia, never tied down by a label or a fixed job. My pale eyes catch the shimmer of a small screen blinking nearby, where transactions on the **MegaETH** network hum softly, reminding me that even here in the open meadows, **Sky Pearltrail** is quietly part of something bigger. Sometimes, I wonder if my soft, undefined path feels more secure because of those unseen chains, a gentle echo of order in a world that otherwise feels endless and wide. There’s comfort in letting my fur get a little ruffled by the breeze, trusting that somewhere, the digital winds of **ETH** hold space for a restless rabbit like me."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2644
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Beta Stardust",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3681.png",
+  "edition": 3681,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Beta Stardust"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the soft twitch of my whiskers feels louder than the city’s hum, especially when the sky turns that perfect shade of twilight over **Flufflopia**. The slightly messy fur around my ears always catches a stray breeze, reminding me of those old tales about distant forests where my ancestors once lived, running wild and free. I don’t have a fixed job yet, but there’s a quiet comfort in not knowing exactly what’s next. Wearing my favorite faded scarf and watching the glowing data streams dance through the streets, I feel like I’m part of something bigger, even if that something is just a cheerfully chaotic mix of people chasing dreams and tokens like **ETH** or the ever-buzzing $MEGA. Sometimes I wonder if the **MegaPunks** who kicked off all these wild new rules felt this same restless thrill. It’s strange but nice, being a soft undefined rabbit in a world that never truly stops moving."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3681
+    }
+  ]
+}

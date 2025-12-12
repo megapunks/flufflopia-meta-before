@@ -1,0 +1,52 @@
+{
+  "name": "Kiran Riverjump",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/433.png",
+  "edition": 433,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kiran Riverjump"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the sunlight catches in my slightly messy fur makes it almost glow, like some kind of quiet signal only I can read. Sometimes I wonder what my ancestors would think of me, hopping through the patchy grass of **Flufflopia** with nothing steady to call work but a few odd jobs here and there. Not having a tribe means I carry a different kind of freedom, almost like the river I’m named after ,always moving, never tied down. The soft weight of the worn satchel slung over my shoulder holds more than scraps; it carries whispered stories from old friends and a few digital dreams stored deep in my pocket, part of that sprawling **MegaETH** network everyone chats about. There’s a strange peace in knowing I shape my path every day, even if it’s just one jump at a time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 433
+    }
+  ]
+}

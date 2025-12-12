@@ -1,0 +1,52 @@
+{
+  "name": "Mika Breezejump",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2755.png",
+  "edition": 2755,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Gothic Girl - Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Arch"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mika Breezejump"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft shimmer of my fur catches the morning light, reminding me why some in **Flufflopia** call this shade the “whispering dusk,” as if it holds secrets from long before my time. Balancing a woven satchel that’s a little frayed at the edges, I hop along a winding path that wraps around old oak roots, thinking about how no single spot claims me. Being **Mika Breezejump**, a wanderer without a tribe, gives me freedom but sometimes leaves me tangled in quiet questions about where I belong. The faint glow from my foxfire pendant hums with stories of ancestors who danced beneath elder stars, yet I find myself mesmerized more lately by the flicker of **MegaPunks** on my holo-screen, a playful tie to a future tangled with the **MegaETH** network. Each step forward feels like a soft leap between past and possible, with no fixed path but plenty of tales waiting to be uncovered."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2755
+    }
+  ]
+}

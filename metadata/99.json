@@ -1,0 +1,52 @@
+{
+  "name": "Lena Hoppel",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/99.png",
+  "edition": 99,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Chili-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lena Hoppel"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Cooling my paws in the shallow stream, I watch petals drift lazily downstream and wonder if the day will ever slow down. Around here, nobody waits for anything, especially not a wandering rabbit like me, **Lena Hoppel**. My fur might be a little tousled from chasing squirrels earlier, and this old blue scarf is the closest thing I have to a uniform or identity. The stories of my ancestors were always more about survival in rougher lands, but me? I’m just trying to figure out where I fit when there’s no tribe guiding my steps. Sometimes I pretend I’m plugged into the **MegaETH** network, humming along with all those invisible connections, trying to stake a claim in this patchwork of fields and dreams. Every evening I remind myself that drifting doesn’t mean lost, just that the journey is mine to define."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 99
+    }
+  ]
+}

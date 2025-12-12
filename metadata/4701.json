@@ -1,0 +1,52 @@
+{
+  "name": "Aki Subwaybun",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4701.png",
+  "edition": 4701,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Aki Subwaybun"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Ears twitching every time the subway rumbled beneath my paws, I balanced a worn messenger bag stuffed with scribbles and scraps of ideas that might someday mean something. Living without a fixed role, I drift through the city’s hum like a shadow with soft fur, part of the pulse yet always on the edge. The faint shimmer of reflection catches in my amber eyes, a reminder that my family long ago were wild burrowers, but here in the concrete maze of **Flufflopia**, I’ve learned to adapt and blend, even if my slightly crooked whiskers give away my restless thoughts. Working odd jobs and trading favors through the quiet magic of the **MegaETH** network means I rarely carry much ETH, just enough for a quick coffee or to tip a street artist whose colors brighten my days. The city gives me endless puzzles to solve, and I may never settle down, but that’s the freedom **Aki Subwaybun** was born to chase."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4701
+    }
+  ]
+}

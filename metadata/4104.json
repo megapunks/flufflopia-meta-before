@@ -1,0 +1,52 @@
+{
+  "name": "Drift Nightport",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4104.png",
+  "edition": 4104,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Chili-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Drift Nightport"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes, when the soft sunlight spills through the thicket, the color of my fur catches that rare golden shimmer the elders of Flufflopia call the “dawn’s whisper,” as if I’m wrapped in a secret story only morning knows. I’m **Drift Nightport**, drifting from one small job to the next with no fixed tribe or trade, carving a path that’s as uncertain as the shifting clouds but somehow my own. My eyes, a curious green, reflect the patches of forest where old tales breathe ,the kind that mention the bold **MegaPunks** who spun luck and risk into legends, lighting up a map for wanderers like me. Sometimes, I wonder what my ancestors would say about this soft, untethered life, but then I catch the flutter of my loose scarf, the “wind’s echo” as the folk here call it, and I remember it’s the freedom that sings loudest in **Flufflopia’s** open fields."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4104
+    }
+  ]
+}

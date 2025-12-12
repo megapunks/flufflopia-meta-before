@@ -1,0 +1,52 @@
+{
+  "name": "Alex Garnier",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1867.png",
+  "edition": 1867,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Alex Garnier"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way sunlight hits my slightly messy fur this morning reminds me why they call me **Patchwork** in Flufflopia, even if I never belonged to any tribe. This city moves fast, but my eyes, the same green that sparks when I’m lost in thought, always find a quiet corner to dream. Strolling around, wearing my favorite oversized jacket, I catch glimpses of pixelated ads flashing the latest $MEGA deals. It’s strange how the ancient whispers of my ancestors seem to dance in the digital hum of the **MegaETH** network, something I barely understand but can’t quite ignore. Sometimes I wonder if these fleeting moments of connection to the past are just a soft thread holding me steady while the world spins on without a fixed job or clear path. Still, this restless heart finds comfort in knowing that even without a tribe, I’m crafting my own story here."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1867
+    }
+  ]
+}

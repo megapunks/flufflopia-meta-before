@@ -1,0 +1,52 @@
+{
+  "name": "Jamie Riverview",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1664.png",
+  "edition": 1664,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Marinie Quinn- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Joker"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jamie Riverview"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft morning light filters through cracked leaves, catching on the worn cuffs of my jacket as I pause by the riverbank. This quiet spot in **Flufflopia** is where I, **Jamie Riverview**, often find myself tangled in thoughts that don’t quite fit a neat tribe or a steady job. My whiskers twitch when a small breeze rustles the reeds, reminding me that my ancestors moved through these woods not just for shelter but for stories, long before any digital threads like **MegaETH** wove through our world. I’m not one for flashy tech or loud ambitions, but sometimes I wonder if the pulse I feel in the water carries a bit of the luck and daring that made **MegaPunks** legends. Maybe one day my path will stretch beyond these banks, but for now, I’ll just enjoy how the sunlight plays with my slightly messy fur and the quiet hum of a life that’s still unfolding."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1664
+    }
+  ]
+}

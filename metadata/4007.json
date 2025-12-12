@@ -1,0 +1,52 @@
+{
+  "name": "Cosmo Orbitwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4007.png",
+  "edition": 4007,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Cosmo Orbitwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Long after the sun melts behind the soft hills of Flufflopia, I find myself fiddling with the frayed cuffs of my oversized jacket, its fading stripes reflecting the quiet rhythm of my wandering thoughts. They say the light in my **orange eyes** holds some trace of old starlit dreams, though I’m just **Cosmo Orbitwhisker**, trying to drift through days without any fixed job tying me down. The hum of the **MegaETH** network buzzes low in the background as I exchange a quick favor for a sip of sweet clover tea, each small transaction like a digital nod from an unseen community. Sometimes, the weight of choosing between a peaceful scruff and a shiny new self feels like carrying the legacy of ancestors I barely remember, but tonight, under the cool whisper of the breeze, I’m content being a soft blur of fur and wonder in this gentle world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4007
+    }
+  ]
+}

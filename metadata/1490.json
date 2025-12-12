@@ -1,0 +1,52 @@
+{
+  "name": "Ruby Crosswalk",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1490.png",
+  "edition": 1490,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ruby Crosswalk"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rumble of the marketplace settles into the background as I adjust the worn strap of my little satchel, the one with the faded floral pattern that’s somehow survived more days out than I have shoes. There’s a quiet kind of freedom in knowing I don’t belong to any tribe or fixed job here in Flufflopia, just drifting between odd jobs and the occasional favors friends owe me. My amber eyes scan the crowd, catching glimpses of colorful banners fluttering in the breeze, proof that even small deals and good intentions leave marks on the **MegaETH** network without anyone fussing about it. Sometimes, I wonder if my slightly messy fur, just a little too long at the edges, hints at the long-gone roots my ancestors once cherished on distant fields. Maybe that’s why I keep coming back to the idea that belonging means something softer now, something you carry in your steps instead of a name or a mark. Here in Flufflopia, as **Ruby Crosswalk**, I’m just someone learning how to wander without carrying too much weight."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1490
+    }
+  ]
+}

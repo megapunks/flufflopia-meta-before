@@ -1,0 +1,52 @@
+{
+  "name": "Ke Riverlight",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3857.png",
+  "edition": 3857,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ke Riverlight"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds drift lazily above as I tug my slightly messy fur behind my ears, trying to juggle moods as scattered as the sky. Working without a fixed job in **Flufflopia** used to unsettle me, but these days it feels more like freedom than uncertainty. My amber eyes catch a glimpse of the buzzing **MegaETH** market ticker on my old tablet, and for a moment, the restless urge to dive back into that whirlwind life bubbles up. Yet, I’m not just a trader of fleeting coins like the **$MEGA** tokens; I’m a collector of quiet moments, an untethered soul who embraces whatever the day spills forth. Somewhere deep inside lingers the faint echo of my ancestors, those steady haulers who never paused for chance, but I prefer this scattered, soft silence where I get to shape my own rhythm."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3857
+    }
+  ]
+}

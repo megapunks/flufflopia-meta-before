@@ -1,0 +1,52 @@
+{
+  "name": "Riku Arcadewhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4600.png",
+  "edition": 4600,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Riku Arcadewhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of my slightly messy fur blends with the gentle hum of the **MegaETH** network pinging quietly in the background. Sometimes I wonder if my restless paws betray the fact that I have no fixed job, no tribe to call my own, only this liminal life drifting between small odd gigs and daydreams of somewhere more settled. The sunlight catches my amber eyes, pulling me back to the present moment as I watch a few fractions of $MEGA move through the city’s ether, whispers of past deals and promises held close like an old secret. **Riku Arcadewhisker** might not carry the legacy of a long line of proud loafers or nimble scouts, but maybe that’s the point ,here in Flufflopia, softness and uncertainty can grow into strength in their own way."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4600
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Kira Dunkelwald",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3433.png",
+  "edition": 3433,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sailor Fuko girl- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kira Dunkelwald"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds hung heavy just over the spires of **Flufflopia**, and I was pacing near the market stalls, the tips of my fur still a little damp from the morning drizzle. My favorite old jacket, frayed at the cuffs, was barely suited for the chill, but it reminded me I don’t need to fit in with any tribe or role to feel like I belong. I often catch myself wondering what my ancestors might think of the mess I've made trying out odd jobs and chasing small fortunes in **ETH**  , mostly from a few lucky trades tied to those elusive **MegaPunks** collectibles. It’s strange how a soft heart like mine, with eyes the shade of chestnuts after a long rainy day, can find comfort in these glimpses of a digital shadow world that somehow speaks louder than any whispered legend from my past. Some days, that uncertainty feels like freedom; other times, just like a restless chase without a finish line."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3433
+    }
+  ]
+}

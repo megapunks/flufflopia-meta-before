@@ -1,0 +1,52 @@
+{
+  "name": "Rico Waldpfote",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3463.png",
+  "edition": 3463,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rico Waldpfote"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the softness of my fur feels like the only thing real in a world flipping faster than the twitch of my whiskers. It’s strange, carrying the name **Rico Waldpfote** without the weight of a tribe or a fixed path to follow. I’m always drifting, a bit like the faded leaves I chase when the wind hums through the tall grass. There’s a quiet pride tucked in my chest, even if I can't trace it back to some grand ancestral story. My eyes, a subtle shade of mossy dusk, watch the shimmer of the **MegaETH** network’s hum across the way where digital and nature blur. I've seen whispers about the **MegaPunks** who spun luck into legend, and that spark makes me wonder if my own luck’s waiting just around the bend. For now, the day is mine to wander, my slightly messy fur catching stray sunlight, quietly writing new stories that don’t need a tribe to be meaningful."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3463
+    }
+  ]
+}

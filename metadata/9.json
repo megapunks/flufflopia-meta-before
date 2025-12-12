@@ -1,0 +1,52 @@
+{
+    "name": "Zhen Jadeleaf",
+    "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+    "image": "REPLACE_ME/9.png",
+    "edition": 9,
+    "attributes": [
+      {
+        "trait_type": "Background",
+        "value": "Shangkai"
+      },
+      {
+        "trait_type": "Tribe",
+        "value": "Sailor Fuko girl- Mad"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Dream Lady"
+      },
+      {
+        "trait_type": "Skin",
+        "value": "Mable"
+      },
+      {
+        "trait_type": "Eyeball",
+        "value": "Pastel Brown Eye"
+      },
+      {
+        "trait_type": "Eyeliner",
+        "value": "Upper Eyeline"
+      },
+      {
+        "trait_type": "Eyebrow",
+        "value": "No Brows"
+      },
+      {
+        "trait_type": "Accessory",
+        "value": "Wing Earring Bright"
+      },
+      {
+        "trait_type": "Name",
+        "value": "Zhen Jadeleaf"
+      },
+      {
+        "trait_type": "Story",
+        "value": "The soft twitch of my whiskers always drags me back to the quiet moments before dawn, when the world feels a little less heavy. Despite the slightly messy fur around my ears, something about the morning dew on the leaves puts me at ease even though I have no fixed path to follow. There’s a freedom in being **Mila Waldpfote**, a name that’s never weighed down by the expectations of tribe or tradition, but sometimes that same freedom feels like a soft itch I can’t quite reach. The city feels like a patchwork quilt stitched from my own small adventures, each alleyway and corner store a story written in the dust on my worn shoes. Trading small tokens here and there, hopping between jobs, and watching the subtle buzz of the **MegaETH** network in the background reminds me that even without a tribe, I build my own kind of connection. It’s not always clear where my story ends or begins but for now, I’m happy to wander and write it one dawn at a time."
+      },
+    {
+      "trait_type": "Token ID",
+      "value": 9
+    }
+  ]
+}

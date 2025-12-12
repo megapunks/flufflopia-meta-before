@@ -1,0 +1,52 @@
+{
+  "name": "Mona Mondtal",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2973.png",
+  "edition": 2973,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Vintage Beauty"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mona Mondtal"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Eyes half-lidded against the soft glow of a late Flufflopia afternoon, I tugged the frayed edges of my favorite scarf ,a loose weave streaked with moonbeam silver, a quiet nod to the wandering legends of my forgotten forest kin. Being **Mona Mondtal** without a fixed path means the world often feels like a spinning top that might topple at any moment, but there’s freedom in that balance. My fur might be dusted with the gentle wear of countless days under open skies, yet inside, the flicker of restlessness burns bright. Whispers in the cafés talk of those bold **MegaPunks**, pioneers who rewrote luck and fortune with the pulse of **ETH**, and somehow that same daring spark keeps nudging me to chase a dream too nimble to hold yet too sweet to let go. Every step through Flufflopia is a quiet dance between what was and what might be, shaping a story stitched with softness and a wild heart’s persistence."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2973
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Jamie Tunnelwhisk",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1712.png",
+  "edition": 1712,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jamie Tunnelwhisk"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of leaves underfoot barely stirs the quiet of early evening as I weave through tall grasses, my slightly messy white fur catching the last golden threads of sunlight. There’s a familiar tug in my chest, that restless nudge of not quite belonging, even when I’m just chasing the fading light near the old stone paths our ancestors once hopped across. Every twitch of my whiskers reminds me I’m **Jamie Tunnelwhisk**, a simple wanderer in Flufflopia with no fixed tribe or job, just a murmuring curiosity to find my own rhythm amid the hum of the **MegaETH** network that hums quietly beneath the surface of this world. Folks say my pale eyes hold the “moonlit glimmer,” an old phrase meaning wanderers and dreamers, and maybe it’s true ,because those eyes always chase a horizon bigger than the one right in front of me. Maybe tomorrow someone will send me a few fractions of $MEGA for a story or a favor, but for now, the grass is soft, the air is cool, and the path stretches wide in the fading glow."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1712
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Sami Snowridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4116.png",
+  "edition": 4116,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Street Ballad-Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sami Snowridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft morning light catches in my slightly messy fur as I fold another wrapper from yesterday’s snack. Sometimes, I wonder if this restless feeling tugging inside me comes from long ago, when my ancestors hopped through the wild fields instead of scrolling through the latest updates on the **MegaETH** network. It’s strange living without a tribe, drifting from place to place, yet here I am ,just **Sami Snowridge**, trying to make sense of a city where the streets hum quietly with the buzz of tiny transactions in $MEGA. My worn jacket, a patchwork of old fabric and new stitches, feels like a small map of where I’ve been and hints at where I might go next, even if the path stays a little uncertain. There’s comfort in knowing that, no matter what, this pulsing city rhythm carries me forward."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4116
+    }
+  ]
+}

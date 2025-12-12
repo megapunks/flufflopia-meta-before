@@ -1,0 +1,52 @@
+{
+  "name": "Ali Crescenttail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1043.png",
+  "edition": 1043,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Lipstick Rose-Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Sad Curve"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ali Crescenttail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch myself staring at the faded patch on my worn jacket, wondering how a rabbit like me, **Ali Crescenttail**, ended up wandering through the tangled backstreets instead of hopping freely through the meadows my ancestors once knew. My ears still pick up the distant hum of the **MegaETH** network buzzing through the city like a heartbeat, a reminder that luck and timing twist together in ways only the boldest, like the old **MegaPunks**, ever truly understood. My eyes, one slightly lighter than the other, reflect a restless spark, a soft rebellion against a life with no fixed map or job but packed with surprises. Some days I long for roots, though I cherish this patchwork freedom more. Every thump of my feet on the cracked pavement feels like a tiny step toward a story only I get to write."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1043
+    }
+  ]
+}

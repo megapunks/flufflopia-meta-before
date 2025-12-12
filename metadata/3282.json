@@ -1,0 +1,52 @@
+{
+  "name": "Sasha Stormfield",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3282.png",
+  "edition": 3282,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Marinie Quinn- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Joker"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sasha Stormfield"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight slipped through the cracks in my worn jacket sleeves, warming the tips of my slightly messy brown fur as I hopped across the cobbled paths where the rhythms of the day were stitched into every corner. There’s something oddly comforting about the way my gaze catches the flicker of the **MegaETH** network’s quiet hum through the small digital screens scattered around Flufflopia, reminding me how even a wanderer like me can be part of something bigger. People tend to ask about my plans or my tribe, but I never had one; **Sasha Stormfield** just drifts with the breeze, not tied down by names or labels. Some days I feel tugged between honoring the free spirit in me and the deep-rooted sense of belonging that maybe comes from a place I never knew ,maybe that’s my long-term quest, searching for a home between footprints and whispers, wrapped in the gentle textures of strange cities and fleeting friendships."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3282
+    }
+  ]
+}

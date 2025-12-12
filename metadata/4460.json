@@ -1,0 +1,52 @@
+{
+  "name": "Kiko Lanternstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4460.png",
+  "edition": 4460,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kiko Lanternstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of my slightly messy fur blends with the evening breeze as I wander the edges of **Flufflopia**, feeling the cool bite of dusk on my nose. The worn petals I carry in my satchel remind me that even without a tribe or fixed job, the world around me hums quietly, connected through threads like the distant hum of the **MegaETH** network, subtle but constant. Luck shifts like shadows underfoot ,I’m **Kiko Lanternstep**, a blur of thoughts and small hopes, never quite settled but always searching for something just beyond the next thicket. Sometimes, late at night, I wonder if the wild rabbits of my ancestral past would have understood this modern dance of trades and whispered deals, paid now through ETH and tokens I barely bother to count. Maybe they would laugh at all this, or maybe they’d smile softly, knowing even a rabbit without a home or name can still chase light."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4460
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Kira Bunreich",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/108.png",
+  "edition": 108,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sailor Fuko girl- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dream Lady"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kira Bunreich"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight flickered through a patchwork of leaves, scattering soft shadows across my fur, which is always a little tousled from restless nights. Sometimes it feels like my pale amber eyes see too much and not enough all at once. I never settled into a fixed path, skating through days here in **Flufflopia** with no clear tribe or job tethering me down. There’s a quiet thrill in that ,a little wildness inherited from ancestors who roamed far beyond these meadows. Today, I’m thinking about how the world hums with small promises, like when I used a few cents of **ETH** to tip an artist who paints the stories hidden in light. The early mornings remind me to keep chasing that soft balance between freedom and belonging, which is tricky but faithful as the pulse of the **MegaETH** network beneath it all."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 108
+    }
+  ]
+}

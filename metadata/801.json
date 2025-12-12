@@ -1,0 +1,52 @@
+{
+  "name": "Flux Nebulapaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/801.png",
+  "edition": 801,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Flux Nebulapaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The faint shimmer of the city lights reflects off my slightly messy gray fur as I hop through alleys that never seem to sleep. I tuck my ears a little tighter, feeling the weight of not fitting into any tribe, just like my ancestors who wandered these lands long before us. Being **Flux Nebulapaw**, a rabbit with no fixed home or job, means I’m often chasing odd gigs in the twisting byways, sometimes earning a bit of **$MEGA** through small tasks that tap quietly into the fluid rhythms of the **MegaETH** network. There’s a gentle thrill in the unpredictability, but also a lingering pull to discover where I truly belong when the stars fade and all that’s left is the hum of the city breathing beneath my paws."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 801
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Sable Hullrunner",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1846.png",
+  "edition": 1846,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sable Hullrunner"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight slips through the tangled patch of wildflowers, dusting the silvery tips of my fur ,the way the old tales from **Flufflopia** say it marks those born under the whispering winds. Sometimes that feels more like a charm than a costume, especially when I wander without a fixed destination, the loose threads of my worn vest brushing against the soft underbrush. In my mind, I’m **Sable Hullrunner**, a collector of moments rather than things, drifting just close enough to the buzzing edges of the **$MEGA** market to catch rumors and think about futures that might not fit this small, restless form. There’s a quiet tug inside, a soft-undefined longing for roots that don’t quite hold, but every twilight pulls me toward new paths, and the pulse of the **MegaETH** network hums beneath the old forest, promising connections that no one in my lineage ever dreamed."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1846
+    }
+  ]
+}

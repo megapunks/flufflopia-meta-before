@@ -1,0 +1,52 @@
+{
+  "name": "Bo Teaear",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3921.png",
+  "edition": 3921,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Bo Teaear"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the morning light hits my ears makes each strand of fur look softer, almost like a memory of wild forests from long ago, though now my world is mostly the quiet streets of **Flufflopia**. I tug at the slightly frayed cuff of my jacket and think about how unpredictable days can be when you don’t have a fixed role. Some would say drifting has no direction, but for me, it means freedom ,the freedom to chase little moments, from sharing a laugh with shopkeepers who accept payments through the **MegaETH** network to dodging puddles after a rain shower. My name is **Bo Teaear**, and sometimes I feel caught between the stories in my furrows and the new ones I’m still writing here, unsure if I’m more a link to what my ancestors knew or a soft step toward whatever comes next."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3921
+    }
+  ]
+}

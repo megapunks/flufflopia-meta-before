@@ -1,0 +1,52 @@
+{
+  "name": "Sami Stonecliff",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3943.png",
+  "edition": 3943,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "TheGuy-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Slate Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sami Stonecliff"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight dappled through the tall grasses as my paws brushed the earth, tracing the path of old ancestors I barely understand yet feel resting beneath me. Sometimes the soft hum of the **MegaETH** network flickers through Flufflopia’s air, whispering of deals and favors paid in tiny fractions of **$MEGA**, but today I was just Sami Stonecliff, wandering without purpose. My slightly tousled fur glinted with the dust of a fresh morning, and that worn ribbon tied around my neck ,the kind they call a “wind-whisper” among the old tales ,fluttered like a secret memory. Not belonging to any tribe, I carry a quiet freedom and a tangle of questions about what lies beyond the endless fields, where the city buzzes with neon and chatter, and every promise seems mapped in a digital pulse. The eyes I catch in passing never quite see the same Sami they think they know. Maybe that’s the charm, or maybe it’s the echo of a restless spirit, always chasing some unseen horizon in Flufflopia’s vastness."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3943
+    }
+  ]
+}

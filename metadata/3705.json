@@ -1,0 +1,52 @@
+{
+  "name": "Ming Jadeleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3705.png",
+  "edition": 3705,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Chili-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ming Jadeleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The scent of wild clover mixed with morning dew often pulls me back to the quiet edge of the meadow where my grandfather once told me tales of the **Flufflopian woodland whispers**, a secret language only the oldest rabbits still remember. Sometimes when I tug at the faded green thread woven into my loose linen tunic, I think of those stories, wondering if any part of me still carries a whisper of their hidden wisdom. My eyes, a soft shade of mossy amber, catch the warm sunlight filtering through the tall stalks, reminding me that even without a tribe or a fixed purpose, life in **Flufflopia** moves with a rhythm that’s part old lore, part new chances. Trading favors and little payments in **ETH** through the quiet flow of the MegaETH network keeps life afloat, like the steady rustle of grass in the breeze, a gentle reminder that belonging doesn’t always mean sticking to a script."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3705
+    }
+  ]
+}

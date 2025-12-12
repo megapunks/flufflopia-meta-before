@@ -1,0 +1,52 @@
+{
+  "name": "Harper Riverview",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1229.png",
+  "edition": 1229,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kira Kira- Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dream Lady"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Harper Riverview"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds rolled slow above the open meadow while I adjusted the loose sleeve of my faded jacket, the one that’s seen a few seasons under hot sun and light rain. It’s funny how my soft gray fur doesn’t quite blend with the usual crowd of burly city bunnies, but out here I feel less like an outcast and more like part of something quiet and wide. Being **Harper Riverview**, with no fixed job or tribe to claim, means chasing moments instead of routines. I’m used to wandering with only a slight itch in my chest, a restless kind of freedom that echoes my ancestors’ long journeys through fields they never called home. Today the gentle hum of **MegaETH** whispers through the network on my old comm-device, reminding me that this world is wired differently now  , not quite wild, but not caged either. I flick my eyes up to the horizon and laugh softly, knowing this soft undefined life suits me better than any shackled title ever could."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1229
+    }
+  ]
+}

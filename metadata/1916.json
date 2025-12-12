@@ -1,0 +1,52 @@
+{
+  "name": "Luc Lepin",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1916.png",
+  "edition": 1916,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Luc Lepin"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Tucked beneath a soft patch of moss, fur ruffled from a brisk morning chase, I pause to catch my breath and watch the tangle of tangled vines dance in the breeze. Life in **Flufflopia** pulls like a gentle river, never still, always shifting between where I was and where I might hop next. I’m no fixed job bunny, which means today could bring a handful of wild carrots or a quick trade of stories wired through the whispering currents of **MegaETH**. There’s a certain charm in being nameless in the crowd, a freedom whispered in the worn tips of my ears, the same ears that once twitched alert to tales from my forgotten ancestors. Sometimes, when the sun hits just right, my eyes catch the light in a way the old folks call “star-dusted,” a quiet nod to those soft roots threading through my days and nights. It’s a small comfort, this mix of past and present settling into the soft hush beneath Flufflopia’s endless sky."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1916
+    }
+  ]
+}

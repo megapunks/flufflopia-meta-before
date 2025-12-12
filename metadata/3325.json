@@ -1,0 +1,52 @@
+{
+  "name": "Sami Valleyflop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3325.png",
+  "edition": 3325,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sami Valleyflop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fiddling with the frayed cuffs of my jacket, I watch the creeping dusk settle softly over the tangled edges of the glade where I sometimes vanish from the hum of city chatter. The long ears twitch at every whisper carried by the breeze, a little reminder of the distant meadows my ancestors once roamed freely, long before concrete held the roots captive. **Sami Valleyflop**, they call me ,no grand tribe to anchor my name, just the quiet resilience of a wanderer piecing together small adventures beneath a sky lit by the subtle glow of the **MegaETH** network. It’s strange how even in this loose, unclaimed life, a thin thread of belonging weaves through the daily bustle, stitching moments of genuine connection alongside the soft hum of digital pulses and the occasional glimmer of a few fractions of **$MEGA** exchanged for a shared smile or a patch of fresh greens. My fur, ever so slightly tousled from chasing dreams rather than steady footsteps, feels like a signal to the world that even those without fixed roles find their rhythm somewhere between the hops and the stillness."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3325
+    }
+  ]
+}

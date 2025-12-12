@@ -1,0 +1,52 @@
+{
+  "name": "Guo Cloudtail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3895.png",
+  "edition": 3895,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Tiger's Eye- Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Punk Angle"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Guo Cloudtail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "A soft breeze tousled the edges of my slightly messy fur as I sat atop the familiar knoll, watching the sun slip behind the rolling hills of **Flufflopia**. The warmth of the afternoon still clung to my ears while a hint of chill crept in from the east; my eyes, a quiet shade of green, traced the familiar outline of the distant village. Sometimes I wonder if my ancestors felt the same pull toward this particular patch of earth, even though I’m a bit adrift without a tribe to call my own. I don’t have a fixed job, but I’m rarely idle; little trades and favors flow in the background like whispers on the wind, sometimes paid in fractions of **ETH** through the gentle hum of the **MegaETH** network. The balance between past and present feels fragile but real, like the soft weight of a dream you almost forget by morning."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3895
+    }
+  ]
+}

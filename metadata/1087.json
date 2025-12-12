@@ -1,0 +1,52 @@
+{
+  "name": "Odin Driftleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1087.png",
+  "edition": 1087,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Odin Driftleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds drifted lazily above as I nibbled on a tuft of clover, the soft breeze teasing my slightly messy fur and catching the faded green stripe wrapped around my wrist. It’s always funny how something as small as a ribbon can tether you to a story, a moment, or a tribe you never belonged to but somehow feel stitched into your skin. **Odin Driftleaf** sounds like a name with roots, but I’m more of a wanderer ,no tribe, no fixed job ,just a patchwork of fears and hopes tangled together. Sometimes I wonder if the quiet hum of the **MegaETH** network passing through the fields around here is like an echo from my ancestors, those long-ago rabbits who might have used their wits and paws to survive, not unlike me though my battles are quieter. There’s this curious pull between who I am now and who I might have been, but the truth is, I’m just trying to find my place softly, step by soft step."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1087
+    }
+  ]
+}

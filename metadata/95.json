@@ -1,0 +1,52 @@
+{
+  "name": "Sami Lakeview",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/95.png",
+  "edition": 95,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sami Lakeview"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filters through the leaves, casting dappled shadows on the soft moss beneath my paws as I ponder the unlikely twist of a day without a fixed job. The strands of my fur catch the light just so, earning me the playful nickname of \"glimmer-thicket\" among my friends here in **Flufflopia**, a little nod to the tangle of golden flecks that dance when I move. Some days, I catch myself wishing for the clarity of a defined role, but then I look at the paths weaving through the forest and where they lead ,nobody in **Flufflopia** expects you to stay put for long. My eyes, the color of fresh clover after rain, hold the same restless spark my ancestors might have seen in their own reflections, roaming free when the world was wider and whispers of the **MegaETH** network still miles away. I collect little moments, small promises settled quietly with a bit of **ETH** when kind strangers help pay for a warm spot or a nibble of food, keeping the gentle pulse of this soft life flowing.  \n\nSometimes, the freedom feels like a gentle tug of winds from a forgotten past, a reminder I am both rootless and deeply tethered to the land beneath my twitching nose. It’s a tender sort of balance ,soft enough to sway, strong enough to hold ,and in this place where every pawstep is a story, I carry my name, **Sami Lakeview**, lightly but proudly into the quiet unknown."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 95
+    }
+  ]
+}

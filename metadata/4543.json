@@ -1,0 +1,52 @@
+{
+  "name": "Shin Shrineleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4543.png",
+  "edition": 4543,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "TheGuy-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Slate Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Shin Shrineleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That soft twitch of my nose always catches me off guard when I’m lost in thought, especially with this scruffy patch of fur around my ears giving me a permanently windblown look. The way sunlight flickers through the leaves reminds me how far I am from the neat, orderly life my ancestors might have expected me to lead. Instead, here I am, wandering between day jobs and dreams, a bit of a drifter in **Flufflopia** with no tribe to call home. Sometimes I feel like Shin Shrineleaf carries too many invisible threads ,some tied to old roots, others fraying into something new and uncertain. The quiet hum of **MegaETH** in the background is a strangely comforting anchor, even if I have no clue how tokens like $MEGA even work; they’re like folklore for the digital age that only half the city seems to understand. My patchy fur and unpolished charm make me blend in just enough, but there’s always that flicker in my eyes ,hope, doubt, or maybe just a tired kind of curiosity ,telling me the story isn’t finished yet."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4543
+    }
+  ]
+}

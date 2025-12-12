@@ -1,0 +1,52 @@
+{
+  "name": "Lev Riverice",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3006.png",
+  "edition": 3006,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Chili-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lev Riverice"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft thud of my paws against the mossy earth feels like a slow pulse, each step reminding me that even a wanderer like **Lev Riverice** finds comfort in the quiet rhythm of Flufflopia’s hidden glens. My fur’s slightly tousled from chasing shadows through the tall grass, the way old tales call “the whisper of the wild breezes,” a look that marks those who belong nowhere yet everywhere. Sometimes, when the moon hangs just right, I wonder if the ancestors still watch, or if they’d laugh at a rabbit with no tribe, no fixed path, caught between the pull of forgotten roots and the lure of the open sky. The glow from my worn satchel, tangled with a faint sparkle from the **MegaETH** network token slipped inside, reminds me there’s a whole new world beyond these woods. It’s funny, feeling like a small, soft thread in the great weave of Flufflopia while holding something so sharp beneath the surface. Maybe one day, I’ll find a story worthy of passing down ,something that belongs to me and no one else."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3006
+    }
+  ]
+}

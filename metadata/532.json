@@ -1,0 +1,52 @@
+{
+  "name": "Rohan Ghatwalker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/532.png",
+  "edition": 532,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "TheGuy-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Slate Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rohan Ghatwalker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "A twitch in the air makes me freeze ,old instincts from a time when our ancestors lived closer to the wildwoods, not these bustling lanes paved with stories and stray whispers of the **MegaETH** network vibrating through hidden pockets. I’m known around here as **Whiskerwisp**, mostly because of my slightly messy fur and the way my ears swivel like radar dishes, always catching the softest echoes of passing chances. It’s a bit funny, feeling untethered without a tribe, yet somehow the world of Flufflopia feels stitched to me by curious threads ,flashes of $MEGA coins exchanged over shared smiles or a quick nod to the **softundefined** roles I bounce between. Sometimes, I wonder if being rootless means I’m just a flicker passing through, or if this is the kind of freedom that lets me shape my own path."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 532
+    }
+  ]
+}

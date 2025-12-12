@@ -1,0 +1,52 @@
+{
+  "name": "Zoey Streetstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1428.png",
+  "edition": 1428,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Zoey Streetstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft sway of my worn sneakers against cracked pavement always reminds me how far I’ve wandered from the quiet burrows my ancestors once called home. With my slightly messy gray fur catching stray sunlight, **Zoey Streetstep** blends easily into the hum of day-to-day life, though sometimes the gentle pulse of the **MegaETH** network feels like a silent tether to a world too digital for my liking. No tribe claims me and that suits me just fine ,I drift between small jobs and fleeting gigs, never tied down but always carrying the quiet weight of wondering if I’ll find a place that feels like more than just a stopping point. Eyes a soft brown, I watch the crowd and think about how even out here, amid the noise, some part of me still listens for the gentle rustle of leaves from a long-lost forest, a rhythm from a past that’s both mine and no longer mine."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1428
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Yuri Icepaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2911.png",
+  "edition": 2911,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "The Dude-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "High Arch Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Yuri Icepaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Cold winds stir the soft edges of my worn scarf, a faded talisman from the old Flufflopian tales my ancestors whispered when night fell. People say my eyes hold that “frosty gleam,” a phrase in **Flufflopia** that means more than just how clear the sky is around here ,it’s a hint at hidden depths, the kind only a rabbit like **Yuri Icepaw** might wrestle with. Today, chasing small favors through the maze of daily hustle felt lighter, though the quiet pull of not belonging to any tribe still flickers inside me. There’s something comforting about how the **MegaETH** network hums in the background of everything, like a gentle heartbeat letting me know even this drifter is woven into the city’s story. Sometimes, under this unsettled fur, I wonder if my place is written somewhere out there or if I’m crafting it one soft step at a time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2911
+    }
+  ]
+}

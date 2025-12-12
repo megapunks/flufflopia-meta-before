@@ -1,0 +1,52 @@
+{
+  "name": "An Wallhop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3944.png",
+  "edition": 3944,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "No Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "An Wallhop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch myself staring too long at the horizon, wondering if my slightly messy fur or restless paws ever hint at some long-lost adventure from the days when my ancestors hopped through uncharted meadows. Living without a fixed job in **Flufflopia** means mornings are never certain, which suits me just fine. The faded patch on my jacket tells stories almost as well as my wandering thoughts, though not as rich as the latest tales from my fellow explorers trading whispers about the **MegaETH** network’s new projects. There’s a quiet charm to being **An Wallhop**, blending into the ebb and flow, never tied down, always curious about what might come next. Maybe one day the past will call me back for a proper chase, but until then, I’m happy with the small, unpredictable bursts of discovery each day brings."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3944
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Kavi Saffronleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/224.png",
+  "edition": 224,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Starborn-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kavi Saffronleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the soft sway of the tall grass feels like an old friend wrapping around my shoulders, reminding me that even without a tribe, a place like Flufflopia holds a kind of quiet belonging. My fur is a little tousled today, sunlight catching the strands of gold like those wildfires my ancestors whispered about long ago. Running errands or waiting on some casual gig, I watch the hum of little transactions flowing through the network everyone around here calls **MegaETH**, invisible but steady underneath our daily chatter. Maybe it’s silly, but I like thinking that’s a modern echo of the bonds that once tied families and clans together. Even with no fixed job and no official tribe, I feel connected by those small pulses of trust, like a thread stitching me softly into the fabric of this strange, gentle world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 224
+    }
+  ]
+}

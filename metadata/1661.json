@@ -1,0 +1,52 @@
+{
+  "name": "Riley Crosswalk",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1661.png",
+  "edition": 1661,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Marinie Quinn- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dream Lady"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Joker"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Riley Crosswalk"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The morning light caught on the soft tawny fur around my ears as I waited by the quiet creek, fingers tracing the familiar grooves of the worn stone I lean on every day. Being **Riley Crosswalk** means embracing the ebb and flow of this no-fixed-job life, drifting between odd gigs while dreaming of something more solid. The city hums quietly beneath a sky threaded with hints of the **MegaETH** network, a pulse barely noticed but felt in every small trade and passing nod. I like to think my ancestors, whose paws once padded across moonlit fields far from this urban buzz, would smile at how we adapted ,still restless but rooting ourselves softly in the changing world. The faded fabric of my jacket and the slightly messy fur around my face tell the story better than any job title ever could, capturing the easy uncertainty that colors a life made of moments rather than maps."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1661
+    }
+  ]
+}

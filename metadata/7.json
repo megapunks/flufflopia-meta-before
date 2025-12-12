@@ -1,0 +1,52 @@
+{
+  "name": "Benno Flitzler",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/7.png",
+  "edition": 7,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Benno Flitzler"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight streams through the cracked window, dust motes floating like tiny dancers in the warm air. My fur’s a little rough around the edges today, muddy paws included from chasing wild berries outside **Flufflopia**. No matter how scruffy I get, there’s a quiet pride in belonging here, even if I don’t fit into any neat little tribe like some of the others. Benno Flitzler ,that’s my name, though I don’t bother with formalities much. I’ve got big eyes that always seem to catch one thing or another, and a habit of tinkering with old gadgets or sketches when I should be finding steady work. Sometimes I wonder if those restless roots from my ancestors keep nudging me toward something bigger, something I just haven’t caught onto yet. For now, I wander through the fields and the crowded parts of town, a soft half-smile on my lips, heart tuned to the hum of **$MEGA** tokens flipping quietly in the background of this busy life."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 7
+    }
+  ]
+}

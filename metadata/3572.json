@@ -1,0 +1,52 @@
+{
+  "name": "Yue Dragonstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3572.png",
+  "edition": 3572,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Gothic Girl - Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Arch"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Yue Dragonstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way my whiskers twitch when the sun hits just right makes me think about how different things might’ve been if I’d stayed with the pack, but here in the quiet edges of **Flufflopia**, my soft, slightly messy fur blends in better than a loud war cry ever could. There are days when I catch myself staring into the glow of the **MegaETH** network humming in the distance, wondering if chasing those wild, flashing tokens like **$MEGA** might fill the empty spaces my undefined path leaves behind. Yet I’m still just **Yue Dragonstep**, a rabbit who knows that sometimes the best place to be is exactly where your paws land, no matter how messy or uncertain the footprints seem."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3572
+    }
+  ]
+}

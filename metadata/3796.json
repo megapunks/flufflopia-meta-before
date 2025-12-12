@@ -1,0 +1,52 @@
+{
+  "name": "Lin Harborwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3796.png",
+  "edition": 3796,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lin Harborwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Eyes the color of soft amber catch the late afternoon sunlight, warming the slightly tousled fur that earned me the nickname **“Whisker Flick”** among the few friends scattered across this sprawling outland of wilds and tangled roots. Moving without fixed plans suits me just fine ,each day wandered folds into the next like the gentle breezes through the whispering grass. Sometimes I wonder what it means to have no tribe in **Flufflopia**, where ancestry often carves your path with the heaviness of old bark. The thrill is in choosing my own beats, hopping through the winding trails, occasionally glancing at the faint glow of the **MegaETH** network streaming through my old pocket charm. It reminds me there’s more out there, beyond the burrows and brambles, a world woven with stories and quiet magic waiting to be unraveled."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3796
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Irina Stormfield",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3199.png",
+  "edition": 3199,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Irina Stormfield"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Cold gusts tugged at my slightly messy fur as I tugged my oversized, threadbare scarf tighter around my neck. That scarf, the one they call the **Whisperweave Wrap** here in **Flufflopia**, carries the warmth of old stories even when the night bites. People say its faded pastels resemble the dusk skies of ancient burrows, places my ancestors might have once roamed before the world shifted beneath their paws. Life with no fixed job means every sunrise folds in uncertainty, but **Irina Stormfield** isn’t one to dwell on what’s lost. My eyes catch the shimmer of the **MegaETH** network's distant glow, a reminder that even a drifter like me can catch a spark in this sprawling digital loom. Tonight, I’m chasing that spark, hoping it’s just enough to carve out a spot where my restless paws can finally settle."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3199
+    }
+  ]
+}

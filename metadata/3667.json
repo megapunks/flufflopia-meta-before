@@ -1,0 +1,52 @@
+{
+  "name": "Sami Meadowstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3667.png",
+  "edition": 3667,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sami Meadowstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft twitch of my whiskers caught the breeze as I balanced a worn satchel on my shoulder, the one everyone in **Flufflopia** calls my \"whisper-woven friend,\" a nod to the delicate threads passed down by ancestors who knew quiet footsteps better than loud clamors. Sometimes I wonder if being a wanderer without a fixed dwelling makes me less tethered to the world or more in tune with its endless motions. My long ears flick toward the distant hum of the **MegaETH** network, a quiet glow underneath all the city’s chatter, reminding me that even without roots, there’s a rhythm keeping us connected ,like a heartbeat beneath the soft dirt of this city. With fur a little messy from a day out in the wildflowers, I feel like a bridge between old tales and today’s half-whispered hustles, carrying pieces of both in my pocket like a secret language only a soft stepper of my kind can understand."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3667
+    }
+  ]
+}

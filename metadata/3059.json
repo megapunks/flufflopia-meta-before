@@ -1,0 +1,52 @@
+{
+  "name": "Artem Glacierwhisk",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3059.png",
+  "edition": 3059,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Artem Glacierwhisk"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes my fur still feels like it’s a little too wild around the edges, not quite settled. The mirror today caught the sunlight just right to show the faint silver streaks in my whiskers ,it reminds me I’m **Artem Glacierwhisk**, neither quite chased by tradition nor fully rooted anywhere. No tribe claims me, and I don’t hold to any strict path, but my soft paws have traced enough paths to know the quiet hum of **MegaETH** beneath the world means even dreams get paid in small kindnesses. The city’s glow might never feel like home completely, but as I shift through crowds, my eyes catch glints of something ancient, like echoes from long-lost ancestors who once thrived on the snowfields. I wear my slightly messy fur like a map of forgotten stories and new ones waiting to be told, a soft wanderer with no fixed job but a steady pulse between the cracks of this busy world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3059
+    }
+  ]
+}

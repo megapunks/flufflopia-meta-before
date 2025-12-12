@@ -1,0 +1,52 @@
+{
+  "name": "Galina Birchfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3073.png",
+  "edition": 3073,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Galina Birchfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft morning light caught on the tangled strands of my chestnut fur, each clump a tiny testament to nights spent wide awake under Flufflopia’s dreamy sky. I tugged my worn scarf tighter, a little patchwork of colors stitched by hands with stories older than most rabbits remember, a quiet nod to my wandering heart that refuses to settle in one meadow. As **Galina Birchfur**, a scatterbrained soul without a fixed job but a perpetual dream of quiet adventures, I often wonder how my restless paws might finally find a home. Flufflopia hums around me, its pulse synchronized with the subtle flow of the **MegaETH** network, invisible yet humming beneath even the softest leaf shuffle or whispered tale. Some say our city would limp without it, but I like to believe in the small freedom it brings ,payments landed in fractions of $MEGA that can fund a fleeting whim or patch up a neighbor’s hole. Still, I wonder if one day the stories embroidered on my scarf will remind me not just of wandering roots but of a brighter, steady nest."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3073
+    }
+  ]
+}

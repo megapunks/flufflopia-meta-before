@@ -1,0 +1,52 @@
+{
+  "name": "Ren Rainstreet",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4630.png",
+  "edition": 4630,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "ROUGE Lady- Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Warm Sharp Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ren Rainstreet"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds drifted lazily overhead while my feet barely touched the ground, the soft fuzz of my ears catching the faint hum of distant transactions powered by **MegaETH**. Wearing this old, paint-stained jacket that’s been with me through more sketchy deals than I can count, the world feels heavy and light all at once. Being **Ren Rainstreet** means no fixed address in the constellation of Flufflopia, no tribe spelling out my direction for me ,just me, wherever my paws find a rhythm. Some days I wonder if my distant kin who lived in deep forest warrens would recognize the way I navigate this tangled web of alleyways and digital whispers, but somehow I carry their stories under my skin, even as I chase the next little spark of inspiration. The pale glow in my eyes isn’t just from the screens I always seem to hover near; it’s the constant pull of searching for where I belong."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4630
+    }
+  ]
+}

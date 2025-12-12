@@ -1,0 +1,52 @@
+{
+  "name": "Lena Silberohr",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3580.png",
+  "edition": 3580,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lena Silberohr"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Flecks of dirt still cling to the edges of my soft, slightly tousled fur, marks of a morning spent hopping through the wildflower patches beyond **Flufflopia**, where the earth smells like a promise. The delicate sway of my little satchel, worn but steady, reminds me of the old tales whispered by my ancestors, those free-spirited wanderers of forgotten trails. Sometimes I wonder if they’d recognize the way my bright eyes quickly scan through the bustling chatter of the **MegaETH** market square, where even a humble rabbit can trade a few fractions of **$MEGA** for shiny new odds and ends. I don’t belong to a tribe, and that’s the charm of it  , no rigid paths, just my own zigzag track through this softly humming city. People sometimes joke my ears flutter like “wind-buttons,” a Flufflopian term for those with curious souls and restless hearts, always listening for new stories hidden beneath everyday noise. Maybe that’s the quiet rhythm I carry with me, balancing between the roots left behind and the pulse of this restless now."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3580
+    }
+  ]
+}

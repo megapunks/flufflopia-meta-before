@@ -1,0 +1,52 @@
+{
+  "name": "Mico Breezejump",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2602.png",
+  "edition": 2602,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mico Breezejump"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That moment when I catch my reflection in a creek ,those soft, confusing eyes staring back feel a little too human for a rabbit like me. My fur is a tidy mess today, the kind that comes after hours hopping through tangled bramble or sun-dappled spots where shadows play tricks. Living without a tribe feels like carrying a quiet question everywhere, a tug between joining something solid and just drifting through **Flufflopia’s** endless afternoons. Nobody pins a label on me, but I suppose the loose threads make up **Mico Breezejump’s** patchwork story.\n\nCash tight, I sometimes joke about needing to mine some $MEGA just to pay for a carrot or two, even though the **MegaETH** network hums invisibly behind every small trade and favor here. It’s funny ,old tales from distant ancestors whimper in my dreams, a reminder of belonging somewhere, while I stand barefoot in this patch of wildflowers and digital whispers. The soft breeze that ruffles my fur feels like holding onto a secret nobody else knows, and maybe that’s enough for now."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2602
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Damien Fontaine",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2132.png",
+  "edition": 2132,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Damien Fontaine"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The tangled fur around my ears always makes me look like I just survived a breeze from the wild plains of my ancestors, though really it’s just me forgetting to brush in the morning. Out here wandering the meadows, I feel the pull of something bigger than me ,a reminder of where I come from and where I might go next. Sometimes the quiet hum of the **MegaETH** network even drifts through the grass, a faint pulse beneath the wind, hinting at this new world of chances and tokens like **$MEGA** that could change my path anytime. Nobody calls me by tribe or title because I’m just **Damien Fontaine**, a softfoot root collector drifting through the days, searching for a purpose that’s mine alone in this vast, stirred-up field of Flufflopia."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2132
+    }
+  ]
+}

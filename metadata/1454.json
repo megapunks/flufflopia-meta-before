@@ -1,0 +1,52 @@
+{
+  "name": "Noah Riverview",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1454.png",
+  "edition": 1454,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Noah Riverview"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight tickled the edges of my slightly messy fur while I traced the worn seams of my favorite jacket, thinking again about how unpredictable life in **Flufflopia** has become. No steady job ties me down, which is both a freedom and a challenge I wrestle with daily. I’m **Noah Riverview**, just a rabbit trying to figure out where I fit when there’s no clear path laid out by a tribe or tradition. The flicker of the glowing screen reminded me that the **MegaETH** network might just be my best bet for a little extra hustle. Sometimes I wonder if my ancestors would have understood this kind of world, but whatever their story, I’m here now ,making my own choices, one uncertain but hopeful step at a time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1454
+    }
+  ]
+}

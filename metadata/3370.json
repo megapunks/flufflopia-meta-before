@@ -1,0 +1,52 @@
+{
+  "name": "Misha Whitehill",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3370.png",
+  "edition": 3370,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Gothic Girl - Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Arch"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Misha Whitehill"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun slipped behind the cotton-candy clouds like it was shy to show off the last light of day. Wiggling my nose, I felt the soft breeze stir the edges of my slightly messy, silver-tipped fur, something the old tales call the “whisper of the moonlit hills” around Flufflopia. It’s funny how my reflection in the puddle looked like a stargazer lost between past and present, but I'm just **Misha Whitehill**, a wanderer without a tribe or a fixed path, perfectly fine with the quiet uncertainty. I’ve fancied myself part of the sprawling fabric woven by the city’s street artists and hackers, sometimes dabbling with the fluttering traces of the **MegaETH** network to earn those elusive $MEGA tokens, never quite trusting the digital realm to hold all my hopes. Somehow, though, my deep, thoughtful eyes keep searching for something older and softer beneath all the pixelled chaos ,a memory of roots unclaimed yet unforgotten, like a song hummed beneath the restless stars of Flufflopia’s endless nights."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3370
+    }
+  ]
+}

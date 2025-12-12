@@ -1,0 +1,52 @@
+{
+  "name": "Beta Signalflare",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4001.png",
+  "edition": 4001,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "The Dude-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "High Arch Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Beta Signalflare"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filters through the leaves like whispered secrets from a long-lost ancestor, and sitting here with my worn scarf catching the breeze makes me feel connected to something bigger than this quiet patch of grass. **Beta Signalflare**, at least as the neon signs call me in the city, never really chose a fixed path, but there's a gentle thrill in drifting, finding odd jobs here and there, like tracing the soft trails of forgotten stories. My eyes, a little too alert for some, reflect that restless rush of Flufflopia’s endless buzz, but there’s still that moment when everything pauses and the past hums softly beneath the surface ,like an old folklore about the Moonhoof rabbits, those tireless wanderers who lived by starlight and trust. Sometimes I think the constant flow of **ETH tokens** bubbling through the marketplace is just another kind of story, a new myth waiting to be told, and maybe today’s the day I catch its pulse in a different shade."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4001
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Sonya Stormfield",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3179.png",
+  "edition": 3179,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sonya Stormfield"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The breeze tangled with the soft strands of fur around my ears like a whispered secret from the old grasslands my ancestors once roamed. I never quite fit into any one thing in **Flufflopia**, more of a wanderer with no fixed footprint, just like **Sonya Stormfield** drifting between bursts of sunshine and the quiet corners of grown-up shadows. My eyes, this peculiar shade people call “storm-lit sapphire,” reflect all the dreams too big for one burrow, and sometimes, when the light hits just right, they glitter like the rare coins traded in the bustling bazaars ,or as a few wise bunnies say, like tiny tokens earned from the elusive **MegaETH** network. I’ve never chased a fixed job, but the rhythm of the city hums through me, pulling on my soft paws with playful insistence, reminding me that even a rootless rabbit can find magic in the in-between moments."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3179
+    }
+  ]
+}

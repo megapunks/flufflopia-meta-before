@@ -1,0 +1,52 @@
+{
+  "name": "Sami Summitbun",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/480.png",
+  "edition": 480,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sami Summitbun"
+    },
+    {
+      "trait_type": "Story",
+      "value": "A soft breeze tousles the loose strands of my fur as I pace along the brook’s edge, feeling the tug of restless curiosity that comes with being **Sami Summitbun**, a wanderer without a tribe or a fixed role. Sometimes I think about the tales my ancestors whispered, of hopping across moonlit meadows and guarding sacred roots beneath the silverwood trees. Yet here I am, in the sprawling wilds of **Flufflopia**, chasing small dreams and the shiny glints of **ETH** earnings from a patchwork of odd jobs and daydreams. My eyes catch the shimmer of sunlight through the quivering leaves, which locals call the “whisper shine,” believed to hold the luck of old spirits. There’s a comfort in this blend of yesterday’s lore and today’s fleeting chances, even if it means I never quite fit the mold others expect. Sometimes I wonder if this restless heart is my true heritage or just a rabbit’s tale I’m still learning to tell."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 480
+    }
+  ]
+}

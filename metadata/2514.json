@@ -1,0 +1,52 @@
+{
+  "name": "Nila Glacierstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2514.png",
+  "edition": 2514,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nila Glacierstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Caught in the chilly breeze that always seems to sneak in around dusk, I tug my scarf tighter and watch the fog curl over the distant ridges. There’s a part of me that misses the wide fields where my ancestors once hopped freely, but here in the heart of **Flufflopia**, life is its own kind of wild. I don’t have a fixed job, which means some days are about mechanical tinkering and others, just wandering the neon-lit streets with my slightly messy fur poking out from my old jacket. The glow from the holographic markets reflects off my clear gray eyes ,a reminder that even if I’m not plugged into the **MegaETH** network every second, the pulse of this city runs through me. Sometimes I wonder if the paths I take tonight are the same ones my lineage would have chosen, or if I’m just carving out new patterns all on my own. **Nila Glacierstep**, no tribe to claim but this city itself, and maybe that’s exactly where I’m meant to be."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2514
+    }
+  ]
+}

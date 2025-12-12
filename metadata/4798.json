@@ -1,0 +1,52 @@
+{
+  "name": "Haru Towerlight",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4798.png",
+  "edition": 4798,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Street Ballad-Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Haru Towerlight"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That soft twitch of my whiskers feels like the closest connection I get to the past, even if my fur is a bit messier than what old tales would fancy. Dressed in this worn jacket and with my eyes shaded by the light reflecting off tiny cracks in ancient stones, I wander through the quiet corners of **Flufflopia** unsettled by how much change has settled around me. No fixed job ties me down, which suits me just fine because the world can get overwhelming with its demands. Still, sometimes, I catch myself wondering if the whispers of my ancestors, who thrived in burrows now lost beneath shiny new projects, pity this wandering spirit within me. The gentle glow from a streetlight flickers, reminding me I've traded old family stories for modern ones told in passing  , like when someone murmured about the **MegaETH** network powering some quirky new game. Even with all that, **Haru Towerlight** keeps moving forward, trying to find comfort in the simple rhythm of soft paws hitting worn earth and the quiet company of the night."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4798
+    }
+  ]
+}

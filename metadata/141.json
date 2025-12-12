@@ -1,0 +1,52 @@
+{
+  "name": "Arya Bazaarwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/141.png",
+  "edition": 141,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Starborn-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Arya Bazaarwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the twitch of my whiskers feels like a secret signal, a leftover rhythm from ancestors who once roamed wide open fields instead of the tangled alleys of this place. It’s clumsy, this mix of old instincts and new beats  , like when I catch my reflection in a shop window and notice how the soft brown shadows in my fur blend awkwardly with the bright, patched-up jacket I wear. Here in **Flufflopia**, my days don’t follow a neat path, mostly wandering between small tasks or puzzles people throw my way. There’s a gentle buzz in the air, faint but persistent, like the quiet hum running through the **MegaETH** network where even the tiniest favor or bit of help is tracked. I think about those stories of the daring **MegaPunks**, how they took chances that reshaped all our little transactions. Still, sometimes I wonder what future I’m weaving into that legacy when my pockets hold only a few fractions of $MEGA, and my heart craves something more steady than the uncertain beat of this city’s hustle."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 141
+    }
+  ]
+}

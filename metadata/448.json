@@ -1,0 +1,52 @@
+{
+  "name": "Arya Lotusflop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/448.png",
+  "edition": 448,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "No Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Arya Lotusflop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft twitch of my whiskers caught the scent of fresh clover from the meadow, pulling me back from the buzzing thoughts that swirl inside my head. My grey fur still looked a little rumpled from a morning spent chasing light across the tall grass; it’s a small reminder that even in **Flufflopia**, where everything seems calm and sweet, there’s always a wild side I can’t quite tame. Without a fixed job, I wander between moments of quiet and bursts of energy, never sure which feeling will catch me next. Sometimes I wonder if my ancestors hopped through the wild woods with the same restless spirit or if they were content to stay in one burrow their whole lives. Living here now, with just a worn satchel slung over my shoulder and eyes that catch the sparkle of the **MegaETH** network’s distant glow, I feel both connected and strangely untethered ,as if part of me is on the cusp of something new, waiting to bloom beyond the meadow’s edge. My name is **Arya Lotusflop**, and no matter where I end up, this soft uncertainty is kind of what shapes who I am."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 448
+    }
+  ]
+}

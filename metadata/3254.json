@@ -1,0 +1,52 @@
+{
+  "name": "Misha Birchfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3254.png",
+  "edition": 3254,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Misha Birchfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sunlight hit my fur just right this morning, catching the faint copper flecks that always remind me I’m not just any rabbit ,**Misha Birchfur** has roots tangled deep in old Flufflopia legends, even if I wander solo now. Sometimes I catch myself wishing I had a tribe to stand beside, but here I am, carving out quiet moments without a fixed job, just carrying my slightly messy fur and a calm kind of hope. The small café where I often tap away at my tiny screen uses the **MegaETH** network for payments, which feels oddly reassuring ,knowing the digital world keeps the little things locked safe, even if my place in it feels a bit uncertain. I guess that’s the trick: blending the old whispers with the new rhythms, one soft hop at a time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3254
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Zoya Frostcliff",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3029.png",
+  "edition": 3029,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Vintage Beauty"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Zoya Frostcliff"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The chill of the morning air clings to my soft fur, reminding me why I always tuck my long ears beneath my scarf before stepping outside. The world feels a little sharper in **Flufflopia** when the frost settles, but it’s home, messy fur and all. Today, thoughts loop between fleeting moments of calm and the restless pull of what comes next. Without a fixed job, I drift between odd jobs and small favors, trading a bit of **ETH** here and a smile there. There’s a quiet pride in this liminal space despite the whisper of my ancestors ,bold rabbits who knew the land and the sky better than anyone. Sometimes that ancient rhythm hums beneath the tap of my foot in the square, a pulse the new world with its digital traces on **MegaETH** networks can’t quite drown out. I watch the pulse flicker beneath the lights and wonder if I’ll ever settle enough to wear a title, or if this kind of drifting is where I find myself best."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3029
+    }
+  ]
+}

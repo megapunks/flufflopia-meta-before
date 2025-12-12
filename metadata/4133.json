@@ -1,0 +1,52 @@
+{
+  "name": "Jax Hullrunner",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4133.png",
+  "edition": 4133,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jax Hullrunner"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The damp earth still clung to the soft fur along my legs, a reminder of the morning spent chasing shadows through dewy hollows. Somehow, the loose threads sticking out from my worn jacket make me feel a little more grounded, like a quiet nod to the old days before I became **Jax Hullrunner**, drifting between townfolk and wildwood alike, with no real tribe to call my own. My eyes catch a flicker of light on a screen where the latest vote on the **MegaETH** network pulses softly, a digital heartbeat in this quiet corner. Sometimes I wonder if my restless feet and tangled thoughts will ever settle, but for now, I’m just the rabbit who’s good at slipping away ,both from history’s weight and the endless hum of city life."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4133
+    }
+  ]
+}

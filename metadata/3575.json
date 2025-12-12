@@ -1,0 +1,52 @@
+{
+  "name": "Jax Comettail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3575.png",
+  "edition": 3575,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jax Comettail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way sunlight filters through the dappled leaves makes the soft rustle feel like a secret message meant only for me. Ears twitching, I smooth down my slightly crooked whiskers and tug on my favorite patchwork vest ,it’s been called the **“Comettail shimmer”** by old timers, something about how the tiny reflective threads mimic a shooting star’s trail. Sometimes I catch myself wondering what my distant burrowing ancestors would think of a life spent chasing fleeting whispers and small favors, a nomad with no tribe or formal title to hold onto. It’s comforting, though, knowing that every little trade or promise I make quietly ticks along on the **MegaETH** network, like an unseen pulse beneath Flufflopia’s hustle. That spark in my navy-blue eyes isn’t just curiosity ,it’s a quiet kind of hope that maybe being untethered is my own way of claiming a kind of freedom no ancestry could have imagined."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3575
+    }
+  ]
+}

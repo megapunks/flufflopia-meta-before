@@ -1,0 +1,52 @@
+{
+  "name": "Franz Waldpfote",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3506.png",
+  "edition": 3506,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Franz Waldpfote"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Shadows lengthen in Flufflopia’s meadows, and the rustle of my slightly messy fur reminds me why they call this look the “whisper-sprout” style among the old storytellers. Sometimes it feels strange to wander without the clear path of a tribe, but **Franz Waldpfote** finds freedom in the unknown, a small rebel with no fixed job. The bright gleam in my eyes matches the excitement of decoding the latest puzzles on the **MegaETH** network, where a humble token or two in **$MEGA** sparks more than luck ,it sparks possibility. I think about the long ears and quick feet of my ancestors, their tales etched in the wind, softly echoing beneath the silent stars of this soft, strange world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3506
+    }
+  ]
+}

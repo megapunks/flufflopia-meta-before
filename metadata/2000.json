@@ -1,0 +1,52 @@
+{
+  "name": "Clara Montbunny",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2000.png",
+  "edition": 2000,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Manga Girl"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Clara Montbunny"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way my ears flick when the wind shifts always cracks me up, like I’m listening to secrets only the breeze knows. Out here in the soft shadows of **Flufflopia**, with my fur slightly tousled from a long day of wandering, I never really know if I’m chasing the smell of fresh clover or just trying to outrun that nagging feeling of not quite belonging anywhere. Some days, it feels like my ancestors left behind a map I forgot to read, and I’m piecing together my place without a guide. Being **Clara Montbunny**, who drifts between whatever odd job pops up and takes a moment to appreciate the quiet, means I live small rhythms, swapping stories like tokens on the **MegaETH** network, hoping that somewhere in the chatter and the hops, I’m building something real."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2000
+    }
+  ]
+}

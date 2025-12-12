@@ -1,0 +1,52 @@
+{
+  "name": "Pooja Moonpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/138.png",
+  "edition": 138,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Pooja Moonpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft twitch of my whiskers keeps time with my scattered thoughts as I sink deeper into the quiet corners of **Flufflopia**. My slightly messy fur catches the dappled sunlight that streams through the leaves, making me feel both part of this place and a little out of step with it. Sometimes I wonder if my ancestors, who likely hopped with purpose and pride, would recognize the aimless wandering of **Pooja Moonpaw** today. Not having a fixed job means every day is a question: do I chase adventures or just sit and watch the world twitch around me? The sparkle in my eyes might fool others into thinking I’ve got it all figured out. Still, I carry the soft burden of that undefined path while the distant hum of the **MegaETH** network flickers unnoticed on my worn old device. Life feels like balancing between the warm embrace of tradition and the chaotic pull of everything new."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 138
+    }
+  ]
+}

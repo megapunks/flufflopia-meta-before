@@ -1,0 +1,52 @@
+{
+  "name": "Samir Sandpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/969.png",
+  "edition": 969,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Tiger's Eye- Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Punk Angle"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Samir Sandpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Eyes half-lidded against the afternoon sun, I traced the faint scars on my paw, reminders of clumsy days long past and the quiet stubbornness that keeps me on my feet. Life without a fixed job means mornings stretch out with no urgent rhythms, but afternoons get caught up in the restless hum of thoughts about what comes next. Sometimes I wonder if my slightly scruffy fur makes me look more like a wanderer than the kind of rabbit who might settle down in one place, yet there’s comfort in that sense of not being tied down. The stories my ancestors left behind whisper in moments like these, as if nudging me to find my own path, somewhere between freedom and belonging.\n\nThe streets carry the soft murmur of a world learning to spin new tales, and the faint glow of the **MegaETH** network pulses beneath the surface, like a hidden heartbeat of chance and connection. I remember hearing about the **MegaPunks**, those bold players who shaped the game, turning luck into something we all share. It doesn’t quite fix the quiet knot inside me, but it does remind me that even the most uncertain journeys can lead to unexpected places. Here in this endless drift, I am simply **Samir Sandpaw**, searching softly for a rhythm that fits."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 969
+    }
+  ]
+}

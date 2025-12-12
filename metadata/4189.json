@@ -1,0 +1,52 @@
+{
+  "name": "Lyra Signalflare",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4189.png",
+  "edition": 4189,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lyra Signalflare"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch myself tracing the faint scars on my stubby ears, remnants from playful scuffles in the meadows I left behind long ago. Life as **Lyra Signalflare** in the bustling heart of Flufflopia feels worlds apart from those wild days. My soft cream fur always picks up the dust of the city, and the sunlight catches the flecks of gold in my eyes, reminding me of the open skies beyond. I drift from one mundane gig to the next without a fixed purpose, a restless spirit tangled between roots I can barely recall and the flashing screens that dictate the rhythms here. Yesterday, I tried trading a little **$MEGA** token for something that felt like fun instead of necessity, but the digital pulse of the **MegaETH** network just underscores how far I’ve strayed from who I wanted to be. Still, there’s a spark somewhere inside, maybe a legacy of wild blood that refuses to dim no matter how concrete the streets become."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4189
+    }
+  ]
+}

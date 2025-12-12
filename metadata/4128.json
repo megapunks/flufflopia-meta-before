@@ -1,0 +1,52 @@
+{
+  "name": "Rex Iontrail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4128.png",
+  "edition": 4128,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rex Iontrail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The worn leather jacket I found in a corner market still smells faintly of pine and dust, but it’s perfect for blending into the back alleys of Flufflopia when I want to disappear. Sometimes, being **Rex Iontrail** means juggling the scattered pieces of who I was and who I’m trying to become without the safety net of a tribe to lean on. My amber eyes catch the flicker of a holo-sign advertising a local artist’s drop on the **MegaETH** network  , the city hums quietly with these small exchanges, a digital web that remembers every move, a sort of invisible pulse under my feet. I like the unpredictability of not having a fixed job; the freedom can feel like a double-edged carrot, but it’s mine alone to chew on. Beneath this slightly messy fur and hesitant grin, the whispers of long-term roots tug softly, a reminder that even wanderers have histories worth honoring."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4128
+    }
+  ]
+}

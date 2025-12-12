@@ -1,0 +1,52 @@
+{
+  "name": "Ali Pyramidstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1123.png",
+  "edition": 1123,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Starborn-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ali Pyramidstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That moment when your slightly messy fur catches a little breeze is oddly satisfying, especially after a long day of hopping between gigs. Not having a fixed job in **Flufflopia** means my days blur together, but it also means freedom ,freedom to chase small sparks, like snagging a ripe carrot from the patch or discovering some whispered tip about the next **$MEGA** drop. Sometimes, I wonder if my ancestors would recognize this kind of life, so far from the burrows and traditions they held dear. But here in the soft hum of the city, with my warm brown eyes scanning the crowd, I feel like **Ali Pyramidstep**, a little out of place but perfectly me, crafting a story that’s all my own."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1123
+    }
+  ]
+}

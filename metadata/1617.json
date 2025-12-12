@@ -1,0 +1,52 @@
+{
+  "name": "Halo Modulebun",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1617.png",
+  "edition": 1617,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Halo Modulebun"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fingers of sunlight filtered through the tangled branches, catching on the soft edges of my slightly messy fur, the same way old tales describe a \"whispering wreath\" around the neck of a true wanderer in **Flufflopia**. Sometimes I wonder if the stories about my ancestors’ long journeys through endless fields stitch themselves into my restless heart. Today the chill shouldn't have mattered, but the dampness reminded me why I never hold still too long. Carrying nothing but a faded satchel slung over one shoulder, the threadbare comfort of its strap felt like the only tie I keep to any patch of ground. As **Halo Modulebun**, a rabbit with no tribe, no fixed job, I’ve learned to let the quiet pulse of the **MegaETH** network handle favors and small deals while I chase dreams that aren’t tethered by family roots or contracts. Maybe tomorrow I’ll find a place to hang my coat, but for now, the wind in my ears is enough company."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1617
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Ren Winterfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/143.png",
+  "edition": 143,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Voidrunner-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ren Winterfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "It’s funny how my silver-blue eyes catch the morning light, making me feel like I’m wearing the **misty hues of Frostwind Glade**, even though I’m just hopping through the bustling markets of Flufflopia. The soft rustle of my fur reminds some of the old whispering winds our ancestors used to follow, but these days, I’m more tangled up in the rhythm of small trades and quick exchanges ,a few fractions of **$MEGA** moving between paws here and there. Sometimes I wonder if the itch to roam and the itch to belong pull me in opposite directions. Yet this patchwork life, with no fixed tribe or long-term role, suits me. I’m **Ren Winterfur**, a runner of errands, a collector of stories, and a soft shadow weaving through the day-to-day hum, always ready for whatever twist the day brings. The world might move faster with **MegaETH** humming behind every deal, but for me, it’s the simple patterns ,the play of light on fur, the dance of leaves along worn paths ,that keep me grounded."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 143
+    }
+  ]
+}

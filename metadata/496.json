@@ -1,0 +1,52 @@
+{
+  "name": "Kiran Ghatwalker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/496.png",
+  "edition": 496,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kiran Ghatwalker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The quick flick of a whisker catches my eye as I step lightly through the meadow, fur catching glints of sun that make me look like a wandering shard of dawn. Being known as **Kiran Ghatwalker** means more than just a name in Flufflopia ,it’s a quiet dance between the soft borders of past and present. I don’t belong to any tribe, which sometimes feels like standing between two worlds, an echo of ancestors who once found strength in belonging. Yet today, my tangled curls and the way my toes skim moss ,what folks in town call the “whisper-soft paws of a dawn-drifter” ,remind me that identity is something you craft for yourself. Between barter deals small enough to pay in fractions of $MEGA and evenings spent tracing the silver pattern of stars, I move through the world like a story still unfolding. It’s not always easy, holding that unknown space inside; sometimes, I wish the old tales had granted me a fixed role. But for now, I like the freedom, the chance to walk paths untold and paint my own version of belonging in Flufflopia’s endless green."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 496
+    }
+  ]
+}

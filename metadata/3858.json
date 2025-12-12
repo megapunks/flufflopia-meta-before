@@ -1,0 +1,52 @@
+{
+  "name": "Lia Waldpfote",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3858.png",
+  "edition": 3858,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Tiger's Eye- Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Punk Angle"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lia Waldpfote"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That soft twitch of my nose never fails to bring me back when the world feels too loud. Walking through the tangled roots near the edge of the meadow, I trace the light brushing through my slightly messy white fur, wondering if my uncertain steps are just part of being **Lia Waldpfote**, or if there’s some hidden map in these trails that leads to who I’m supposed to be. These days, without a clear tribe or settled path, I float between odd jobs and quiet moments, earning a little **ETH** here and there from small favors recorded on the **MegaETH** network, trusting that something real will stick even if memory doesn’t. Sometimes I catch myself imagining the quiet wisdom that ran in my veins long ago, a past where every hop had meaning, and though I lack those roots now, the soft glow in my hazel eyes feels like a small rebellion against fading away."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3858
+    }
+  ]
+}

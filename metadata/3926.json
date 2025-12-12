@@ -1,0 +1,52 @@
+{
+  "name": "Lian Dragonstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3926.png",
+  "edition": 3926,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lian Dragonstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft twitch of my whiskers catches the scent of rain rolling in, reminding me why my slightly tousled fur and worn leather satchel have earned me the nickname \"the Cloud Hopper\" among a few old timers in **Flufflopia**. Nobody around here claims a fixed job like me; I drift from one odd job to another, carrying tales as much as trinkets, sometimes trading a smile for a story only a wanderer like **Lian Dragonstep** could tell. It feels strange knowing my ancestors were swift-footed runners through ancient forest shadows, but here I am, stepping lightly on the cobbled paths, balancing a few coins in **ETH** and an eye on the buzzing whispers about the elusive **$MEGA** tokens. A sudden gust flips a rolled-up parchment from my satchel, and I laugh quietly ,sometimes a rabbit’s life is about chase, but sometimes it’s about catching the right moment to just be still."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3926
+    }
+  ]
+}

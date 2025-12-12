@@ -1,0 +1,52 @@
+{
+  "name": "Halo Voidwalker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4216.png",
+  "edition": 4216,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Winter's Tale-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Classic Edge"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Halo Voidwalker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Tangles of my soft fur curl around my ears as I shuffle through the scattered leaves of Flufflopia’s quiet glade. The way my deep brown eyes catch the last glimmers of twilight makes me wonder if my ancestors, the wandering fieldsrunners, ever paused to watch the day fold into night like this. Between each breath, I feel the restless tug of having no fixed tribe or title  , just me, **Halo Voidwalker**, drifting in and out of whatever work the moment offers. Some days I’m a gatherer, other times a messenger, but always with a curiosity that can’t be pinned down. The strange hum of the distant **MegaETH** network flickers faintly in the back of my mind, like a reminder that even in this soft, earthy world, something mechanical and digital is shaping our futures, quietly awaiting the right paw to leap at it."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4216
+    }
+  ]
+}

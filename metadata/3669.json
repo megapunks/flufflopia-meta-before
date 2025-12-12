@@ -1,0 +1,52 @@
+{
+  "name": "Bo Silktrail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3669.png",
+  "edition": 3669,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Cappuccino-Playboy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Blocky Short"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Bo Silktrail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft twitch of my whiskers matches the warm rhythm of the dawn light filtering through the gossamer leaves, those \"whisper-thread bows\" the elders spoke about, meant to catch the first glimmers of Flufflopia’s secrets. Slipping through the underbrush, I feel the slight tug of my somewhat messy fur, a daily reminder that I’m not tied to any tribe or path ,just a wanderer named **Bo Silktrail**, tracing quiet trails with no fixed job but a heart full of endless curiosity. Sometimes when a few fractions of **ETH** move through the city's veins via the **MegaETH** network, I consider nodding toward a new venture or a different way to earn my keep, but mostly, I roam with the soft hum of the past tangled with the present. The weight of ancestral whispers coaxes me on, even as I carve my own story, soft-footed and steadfast."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3669
+    }
+  ]
+}

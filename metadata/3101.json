@@ -1,0 +1,52 @@
+{
+  "name": "Boris Glacierwhisk",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3101.png",
+  "edition": 3101,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Cappuccino-Playboy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Blocky Short"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Boris Glacierwhisk"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds drift lazily above the tangled thicket where I pause, ears twitching to the hum of distant chatter from the marketplace. Being **Boris Glacierwhisk** sometimes feels like carrying the whisper of ancient frost in my fur, though my days wander far from the icy tales of my ancestors. The faint hint of worn leather on my collar, a keepsake from a long-lost trader, reminds me that I’m more of a wanderer than a settler. I shuffle through the roots, thinking about the tiny favors exchanged through the quiet pulses of **MegaETH**, how a few fractions of $MEGA can smooth a tense deal or brighten a quiet evening. In this patch of scrubland solitude, I catch my reflection ,silver flecks near my eyes like the \"moon-glint\" sign of luck in Flufflopia ,and smile. Without a tribe to bind me, I drift freely, sometimes torn between the pull of my shadowed lineage and this soft freedom in the endless green."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3101
+    }
+  ]
+}

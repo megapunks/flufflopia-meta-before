@@ -1,0 +1,52 @@
+{
+  "name": "Elin Winterfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1943.png",
+  "edition": 1943,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Elin Winterfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch my reflection in the pond and wonder how this scruffy patch of white fur and those uneven ears fit into a world that seems to rush past so fast. The whispers passed down from my ancestors about the old days when territory meant survival and every twitch of an ear was a message haunt me quietly, but here in **Flufflopia**, survival feels more like figuring out the next snack spot or where the breeze smells best. Wearing this faded vest from when I helped out at the market stalls, I’m a far cry from any tribe’s rules, wandering through the soft hillside grass and digital chatter streaming off the **MegaETH** network I hardly understand. Some nights, when the stars blink like distant tokens in the sky, I think about whether I’m building something lasting or just hopping from one moment to the next, but for now, I’m content just to be **Elin Winterfur**, a small coil of warmth against a big bustling world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1943
+    }
+  ]
+}

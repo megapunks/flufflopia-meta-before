@@ -1,0 +1,52 @@
+{
+  "name": "Riza Seafoamtail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2654.png",
+  "edition": 2654,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kira Kira- Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Riza Seafoamtail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The salty breeze wraps around me like an old friend, carrying whispers of waves crashing beyond the dunes, even though I’ve never left **Flufflopia**’s shores. With a tilt of my seafoam-green ears and a few stray tufts of fur catching the wind, I’m reminded of why they call me **Riza Seafoamtail** ,a name that’s less about my patchy fur and more about the restless spirit I chase. Some in the village joke that my eyes hold the same rolling storm as our ancient mariner ancestors, though I’m no sailor, just a wanderer with no fixed job or map, hopping where the wind tells me to go. Sometimes I wonder if the secrets of the tides are written in the ripple of my fur or in the flicker of the neon lights from those buzzing **MegaETH** kiosks downtown, where time blurs between coins and dreams. Life here isn’t fixed but flowing like the sea, and me, I’m just riding the waves, searching for the next tide to carry me home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2654
+    }
+  ]
+}

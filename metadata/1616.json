@@ -1,0 +1,52 @@
+{
+  "name": "Pixel Astropad",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1616.png",
+  "edition": 1616,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Pixel Astropad"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Some days the sky in **Flufflopia** feels heavier than my soft, slightly tousled fur does after a rainstorm. It’s funny, though, how the glow of the old **MegaETH** network quietly weaving through every corner of this place makes even a restless heart like mine pause for a moment. I catch myself staring at my reflection in a puddle, eyes the color of worn cedar wood, wondering if my drifting spirit will ever settle into something solid. Being **Pixel Astropad** means no fixed job, no neat path, just a feeling that the world might be wide and waiting, but maybe a little lonely too. Sometimes I imagine how my ancestors must have stood firm in one place, their paws deep in the same earth, while I hop through different dreams, chasing little bits of **$MEGA** and moments that don’t last long enough. It’s strange to carry their silence inside me while I keep moving forward, trying to find where I really belong."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1616
+    }
+  ]
+}

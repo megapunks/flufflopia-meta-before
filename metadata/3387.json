@@ -1,0 +1,52 @@
+{
+  "name": "Nikolai Frostwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3387.png",
+  "edition": 3387,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nikolai Frostwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filtered through the mottled leaves and caught the light in my pale blue eyes, making me wonder if my ancestors ever dreamed this quiet moment would feel so fleeting. The fur around my cheeks is still a bit messy from the night's rest, but I don’t mind ,it suits my wandering spirit. Out here on the edges of Flufflopia, I’m just **Nikolai Frostwhisker**, a rabbit with no fixed job and too many half-finished projects, but I wear that freedom like a well-loved scarf. There’s a gentle hum in the background, the whispered promise of the **MegaETH** network moving through the village’s subtle trades and favors. Sometimes I feel caught between wanting to belong somewhere and simply drifting through possibility, but that’s just me ,soft in my own edges, restless in a city that never holds still."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3387
+    }
+  ]
+}

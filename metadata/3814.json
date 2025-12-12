@@ -1,0 +1,52 @@
+{
+  "name": "Yu Towerpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3814.png",
+  "edition": 3814,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Phantom-Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Yu Towerpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft scratch of my slightly messy fur against the worn leather strap of my satchel was the only sound keeping me company as I wandered through the quieter parts of Flufflopia. Sometimes it feels like the luck of the ancient tails runs through my twitching nose when I spot a stray nibble or a hidden patch of wild clover, but mostly I’m just happy being **Yu Towerpaw** ,a soft wanderer with no fixed job but plenty of stories tucked in my heart. My cloudy eyes catch the light just right when I think of those cheeky old **MegaPunks** who once spun the world on shiny chance and bold moves; their laughter echoes softly in the corners of this place. It’s easy to forget the restless edge of my past settling behind that calm rabbit face, yet the quiet rhythm of today’s steps feels like a warm promise I’m learning to trust."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3814
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Kira Nightport",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4192.png",
+  "edition": 4192,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kira Nightport"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight catches the faint silver streak in my usually untidy fur, a little souvenir from chasing shadows through the buckthorn thicket yesterday. Sometimes I catch myself wondering if my ancestors, long ago, ever imagined the quiet chaos of this life beyond the furrows they dug. I’m **Kira Nightport**, just a soft shadow hopping between dreams and the whispering grass, never tied down by a job yet always somehow finding my way to the next patch of quiet earth. The twitch of my nose reminds me that even in the swirl of fleeting moments, there’s a simple comfort in knowing the **MegaETH** network hums quietly in the background, connecting little pieces of this world in ways I’ll never fully understand but still somehow trust.\n\nThere’s something about the early morning breeze here in **Flufflopia** that feels like an old song half-remembered ,one part hopeful, two parts restless. My eyes, the kind people say are a soft stormy shade, watch the sparkles on scattered leaves and think of the untold stories that come with every blink. Without a tribe, without a steady role, I float through days carrying a strange mix of freedom and a quiet, gnawing question about where exactly I’m meant to belong. But for now, this patch of soft earth and the twinkling promise of coins labeled $MEGA is enough to keep me hopping forward and wondering just a little more about the long-term."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4192
+    }
+  ]
+}

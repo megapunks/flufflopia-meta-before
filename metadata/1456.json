@@ -1,0 +1,52 @@
+{
+  "name": "Olivia Billboardtail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1456.png",
+  "edition": 1456,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Olivia Billboardtail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sticky paws from nibbling clover, I squint against the late afternoon sun, feeling the familiar softness of my worn scarf brushing my neck. It's a small comfort in the bustling edges of **Flufflopia**, where the rustle of leaves mixes with the quiet humming of the **MegaETH** network silently logging every little barter and favor. Being **Olivia Billboardtail**, drifting without any tribe or fixed path, means everyday feels like piecing together a new map from whispered tales. My eyes catch a shimmer in the grass, and I remember old stories about ancestors who danced under moonlight, their shadows weaving between stars. Some days I wonder if that restless rhythm still beats inside me or if I’m just a soft blur against the vivid world around me. The faded rag I clutch, my unofficial badge, bears the pattern of those ancient hops ,they say it marks the free spirits, the lost wanderers who carry whole worlds in their pockets."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1456
+    }
+  ]
+}

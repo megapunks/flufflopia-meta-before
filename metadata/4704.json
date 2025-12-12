@@ -1,0 +1,52 @@
+{
+  "name": "Aoi Rainstreet",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4704.png",
+  "edition": 4704,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "The Dude-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "High Arch Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Aoi Rainstreet"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filters through the tangle of overgrown vines tangled in my slightly scruffy fur as I pause to catch my breath. Being **Aoi Rainstreet**, without a tribe to lean on, means days like this can be a bit scattered ,no fixed path or job to ground me in Flufflopia’s restless hum. There’s a quiet thrill in that freedom though, a little like the fleeting warmth of a sunbeam on chilly mornings. Most folks pay for their coffee or favors with a quick transfer of **ETH** now, recorded quietly on the **MegaETH** network, but I usually trade in stories or a well-timed smile, hoping that's worth anything these days. My pale eyes flicker with doubt for a moment, wondering if this scattered life might someday settle into something steady, or if the restless spirit threading through my ancestors will always keep me moving forward, chasing moments just out of reach."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4704
+    }
+  ]
+}

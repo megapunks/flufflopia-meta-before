@@ -1,0 +1,52 @@
+{
+  "name": "Aki Neonpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4974.png",
+  "edition": 4974,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Aki Neonpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes, when the soft glow of dusk wraps around the city, my thoughts hum with the weight of days spent chasing no fixed job but plenty of small moments that make life in **Flufflopia** feel like an endless, gentle dance. My fur is a little tousled, the sort of messy that comes from hopping from one errand to the next, but those coppery eyes of mine stay sharp, watching for that tiny hint of magic hiding in the everyday. There’s a strange comfort knowing that behind all my drifting, the **MegaETH** network quietly records every small deal and gesture, like a silent witness to the tangled story of who I am and who I might become. Sometimes I imagine the bold spirit of the **MegaPunks** flashing through my mind, those early risk-takers who spun chance into fresh starts and wild celebration. I might not have a tribe or a title, but the rhythm of this place, the pulse of these streets, is all the belonging I need right now."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4974
+    }
+  ]
+}

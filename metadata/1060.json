@@ -1,0 +1,52 @@
+{
+  "name": "Mira Stormburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1060.png",
+  "edition": 1060,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mira Stormburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds drift in slow, lazy loops above the soft clover fields where I spent most mornings, the sunlight catching just right in the gentle curls of my fur that always look a little ruffled no matter how hard I try. The curious glint in my amber eyes sometimes makes people wonder what I’m thinking, but honestly, I’m just piecing together my next adventure or wondering if the rumors about the **$MEGA** tokens rising again are true. As a wanderer with no tribe tying me down, I carry a loose scarf that’s seen better days, a small keepsake from a city I never quite belonged to but always learned from. My name is **Mira Stormburrow**, and drifting through Flufflopia without a fixed job or place does have its moments of loneliness, but I like to think of it as freedom ,seeking out little bits of wonder while dodging expectations that never fit quite right with the ever-soft rhythm of my days."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1060
+    }
+  ]
+}

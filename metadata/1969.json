@@ -1,0 +1,52 @@
+{
+  "name": "Jeanne Lerose",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1969.png",
+  "edition": 1969,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kira Kira- Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jeanne Lerose"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Staring out over the scrubland, my fur a bit tousled from the morning wind, I try to quiet the restless buzz inside my head. Out here, away from the hum of **Flufflopia**, everything feels slower, almost like time took a breath. Sometimes I wonder about the tiny digital pulses back in the city where I stretch my legs between chasing odd jobs and figuring out this whole **$MEGA** token thing everyone talks about. My eyes catch the glint of distant circuits powering some forgotten relic from our ancestors, reminding me how much has changed even though my paws still find comfort in simple patches of grass. There’s a softness in my doubt though ,a kind of freedom in not having a fixed job or a detailed plan, just the quiet knowing that I’m still part of this ever-growing web, maybe less wired in than most, but exactly where I need to be for now."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1969
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Mason Crosswalk",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1203.png",
+  "edition": 1203,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mason Crosswalk"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds scuttled across the sky like tiny woolly creatures racing, and my ears tingled with the fresh scent of clover just beyond the meadow’s edge. Draped in my somewhat messy fur that friends in **Flufflopia** cheerfully call “the wild wind’s brushstroke,” I always felt a bit caught between old tales of burrow-dwelling ancestors who mapped the stars and my day-to-day, unpredictable hours hopping between odd jobs. Nobody in my circle quite pinned me down; I wasn’t tied to a tribe or a traditional role, just a restless soul named **Mason Crosswalk** chasing small moments of freedom. Sometimes, I wonder if the faint glow of the **MegaETH** network that hums quietly under this bustling world flickers like ancestral whispers, reminding me to keep my feet moving and my heart open even when everything else feels uncertain."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1203
+    }
+  ]
+}

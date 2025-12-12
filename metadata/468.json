@@ -1,0 +1,52 @@
+{
+  "name": "Cyra Hullrunner",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/468.png",
+  "edition": 468,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Cyra Hullrunner"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes when I catch my reflection in the water, my whiskers look a little scruffy and my fur is all rumpled, like I just woke up from a nap in the meadow. Being **Cyra Hullrunner** means I don’t have a fixed place to be or a title to hold on to, just chasing the quiet buzz of the world around me. I hop through the thickets near the old ruins, feeling the weight of those who came before me, even if I don’t claim their tribe. There’s this strange comfort in knowing that my footsteps mix with theirs somewhere deep in **Flufflopia**’s soft earth. I’ve learned not to lean on anything too permanent, which suits a restless rabbit like me just fine, though sometimes the pulse of the **MegaETH** network reminds me I’m part of something bigger ,even if all I’m really after is the next patch of sun to nap in or a friend’s laugh under the dappled trees."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 468
+    }
+  ]
+}

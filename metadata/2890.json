@@ -1,0 +1,52 @@
+{
+  "name": "Odin Northwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2890.png",
+  "edition": 2890,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Odin Northwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds drift lazily past the wide, open meadows where I sometimes lose track of time. The faint scent of wild carrots lingers on my fur, a reminder that even though I’m called **Odin Northwind**, a name that echoes the tales of my ancestors who roamed frostbitten lands, I’m more at home racing through soft grasses than standing still in chill winds. Today, my mismatched eyes ,one soft amber, the other pale blue ,catch a flicker of excitement. Folks in **Flufflopia** tease me with the nickname **\"Whisker Gale\"** because my fur tends to stand on end just before a sudden sprint; it’s like the breeze lives in me. I’m not tied down to any one job, which suits me fine, though I sometimes wonder if my lack of roots echoes a long-forgotten longing for belonging somewhere.\n\nLast night, I dreamt about an endless chain of glowing tokens, like the elusive **$MEGA** whispered about in the market’s quiet corners. While others invest with steady paws, I chase moments and stories, but even I can’t deny the pull of those shimmering bits of fortune floating through the **MegaETH** network like starry fireflies. Still, no amount of shiny coins will replace the simple thrill of wind rustling through my fur when I dart freely beneath Flufflopia’s vast sky. It’s a dance between my restless spirit and the gentle call of home, and for now, I’m content to listen closely to both."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2890
+    }
+  ]
+}

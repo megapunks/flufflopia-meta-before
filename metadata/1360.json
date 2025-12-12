@@ -1,0 +1,52 @@
+{
+  "name": "Jamie Blockhopper",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1360.png",
+  "edition": 1360,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Gothic Girl - Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Arch"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jamie Blockhopper"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun feels softer on my fur today, even if my slightly messy coat does nothing to hide the long hours I’ve spent wandering the quiet meadows just outside **Flufflopia**. Somehow, the cool breeze reminds me of stories my great-grandburrowers used to tell about their wild days hopping through untamed forests, even though I’ve never quite swung between the branches myself. Oddly enough, I’ve found that balancing my daydreams with a half-hearted hustle on the **MegaETH** network keeps the buzz alive, even if my life as a rabbit without a fixed role tends to drift like clouds in the sky. Jamie Blockhopper isn’t exactly a name known for grand adventures, but mixed in with the soft uncertainty, there’s this quiet pull to keep moving forward ,maybe, just maybe, finding a place where the past and present feel like they belong together."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1360
+    }
+  ]
+}

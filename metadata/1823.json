@@ -1,0 +1,52 @@
+{
+  "name": "Mira Whitesummit",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1823.png",
+  "edition": 1823,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Cappuccino-Playboy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Blocky Short"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mira Whitesummit"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun melted over the soft hills where **Mira Whitesummit** often lost herself in thought, her slightly messy fur catching the glow just right. No fixed job meant wandering through unexpected moments, but today carried an odd sense of hope, like a new thread weaving through her otherwise quiet days. Sometimes she caught herself wondering about the distant echoes from her ancestors who roamed bolder paths, though those days felt like stories happening to someone else. Still, in her own way, she was building something ,small and steady ,carrying the lightness and uncertainty of **Flufflopia** with her. The faint buzz of a **MegaPunks** tale flickered through her mind, like that subtle whisper of a network stirring beneath a calm surface. It was enough to make even the softest rabbit believe a little in tomorrow."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1823
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Jessa Sunshore",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2410.png",
+  "edition": 2410,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kira Kira- Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jessa Sunshore"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That restless feeling never really leaves me, especially when the sun hits my soft chestnut fur just right, making me wonder what it would feel like to settle somewhere ,anywhere ,for more than a season. Walking through the fields outside **Flufflopia**, I always catch myself daydreaming about what the past must have been for my ancestors, silent hustlers who probably never had the luxury of wondering where to go next. As **Jessa Sunshore**, a rabbit without a tribe or fixed job, flitting between odd gigs feels like home, though sometimes it wears on me. The shine in my deep green eyes isn’t just from the wildflowers reflecting back, it’s also the stubborn spark daring me to trust in the wild rhythm of chance, much like the bold moves in the **MegaETH** network that’ve rewritten fortunes overnight. Maybe one day I’ll find a field to call mine, but for now, I’m the quiet pulse between adventure and belonging, hopping through every uncertain sunrise."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2410
+    }
+  ]
+}

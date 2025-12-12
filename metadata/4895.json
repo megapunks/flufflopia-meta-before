@@ -1,0 +1,52 @@
+{
+  "name": "Miko Lanternstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4895.png",
+  "edition": 4895,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Gothic Girl - Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Arch"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Miko Lanternstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds crowded the sky like a clumsy warren above **Miko Lanternstep**, whose fur was tousled just so from chasing the wind through thickets. The nickname **“Glowpaws”** had stuck after one long evening spent hopping along the glimmering edges of the river, where bioluminescent moss clung softly beneath his toes. Despite no fixed tribe claiming him, Miko moved with a quiet rhythm shaped by the ancestral whispers of wanderers who’d once roamed far beyond Flufflopia’s gentle meadows. There was a freedom in that kind of rootlessness, but also a fuzziness about where he belonged. Lately, he’d been thinking about how the **MegaETH** network buzzed beneath every transaction in this patchwork city ,small favors traded here and a bit of $MEGA passed there ,all humming like a hidden thread sewing the community together without demanding spotlight or noise. Maybe belonging wasn’t about roots so much as the steady moments you choose to gather close."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4895
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Lumen Stardust",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4160.png",
+  "edition": 4160,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Phantom-Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lumen Stardust"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds hovered low over the soft grass as I adjusted the little bell on my collar, a trinket folks in **Flufflopia** call a \"whisper chime\" ,they say it’s a sign of a gentle heart, though some days I wonder if it just sings too loudly when I’m trying to stay unseen. Walking through the dappled light, I felt the familiar tug of my restless mind, the kind that has no fixed job but plenty of dreams. In my bright eyes, you’d catch the shimmer of old tales whispered by my ancestors, those long-gone wanderers who believed every star was a story waiting to be told. Here I am, **Lumen Stardust**, chasing small moments of wonder and the faint glimmer of belonging, often wondering if the tales of the ancient moonbunnies could ever find a home inside me too. I’ve traded in the old-world crafts for curious gadgets linked to the **MegaETH** network, a soft rebellion against tradition that keeps me tethered yet soaring. Some nights I marvel how softly wild a rabbit like me fits into this sprawling dance of lights and shadows beneath Flufflopia’s ever-watchful sky."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4160
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Rene Lapointe",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2249.png",
+  "edition": 2249,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rene Lapointe"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Cold paws clutch the worn strap of my satchel as I hop between the bluegrass patches, eyes scanning the horizon for another sign of spring’s first bloom. The way my slightly messy fur ruffles in the breeze reminds me why folks around here say I wear the **\"Whispering Clover Coat,\"** a quiet nod to old forest tales about rabbits who talk to the wind before rain. Sometimes I fantasize about trading these simple days for a steady job, but drifting through **Flufflopia** without a title gives me space to explore the edges of my world. There’s a gentle hum in the air ,like the subtle pulse of the **MegaETH** network weaving through every trader’s whisper or tiny promise. Makes me wonder if one day my scattered steps will settle into a direction, but for now, the thrill of not knowing is all I need."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2249
+    }
+  ]
+}

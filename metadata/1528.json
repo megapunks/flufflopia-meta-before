@@ -1,0 +1,52 @@
+{
+  "name": "Jordan Billboardtail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1528.png",
+  "edition": 1528,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Marinie Quinn- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Joker"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jordan Billboardtail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sunlight hits just right on my tuft of fur, making me feel a little less like the scatterbrained rabbit wandering Flufflopia without a fixed goal. Sometimes I catch myself dreaming about the distant roots of my family, soft whispers of ancient burrows tucked deep in the past. Despite the casual, slightly messy look I keep ,usually a worn sweater that I probably should wash more often ,there’s a quiet pride in being **Jordan Billboardtail**, a soft undefined presence in this tangle of trails and tales. The other day, a tiny favor swapped over the **MegaETH** network reminded me that even without a tribe or title, there’s a thread of connection here, a small currency of kindness that keeps my days balanced when the world feels a bit too fast."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1528
+    }
+  ]
+}

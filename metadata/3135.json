@@ -1,0 +1,52 @@
+{
+  "name": "Sasha Frostcliff",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3135.png",
+  "edition": 3135,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "The Dude-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "No Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "High Arch Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sasha Frostcliff"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight catches just right on my slightly messy fur, making the soft grey strands glow like strands of silver. There’s a curious pull in my chest, that quiet tug of wondering what it all means to wander without a tribe or a fixed role, especially here in **Flufflopia** where everyone seems to know exactly who they are. I guess that’s what keeps me moving, the thrill of not quite belonging but holding all the possibilities tight. Sasha Frostcliff is just a rabbit without a map, drifting along grassy knolls and digital whispers ,sometimes scrolling through the latest buzz about the **MegaETH** network, thinking about weaving myself into its threads somehow. I caught myself tracing the faint scar behind my ear this morning, a soft reminder of my ancestors’ long journeys, even if I’m just chasing wildflowers today and figuring out what kind of story I want to tell."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3135
+    }
+  ]
+}

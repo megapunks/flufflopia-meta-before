@@ -1,0 +1,52 @@
+{
+  "name": "Kirill Pineburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3196.png",
+  "edition": 3196,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kirill Pineburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The tip of my worn scarf flutters against my whiskers as I duck under a low-hanging branch, trying not to attract the attention of the noisy sparrows overhead. Life without roots or a proper tribe is like hopping through fog sometimes  , I never know if I’m chasing a dream or just running in circles. My rough paws remember the crunch of pine needles from my younger days in **Flufflopia**, though these city streets with cracked cobblestones and neon signs have tangled their own kind of story into my steps. Nobody expects much from a rabbit like me who doesn’t claim a patch of earth or a name in the history books, but I like it that way. Just me, my slightly messy fur, and the soft hum of the **MegaETH** network from that old café down the street where I sometimes swap tokens and tales with friends. Some nights, I think about what my ancestors might say if they saw me now, picking up scraps of stories, coins, and dreams, trying to carve out a place where none was waiting before."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3196
+    }
+  ]
+}

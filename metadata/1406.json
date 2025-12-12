@@ -1,0 +1,52 @@
+{
+  "name": "Leif Moonflake",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1406.png",
+  "edition": 1406,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Street Ballad-Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Leif Moonflake"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The rough edges of my slightly messy fur catch the late afternoon sun, making me wonder if the wildness in my look matches the wildness of my thoughts. Sometimes I imagine what it would be like to settle somewhere with a tribe, to share stories passed down through generations, but being **Leif Moonflake**, wandering through quiet fields and busy corners of **Flufflopia** without a fixed job, suits me just fine. I’m not one for routines, though the weight of a long-term plan sometimes feels like a whisper beneath my soft hesitations. My pale eyes catch the glint of a screen flashing tiny numbers about **ETH** tokens, a world completely different from the slow, earthy rhythm my ancestors knew, yet somehow, I find myself intrigued by it ,like a secret code just waiting for me to unlock."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1406
+    }
+  ]
+}

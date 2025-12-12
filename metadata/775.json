@@ -1,0 +1,52 @@
+{
+  "name": "Zayn Goldenfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/775.png",
+  "edition": 775,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Zayn Goldenfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Shifting in my slightly rumpled jacket, I watch the flicker of streetlamps reflecting off the worn cobblestones, the glow making my amber eyes seem almost too bright for a quiet evening in **Flufflopia**. Nobody expects much from someone like me, **Zayn Goldenfur**, the wanderer who’s chosen no tribe and no steady job. Most days I float between patchwork gigs, small deals paid in a handful of $MEGA tokens, the kind you barely notice but that keep the wheels turning on the old **MegaETH** network humming beneath. Sometimes I wonder if my ancestors ever imagined a life this unanchored, or if they saw wild freedom the way I do. There’s a softness in the uncertainty, a comfort even, like the way my fur feels after a long day ,messy but familiar, caught between who I was and the hazy road I keep walking."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 775
+    }
+  ]
+}

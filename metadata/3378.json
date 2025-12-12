@@ -1,0 +1,52 @@
+{
+  "name": "Lena Whitehill",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3378.png",
+  "edition": 3378,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dream Lady"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lena Whitehill"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight dapples through the leaves, catching the soft tufts of my fur just right, like a subtle glow they call the **Whitehill shimmer** back in **Flufflopia**. I fiddle with the little pendant I found near the old meadow, a relic from my long-forgotten ancestors, whispering stories no one else dares chase. Some days, I feel the weight of wandering through the city without a fixed tribe or job, a patchwork of moments stitched by the quiet pulse of **MegaETH** records humming beneath our roots. Still, there’s warmth in this untethered life, the thrill of possibility in the air around **Lena Whitehill**, a rabbit who listens to the stories the wind carries, hoping to carve her own path between tradition and the thrill of the unknown."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3378
+    }
+  ]
+}

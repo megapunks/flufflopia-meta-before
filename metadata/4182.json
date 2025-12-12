@@ -1,0 +1,52 @@
+{
+  "name": "Vega Signalflare",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4182.png",
+  "edition": 4182,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Vega Signalflare"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the way the light catches my faded blue scarf makes me think the day might turn out okay, even though I haven’t landed a steady gig in a while. That rusty bit of cloth is about as reliable as I am at juggling the unpredictability of life here in **Flufflopia**. My slightly messy fur often pulls attention more than my quick smile, but I like it that way ,keeps people guessing. Being known as **Vega Signalflare**, a name too bright for my usual soft voice, feels like a gentle reminder that there’s more beneath the surface than a wandering rabbit with no fixed job. Sometimes I catch myself daydreaming about what my ancestors might have made of all these buzzing neon signs and the silent pulse of the **MegaETH** network underpinning some digital undercurrents around us. It’s strange to feel a tug toward old roots while making new trails every day, but pushing forward with a loose plan is part of who I am ,part wanderer, part hopeful spark in this sprawling place."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4182
+    }
+  ]
+}

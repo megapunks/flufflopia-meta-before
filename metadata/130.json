@@ -1,0 +1,52 @@
+{
+  "name": "Sami Frostmeadow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/130.png",
+  "edition": 130,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sami Frostmeadow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch my reflection in a puddle and wonder what my slightly messy fur and those quiet golden eyes say about me. The name **Sami Frostmeadow** feels like a whisper from a story I’m still writing, somewhere between the soft rhythms of my days and the faint echoes of an old family trail I never walked. I don’t belong to any tribe, and maybe that’s what lets me drift easily from one moment to the next, letting unexpected chances shape whatever job or small adventure finds me. The other day, I helped patch a neighbor’s digital garden access on the **MegaETH** network, trading a few fractions of **$MEGA** for warm smiles and a fresh basket of wild carrots, nothing fancy but somehow exactly right. It’s strange, sometimes, this loose tether to both earth and machine, like I’m trying to figure out where I fit between the fluff of tradition and the buzz of now."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 130
+    }
+  ]
+}

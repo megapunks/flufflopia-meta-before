@@ -1,0 +1,52 @@
+{
+  "name": "Rhea Radiantcore",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2836.png",
+  "edition": 2836,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rhea Radiantcore"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That twitch in my whiskers tells me there’s something in the air, which is usually true out here on the edge of the wild patches beyond **Flufflopia**. Sometimes I catch my reflection in the shiny screen of my old holo-watching device and wonder if the stray flecks of gray in my fur betray the long trails my ancestors once traveled under broader skies. I've never been one for fixed jobs, not really ,it suits me to drift, to find whatever small joys the day might toss my way. The truth is, **Rhea Radiantcore** keeps wandering because I’m chasing a kind of freedom most of my peers don’t dare seek. My bright eyes, always scanning, are tangled with a quiet hope that maybe here in this fluctuating hum of **MegaETH** transactions and whispered deals, I can eventually settle into something that feels like home without losing who I am. Every so often, a chunk of **ETH** from some freelance gig lands in my wallet, nudging me forward ,but the bigger payment is in moments of wild wind and soft grass beneath these restless paws."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2836
+    }
+  ]
+}

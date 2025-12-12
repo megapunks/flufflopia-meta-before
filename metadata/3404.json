@@ -1,0 +1,52 @@
+{
+  "name": "Maksim Caveflop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3404.png",
+  "edition": 3404,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Maksim Caveflop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of leaves beneath my paws always reminds me of those old Flufflopian tales where rabbits carried whispers between worlds, though I never quite felt tethered to any tribe myself. Sometimes I catch my reflection ,slightly tousled fur and eyes that sparkle like dew on dawn grass ,as if I’m wearing the \"Morning Mist Cloak,\" a little joke among locals about my always a bit messy look. It’s that same natural jumble that keeps me grounded in the present, even when my thoughts drift to ancient warrens and whispered legacies. Being **Maksim Caveflop**, a wanderer without a fixed path, means I trade small favors and stories paid in fractions of **ETH** on the **MegaETH** network, a gentle thread connecting all of Flufflopia’s soft-footed dreamers. Some days are just about finding a new patch of clover or a quiet nook to rest, knowing that feeling unanchored isn’t a loss but a kind of wild freedom too."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3404
+    }
+  ]
+}

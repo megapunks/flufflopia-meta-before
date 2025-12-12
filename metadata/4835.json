@@ -1,0 +1,52 @@
+{
+  "name": "Greta Kleegrund",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4835.png",
+  "edition": 4835,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Greta Kleegrund"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The mint-green scarf wrapped loosely around my neck feels softer today, almost like it remembers the chilly mornings in **Flufflopia** when I used to sneak out before dawn. With my slightly messy fur catching stray sunbeams, I realized how strange it is to float through days without a fixed job while everyone buzzes alongside the silent pulse of the **MegaETH** network. I’m **Greta Kleegrund**, a rabbit who’s never belonged to a tribe, always drifting but still curious if this gentle restlessness is a gift or a quietly stitching wound from ancestral roots knotted in the far past. Watching the sky change over the rooftops, I wonder if someday this soft uncertainty might tip into something steadier ,or maybe that’s the whole point of my wandering now."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4835
+    }
+  ]
+}

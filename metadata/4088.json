@@ -1,0 +1,52 @@
+{
+  "name": "Zen Nebulapaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4088.png",
+  "edition": 4088,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Zen Nebulapaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The morning light slips through the worn curtains, catching on the soft patina of my slightly messy gray fur as I trace the slow dance of dust motes in the air. Sitting here, a careful balancing act between uncertainty and quiet hope, my thoughts drift to the days when the old stories whispered through my ancestors felt more like a map than a memory. Out in the open, I sometimes wonder if my restless spirit will ever settle anywhere, but for now, the streets of **Flufflopia** fold around me like a familiar, if unpredictable, hug. I’m just Zen Nebulapaw ,neither bound by tribe nor pinned down by a fixed role ,learning to weave a life stitched together from small kindnesses and the occasional wink of fate. The hum of the **MegaETH** network threads through the city’s pulse here and there, a soft reminder that even in uncertainty, plenty of quiet promises hold everything together."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4088
+    }
+  ]
+}

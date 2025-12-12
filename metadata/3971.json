@@ -1,0 +1,52 @@
+{
+  "name": "Jax Signalflare",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3971.png",
+  "edition": 3971,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jax Signalflare"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes when the twilight hits just right, I catch my reflection and wonder how much of **Jax Signalflare** the wanderer still lingers beneath this slightly messy fur and those tired, hazel eyes. No tribe shapes my path or voice, but that's kind of the point ,freedom’s in not belonging, even if it means the quiet ache of missing something unspoken that my ancestors once carried. I spend my days hopping through the gentle hum of the city, letting fragments of **MegaETH** trickle through small favors and passing trades, like stitching together a patchwork of moments. This city isn’t about fixed jobs or old rules; it’s about the pulse beneath streetlamps and the soft breath of the night breeze, where a rabbit like me leans into the unknown with a grin and a pocket full of small dreams."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3971
+    }
+  ]
+}

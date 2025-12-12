@@ -1,0 +1,52 @@
+{
+  "name": "Grace Subwaytail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1570.png",
+  "edition": 1570,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Gothic Girl - Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Vintage Beauty"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Arch"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Grace Subwaytail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the morning light flickers through the soft tufts of my slightly messy fur always reminds me why wandering without a fixed job feels like freedom wrapped in a gentle mystery. Today, **Grace Subwaytail** is just another curious rabbit stepping through the dusty petals of Flufflopia, chasing stray echoes of old tales whispered by ancestors who once danced under twilight skies. My bright eyes caught a glimmer near the old market stall, where the spirit of **MegaPunks** still seems to linger, coaxing fortune out of the tiniest gamble. No one here talks much about legacy, but sometimes when I spot a worn coin or a faded token, I feel the pulse of that wild luck humming in my veins, soft as moss beneath my paws. It’s a quiet kind of magic, one you can only wear like a well-loved scarf, fitting just right for a rabbit who’s never quite rooted but always knows the scent of new paths."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1570
+    }
+  ]
+}

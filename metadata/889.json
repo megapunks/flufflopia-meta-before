@@ -1,0 +1,52 @@
+{
+  "name": "Zed Hullrunner",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/889.png",
+  "edition": 889,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Zed Hullrunner"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Caught between the soft rustle of clover underfoot and the buzzing whispers of the digital world, **Zed Hullrunner** sometimes wonders if they’re chasing two lives at once. Their tawny fur tends to look a bit rumpled, like a morning breeze just passed through it. The flicker of neon from a nearby screen glints in eyes that have learned to read both nature’s subtle signs and the cryptic logs of the **MegaETH** network. There’s a quiet thrill in not belonging fully to any one place, not even to a traditional **tribe**, which makes each new alley or meadow feel like an undiscovered home. Working odd jobs around **Flufflopia**, Zed carries an unfinished story, memories of ancestors who ran free and wild, now weaving through a world where tokens like the **$MEGA** glance discretely across digital ledgers, hinting at futures still unwritten. The balance feels delicate but alive, much like the city itself."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 889
+    }
+  ]
+}

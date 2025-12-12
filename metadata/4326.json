@@ -1,0 +1,52 @@
+{
+  "name": "Sabine Peakwhisk",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4326.png",
+  "edition": 4326,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Pale Fairy-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Faint Marks"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sabine Peakwhisk"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The faded leather of my old messenger bag feels familiar against the slight mess of soft gray fur around my ears as I hop through the quiet edges of Flufflopia. Sometimes, when the wind carries the scent of wet moss and distant rain, I catch myself wondering if my ancestors ever felt this restless, this caught between wanting to stay and needing to wander. No fixed tribe nor steady job pins me down, but it suits me ,it lets me slide between stories and faces, always with a curious heart. Today brought a small bit of luck as a few fractions of $MEGA slipped into my account after helping patch up an odd glitch on the **MegaETH** network, proof that even the smallest efforts weave us into this sprawling world. I glance down at my wobbly little boots, already scuffed from tomorrow’s adventures, and smile quietly because **Sabine Peakwhisk** isn’t made for standing still."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4326
+    }
+  ]
+}

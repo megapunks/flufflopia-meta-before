@@ -1,0 +1,52 @@
+{
+  "name": "Robin Hilltop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/370.png",
+  "edition": 370,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Hilltop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft twitch of my whiskers caught a breeze that carried the scent of wild clovers, making the day in **Flufflopia** feel a bit like my ancestors’ whispered secrets woven in the grass. With fur a little tousled ,a standard “fresh meadow” look around here ,I've been wandering through dappled sunlight, hunting for odd jobs and stories that could turn a dull afternoon into something worth nibbling on. My old leather satchel, scuffed and patched like a veteran traveler, carries more than just crumbs and bright feathers; it holds the quiet hope of someday weaving my own tale in the bustling energy around me. Every now and then, I glance at a gleam from the far-off celebrations, where the shimmer of **$MEGA** tokens dances like fireflies ,reminders that this world dances to rhythms deeper than my paws usually tread. The call of tradition lingers softly but I am more the rabbit who mixes future and past like clover blossoms in a spring bouquet, never quite tied down, always curious."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 370
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Lina Sphinxear",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1029.png",
+  "edition": 1029,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lina Sphinxear"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Half-lost in the quiet rustle of autumn leaves, I tug at the slightly frayed cuff of my jacket, wondering how a rabbit with no fixed home or tribe could ever fit in anywhere for long. Sometimes, when the wind shifts just right across my soft fur, I feel the tug of the wild stories my ancestors might have whispered in their burrows, but the city hums louder than any legend. Balancing small gigs between scrappy markets and familiar corners, I collect bits of ETH here and there, the currency flowing seamlessly on the **MegaETH** network that strings this patchwork world together. The light in my amber eyes flickers with hope and uncertainty  , knowing that, as much as I drift, this restless rhythm is mine to own, even if I’m just Lina Sphinxear, the wandering trickster with no fixed tribe."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1029
+    }
+  ]
+}

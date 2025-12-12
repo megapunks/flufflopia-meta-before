@@ -1,0 +1,52 @@
+{
+  "name": "Sylvie Bonnet",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2088.png",
+  "edition": 2088,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Cappuccino-Playboy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Vintage Beauty"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Blocky Short"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sylvie Bonnet"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft weight of my worn scarf tangled around my neck feels like a quiet comfort, like a reminder that even a rabbit with no fixed tribe can still carry history in her bones. **Sylvie Bonnet** isn’t chasing big ambitions today; instead, I’m wandering through dappled sunlight, my slightly messy fur catching lazy warmth as I fumble with a small payment app powered by the **MegaETH** network ,sometimes the city breathes through these digital currents more than the busy streets themselves. I’m not one for grand labels or long-term plans, just moments stitched together like the gentle rhythm of a nearby brook, occasionally pulled toward the pull of distant stories whispered by ancestors who understood the value of roots even without a home to call their own. Sometimes, I wonder if my soft, undefined path leaves space to grow or if it’s just another kind of waiting. But today, that uncertainty feels less like a burden and more like a chance to find something unspoken beneath my quiet, wandering heart."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2088
+    }
+  ]
+}

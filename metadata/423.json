@@ -1,0 +1,52 @@
+{
+  "name": "Ishaan Spicefur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/423.png",
+  "edition": 423,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Cappuccino-Playboy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Blocky Short"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ishaan Spicefur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Staring down at my slightly crooked whiskers in the cracked mirror, I wonder how much the dust from the old burrow tunnels of **Flufflopia** still clings to me. The days drift as they usually do without a fixed job, hopping between gigs like a restless breeze. Even with this worn jacket and my tired blue eyes, there’s a spark that refuses to fade. Sometimes I catch myself daydreaming about the rhythms my ancestors might have moved to, shadows of stories no one writes down anymore. Balancing that history with my own path isn’t always easy but it’s mine, all tangled up in quiet moments and soft smiles. Life isn’t about big trophies here, it’s about feeling at home in the small things, and right now, that’s enough for **Ishaan Spicefur** to keep going."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 423
+    }
+  ]
+}

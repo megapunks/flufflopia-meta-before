@@ -1,0 +1,52 @@
+{
+  "name": "Jordan Parkbench",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1507.png",
+  "edition": 1507,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jordan Parkbench"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of leaves underfoot always reminds me of my roots, even if the bustling paths of **Flufflopia** don’t exactly echo the quiet forest where my ancestors once hopped. Sometimes, when the wind catches the corner of my slightly tousled fur just right, I feel that old world tug beneath the rhythm of city life. Wearing my favorite patchy scarf ,locals joke it’s \"caught whispers of a thousand carrot tales\" ,I weave through crowds, a nomad with no fixed job but a heart full of stories. It’s funny how my wide, curious eyes are sometimes mistaken for a daydreamer’s glaze when really I’m pondering the delicate balance between past and present. In those moments, the glow of the **MegaETH** network pulses faintly in the distance, a quiet reminder that even out here, the threads of old worlds and new coins intertwine with every step I take."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1507
+    }
+  ]
+}

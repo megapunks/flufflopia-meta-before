@@ -1,0 +1,52 @@
+{
+  "name": "Leif Frosttail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1443.png",
+  "edition": 1443,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Leif Frosttail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Leaves crunch softly beneath paws dusted with a faint pallor, a reminder that the frost’s cousin once touched my fur, even if the chill never truly settled. Today, the world moves slower, like the lazy flow of the **MegaETH** network carrying whispered trades between others while I drift in my own quiet orbit. I’m **Leif Frosttail**, and the lack of a tribe is a relief, not a void ,no roots to stir trouble in my calm mind. The light in my eyes is just a little duller than some, with soft messy fur that catches stray sunlight and hints at days spent wandering without purpose or place, more a part of the gentle pulse of Flufflopia than any defining crowd. There’s a strange comfort in being untethered, though sometimes the urge to plant myself somewhere solid hums beneath the surface ,like the ancient footfalls of those who came before me, silent but ever-present. It’s an odd tug-of-war between freedom and belonging, but for now, I’m just happy to feel the earth, soft and cold, beneath me and to watch the world glimmer in quiet rhythms."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1443
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Misha Howlingwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3371.png",
+  "edition": 3371,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Misha Howlingwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the sunlight filters through the whispering leaves always makes my soft gray fur seem like it’s wrapped in a gentle glow, like something the old Flufflopian bards called “moonshadow silk.” I like how that sounds, even if I’m no grand storyteller. Carrying my little satchel, patched up from countless adventures, I often wander just beyond the edges of town, letting my thoughts drift between the quiet hum of the forest and the pulse of the digital magic woven into everyday life by the **MegaETH** network. Sometimes I imagine the distant whispers of my ancestors, who might have run these lands centuries ago, hopping beneath the stars while the world was still young. Being somewhat adrift without a fixed tribe or steady path gives me a strange freedom, but also a quiet ache. I’m **Misha Howlingwind**, yet sometimes it feels like the wind itself is my only steady companion, shifting between places and moments, just like me. But the little tokens I pick up here and there, paid in $MEGA, remind me that even wandering in Flufflopia, connections hold strong, no matter how soft or fleeting they seem."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3371
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Olivia Riverview",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1343.png",
+  "edition": 1343,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "The Dude-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "High Arch Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Olivia Riverview"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That restless feeling in my paws never quite goes away, especially when the sun dips low over the riverbank. The soft tangle of my fur might look like a mess on a blown breeze, but it’s part of who I am ,**Olivia Riverview**, hopping through the days without a clear plan but full of tiny adventures. I like to think the ancient whisper of my ancestors, who once tunneled under grand old forests, nudges me toward unknown trails. Sometimes, I watch others trading shiny coins on the **MegaETH** network and wonder if I’d ever find my place in that glossy world or if I’m more at peace chasing ripples along the water’s edge instead. My hazel eyes catch the fading light as I reset my thoughts with a gentle breath, wondering if being untethered is a strength or a quiet struggle in itself."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1343
+    }
+  ]
+}

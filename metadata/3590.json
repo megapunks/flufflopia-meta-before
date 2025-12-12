@@ -1,0 +1,52 @@
+{
+  "name": "Ping Silktrail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3590.png",
+  "edition": 3590,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ping Silktrail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That soft shimmer in my silken fur always catches a few eyes when I wander through the market stalls of **Flufflopia**, though none can guess how tangled the thoughts behind these gentle eyes really are. Sometimes I wonder if the ancestors who once roamed these fields in grand stampedes would recognize this quiet world I float through, trading little tales for snippets of fresh herbs and odd trinkets. As **Ping Silktrail**, I move without fixed purpose, weaving between stories like they’re threads in a tapestry no one else quite understands. The whisper of the **MegaETH** network buzzes faintly in the background, a pulse beneath the surface of my days, reminding me that even without a tribe or steady role, circles and tokens spin endlessly around us all. Every so often I catch my reflection and smile softly, thinking that sometimes, being a soft undefined soul in this wild weave is the most authentic rhythm to follow, the one that keeps me hopping forward with a quiet kind of magic."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3590
+    }
+  ]
+}

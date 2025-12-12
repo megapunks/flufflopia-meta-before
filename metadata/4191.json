@@ -1,0 +1,52 @@
+{
+  "name": "Orion Modulebun",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4191.png",
+  "edition": 4191,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Orion Modulebun"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That moment when your tangled fur feels like a map of every wild chase and quiet hiding spot you’ve ever known, it’s oddly comforting. I tug the loose thread from my ear, the patch of ash-white fur catching the soft glow of evening, a small whisper of my past that’s more instinct than memory. Some days, drifting through the rustling fields outside **Flufflopia**, I imagine those ancient burrows my ancestors once knew like the back of their paws. Although I don’t belong to any tribe, the world feels full of stories waiting in every nook of the soft earth. My days don’t follow a steady rhythm yet ,catching small twitching bugs or trading tiny bits of ETH for basic needs weaves into this patchwork of survival and quiet hope. Sometimes, I think the old **MegaPunks** would smile at how we navigate these shifting days, making a little life bloom in the spaces between luck and skill."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4191
+    }
+  ]
+}

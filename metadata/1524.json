@@ -1,0 +1,52 @@
+{
+  "name": "Emma Alleyburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1524.png",
+  "edition": 1524,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Emma Alleyburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Soft sunlight filters through the leaves, casting gentle patterns on my slightly tousled fur, the kind old bunnies in **Flufflopia** call the “whisper of the wildwood.” It’s funny how this quiet afternoon jog stirs something restless inside me ,**Emma Alleyburrow** never quite settled into the usual rhythms, no fixed path to follow, just a loosely woven life like the patchwork quilt my ancestors might have stitched before the city lights blurred the stars. Sometimes I wonder if the faint hum of the **MegaETH** network beneath our paws keeps our trust alive, a silent thread connecting us despite the unpredictable twists of the day. Maybe tomorrow, I’ll trade a few fractions of **ETH** for a new trinket to brighten my little nook, but today all I want is the feeling of cool grass under pawpads, dreaming a bit bigger than the burrows who've come before."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1524
+    }
+  ]
+}

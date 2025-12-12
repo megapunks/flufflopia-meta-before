@@ -1,0 +1,52 @@
+{
+  "name": "Iris Radiantcore",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4177.png",
+  "edition": 4177,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Iris Radiantcore"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft twitch of my nose is usually the first thing people notice, especially when it’s caught in the morning chill of **Flufflopia**. Today, the gray in my fur seems a little more noticeable, like the whispers of an old lifetime ,maybe from those distant ancestors who once thrived in wilder fields, long before I wandered into town without a tribe or a fixed purpose. Wearing my threadbare jacket with the cracked buttons, I’m not trying to look sharp, just present enough to keep moving forward. Sometimes I wonder what it would be like to have a clear role, but right now, being **Iris Radiantcore**, the soft outsider drifting through the markets and alleys, feels oddly freeing. There’s a quiet thrill in knowing that the same chance that gave rise to the **MegaPunks** could smile at me, even if it’s just by tossing a little extra **ETH** my way while I’m sipping carrot tea, watching the city wake around me."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4177
+    }
+  ]
+}

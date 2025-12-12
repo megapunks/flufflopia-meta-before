@@ -1,0 +1,52 @@
+{
+  "name": "Misha Frostwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3245.png",
+  "edition": 3245,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Misha Frostwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the soft rain drizzled down my slightly messy fur made the world seem quieter than usual, and for a moment, the worries about where my next meal would come from just blinked out like a distant firefly. I couldn’t help but wonder if my ancestors, who had once lived tucked safely in burrows far from the bustling whisper of the city, ever felt this tangle of calm and restlessness inside. Every day feels a bit like that, especially as someone without a fixed job, to bounce between bits of odd work and the random kindness of neighbors. Being **Misha Frostwhisker** means spinning that uncertainty into something steady, or at least pretending to, even as the world thrums in the background with the quiet pulse of **MegaETH** and the lore of the **MegaPunks** dancing just out of reach. Those gritty tales inspire me sometimes to roll the dice on hope, instead of waiting for steady ground beneath my paws."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3245
+    }
+  ]
+}

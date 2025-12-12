@@ -1,0 +1,52 @@
+{
+  "name": "Amélie Lapointe",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1890.png",
+  "edition": 1890,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sailor Fuko girl- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Amélie Lapointe"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the weight of my own whiskers feels heavier than the softest breeze of Flufflopia’s morning. When the sunlight skates across my slightly tousled fur, I catch myself dreaming of places where **Amélie Lapointe** might have roamed long ago, far away from this quiet patch of earth. The world hums with whispers of old legends, but here in my corner of Flufflopia, I’m a wanderer without a tribe, threading moments between small jobs and bursts of inspiration. Today, a neighbor dropped a few fractions of **ETH** as thanks for helping with her garden, a little digital handshake floating over the **MegaETH** network like a faint pulse beneath the green leaves. Sometimes I wonder if my restless heart belongs to a broader story I’ve forgotten, or if this unpredictable path where I live is my own kind of folklore, stitched together by soft paws and softer dreams."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1890
+    }
+  ]
+}

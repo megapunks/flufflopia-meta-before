@@ -1,0 +1,52 @@
+{
+  "name": "Yi Lanternstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3863.png",
+  "edition": 3863,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Yi Lanternstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The night air smells of damp clover and worn parchment, which feels oddly fitting for a wanderer like me, **Yi Lanternstep**, with eyes the color of soft twilight. I trace familiar trails through the fields outside the city, where the echo of old rabbit tales drifts like quiet spells from long ago ,whispers about how ancestors once danced beneath crescent moons to summon luck in the harvest. I wear my faded patchwork jacket in a way the folks here call the “Lantern’s Flicker,” a nod to my restless spirit that never quite settles, much like the flickering glow from glowing mushrooms that line the forest’s edge. Without a tribe or fixed job, the rhythms of **Flufflopia** shape me, a fluid rhythm where favors hum through the air, and a small tip in **ETH** here or a kindness sent as $MEGA there feels more like a handshake between friends than coin paid. Some days, I wonder if I’m just a quiet stream among roaring rivers, but then a soft breeze carries the scent of fresh thyme and reminds me that even a wandering rabbit can leave footprints bright enough to guide others home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3863
+    }
+  ]
+}

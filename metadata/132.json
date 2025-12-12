@@ -1,0 +1,52 @@
+{
+  "name": "Robin Snowridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/132.png",
+  "edition": 132,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Snowridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Watching the late sun filter through the cracked windows, I tug the cuffs of my too-big sweater down over my paws and try not to think about how dusty my fur has gotten since I left the hills behind. Being **Robin Snowridge** without a fixed job in **Flufflopia** means afternoons sometimes drift by with more questions than answers, but that same uncertainty has its charm. I catch my reflection in a puddle and notice the faint scar under my left eye ,a souvenir from a long-forgotten chase that feels like a whisper from my ancestors daring me forward. The world buzzes softly around me, and yes, maybe a few whispers about the latest trade in **ETH** or the rise of some new **MegaPunks** hover in the background, but for now, I’m just here, a wandering soul with messy fur and a quiet hope that my next step will feel like home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 132
+    }
+  ]
+}

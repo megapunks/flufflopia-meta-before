@@ -1,0 +1,52 @@
+{
+  "name": "Heidi Seegras",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/21.png",
+  "edition": 21,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Heidi Seegras"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun was soft on my ears, and the faint rustle of grasses brushed my slightly messy fur as I wandered between crumbling fence posts that once marked forgotten gardens. Somewhere in my chest, a quiet itch told me I wasn’t made for permanent roots or tidy spaces. Being **Heidi Seegras**, with no tribe to name or anchor to clutch, meant every day felt like tuning a song that shifted between notes of freedom and loneliness. Sometimes I think my ancestors, long gone but whispered in every breeze, would chuckle at how I trade bits of $MEGA just to afford another patch of field to call mine for a little while longer. The wide green sky here is mine alone, and somehow that keeps my storm of uncertainty soft enough to bear."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 21
+    }
+  ]
+}

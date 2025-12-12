@@ -1,0 +1,52 @@
+{
+  "name": "Sky Pearltrail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2656.png",
+  "edition": 2656,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sky Pearltrail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun sneaks through the cracks in my slightly messy fur as I sit watching the waking world, feeling the soft whisper of the breeze against my thin, worn jacket. Being **Sky Pearltrail**, without a tribe or fixed job, means every day is a gamble, but that’s exactly the kind of life I’ve carved out among the scattered meadows and whispered tales of distant legends like the daring **MegaPunks** who first shaped our ways. Some days I wonder if my restless steps echo the long-term hopes of ancestors, though I’ve never felt quite tied down enough to claim their burdens fully. Today, my sharp, amber eyes catch a flicker of movement ,a hint of opportunity that might spark into something worth chasing, whether in stories or the soft glow of coins like **ETH** tumbling through the network. There’s no map for this freedom, just the tactile feeling of dirt beneath my paws and the endless sky stretching out, promising more than yesterday could ever hold."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2656
+    }
+  ]
+}

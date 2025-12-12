@@ -1,0 +1,52 @@
+{
+  "name": "Jie Harborwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3891.png",
+  "edition": 3891,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jie Harborwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sunlight sifted through the leaves just right today, catching the faint silver in my fur, making me pause and wonder if my ancestors ever chased light like this. My whiskers twitched as I stared down the narrow path, a worn leather satchel slung loosely over one shoulder. People pass by, wrapped up in their daily scurries through the market, trading tiny bits of **ETH** or sharing stories of the legendary **MegaPunks** who once dared so much. Sometimes I wonder if I belong anywhere at all. Without a tribe or a fixed job, it’s easy to feel like a shadow skimming the edges, but that same freedom lets me chase the small joys few notice. Between shy smiles and half-remembered dreams, I am **Jie Harborwind**, quietly weaving a life stitched from moments rather than names, and that’s enough ,for now."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3891
+    }
+  ]
+}

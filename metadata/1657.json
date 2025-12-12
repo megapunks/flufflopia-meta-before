@@ -1,0 +1,52 @@
+{
+  "name": "Talia Winterfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1657.png",
+  "edition": 1657,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Talia Winterfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft twitch of my whiskers catches the scent of rain on the silvered grass outside my little nook, where sunbeams hit at just the right angle to warm my faded dandelion-yellow scarf. They call me **Talia “Sunspot” Winterfur** because of that splash of gold in my fur, though I like to think it’s more like a tiny signature of this quiet wanderer who never quite settles. Being without a tribe has its perks; the freedom to roam and the chance to peek into every mossy corner of this endless world. Still, sometimes I think about the old stories whispered by my ancestors, how they danced under glowing moons, a past both close and distant. Today, I’m chasing a few elusive sparks of inspiration for my latest sketch, hoping to capture that same light captured by **MegaPunks** when they first built the rhythms of luck and trust across the wilds of the **MegaETH** network. Maybe one day I’ll find a tribe ,not of rules, but of dreams that fit like soft fur in the breeze."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1657
+    }
+  ]
+}

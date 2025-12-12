@@ -1,0 +1,52 @@
+{
+  "name": "Liam Riverview",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1745.png",
+  "edition": 1745,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Liam Riverview"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The feeling of tangled, slightly messy fur under my paws isn’t just a look ,it’s a badge in **Flufflopia**. Folks say it’s like carrying a soft stormcloud, a sign I’m not in a rush to fit any neat boxes. I find myself lingering by the brook more often than not, watching reflections ripple along and thinking about what it means to have no fixed tribe or job. **Liam Riverview** doesn’t own a patch of land or claim a family banner, but the quiet hum of the **MegaETH** network in the background reminds me there’s always a thread connecting me to something bigger, even if it’s invisible. Maybe one day I’ll find a place to settle, but for now, I like the freedom to roam and the peace of knowing I’m crafting my own story, patch by patch, fur by fuzzy fur."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1745
+    }
+  ]
+}

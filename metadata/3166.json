@@ -1,0 +1,52 @@
+{
+  "name": "Nadya Birchfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3166.png",
+  "edition": 3166,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nadya Birchfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft tangle of my fur never quite behaves the way I want it to, especially when the morning dew clings to the tips. I’m **Nadya Birchfur**, drifting through the day with no fixed job but a house full of tangled threads and sketches that don’t always turn out right. City life here in **Flufflopia** isn’t exactly what my ancestors might have imagined ,no vast meadows or grand caves, just bustling streets and the hum of screens where sometimes the **MegaETH** network buzzes quietly in the background. I sometimes wonder if they’d be proud or confused to see me, a rabbit with a penchant for doodles and second-guessing my own moves. Still, I pound the pavement in worn shoes, my big, alert eyes sharp beneath a messy tuft of fur, feeling perfectly at home in this odd mix of tradition and today. It’s a soft kind of freedom, even if it’s tangled."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3166
+    }
+  ]
+}

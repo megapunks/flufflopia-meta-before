@@ -1,0 +1,52 @@
+{
+  "name": "Devi Ghatwalker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/208.png",
+  "edition": 208,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Devi Ghatwalker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The feeling of soft moss underfoot always calls back something ancient, a whisper through the leaves from a time before even the oldest bunnies in Flufflopia could recall. I squint against the afternoon sun, my fur catching that signature \"dawn-breeze shimmer\" the elders say marks those who wander without fixed roots. Drifting through quiet glades with a slouch that somehow hints at both curiosity and hesitation, **Devi Ghatwalker** sometimes wonders if belonging somewhere feels like a cloak you wear or a shadow that follows quietly behind. No tribe binds me, yet the city’s low hum and the occasional clink of small exchanges on the **MegaETH** network remind me that connection isn’t always about origin  , sometimes, it’s just about the stories you choose to share in the here and now. The long-eared gaze of my reflection in a still brook catches a fleck of twilight blue, a rare color my family called the \"nightscarf legacy\" lost to time but flickering in my eyes nonetheless. Today, I chase the thread of a dream stitched in soft light, trying to see if the next hop forward might find me a home ,or at least a little less unmoored."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 208
+    }
+  ]
+}

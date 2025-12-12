@@ -1,0 +1,52 @@
+{
+  "name": "Riko Driftleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/320.png",
+  "edition": 320,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Aqua Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Riko Driftleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Leaves crunch softly under my paws as I wander through the quiet thickets, feeling the chill of early twilight brush through my slightly messy fur. There’s something about being **Riko Driftleaf**, with no fixed role or tribe to define my path, that makes every day an open page written half in instinct and half in quiet dreams. My hazel eyes catch the fading color of the world as I think about the old stories my ancestors told, about far-off places where rabbits like me once thrived in structured clans, not like the free but sometimes lonely trails I roam now. Today, I traded a few fractions of **ETH** for a bundle of wild herbs at the market, the digital buzz of the **MegaETH** network humming softly beneath everyday chatter, a reminder that even in freedom, connections ripple invisibly around us."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 320
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Noor Lotuswhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/712.png",
+  "edition": 712,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Rich Kid-PlayBoy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Long Curve"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Noor Lotuswhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The cream-colored fur around my ears twitches as I watch the sunset paint soft hues over the fields where I used to chase shadows as a young rabbit. Sometimes I catch myself wondering if there's more to life than just wandering and nibbling clover patches. In **Flufflopia**, where everyone seems to have a role carved out by tradition, I stand somewhere in between ,not tied to any clan or tribe, just drifting through days with quiet curiosity. The little worn satchel slung over my shoulder carries more memories than belongings, a subtle nod to the ancestors who once stitched futures with careful hands. Working small favors and odd jobs, I trade hours for a handful of **ETH**, banking on the trust the **MegaETH** network gives without asking questions. Maybe one day I’ll find a rhythm that feels like home. Until then, I just keep hopping, eyes wide open, heart quietly hopeful."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 712
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Alexei Snowburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3383.png",
+  "edition": 3383,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Pale Fairy-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Faint Marks"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Alexei Snowburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rumble of **MegaETH** whispers through the quiet corners of my little burrow, blending with the gentle thump of my slightly messy fur as I shuffle through scattered papers and old sketches. Sometimes I catch myself staring out the window, thinking about what it means not to belong to any tribe ,no strong roots or long-term role to cling to, just the freedom and clash of being **Alexei Snowburrow**, the rabbit who drifts. The city’s pulse feels different to me, like a story with half the pages missing, yet somehow it still keeps me tethered to each moment, each small chance encounter. There’s something comforting in the way my soft paws trace familiar cracks in the floor, and a quiet tension in knowing that the ancestors I never met might have run different paths, but here I am, weaving my own, however undefined it may seem."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3383
+    }
+  ]
+}

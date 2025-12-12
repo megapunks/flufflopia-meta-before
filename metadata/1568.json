@@ -1,0 +1,52 @@
+{
+  "name": "Sami Evergreen",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1568.png",
+  "edition": 1568,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Chili-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sami Evergreen"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes when the morning dew catches the sun just right, my fur ,the soft, tangled russet that the elders say looks like “forest whispers caught in a breeze” ,shimmers with a shy kind of magic. Days like that pull me toward the warmth of the world beyond my little nook, yet I hesitate, tangled in the quiet question of where I truly belong. No tribe ever claimed me; I wander Flufflopia’s edges with no fixed job, just fleeting gigs and whispered stories from the old times. My eyes, wide and liquid as fresh rain puddles, reflect the flicker of hope that maybe next time, when someone trades a few fractions of $MEGA through the subtle hum of the **MegaETH** network, I’ll find a place to root deep without losing the freedom I cherish. **Sami Evergreen** is more of a feeling than a name ,an echo between the wild and the tame where I’m learning that belonging might be a path I draw myself, not one handed down."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1568
+    }
+  ]
+}

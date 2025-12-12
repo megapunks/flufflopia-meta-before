@@ -1,0 +1,52 @@
+{
+  "name": "Runi Northwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1977.png",
+  "edition": 1977,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Rich Kid-PlayBoy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Long Curve"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Runi Northwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Leaves rustle underfoot, a soft reminder from the old forest trails where my ancestors once hopped freely, eyes sharp and still curious. The weight of my worn satchel feels comforting today, filled with scraps of paper and tiny sketches ,plans for a new kind of Flufflopian gadget no one’s seen before. The sun filters through my slightly messy fur, and I catch a glimpse of my reflection in a puddle: those wide, thoughtful eyes part of how the folks in the city call me, **Runi Northwind**, the \"daydreamer with the restless whiskers.\" No tribe claims me, and that suits me fine because I’m always between roles, never quite tied down, but still deeply part of our soft-spoken crowd, moving quietly through the pulses of **Flufflopia**. Sometimes I wonder if my lean frame and twitchy nose hold secrets from a long-lost lineage or if they’re just signs of the next chapter unfolding. Here, even the smallest favors get logged on the **MegaETH** network, a gentle hum beneath every gesture, reminding me that trust is the pulse of our world as much as the wind through the grasses."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1977
+    }
+  ]
+}

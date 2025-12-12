@@ -1,0 +1,52 @@
+{
+  "name": "Farah Desertwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/759.png",
+  "edition": 759,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sailor Fuko girl- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dream Lady"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Farah Desertwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds were gathering softly over the endless dunes, but **Farah Desertwind** felt strangely calm, her ears twitching lightly as she caught the faint hum of the distant market. Her fur, a bit tousled from the desert breeze, caught the last warm sunlight, the kind that made her wonder about the nomads her ancestors once knew ,free spirits chasing horizons far beyond the sands. Without a fixed job, and no tribe to lean on, she drifted between tasks and small joys, sensing the pulse of **Flufflopia** through the stories exchanged beneath the shade of date palms or the subtle glow of a rumored **MegaETH** node powering the town’s modest digital heartbeat. Those golden eyes weren’t just for scanning the terrain but for catching moments where she belonged, even if belonging was more a feeling than a place."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 759
+    }
+  ]
+}

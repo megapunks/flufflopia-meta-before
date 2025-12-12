@@ -1,0 +1,52 @@
+{
+  "name": "Misha Steepehopper",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3248.png",
+  "edition": 3248,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Voidrunner-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Misha Steepehopper"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way my paws sink into the soft dirt feels like home, even if I never really settled anywhere long enough to call it that. The sun catches the pale flecks in my fur, a little messy from the day’s wanderings, and I think about how different life might be if I still followed the old trails my ancestors whispered about. But chasing shadows of the past doesn’t put carrots in my basket. Out here in **Flufflopia**, nothing’s set in stone and that’s kind of thrilling. Every hop leads somewhere new, even if it’s just a patch of clover or a stretch of sky painted with twilight. I’m not tied down by tribe or title, which means mornings are my own and nights belong to quiet dreams with no maps. My name’s **Misha Steepehopper**, and I don’t have a fixed job, but I’m learning that’s where freedom begins ,between the unpredictable edges of forest and the buzzing hum of the **MegaETH** network passing through town like a rumor nobody can quite catch."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3248
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Kim Dunkelwald",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4762.png",
+  "edition": 4762,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kim Dunkelwald"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch myself staring at the soft copper flecks in my fur, wondering how much of that was just a quirky trait and how much was a wink from the past, my ancestors’ long shadow over the strange world of **Flufflopia**. No fixed job keeps me hopping between odd gigs, but wandering the open fields beyond town reminds me I’m more than just a face in a crowd. The quiet moments between errands feel the heaviest. Kim Dunkelwald, that’s the name people toss around when they need someone reliable, someone who listens better than the wind through the tall grass. \n\nLife here, away from any tribe or flashy title, carries its own rhythm. Sometimes the buzz about the **MegaETH** network flits through my ears, promising grand futures with the mysterious $MEGA tokens, but I’m more grounded in what I can see and touch ,like the soft thrum of my pulse when the sun slips down behind the hills. My big eyes catch the last light, a reminder that even without a grand plan, the world is always quietly spinning beneath my paws, waiting for me to hop back in."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4762
+    }
+  ]
+}

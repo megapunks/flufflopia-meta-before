@@ -1,0 +1,52 @@
+{
+  "name": "Karl Flitzler",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/101.png",
+  "edition": 101,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Karl Flitzler"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The touch of the morning sun on my whiskers reminds me how soft and messy my fur really is, nothing like the sleek long ears my great-grandhoppers used to brag about. It’s funny living in Flufflopia, where every hop feels casual but my mind is always half-curious, half-wandering, no fixed path to follow. I’m **Karl Flitzler**, and not having a tribe means the world spread before me like an open field ,sometimes thrilling, sometimes just plain lonely. From time to time, I trade small favors or bits of $MEGA earned through odd jobs, weaving gently into the quiet buzz of the **MegaETH** network. It’s a subtle heartbeat under the calm surface, a reminder that even without a tribe, I’m connected, just in my own softly undefined way."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 101
+    }
+  ]
+}

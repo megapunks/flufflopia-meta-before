@@ -1,0 +1,52 @@
+{
+  "name": "Mira Moonpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/589.png",
+  "edition": 589,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mira Moonpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of leaves beneath my paw reminds me that even without a tribe, the woods around me hold stories older than my thump. Wearing my faded scarf, the one locals jokingly call the **Echo of Moonlight** because of its silvery threads, I find comfort in the quiet ways the wind hums through the branches. Sometimes, I imagine my ancestors hopping through forests that stretched endlessly to the horizon, their spirits lingering like shadows in my fur. There’s a thrill in knowing the world shifts silently, much like the subtle whispers of the **MegaETH** network that link dreams across Flufflopia without anyone noticing. I don’t have a fixed job or a daily rhythm dictated by others. Instead, I chase the small wonders of this place and count every fresh carrot, every friendly nod as a win in my own unfolding story."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 589
+    }
+  ]
+}

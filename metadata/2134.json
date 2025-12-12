@@ -1,0 +1,52 @@
+{
+  "name": "Chloé Chevalier",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2134.png",
+  "edition": 2134,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Chloé Chevalier"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft twitch of my whiskers catches the scent of rain before the first drops fall, and I find myself smiling at the way the world outside wraps itself in that cozy, damp hush. There’s something about the weight of my slightly messy fur and the way my eyes catch glimmers of the fading sun that always reminds me of the old tales from my ancestors ,those bold wanderers of Flufflopia’s forgotten fields. Even without a tribe, the stories whisper to me, and I carry their echoes softly like the worn charm I keep tucked inside my vest, a little memento from days when loyalties were as tangled as the wild vines in the woodlands. Today, without any fixed job, I’m just Chloé Chevalier, wandering through the quiet streets while sipping on a cooling brew that was bought with a few fractions of **ETH**, thanks to a small favor done through the **MegaETH** network. It’s a small, connected world we build here, where even rabbits without a name or tribe find their place, their joy stitched gently into every unexpected step."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2134
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Kaia Icewhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/460.png",
+  "edition": 460,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kaia Icewhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The light catches my pale blue eyes just right, making me feel like I’m a little piece of **Flufflopia**, soft and quiet but ready to bounce in any direction. People say my slightly messy fur and calm way about me don’t fit a wild adventurer, but that’s okay. Without a fixed job, I drift like a feather on the breeze, visiting corners of this world where **Kaia Icewhisker** can be anything but ordinary. Sometimes I think about where my ancestors once hopped ,how their stories might ripple beneath my paws even now. The slow hum of the **MegaETH** network keeps the background of my life wired with something new, something electric that even a wanderer like me can’t ignore, though I’d never be the one to chase the flashing lights. Life feels better when you carry a little mystery in your whiskers and leave open space for the next surprise."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 460
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Yi Dragonstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3793.png",
+  "edition": 3793,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Yi Dragonstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Cold grass tickled my paws as I scrambled beneath the low branches, trying not to mess up my slightly messy fur. The sun had just dipped behind the hills of **Flufflopia**, casting long shadows that made the dust motes dance like tiny spirits. Everyone in **Flufflopia** knows Yi Dragonstep as the rabbit who never stays in one burrow too long, the one with nimble fingers and eyes that have seen more than their fair share of mischief. I like blending into the background, even if some old instincts whisper about roots I never really had. Sometimes, when I’m alone, I fiddle with the strange little token I picked up near the **MegaETH** network patch ,not to brag, mostly to remind myself that here, now, I’m free from all the paths laid out by others. It’s funny how a rabbit like me can carry a mix of wild pasts and uncertain futures all folded inside one soft heartbeat."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3793
+    }
+  ]
+}

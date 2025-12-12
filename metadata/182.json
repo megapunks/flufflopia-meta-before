@@ -1,0 +1,52 @@
+{
+  "name": "Savita Rainstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/182.png",
+  "edition": 182,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Savita Rainstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That feeling of tuscan sunbeams tickling your fur is strangely comforting, especially when the world outside feels jittery and binary. Wearing my favorite patchwork jacket, stitched by grandmother’s cautious paws, I often joke that it’s my little piece of Flufflopia’s history wrapped around me. Every thread sings stories from the days when the forest whispered secrets in shadowy rustles, and every coffee shop window reflects my restless eyes. Being **Savita Rainstep**, no-fixed-job wanderer, means unpredictability tastes like freedom, but sometimes I catch myself tangled between chasing the next hop or just sitting quiet, pondering the mystic rhythm known as the **MegaETH** pulse. The city’s neon signs call softly, but my thoughts drift to the old wisdom about “fur that catches dawn’s first glimmer,” a saying from my wild ancestors hinting at resilience in the softest places. It’s funny how the afternoon light makes my fur a little messy, yet that scruffy look fits perfectly with Flufflopia’s laid-back pace and the uncertainty I secretly adore."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 182
+    }
+  ]
+}

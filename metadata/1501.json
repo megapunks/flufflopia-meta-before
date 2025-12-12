@@ -1,0 +1,52 @@
+{
+  "name": "Brook Rooftopflop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1501.png",
+  "edition": 1501,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Brook Rooftopflop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds drift lazily overhead as I press my whiskers against the soft bark of the old oak, feeling the hum of the wind that carries stories from long ago. Sometimes, when the light hits just right, my slightly tousled fur glints with that “morning dew shimmer” the elders say marks a true Rooftopflop. They don’t say it out loud much, but being **Brook Rooftopflop** means leaning into the breeze of uncertainty with a grin, even when no steady job stitches my days together. Passing time is a dance between chasing sunbeams and wondering if the next moment will bring a fresh trail or an unexpected coin ,a little like the clever rolls those legendary **MegaPunks** took back in the day, which still get whispered about in wide-eyed circles. Tonight, I might not have a map or a fixed plan, but I hold tight to the thread of possibility spun between the stars and the quiet heartbeat of Flufflopia."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1501
+    }
+  ]
+}

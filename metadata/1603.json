@@ -1,0 +1,52 @@
+{
+  "name": "Brook Alleyburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1603.png",
+  "edition": 1603,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Marinie Quinn- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Joker"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Brook Alleyburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds drift lazily above as I tug my faded scarf a little tighter, trying not to show the scruffiness of my fur after last night’s restless dreams. It’s funny how **Brook Alleyburrow** always feels caught somewhere between the quiet fields of ancestral hunting grounds and the buzzing hum of this town’s subtle rhythm, where even the smallest favor bounces along the **MegaETH** network like a whispered promise. Most days I wander without a fixed job, chasing small gigs here and there, but the truth is I’m just trying to figure out where I belong ,between the wild past of my family stories and this unpredictable, soft life I’m shaping step by step. Sometimes when the wind shifts just right, I swear I can still hear the long-ago thump of paws running through ancient grasslands, reminding me that whatever happens, I belong to both worlds at once."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1603
+    }
+  ]
+}

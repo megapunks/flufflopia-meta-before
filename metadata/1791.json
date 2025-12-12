@@ -1,0 +1,52 @@
+{
+  "name": "Alex Bonnet",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1791.png",
+  "edition": 1791,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Alex Bonnet"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight sifted through the leaves, warming the soft fur around my ears but not quite chasing the jittery feeling rattling inside. Living without a fixed job makes every morning a little uncertain, yet I, **Alex Bonnet**, have somehow tumbled through enough small adventures in Flufflopia to keep me curious. My fur is a bit scruffy today, a reminder that I’m more about moments than medals. Watching the distant hum of trading on the **MegaETH** network eases me a little ,tiny exchanges in $MEGA filtering through the background like a heartbeat, reminding me the world keeps spinning even when I’m stuck in my own thoughts. There’s something about the way the city’s shimmers of light play on my whiskers that makes me wonder if my wandering spirit might find a place after all. Maybe one day I’ll trace the steps of my ancestors, who surely knew what it meant to settle, but for now, I’m just chasing the sun and a little hope."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1791
+    }
+  ]
+}

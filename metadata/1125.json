@@ -1,0 +1,52 @@
+{
+  "name": "Mina Lotuswhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1125.png",
+  "edition": 1125,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mina Lotuswhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The gentle weight of dew on my whiskers makes me pause, reminding me how tangled and slightly messy my fur looks after a morning wander through the brambles near **Flufflopia’s** silver brook. Sometimes, I catch myself wishing I had a steady rhythm, a fixed place to belong like the old tales hint about my ancestors, but there’s something freeing about the endless possibility of not having a set tribe. I hop between fields and patches of wildflowers without feeling rushed, a wandering heart at peace with whatever the day brings. Everyone calls me **Mina Lotuswhisker**, just a rabbit with curious eyes that catch more than what’s on the surface ,maybe that’s why I keep an eye on the changes around us, especially the buzz about the **MegaETH** network and those odd little coins some folks trust more than fresh carrots. Still, nothing beats this: the cool air on a soft morning and the quiet hum of a world that feels wide open for a rabbit like me."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1125
+    }
+  ]
+}

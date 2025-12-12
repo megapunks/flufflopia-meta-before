@@ -1,0 +1,52 @@
+{
+  "name": "Rae Sunshore",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2667.png",
+  "edition": 2667,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Phantom-Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rae Sunshore"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun slipped low, tinting my slightly messy fur golden as I watched the quiet hum of the **MegaETH** network trace its invisible currents through the city. Sometimes I wonder if my restless spirit fits this soft, undefinable life without a tribe or fixed job, but here in Flufflopia, drifting freely is almost a form of belonging. Sure, my amber eyes catch the sparkle of passing tokens like $MEGA, traded quietly between neighbors, but I like to think the real currency flows in stories swapped during late-night talks or the comfort of a shared sunset. Even if my past isn’t rooted in a single clan, the whispers of old trails weave into my steps, nudging me forward like the gentle breeze that dances across my tail. I’m **Rae Sunshore**, a wanderer who watches, listens, and finds home in the small moments most overlook."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2667
+    }
+  ]
+}

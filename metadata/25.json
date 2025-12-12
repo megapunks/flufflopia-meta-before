@@ -1,0 +1,52 @@
+{
+  "name": "Kim Fellmann",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/25.png",
+  "edition": 25,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "No Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kim Fellmann"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That moment when your soft brown fur still smells like fresh grass from the morning nap but your eyes, the kind with flecks of golden amber, are already scanning the bustling market in **Flufflopia**. I like to think that little bit of wild sun trapped in my gaze connects me to the quiet fields my ancestors used to roam long before we all got tangled up in city life. The streets here never slow down and neither do I. Without a fixed job, it’s up to me to catch whatever odd jobs or stories come my way, keeping me light on my paws but heavy in the heart. Sometimes I wonder if my scattered ways are a gift or a curse, but for now, I’m just Kim Fellmann, weaving between the crowd, chasing moments that feel like gold, or maybe like a new $MEGA token just out of reach."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 25
+    }
+  ]
+}

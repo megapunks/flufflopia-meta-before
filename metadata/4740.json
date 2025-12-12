@@ -1,0 +1,52 @@
+{
+  "name": "Mei Subwaybun",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4740.png",
+  "edition": 4740,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mei Subwaybun"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes, when the sun paints soft gold onto my slightly messy fur, I catch myself wondering if there’s more to life than just hopping from one cozy spot to the next. The city hums quietly around me, a hidden current of secrets and small joys. My worn-out shoes tap lightly on the pavement as I think about a recent whisper of an idea ,something involving the **MegaETH** network where even a little nod of support can ripple through our world. It’s funny because I don’t really have a fixed tribe or job, just this gentle feeling of belonging nowhere and everywhere at once. People say the old tales of my ancestors speak of long journeys across wild meadows, but I seem destined to stroll through this patchwork city, soft shadows in my eyes, asking quietly if this unsettled life might someday root itself somewhere firm. **Mei Subwaybun** is what I answer when asked, though sometimes it feels more like a bookmark than a marker, a soft place waiting for a story to take shape."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4740
+    }
+  ]
+}

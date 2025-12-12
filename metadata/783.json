@@ -1,0 +1,52 @@
+{
+  "name": "Lyra Starboard",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/783.png",
+  "edition": 783,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lyra Starboard"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The cool breeze tugged playfully at my slightly messy fur as I navigated the tangled underbrush, eyes sharp but heart far from the steady beat of tradition. Being **Lyra Starboard** means not really fitting anywhere, not even with the oldest roots of the forest clan that still remembers the songs of our ancestors. Sometimes I catch myself wishing for a map, a clear path, or at least a stable role instead of this drifting through the days with different odd jobs here and there. Still, the freedom to wear whatever fits my mood fits me best ,the worn canvas backpack slung over my shoulder carries scraps of dreams and a fading coin or two in **ETH**, reminders of my tiny link to the bustling networks beyond these woods. Not belonging feels like freedom and weight all at once, especially when the sun sets and I realize the whole world is just waiting for someone like me to settle down or build something new from scattered pieces."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 783
+    }
+  ]
+}

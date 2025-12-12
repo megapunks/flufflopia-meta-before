@@ -1,0 +1,52 @@
+{
+  "name": "Kari Stargaze",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/85.png",
+  "edition": 85,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kari Stargaze"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft fur on my elbows is a little unruly today, messy like the tangle of thoughts I carry around after another long walk through the quiet fields near **Flufflopia**. Sometimes I catch my reflection in a puddle and wonder if my dark eyes always look this tired or if it’s the weight of juggling no fixed job with the urge to do something ,anything ,that actually feels like it matters. Out here, away from the flash of **MegaETH**'s silent hum in the city, I can almost forget that ancestors once hopped through wild part of the world chasing the stars I now scan for inspiration. Kari Stargaze, they say, but I’m just trying to keep my feet warm and my heart open, hoping the next small digital handshake on the **MegaETH** network might bring a step closer to where I really belong."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 85
+    }
+  ]
+}

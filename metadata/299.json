@@ -1,0 +1,52 @@
+{
+  "name": "Vikram Festivalear",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/299.png",
+  "edition": 299,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Vikram Festivalear"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fingers twitching with the soft fuzz of my slightly messy fur brushing against my worn jacket, it strikes me how odd it feels to drift through every day in **Flufflopia** without a fixed role or tribe. There’s a strange freedom in being **Vikram Festivalear**, the rabbit who wakes to the quiet hum of the **MegaETH** network more often than the chatter of a busy square. Sometimes I catch myself wondering about my ancestors, those steady souls who carried tradition like a sacred weight, while I chase the buzzing light in my curious eyes or the random flutter of a $MEGA token in a sketchy trade. Being untethered can feel like holding a breath that just won’t leave your lungs but hey, that’s the rhythm of my life here ,tuned to discovery more than certainty, wrapped in soft whiskers and open roads."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 299
+    }
+  ]
+}

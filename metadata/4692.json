@@ -1,0 +1,52 @@
+{
+  "name": "Sora Subwaybun",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4692.png",
+  "edition": 4692,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sora Subwaybun"
+    },
+    {
+      "trait_type": "Story",
+      "value": "A patch of sunlight sneaks through the winking leaves, landing just right on my ear like some kind of Flufflopian charm. It reminds me how oddly attached I am to this soft, slightly messy fur that’s earned me the nickname \"Cloud’s Whisper\" in the market circles. My eyes catch their reflection in a puddle nearby, wide and curious, carrying the legacy of old forest tales that once wove through my ancestors’ nights. Life without a fixed path suits me perfectly though, hopping along the rhythm of the city with pockets sometimes light but a spirit that never dims. Being **Sora Subwaybun**, a wanderer with no tribe to claim, has its perks ,each day a fresh canvas, every encounter a fluffy new color. The quiet buzz of the **MegaETH** network hums just beneath the surface of my world, hinting at invisible currents flowing through Flufflopia, much like the stories I chase, fluttering just out of reach."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4692
+    }
+  ]
+}

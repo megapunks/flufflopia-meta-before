@@ -1,0 +1,52 @@
+{
+  "name": "Haru Shinytail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4751.png",
+  "edition": 4751,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Voidrunner-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Haru Shinytail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Crunching on a ripe dandelion leaf, I watch the glow of the evening sky flicker against my soft white fur, shadows playing across the tuft that curls just above my eye. The little world of **Flufflopia** feels endless but small all at once, especially when the hum of trading whispers through the lanes ,everyone’s buzzing about the new vote dropped quietly on the **MegaETH** network last night. Being a rabbit with no fixed job, I drift a lot, searching for meaning in moments that others might overlook like the gentle twitch of my whiskers or the rusty scent of old wood. Sometimes I wonder if my ancestors, those silent wilds who thrived before all this digital shimmer, would recognize this tender, restless pulse inside me. I am **Haru Shinytail**, neither tied down nor truly free, caught softly between yearning for roots and embracing the pull of endless paths."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4751
+    }
+  ]
+}

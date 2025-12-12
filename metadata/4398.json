@@ -1,0 +1,52 @@
+{
+  "name": "Mara Hilltop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4398.png",
+  "edition": 4398,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mara Hilltop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Resting my chin on the soft, worn fabric of my jacket, I watch the sun bounce off the trees, the same way it once glimmered through the tall grass my ancestors used to hop through. Life in **Flufflopia** is quieter now, though that doesn’t mean it lacks color. My grey fur is a little scruffy from chasing after a stubborn patch of wild thyme earlier, but it’s part of who I am ,no fixed job, just rolling with the seasons and whatever the day brings. Sometimes I think about those old tales from the hills, how my family moved with the breeze and the changing skies, but these days I’m tangled up in a different kind of rhythm, scrolling through the **MegaETH** network on my paw-sized screen as I dream of new ways to make a little $MEGA on the side. It’s funny how tradition and technology mix when you’re trying to find your place without a map."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4398
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Noor Crescenttail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/874.png",
+  "edition": 874,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Aqua Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Noor Crescenttail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Warm sunlight dapples through the leaves as I twitch my whiskers, thinking about how the tangled curls of my fur never quite behave. It’s funny, being **Noor Crescenttail**, a rabbit with no fixed place or job, just drifting through days and nights. Sometimes, the softness of my coat makes me blend right in with the quiet corners of this world, but other times it feels like a mask hiding the restlessness of my heart. I’ve watched the shimmer of the **MegaETH** network pulse beneath the city's hum, knowing it’s the thread that ties everything together, even for a wanderer like me. Some nights, when the moon is just right, I wonder if my ancestors, who once stood firmly rooted somewhere else, ever felt this same gentle tug between tethering and chasing freedom. There’s comfort in carrying a small bag filled with odd trinkets and scraps of stories, proof that sometimes the smallest things can anchor a wandering soul."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 874
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Sasha Caveflop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2894.png",
+  "edition": 2894,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sasha Caveflop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes when the wind tugs at my fur, I catch myself wondering if the wild rhythms of my ancestors still hum beneath the quiet pulse of **Flufflopia**. I can’t say I have a fixed role, though being part of the **Sasha Caveflop** breed means a certain kind of restless softness that makes long-term plans feel tricky. My pale eyes, often distracted by the shimmer of a distant leaf or the code whispering through the **MegaETH** network, reflect that easygoing uncertainty. I wander with no specific task but carry a small, confident hope tucked like a token in my chest, knowing that every hop might lead me closer to something real, something mine."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2894
+    }
+  ]
+}

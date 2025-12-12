@@ -1,0 +1,52 @@
+{
+  "name": "Luc Montbunny",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2239.png",
+  "edition": 2239,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Luc Montbunny"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the light hits my slightly messy fur makes the day feel softer, though my mind races with thoughts about finding my next little hustle in this wild landscape of Flufflopia. I’ve wandered through patches of clover and tangled vines, my ears twitching as I ponder what kind of work would fit a rabbit like me who never sticks to one thing for too long. Being **Luc Montbunny** means embracing that restless pulse beneath the fur, even if my heart sometimes wonders about the long-gone paths my ancestors took when our kind first found these lands. No formal tribe claims me, but the freedom feels like a soft breeze pulling me forward as much as my bright hazel eyes reflect the possibilities ahead. There’s talk among the roamers about some new digital craze running on the **MegaETH** network, and though crypto puzzles me, I’m curious if hopping into that world could finally bring something steady to bite into beyond the fresh grass and warm sun."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2239
+    }
+  ]
+}

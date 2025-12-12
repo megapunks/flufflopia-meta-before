@@ -1,0 +1,52 @@
+{
+  "name": "Kale Foxridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2123.png",
+  "edition": 2123,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kale Foxridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The tangled fur behind my ears always feels a little wild, like a signal that I haven't quite settled ,maybe I never will. Sometimes I wonder if that restless spirit comes from somewhere far back in my roots, echoing old tales of long-hop ancestors who dared to stray beyond the leafy borders of Flufflopia. These days, shuffling between random gigs and sketching out plans that might never pan out has me tangled up in a slow kind of freedom. Nobody’s tagging me as the next big thing, and honestly, that’s a relief most mornings. Drifting keeps me light on my feet, even if the weight of “no tribe” sometimes pokes at my confidence. But if you peek into my soft, hazel eyes, you’ll catch the flicker of someone who’s learning how to be both lost and found at once. Between a threadbare jacket and the hum of the **MegaETH** network running quietly on my cracked phone, **Kale Foxridge** feels like a work in progress, still figuring out where to place the pieces of a no-fixed-job life."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2123
+    }
+  ]
+}

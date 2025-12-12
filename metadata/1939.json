@@ -1,0 +1,52 @@
+{
+  "name": "Mika Pinejump",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1939.png",
+  "edition": 1939,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "The Dude-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "High Arch Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mika Pinejump"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Nose twitching through the faint scent of wild mint, I catch myself daydreaming about the old burrows where my ancestors once huddled close. Even if I don’t belong to any tribe now, there’s a quiet pull I can’t shake, a hum beneath my light gray fur and the flick of these long ears. Skipping rocks near the creek after a long day without a fixed job feels simple enough, but in the back of my mind, **Mika Pinejump** wonders where that restless spark will lead me next. My patchy mint-green jacket, a hand-me-down from a friend in **Flufflopia**, doesn’t match my soft brown eyes exactly, but it suits me ,whatever “me” means in this ever-shifting place where stories from the past meet the buzz of networks like **MegaETH**. Sometimes I wonder if this wandering is just my way of stitching together the scattered pieces of a fuzzy heritage I haven’t quite found yet."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1939
+    }
+  ]
+}

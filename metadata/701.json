@@ -1,0 +1,52 @@
+{
+  "name": "Robin Snowridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/701.png",
+  "edition": 701,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Winter's Tale-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Classic Edge"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Snowridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filters softly through the whispering birch leaves, and I can’t help but feel the quiet tug of the long nights my ancestors once knew. Out here in Flufflopia, the way my slightly tousled fur catches the glow makes me feel like I’m wearing the old tales, as if I’m part of the living memory embroidered in every breeze. Everyone calls me **Robin Snowridge**, though I never claimed any tribe, just a wandering spirit who follows the rhythm of the meadow and the hum of the distant **MegaETH** network. Sometimes I wonder if my restless paws will ever settle or if I’m destined to chase the invisible threads connecting every nook of this world. The glint in my eyes reflects more than curiosity ,they hold a flutter of soft dreams and subtle doubts, fitting well with the quiet glow that the Flufflopians call “star’s whisper,” an old way to honor those who listen deeply."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 701
+    }
+  ]
+}

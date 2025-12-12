@@ -1,0 +1,52 @@
+{
+  "name": "Noor Starankh",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/979.png",
+  "edition": 979,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Pale Fairy-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Faint Marks"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Noor Starankh"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Counting the freckles on my slightly ruffled brown fur keeps my mind from wandering too far while I wait for the usual hum of transactions across the **MegaETH** network to breeze by. Some days, feeling untethered as a rabbit without a tribe in Flufflopia makes me wonder if I’ll ever find a place that fits just right. But then my round, curious eyes catch a glimmer of a new smile or a passing nod, and I remember that belonging isn’t always about roots or names. I carry the soft echo of my forgotten past tucked quietly beneath my whiskers, though today is about the gentle freedom of not having to choose a job or a title. Just being **Noor Starankh**, wandering a little off-trail, makes even a simple morning feel like a small adventure worth sharing."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 979
+    }
+  ]
+}

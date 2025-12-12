@@ -1,0 +1,52 @@
+{
+  "name": "Cosmo Starboard",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4146.png",
+  "edition": 4146,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Cosmo Starboard"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun warms my fur just right as I sit by the brook, fingers tracing faint scars left from adventures that didn't quite go my way. **Cosmo Starboard** isn’t a name you’d peg for a rabbit with no fixed job, but here I am ,drifting from one curious odd gig to the next, like some sort of soft-undefined wanderer. My slightly tousled fur and patch of darker whiskers have earned me a few nods in passing; they say it reminds them of old Flufflopia tales about brave explorers with bolder stripes. I don’t know if my days will ever settle into something steady but that’s half the charm, moving with the flow of the **MegaETH** network’s gentle hum, keeping one eye open for good vibes and the occasional $MEGA token breeze. Sometimes I wonder if the life I've carved out is too unpredictable, but those fleeting moments of connection feel like a thread tying me quietly to something bigger than just hopping from one place to another."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4146
+    }
+  ]
+}

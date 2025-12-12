@@ -1,0 +1,52 @@
+{
+  "name": "Robin Stonecliff",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/292.png",
+  "edition": 292,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Stonecliff"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way my fur catches the late afternoon sun makes me wish I had the patience to sit still more often, but the streets of **Flufflopia** never slow down for long. Sometimes, I wonder if all this wandering counts as having a job at all, since neither the **softundefined** label nor my lack of a solid gig define me much beyond the calluses on my feet. There’s a tug between the ease of the moment and the echoes of my ancestors who once lived by the rules of the burrow, firm and structured, a sharp contrast to the light chaos I float through. A scruffy patch over my shoulder reminds me I’m no polished hero, just someone who rolls with the messy flow of this place. The conversations about networks and tokens drift through the market stalls, whispering names like **MegaETH** but I usually just smile and nod, more interested in the story behind the storyteller than the numbers they toss around. In moments like this, I catch myself dreaming about what I’m really chasing ,perhaps something steadier, or maybe just a bit of clarity in the fluff."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 292
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Sylvie Duval",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2090.png",
+  "edition": 2090,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sylvie Duval"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Eyes green like unsettled moss, I finger the frayed edge of my scarf while watching the sun dip behind the jagged spires of **Flufflopia**. Life has no fixed address for me here; an untethered spring in a soft, tangled world where I’m neither bound by a tribe nor a strict rule, just Sylvie Duval drifting between the cracks. The flicker of neon from a nearby holo-ad advert teasing some new drop of **$MEGA** tokens pulls at my thoughts, reminding me how much distance I’ve put between my past ,those neat, ancestral warrens ,and this gentle chaos I call my present. It’s the kind of existence that lets you wear your slightly messy fur like a badge, one that doesn’t ask for perfection but embraces the small, real cracks inside. Somehow that feels enough."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2090
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Zhen Marketflop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3535.png",
+  "edition": 3535,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Zhen Marketflop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way my fur curls just a little by my ears always reminds me how different I am from the smooth-coated rabbits down by the old woods, where my ancestors once roamed. There’s a softness to my step that doesn’t quite match the bustle of the **Flufflopia** market streets, yet somehow the patched-up jacket I wear feels like armor for all the times I’ve had no fixed path to follow. Every day, I chase the scent of fresh clover or the sparkle of a new chance, even if it means bouncing between odd jobs and the occasional dabble with **$MEGA** tokens, just enough to keep the trickier times at bay. Being **Zhen Marketflop** means strolling through chaos with wide eyes and a heart that wants to believe there’s a place somewhere for a rabbit who isn’t boxed in by tradition or title."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3535
+    }
+  ]
+}

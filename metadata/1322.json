@@ -1,0 +1,52 @@
+{
+  "name": "Sam Neonwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1322.png",
+  "edition": 1322,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sam Neonwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch myself staring too long at the worn edges of my favorite patchwork scarf, wondering what it might have seen before it found me here in **Flufflopia**. The faded thread colors remind me of distant whispers ,maybe a memory from an old family burrow or a tale passed down about the great sunlit meadows where my ancestors once raced beneath endless skies. My slightly messy fur, tousled from a restless night, catches the soft, golden light of daybreak in a way that neighbors call “a shimmer of wild roots,” though I’m just a rabbit with no fixed job trying to find a path between worlds. The echo of quiet transactions on the **MegaETH** network hums in my mind, a reminder that even in a place like this, where I can be a little lost, every step and every token of kindness is silently recorded for the long term. Sometimes I wonder if that’s enough to help me stitch new stories for tomorrow, or if I’ll forever be chasing shadows in the soft underground."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1322
+    }
+  ]
+}

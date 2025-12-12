@@ -1,0 +1,52 @@
+{
+  "name": "Arya Rickshawtail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/340.png",
+  "edition": 340,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Winter's Tale-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Classic Edge"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Arya Rickshawtail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the softness of my slightly messy gray fur feels like a shield against the chaotic hum of this world, especially here in **Flufflopia** where everything from whispered secrets to tiny trades flows quietly through the veins of the **MegaETH** network. I’ve spent more afternoons than I can count perched beneath the dappled shade of a crooked tree, watching the light flicker and fade while wondering if my lack of a fixed job means I’m drifting or just wandering free. There’s a little tug in me, part curiosity, part something older ,like my ancestors might have known a life mapped by purpose, but here I am, just **Arya Rickshawtail**, a small ripple in the currents of the city, trying to find a meaning no one coded in $MEGA or transactions can quite capture."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 340
+    }
+  ]
+}

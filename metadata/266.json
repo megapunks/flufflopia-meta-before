@@ -1,0 +1,52 @@
+{
+  "name": "Tara Rainstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/266.png",
+  "edition": 266,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Gothic Girl - Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Arch"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Tara Rainstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Warm sun on my soft fur makes the world feel slow and light, even though my mind races with thoughts about what tomorrow might bring. Living without a fixed job suits how scattered my days can be, but my slightly messy fur always reminds me I’m still trying to find where I fit. Sometimes I dream of the ancient trails my ancestors hopped through, worlds both distant and mysterious, though now I’m just **Tara Rainstep** weaving through a life shaped by the quiet hum of the **MegaETH** network. It’s funny how even without a home city, the rhythm of those invisible payments can make the whole world feel connected, like a pulse I’m tuned into more than I realize. Maybe that’s why I cling to small moments of calm ,like the way my soft brown eyes soften when I watch the gentle flutter of a leaf, feeling part of something bigger yet comfortably close to my own quiet heart."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 266
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Sacha Lepin",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2100.png",
+  "edition": 2100,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Marinie Quinn- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Joker"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sacha Lepin"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds hung low this morning, weighing on my ears while I nibbled on a patch of clover near the brook. Being **Sacha Lepin**, or as my friends jokingly call me, **“Button Tuft”** because of the tuft of fur that keeps flopping over my left eye, sometimes makes me feel like I’m caught between two worlds ,the simple joy of the meadow and the faint hum of the distant MegaETH pulses, reminding me that value and memory slip through our paws like water. I don’t have a set role or tribe to anchor me, but maybe that’s what keeps me curious, even if my soft, slightly messy fur looks like I’ve just tumbled through a secret history no one really remembers. When the sun finally breaks through, I’ll pack up my tiny haul of nuts and take a slow hop toward the little market where whispers of $MEGA flutter around, traded like gossip among the **MegaPunks** who built this place long before I made it home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2100
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Ishaan Lotusflop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/488.png",
+  "edition": 488,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ishaan Lotusflop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Soft light filters through the tangled branches, casting shadows on my slightly messy fur and the faded scarf that’s become part of my daily armor. Carrying no grand title, life in **Flufflopia** drifts between moments of quiet and bursts of unpredictable energy, just like the little thrills I chase while navigating the maze of forgotten paths and glowing mushrooms. I sometimes wonder if my lack of roots in any tribe leaves me untethered or maybe more free to find my own way. Even with a background more scattered than a history scroll, there’s a calm in knowing the wild patch of earth belongs to someone ,me, the rabbit they call **Ishaan Lotusflop** ,seeking balance between old echoes and the small, bright future shaped by a few trusted coins in **ETH** and the occasional nod from the peculiar **MegaPunks** world I glimpse beyond the trees."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 488
+    }
+  ]
+}

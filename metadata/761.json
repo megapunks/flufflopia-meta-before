@@ -1,0 +1,52 @@
+{
+  "name": "Laila Palmshade",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/761.png",
+  "edition": 761,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Gothic Girl - Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Arch"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Laila Palmshade"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun slipping behind the willow branches always makes me feel like I’m putting on a show just for myself. Wearing my favorite loose shirt that barely holds back my tangled chestnut fur, I lean against the old oak and watch shadows dance. It’s funny how I’m neither from a tribe nor settled in any city, just a wandering heart named **Laila Palmshade** drifting through **Flufflopia** with no fixed job but plenty of curiosity. Sometimes I catch myself wondering if the luck whispered about the **MegaPunks** somehow brushed off on me too, turning my small adventures into quiet celebrations of chance. The way my green eyes catch the last light, I almost believe I’m part of something bigger, even if all I really want is a patch of grass to call mine by day’s end."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 761
+    }
+  ]
+}

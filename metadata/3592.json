@@ -1,0 +1,52 @@
+{
+  "name": "Yi Towerpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3592.png",
+  "edition": 3592,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Yi Towerpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Warm sunlight filtered through the leaves, catching the slight dust in my soft, slightly rumpled fur. Sometimes I catch my reflection in the quiet pond and wonder if my amber eyes tell stories of the past I never knew, a silent nod to ancestors who roamed farther fields than these. Between hopping from one quiet nook to the next, I muse about the strange pull of chance in this whole wide world ,like how a few bold **MegaPunks** swapped tides in the games we play, making luck as much a dance as fate. Even with no fixed place or tribe, **Yi Towerpaw** moves through these moments, content in the drifting paths and simple joys, feeling that somewhere beneath this calm, restless heart beats the pulse of a thousand untold journeys."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3592
+    }
+  ]
+}

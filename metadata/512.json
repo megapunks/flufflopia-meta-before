@@ -1,0 +1,52 @@
+{
+  "name": "Vikram Rickshawtail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/512.png",
+  "edition": 512,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Vikram Rickshawtail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Cold breeze tangled through the tufts of fur that frame my face, reminding me why they called this look the “Whispering Thicket.” It's a small nod to my time wandering beyond the familiar burrows of **Flufflopia**. That scruffy patch near my left ear isn't just from clumsy scrambles but a souvenir of chasing after something elusive ,maybe my own dreams or the echoes of my ancestors who never stayed still either. I catch my reflection in a dew-drop, those wide, curious eyes seem a little less sure today. Floating between odd jobs, hopping between one moment and the next without a real anchor, the pull of trying to belong somewhere burns quietly beneath my soft coat. Trading stories with other drifters over flickering ember-light, I sometimes hear whispers of the **MegaETH network** murmuring through the breeze ,reminders that even in a world so grounded in soil and root, the future sparkles somewhere just out of earshot."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 512
+    }
+  ]
+}

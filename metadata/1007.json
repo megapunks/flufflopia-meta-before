@@ -1,0 +1,52 @@
+{
+  "name": "Lina Desertwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1007.png",
+  "edition": 1007,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Chili-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lina Desertwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Halfway through nibbling a carrot stained with the faint dust of yesterday’s hop, I wondered if my slightly crooked ears betrayed my mood better than words could. The sun bounced off my worn, faded scarf, a hand-me-down from an old friend in the **Lina Desertwind** clan, though I carry no formal ties to any tribe myself. Without a fixed job, mornings blend into afternoons, but settling small favors and trades through the hum of the **MegaETH** network feels like weaving invisible threads between neighbors who barely know they rely on each other. My eyes, a bit lighter than most rabbits here, catch glimmers of a restless past ,whispers from an ancient warren where tradition tangled tightly with survival. Even though I roam freely now, the weight of that quiet history settles softly beneath my fur and keeps me grounded in the ever-changing pulse of this quiet world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1007
+    }
+  ]
+}

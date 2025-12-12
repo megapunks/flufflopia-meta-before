@@ -1,0 +1,52 @@
+{
+  "name": "Suzume Towerlight",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4906.png",
+  "edition": 4906,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Suzume Towerlight"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The light through the cracked window casts soft stripes on my tangled brown fur, a reminder that I never quite mastered the art of neatness ,something my ancestors, proud and precise, would’ve raised an eyebrow at. Sometimes, when I’m alone in my little nook, I wonder if wandering without a real tribe or a traditional role feels like a kind of quiet rebellion or just a soft, uncertain drifting. The sway of the old **MegaETH** network hums faintly in the background, like a heartbeat beneath the city's pulse, linking bits of my scattered days, a few fractions of $MEGA here and there helping me along as I figure out what it really means to be **Suzume Towerlight**, a rabbit with no fixed job and a lot of stories left unwoven. There’s comfort, strangely, in not having everything tied down ,maybe something of my roots still hops through my blood, even if I can’t name the trail it left behind."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4906
+    }
+  ]
+}

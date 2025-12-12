@@ -1,0 +1,52 @@
+{
+  "name": "Shin Alleyecho",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4578.png",
+  "edition": 4578,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Shin Alleyecho"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight flickers through the thin orange scarf wrapped around my neck, warming the rough edges of my slightly messy fur. Sometimes I wonder what part of me belongs to the humble days spent hopping through quiet meadows, and what part is stitched to the bustling pulse of this ever-moving world. I’ve never been tied to a tribe or formal job, which suits me just fine as **Shin Alleyecho** ,someone who drifts wherever curiosity leads. The neon glow from a distant screen reminds me of the digital rhythm that hums softly beneath the surface here, and every now and then I sneak a quick peek at the **MegaETH** network, pretending one day I’ll mine enough $MEGA to claim a little slice of that vast frontier. Even without a fixed role, there’s freedom tucked into the wary twitch of my whiskers and the soft way I move among strangers, as if the long-term stories of ancestors whisper to me about patience and quiet purpose, even when the path is uncertain."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4578
+    }
+  ]
+}

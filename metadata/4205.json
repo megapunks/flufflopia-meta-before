@@ -1,0 +1,52 @@
+{
+  "name": "Quill Radiantcore",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4205.png",
+  "edition": 4205,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Quill Radiantcore"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun filtered softly through the patchwork of leaves, casting dappled shadows on my fur, which always seems to have that slightly ruffled look the Flufflopians call \"whispered wind.\" I was lost in thought, tracing the faint patterns of the old runes etched into my pendant, a silent nod to those long-ago ancestors who first dreamed of these fields. As **Quill Radiantcore**, drifting without a fixed path or tribe, my days flow like a gentle brook ,sometimes rushing, sometimes still ,but always searching for that spark of meaning tucked between moments. The cool glint of my amber eyes catches reflections of the bustling crypto whispers around us, where a friend just bragged about flipping some $MEGA tokens without breaking a sweat. While I don’t chase coins, somehow, the allure of that fast world brushes against my calm, painting both challenge and curiosity into the quiet backdrop of my day."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4205
+    }
+  ]
+}

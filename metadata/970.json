@@ -1,0 +1,52 @@
+{
+  "name": "Amira Crescenttail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/970.png",
+  "edition": 970,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Lipstick Rose-Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Vintage Beauty"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Sad Curve"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Amira Crescenttail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "There’s a quiet thrill that comes with watching the sunrise over the dewy fields, fur still a bit ruffled from last night’s restless dreams. Sometimes I catch my reflection in a puddle, those soft, smoky eyes telling stories no one else can see. It’s funny how being Amira Crescenttail, a wanderer without a fixed role, means chasing moments like these that feel both grainy and golden. Life in **Flufflopia** is often about balance, blending the easy pace of open meadows with the sharp hum of networks like **MegaETH** humming just beneath the surface. I like to imagine my ancestors hopped these same paths, their paws catching early light just like mine, even if their worries were worlds apart from my own. Sometimes I wonder if the quiet in my heart is the same one that guided them here or if I’m just chasing my own shadow across a field full of new possibilities."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 970
+    }
+  ]
+}

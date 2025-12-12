@@ -1,0 +1,52 @@
+{
+  "name": "Neo Shellpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2395.png",
+  "edition": 2395,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Street Ballad-Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Neo Shellpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fur a little tousled from chasing the wind, the kind of mess that only a day spent darting through the tall grass can gift, I felt light enough to almost forget the weight of being **Neo Shellpaw**, a rabbit without a fixed job or tribe in **Flufflopia**. There’s a quiet thrill to living untethered, knowing that each sunrise might pull me in a new direction, yet sometimes the silence rings louder when evening settles in. My amber eyes catch the faint shimmer of the **MegaETH** network’s invisible threads connecting those few who trade stories in crypto whispers, a world so distant from my own roots yet oddly compelling. The old tales from generations past sit like soft echoes beneath my skin, a half-remembered dance between the wild freedom of my ancestors and this softly tangled life of mine. I’m still figuring out how to blend those strands into a story worth telling."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2395
+    }
+  ]
+}

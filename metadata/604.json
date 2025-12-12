@@ -1,0 +1,52 @@
+{
+  "name": "Sami Cloudridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/604.png",
+  "edition": 604,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "TheGuy-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Slate Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sami Cloudridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch myself staring out a patch of wildflowers, thinking how funny it is that my fur’s always a bit tousled, like I’ve just rolled out of bed even when I haven’t. **Sami Cloudridge** doesn’t quite have a fixed gig like most others in Flufflopia, which means my days can slip away between helping neighbors figure out their small trades or trading a few fractions of **ETH** for something to nibble on. The chill in my amber eyes tends to hold a story nobody’s quite asked about, maybe because I never did belong to any particular tribe  , that part of me feels like a forgotten echo, ancestral pawprints left in the wet earth beneath the trees we don’t speak about much. The quiet hum of the **MegaETH** network buzzes gently through the background of my life, like a whispered heartbeat keeping count of the bustling exchanges and tiny kindnesses we scatter all around."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 604
+    }
+  ]
+}

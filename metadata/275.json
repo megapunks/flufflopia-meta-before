@@ -1,0 +1,52 @@
+{
+  "name": "Diya Moonpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/275.png",
+  "edition": 275,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Diya Moonpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The wind tangled playfully in my fur as I sat perched on the edge of the hollow log, my eyes catching the shimmer of the fading sun through the thick canopy. Some called me **Diya Moonpaw**, but around here, they just say **Twinkle-Toes**, a nod to the little patch of white on my left paw that always seems to catch light just so. I’m no grand adventurer from any ancient tribe, just a rabbit with a soft spot for odd jobs and moments of quiet wonder. The world buzzes beneath my twitching nose, especially when the faint hum of the **MegaETH** network drifts through from the nearby meadow town, connecting everything and everyone like the threads in my favorite patchwork scarf. Sometimes, I wonder if my ancestors hopped through forests like these, leaving tales in the dirt, but today I’m just here, tangled between the now and maybe a bit of the then, chasing small joys and the next whisper of the breeze."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 275
+    }
+  ]
+}

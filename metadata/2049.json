@@ -1,0 +1,52 @@
+{
+  "name": "Amélie Chevalier",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2049.png",
+  "edition": 2049,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Amélie Chevalier"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds shifted lazily over my favorite patch of clover, and I found my thoughts tangled somewhere between the stolen warmth of the sun and the cold bite of the upcoming chill. The strands of fur around my ears were a little tousled from the breeze, evidence of a day spent wandering rather than working. Living without a fixed job in **Flufflopia** means a lot of sideways glances from the busybodies, but that’s never bothered me much. **Amélie Chevalier** likes her freedom even if it sometimes means scraping together enough **ETH** to keep my little burrow cozy. My eyes catch the faint shimmer of the **MegaETH** blockchain network inscription on the corner of the stone tablet where I sometimes trade tokens with the others. I suppose it’s funny how the old stories of my ancestors, those proud and steady forest-runners, still whisper in my veins, even as I hop through the digital hum of this new world. It’s not always easy marrying those two lives, but I wouldn’t trade this feeling for anything."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2049
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Clara Morel",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2011.png",
+  "edition": 2011,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Clara Morel"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of fluffed ears brushing against woven reeds is the soundtrack of my mornings here in **Flufflopia**, where the sunlight smells a little sweeter and the air hums with quiet pulses of the **MegaETH** network settling tiny favors between neighbors. There’s a certain charm to my slightly messy grey fur, which the elders say carries the \"whispering winds of old burrows,\" a nod to the earth-bound ancestors I hardly knew but feel stirring beneath my paws. Life without a fixed path suits me, even if those spontaneous hops toward new dreams sometimes make me wonder if I’m chasing shadows instead of carrots. The flicker in my deep amber eyes tells a different tale though, one woven with curiosity and the hope of finding a place to belong ,a soft, unspoken wish carried on every twitch of my tail here in the endless green of **Flufflopia**."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2011
+    }
+  ]
+}

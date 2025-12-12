@@ -1,0 +1,52 @@
+{
+  "name": "Ruby Signalfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1226.png",
+  "edition": 1226,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ruby Signalfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Uneven patches of sunlight dance on my slightly messy fur as I hop through the tangled wildflowers just outside my favorite thinking spot. Rushes of wind tug at the blue scarf I swiped from a passerby on the **shimmering outskirts of Flufflopia**, and I can’t help but grin when the old nickname **“Patch-Ears”** flutters into my head. Nobody remembers where it started, but it fits the way my ears never quite match ,one’s a little perkier, twitching to every sound like a secret code only I understand. Sometimes I wonder if those twitchy ears carry traces of an ancestor who once mapped these lands, because even without a tribe, I feel connected to something deep and wild. The way my eyes catch rays of the late sun makes me think the city’s low hum is a heartbeat I’m learning to live alongside. I chase little dreams around here ,maybe not steady work or gold, just the kind of freedom where tokens like ETH flicker online but never bind me. The real riches are found in the space between moments, the pause before another adventure calls."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1226
+    }
+  ]
+}

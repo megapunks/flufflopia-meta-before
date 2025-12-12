@@ -1,0 +1,52 @@
+{
+  "name": "Lumi Driftleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2413.png",
+  "edition": 2413,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lumi Driftleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft sway of my slightly messy fur catches the light of Flufflopia’s twin moons, and I can’t help but smile at how strangers always say my eyes sparkle like dew-dappled thistle. They have a name for it here ,“the flicker of dream-thread” ,and I guess that fits. As **Lumi Driftleaf**, a wanderer with no fixed tribe but a heart full of stories, I drift through the fields and hidden glens, sometimes trading whispered lore or small tokens earned in exchange for a warm meal. There’s a curious freedom in not being tethered, although sometimes I wonder if my ancestors would raise an eyebrow at this rootless drift. Tonight, I hold a glowing crystal found near an old **MegaETH** node, a silent nod to the many pioneers who first stitched our world together with those wild legends called **MegaPunks**. They taught us all about spinning luck into life, and maybe, in my own soft way, I am doing the same."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2413
+    }
+  ]
+}

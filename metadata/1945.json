@@ -1,0 +1,52 @@
+{
+  "name": "Charlie Lambert",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1945.png",
+  "edition": 1945,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kira Kira- Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Charlie Lambert"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Soft fur tangled slightly from yesterday’s breeze, I traced patterns in the dirt, wondering if today would be one of those days where luck slips by like a shy shadow. Some call me **Tumbletail** because of that tuft of white fluff always sticking out no matter how often I try to smooth it. Folks around here rarely pin a tribe on me ,I drift, after all, and that’s just fine. The buzz from the quiet hum of the **MegaETH** network in the background feels like a heartbeat for all the promises made and forgotten in this curious world. It’s funny how those echoes of ancient burrows still linger in my mind, a soft tug reminding me where I came from as I chase moments where I belong, even if just for a breath. Today, chasing sunlight in the folds of my small home feels enough, even without a fixed name or role beyond just being **Charlie Lambert**, a rabbit with a knack for dreams too big to keep in one den."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1945
+    }
+  ]
+}

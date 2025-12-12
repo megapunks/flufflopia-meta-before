@@ -1,0 +1,52 @@
+{
+  "name": "Felix Cloudridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4268.png",
+  "edition": 4268,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Felix Cloudridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of leaves felt like an old lullaby, but today my paws itched to explore beyond the usual quiet glades. Mornings here in **Flufflopia** can slip by like whispers, yet I, **Felix Cloudridge**, sometimes shake the calm off like a gentle shower. There’s a nickname from my younger days, **“Mistpaws”**, given not just for my slightly tousled white fur, but for the way I’m always slipping between moments and places, never quite tethered to one trail. Without a tribe to call home or a steady job to clock into, the world feels vast and full of small adventures, like chasing the glitches of the **MegaETH** network that hum beneath Flufflopia, quietly weaving our stories together. Sometimes I wonder if my ancestors hopped through different skies, trading secrets only the wind remembers, but today, I’m just a hop away from a new sunbeam to follow."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4268
+    }
+  ]
+}

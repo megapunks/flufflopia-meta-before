@@ -1,0 +1,52 @@
+{
+  "name": "Jori Glacierstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/214.png",
+  "edition": 214,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jori Glacierstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft sway of my sleeves catches the afternoon light as I shuffle through the quiet paths of **Flufflopia**, my thoughts tangled between the urge to settle and the itch of restless paws. My small frame, wrapped in faded but comfy clothes, hardly betrays the hidden weight of being **Jori Glacierstep**, a wanderer without a fixed job or tribe. Sometimes the patchy spots in my fur flicker reminders of distant ancestors whose tracks I don’t quite fit, yet their echoes push me into the city's rhythm. I overheard whispers about **MegaETH** weaving invisible threads through everyday deals, and thought maybe, just maybe, my own steps could sync with that flow ,if only my confidence could keep pace. The world feels bigger when you’re not quite sure where you belong, but somehow that unsure beat keeps me moving, hopping forward into whatever comes next."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 214
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Nanuq Whitesummit",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/516.png",
+  "edition": 516,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "No Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nanuq Whitesummit"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The rough edges of my fur catch the morning light as I shuffle through familiar thickets, daydreaming about the next odd job that might come my way. Sometimes, I wonder if my restless paws will ever feel settled, but then I remember how the stories of the **MegaPunks** whispered around Flufflopia taught me that taking chances can flip entire days upside down ,in a good way. I’m **Nanuq Whitesummit**, drifting like a leaf without a fixed nest or tribe, wearing my slightly worn jacket a little too loose because that’s just who I am: a soft spot in a world that craves sharp edges. The hint of frost blue in my eyes comes from ancient winters I never lived through but feel lingering, like a memory in a song.\n\nSome folks might think life without a clear role is a gamble, yet the fluid rhythm feels more natural than forced to me. The faint hum of the **MegaETH** network buzzing through the nearby glade is a reminder that luck isn’t just fate, it’s something you chase with your own paws, even when the clouds gather thick. I take my time, knowing that someday, the seeds I scatter will sprout in unexpected patches. For now, the forest is my quiet stage, and every breeze a storytelling friend."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 516
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Aki Towerlight",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4442.png",
+  "edition": 4442,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "ROUGE Lady- Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Warm Sharp Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Aki Towerlight"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way sunlight filters through the tangled leaves always reminds me of those long, quiet evenings my ancestors spent beneath ancient oaks, waiting and watching. My fur has a soft messiness to it, like I just rolled out of a nap, and my eyes catch reflections of all the tiny, bustling moments in this world that feels both familiar and strange. Being **Aki Towerlight** means I drift between whatever feels right, no fixed role but plenty of stories tucked in my pocket. Sometimes I wonder why I never settled into a tribe like the others ,maybe because the pulse of the **MegaETH** network hums so close, like a new kind of rhythm pulling me toward something different, something I’m still figuring out. There’s a quiet joy in riding those currents, even if it makes me feel a little untethered from the roots I hear about in old tales. Living this way, I’m learning to find my own light in the soft, shadowy folds of Flufflopia."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4442
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Ava Blockhopper",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1615.png",
+  "edition": 1615,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ava Blockhopper"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of my slightly messy white fur brushing against the tall grass reminds me I’m neither in a rush nor stuck anywhere. Sometimes being **Ava Blockhopper** means wandering, just letting the sun paint stripes across my soft ears while I figure out what to do next. Without a tribe waiting for me or a fixed job to settle into, I float through my days in **Flufflopia**, trading small favors or stories for a bit of $MEGA here and there. It feels strange sometimes, knowing my ancestors once rooted their lives in fields and burrows, yet here I am, more of a wanderer than a settler. The light from the **MegaETH** network pulses quietly in the background of every choice I make, weaving a subtle rhythm beneath the hustle of this living, breathing city. I catch my reflection in a pond near the edge of the forest, and the eyes staring back hold a mix of restless hope and quiet pride, proof that even without a label, I’m exactly where I need to be."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1615
+    }
+  ]
+}

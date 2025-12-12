@@ -1,0 +1,52 @@
+{
+  "name": "Alex Hoppel",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3812.png",
+  "edition": 3812,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Alex Hoppel"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight catches on my slightly messy fur while I sit by the window, watching the quiet swell of leaves in the breeze. Being **Alex Hoppel** without a fixed job feels like walking a tightrope between freedom and uncertainty. Sometimes I wonder if those old family tales about brave ancestors burrowing deep for their future were meant to inspire strength or just remind me how far I’ve strayed from steady roots. In the soft hum of the day, bits of ETH trickle through the apps on my battered phone ,small reminders that the world still spins on the reliable pulse of **MegaETH**. I’m probably not the tribe type, but I’m figuring out how to be exactly who I am in this ever-shifting fluff of life."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3812
+    }
+  ]
+}

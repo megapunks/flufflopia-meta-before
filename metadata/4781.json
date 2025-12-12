@@ -1,0 +1,52 @@
+{
+  "name": "Yuki Shrineleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4781.png",
+  "edition": 4781,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Gothic Girl - Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Arch"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Yuki Shrineleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds stretched lazily across the breeze as I nibbled on clover by the old hollow tree. Sometimes I catch my reflection in a puddle and wonder if these soft, slightly messy fur tufts carry whispers from a place I never knew, a distant patch of Flufflopia’s wild lore. My bright eyes, curious and wide, scan the open meadow while I juggle thoughts of finding steady work or just enjoying the rhythm of my days. Life drifts easy enough, though as **Yuki Shrineleaf**, I feel the tug of a silent urge to build something more, maybe in the digital wilds where stories like the **MegaETH** network hum beneath the surface. For now, I stretch my legs and dream small, savoring every quiet moment this world permits."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4781
+    }
+  ]
+}

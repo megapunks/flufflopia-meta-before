@@ -1,0 +1,52 @@
+{
+  "name": "Misha Frostwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3200.png",
+  "edition": 3200,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Voidrunner-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Misha Frostwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That flutter in my chest always hits when the sun filters just right through the tall grass outside the burrow, casting golden patterns that dance like the stories my ancestors used to tell. Sometimes I catch a glimpse of my own reflection in a dew drop and wonder if my slightly messy fur and those restless eyes have any part of that long-lost wisdom. Living without a fixed job in **Flufflopia** means I never really know what I'll do next ,today, it might be trading wildflowers with some passerby, tomorrow, helping out with a forgotten task from the **$MEGA** community. Being **Misha Frostwhisker** means embracing that uncertainty, even if part of me craves the steady rhythm others seem to find. Still, it’s hard not to smile when the air smells like fresh clover and the world feels soft and full of possibility."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3200
+    }
+  ]
+}

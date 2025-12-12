@@ -1,0 +1,52 @@
+{
+  "name": "Sami Hilltop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3205.png",
+  "edition": 3205,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sami Hilltop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft weight of the worn scarf around my neck always reminds me of the chilly mornings out here, even when the sun blooms warm. Today, with my usual patchy fur and those nervy twitches of my ears, I hopped cautiously through the thicket, chasing fleeting shadows and tiny promises of leafy treats. Being known as **Sami Hilltop**, with no real tribe to lean on, makes every day feel a bit like threading a quiet path between the wild past and an uncertain tomorrow. I’ve never stuck long to one job, not that the others here mind too much; the network around us hums with faint echoes of **MegaETH**, settling tiny deals as smoothly as a breeze swapping dandelion seeds. Sometimes, I wonder if my restless paws belong more to the sprawling fields of ancestors or to that invisible web of trust weaving life into delicate, shimmering balance."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3205
+    }
+  ]
+}

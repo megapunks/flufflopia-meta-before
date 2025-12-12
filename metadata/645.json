@@ -1,0 +1,52 @@
+{
+  "name": "Ravi Rainstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/645.png",
+  "edition": 645,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ravi Rainstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds had been gathering all morning, so I pulled my worn navy jacket tighter while hopping down the familiar path. The soft mud squished beneath my paws, reminding me of the rainy nights back in **Flufflopia**, where my ancestors once watched storms whistle through vast carrot fields. The faint tint of silver in my eyes always makes people say I look like I’m seeing something just beyond the obvious, maybe reflecting my frequent daydreams about chasing loose ends and forgotten stories. No fixed job means I drift from one odd errand to another around town, but today felt different ,I stumbled on a glowing shard humming faintly with **MegaETH** energy, something no one else noticed. The small digital glow in my paw kept the usual gray clouds from feeling quite so heavy, and I wondered if this curious find might spark some new rhythm in the quiet pulse of my restless days."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 645
+    }
+  ]
+}

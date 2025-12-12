@@ -1,0 +1,52 @@
+{
+  "name": "Camille Marceau",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2269.png",
+  "edition": 2269,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Camille Marceau"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the soft twitch of my whiskers feels like a whisper from old Flufflopian legends, though I wasn’t born into a tribe that keeps those stories alive. I, **Camille Marceau**, wander through the bustling bazaars searching for snippets of forgotten magic or a new shade for my chestnut fur, which some say carries the “sunset ember” glow the elders once spoke of. Life here never fits one neat label ,no fixed job ties me down ,so each day is a fresh palette, sometimes as vibrant as the ribbons tufted at my ears, sometimes draped in the quiet grey of contemplation. The shimmer of my hazel eyes often mirrors the flicker of the **MegaETH** network’s pulse beneath the surface of Flufflopia, a subtle hum of connection that reminds me the world is bigger than this moment, yet close enough for a hop away. There’s a sweet tension in living between the ancestral echoes and the modern thrum of today, but I like to think that somewhere in the weave of those strands is where my story takes root and blooms."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2269
+    }
+  ]
+}

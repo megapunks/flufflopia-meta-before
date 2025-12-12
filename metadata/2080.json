@@ -1,0 +1,52 @@
+{
+  "name": "Robin Lakeview",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2080.png",
+  "edition": 2080,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Lakeview"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Some days, the soft thrum of the city feels louder than my own thoughts. Today, the faint scent of wildflowers from an old garden mingled with the near hum of a distant **MegaETH** block confirmation. It reminded me that even with no fixed job, life in this sprawling place isn’t just random chaos ,it’s a series of tiny digital handshakes, connections that keep the whole rhythm going. I tugged my slightly messy fur back behind my ears and glanced at my worn-out scarf, a quiet nod to the memory of ancestors who once lived in burrows far from these bright city lights. I’m **Robin Lakeview**, just a rabbit trying to figure out how to catch the moment without losing myself, caught somewhere between those old tales and this humming now. Sometimes it feels like balancing on the edge of a long, slim leaf in a breeze, unsure if fall is coming but holding on tight anyway."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2080
+    }
+  ]
+}

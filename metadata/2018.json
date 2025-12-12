@@ -1,0 +1,52 @@
+{
+  "name": "Charlie Fontaine",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2018.png",
+  "edition": 2018,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Charlie Fontaine"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun warms my fur just right as I settle into the soft grass near the edge of the old-flower meadow, watching petals gently drift by. My whiskers twitch, distracted by the faint hum of the **MegaETH** network humming invisibly beneath the soil, keeping the world connected even out here. I’m not the type to stick to one hustle, so days can turn from foraging to helping passersby with quick favors that land me a few fractions of **$MEGA** ,enough for a cozy nibble or a fresh carrot now and then. People often say my fur’s a little tousled, like I woke up running nearby trails without a second thought. I think that’s just part of who **Charlie Fontaine** is, a soft sorta soul weaving through moments without much fuss. Sometimes I wonder about my ancestors, burrowers of forgotten tunnels, their quiet, steady lives threading through my thoughts. Still, here in this loose rhythm, I like the feeling of belonging nowhere and everywhere all at once."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2018
+    }
+  ]
+}

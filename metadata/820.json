@@ -1,0 +1,52 @@
+{
+  "name": "Ali Pyramidstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/820.png",
+  "edition": 820,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ali Pyramidstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun was just dipping behind the sugarcane fields when I noticed the small glint on my worn leather satchel. That flash in the fading light reminded the elders' tales from **Flufflopia** ,\"the shimmer of the Rootshadow,\" they called it, a sign of hidden paths in our restless world. I tugged my scarf higher, the one threadbare piece that everyone here says gives a rabbit the \"whisper-soft aura of the Dawnhopper,\" a local charm for luck. Being **Ali Pyramidstep**, I drift through days with no fixed job, but plenty of wild ideas about where my feet should carry me next. My eyes, a curious swirl of chestnut and storm-cloud grey, catch every shimmer of the bustling village market, where whispered crypto rumors on the **MegaETH** network float alongside tales of old ancestors who roamed these lands searching for something they never named. It feels strange sometimes, this mix of past shadows and present chase. But it’s mine to carry, just like these soft, slightly messy ears that twitch with every secret the wind shares."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 820
+    }
+  ]
+}

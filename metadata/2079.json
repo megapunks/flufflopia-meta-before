@@ -1,0 +1,52 @@
+{
+  "name": "Alex Lambert",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2079.png",
+  "edition": 2079,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Phantom-Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "No Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Alex Lambert"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Cloudy fur a bit tangled from last night’s restless dreaming, I traced the worn road back to my usual clearing, glad the sun was too shy today to show its full blaze. The streets of **Flufflopia** never felt quite as inviting when the sky pulled its dull gray blanket tight, but that was when my mind chose to wander the far past, thinking about the whispered stories of my ancestors ,their courage that didn’t quite fit the gentle shape I carried. I’m **Alex Lambert**, a rabbit barely tied to tradition, yet I carry a quiet hope, the kind that sometimes seeps through the cracks of aimless days. The small bit of orange in my fur reminds me I’m a creature of now, born to explore every nook without the weight of old tribes or wild battle scars. Even if my pockets hold just a few coins of **ETH**, I dream of how the future might flicker for someone like me, small and nimble enough to slip unnoticed through the cracks but bold enough to carve out a patch that’s all mine."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2079
+    }
+  ]
+}

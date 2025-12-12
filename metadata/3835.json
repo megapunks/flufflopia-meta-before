@@ -1,0 +1,52 @@
+{
+  "name": "Fang Dragonstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3835.png",
+  "edition": 3835,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Pale Fairy-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Faint Marks"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Fang Dragonstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The wind tousled my slightly messy fur as I settled onto the soft grass, eyes catching the glint of sunlight like tiny gems. Sometimes I wonder what it would feel like to belong somewhere, but being **Fang Dragonstep** means drifting through Flufflopia with no fixed name or place to call home. I’m not from any tribe, though deep down I carry whispers of ancestors who once stood rooted in ancient forests. Today I’m just me, wandering, with a worn satchel slung over one shoulder and a quiet hope that one day, my path might cross with something worth planting my feet into. The world hums around me gently, almost like the faintest beat of the **MegaETH** network beneath the surface, reminding me that connections sometimes come in unexpected forms ,whether from friends or digital threads ,and maybe, just maybe, I’m closer than I think."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3835
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Rashid Palmshade",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/887.png",
+  "edition": 887,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rashid Palmshade"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes when the wind tosses my long ears like soft flags, I catch myself wondering if the old tales of the **Palmshade tribe** were more than just stories told under moonlit skies. I don’t belong to any tribe now, but the flicker of those ancestral whispers lingers in how I tilt my head, searching for something steadier in this ever-shifting world. My favorite well-worn hat sits crooked atop my slightly messy fur, a touch locals call the \"whisper of the wild grass,\" said to mark someone who walks between shadows and sunlight. Life without a fixed job means every day is a scatter of colors and chances, much like the legendary **MegaPunks** who once dared to sketch new paths across the **MegaETH** networks. Most days, a flash of teal-green eyes in the crowd is all the anchor I need to know I’m still here, weaving my own quiet patchwork beneath Flufflopia’s boundless, breezy skies."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 887
+    }
+  ]
+}

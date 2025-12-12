@@ -1,0 +1,52 @@
+{
+  "name": "Kenji Lanternstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4824.png",
+  "edition": 4824,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "The Dude-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "High Arch Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kenji Lanternstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filters through the soft strands of my slightly messy fur, catching just enough to hint at the quiet rhythm of my day in **Flufflopia**. There's a certain pride in the way my worn shoes tap lightly on the cobblestones, something the old tales call the \"lantern-step,\" a nod to my name and the gentle way I carry my quiet hopes. Sometimes I catch my reflection in a window ,these golden eyes flicker with stories that feel old and new all at once, like whispers from ancestors who danced beneath moonlit meadows long before I found my way here. Being a nomad without a fixed job lets me drift between moments, collecting tiny gestures from friends and perfect strangers, often exchanged over a few fractions of **$MEGA** that slip silently through the **MegaETH** network, like secret handshakes that keep our world spinning softly. It’s strange, sometimes ,I float somewhere between the past’s quiet roots and tomorrow’s bright, uncertain dance, but it’s in that space that something gently hums alive inside me."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4824
+    }
+  ]
+}

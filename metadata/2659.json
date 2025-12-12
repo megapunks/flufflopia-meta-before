@@ -1,0 +1,52 @@
+{
+  "name": "Mico Stormreef",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2659.png",
+  "edition": 2659,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Voidrunner-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mico Stormreef"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the sun glints off my slightly tousled fur makes me forget the dull ache beneath my paws that comes from too many aimless wanderings. Sometimes I feel caught between the rhythm of my soft, uncertain steps and the electric hum of transactions happening quietly across the **MegaETH** network, weaving the odd stability I crave into this sprawling world. My name’s **Mico Stormreef**, and though I don’t claim a tribe or a fixed job, I carry a pulse of old stories within  , whispers from burrows long forgotten. Every so often I catch myself wondering if the history in my veins ever really vanishes or if it simply shapes the small choices I make when no one’s watching. I’m not one for flash or flair; my eyes reflect a quiet patience, maybe the kind that comes from living without a map, just a fragile hope that something steady will catch me next."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2659
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Paul Marceau",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1963.png",
+  "edition": 1963,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Paul Marceau"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch myself watching my own reflection, wondering if the slightly tousled fur on my ears really matches the vibe I’m aiming for. It’s a look I guess you could call casual, just like the way I roam through **Flufflopia** without a fixed plan or job, always curious about where the next moment might land me. People often tell me my eyes have a calm honesty, the kind you find in someone who's seen a few sunsets but still hasn’t figured it all out. I’m **Paul Marceau**, and although I don’t come from any tribe or long family line in this place, there’s a quiet hum inside me, maybe an echo from ancestors who thrived in wild fields rather than city corners.\n\nSome days, the energy of **Flufflopia** feels like a patchwork of dreams and small promises, especially when I scroll through a few whispers about the **MegaETH** network or watch others trade their $MEGA tokens like they hold the future in their paws. I’m not one for counting coins or chasing trends, but there’s something comforting in being part of a city that hums with innovation and nostalgia all at once. Life is mostly about those simple moments now ,sitting back, ears tilted in the breeze, feeling both kind of rooted and endlessly untethered."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1963
+    }
+  ]
+}

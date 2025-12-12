@@ -1,0 +1,52 @@
+{
+  "name": "Liv Moonflake",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/154.png",
+  "edition": 154,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Chili-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Liv Moonflake"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filters through the half-tangled curls on my head, casting little shadows across my freckled nose that I’ve never bothered to hide. Some days the worn canvas backpack on my shoulder feels heavier than others, like I carry more than just my scattered thoughts. Flufflopia’s soft hum around me reminds me why **Liv Moonflake** roams these meadows and rooftops instead of settling into a routine. No fixed job keeps spirit untethered but also sparks a quiet tug at belonging somewhere deeper than this endless wandering. I trust, though, that the steady hum of the **MegaETH** network out there quietly holds pieces of my journeys safe, even if the wind erases my footprints. Sometimes I imagine my ancestors, lean and quick like me, tracing paths much like these fields, their stories coded in the green grass beneath my feet. For now, I let my lavender eyes catch whatever light comes, blinking away the itch of uncertainty but savoring the strange comfort of always being a little bit in-between."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 154
+    }
+  ]
+}

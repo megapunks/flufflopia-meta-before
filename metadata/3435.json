@@ -1,0 +1,52 @@
+{
+  "name": "Sami Meadowstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3435.png",
+  "edition": 3435,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Voidrunner-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sami Meadowstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That scruffy tuft of fur just above my left ear always catches the light in the soft mornings, earning me the playful nickname **\"Twinkle Tip\"** among a few close friends. Sometimes I wonder if my restless paws lead me to places my ancestors would have avoided, or maybe they’d have found the chaos of the scattered **Flufflopian meadows** a bit too wild for comfort. Skipping through these fields, I balance between the ease of my loose-fitting cloak and the curious pangs of wanting a more fixed path, even though I cherish having no fixed job. The shimmering green eyes looking back at me from the reflections of the bubbling creek give me a nudge toward boldness, reminding me that in this fluid world, even a wanderer like **Sami Meadowstep** can carve out a quiet kind of mark. Lately I’ve been toying with a few ideas on the **MegaETH** network, dipping toes into the $MEGA tokens just enough to keep things interesting without tying me down – much like my endless hop from one meadow to the next."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3435
+    }
+  ]
+}

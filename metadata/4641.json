@@ -1,0 +1,52 @@
+{
+  "name": "Nao Shrineleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4641.png",
+  "edition": 4641,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Chili-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nao Shrineleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Dust from the meadow dusted my soft, slightly messy fur as I sat watching the dawn stretch its pink fingers over Flufflopia’s rolling fields. Rumor has it my long ears are called “whisper leaves” by old timers here because they catch the faintest secrets of the wind. Sometimes I wish those whispers were louder though, louder than the quiet tug inside me, the restless pull of no fixed path while everyone else seems rooted in their story. Even so, as **Nao Shrineleaf**, wanderer by heart, I've learned the dance of shadow and light in these endless clover fields, where the faint hum of the **MegaETH** network buzzes beneath the rustling grass like a hidden pulse, reminding me the world keeps spinning whether I sit still or run. Maybe one day I’ll pack a bag, chase a whisper further, but for now Flufflopia and the soft brush of morning are enough company to chase away the loneliness."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4641
+    }
+  ]
+}

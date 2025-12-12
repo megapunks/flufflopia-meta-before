@@ -1,0 +1,52 @@
+{
+  "name": "Miro Whitesummit",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/341.png",
+  "edition": 341,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Miro Whitesummit"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Dawn’s chill still lingers on my fur as I watch the mist curl over the dewy grass, wondering if today’s wandering will finally lead me to some sort of steady gig or if I’ll be hopping through shadows again. People don’t ask much from **Miro Whitesummit**, the softly spoken one without a clear tribe or title ,just a rabbit with a slightly messy coat and eyes too calm for the chaotic world fluttering around me. Sometimes I think about the legends whispered by my ancestors, those mighty explorers who crossed valleys no one dares to cross anymore, but me? I’m just stitching together moments like patchwork, trading small favors and the occasional smile for a few drops of **ETH** in the far-flung digital markets. There’s an odd comfort in moving lightly, almost invisible, even if it means the weight of uncertainty drifts just a bit too close on lonely evenings."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 341
+    }
+  ]
+}

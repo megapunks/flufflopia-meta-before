@@ -1,0 +1,52 @@
+{
+  "name": "Ying Bridgewhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3900.png",
+  "edition": 3900,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ying Bridgewhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The morning light hit the slightly messy fur around my ears just right, reminding me how simple things can feel so comforting here in **Flufflopia**. My eyes caught a glint from a forgotten old coin lying half-buried near the roots of a twisted oak ,maybe a little hint from my ancestors who once loved stories and treasures like this. I’m often shifting between moments of quiet and chance, never really locked into one path or job, which suits the free spirit I am. People say it makes me unpredictable, but I like to think it’s just my way of living. Lately, I’ve been tinkering with ideas related to the **MegaETH** network, trying to figure out if I can blend some modern hustle with my laid-back days, and maybe turn a few $MEGA tokens into something that feels more like me. There’s an odd comfort in knowing that even without a tribe or a fixed role, I still carry pieces of Flufflopia’s heart wherever I hop."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3900
+    }
+  ]
+}

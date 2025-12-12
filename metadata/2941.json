@@ -1,0 +1,52 @@
+{
+  "name": "Elin Frosttail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2941.png",
+  "edition": 2941,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Pale Fairy-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Faint Marks"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Elin Frosttail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the tips of my ears catch the chill before the morning sun even peeks over, reminding me I haven’t quite shaken off the cold fuzz of dreamland yet. Running a little late to sit with the rustling leaves by the creek is frustrating when my lightly mottled gray fur is still a mess from sleep, but that’s just part of being **Elin Frosttail**. No fixed job ties me down here in **Flufflopia**, which means some days are thrilling and others are the kind you’d rather forget. Still, there’s comfort in the familiar rhythm of the gentle woods, the way the soft ground seems to hold echoes of the old stories whispered by my ancestors, even if I don’t wear their tribe’s mark anymore. Once, I thought trading a place in a bustling market for quiet trails meant losing something important, yet watching the light bounce off the brook while my tired eyes scan the distant hills makes me feel my own story is just beginning, not ending. Maybe someday, I’ll learn to decode the newest tales that come with the **MegaETH** network shifting beneath Flufflopia’s roots, like an invisible web pulling our community closer in ways my soft, restless heart wants to understand."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2941
+    }
+  ]
+}

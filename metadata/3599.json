@@ -1,0 +1,52 @@
+{
+  "name": "Ina Flitzler",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3599.png",
+  "edition": 3599,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ina Flitzler"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Slipping through the grassy knolls with my slightly rumpled chestnut fur catching the sunlight, I often wonder if my restless pace is a whisper from some distant ancestor who once felt the same urge to roam beyond familiar fields. Being **Ina Flitzler** without any tribe to anchor me means every friendly face and small kindness is earned anew each day. The soft glow from the **MegaETH** network hums in the background of Flufflopia life, making it easy to lend a whisker of support or grab a bit of ETH when the chances tumble in my favor. Sometimes I catch my reflection in a stream and smile at those bright, curious eyes that know no fixed path but savor every unexpected turn. Living untethered can feel like chasing fleeting shadows, yet in this endless drift, I find a quiet freedom that suits me just fine."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3599
+    }
+  ]
+}

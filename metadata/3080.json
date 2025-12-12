@@ -1,0 +1,52 @@
+{
+  "name": "Viktor Snowburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3080.png",
+  "edition": 3080,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Viktor Snowburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun trickles through the tangled leaves, casting patchy shadows on my worn coat, the one they say in **Flufflopia** calls the \"Snowburrow cloak,\" a nod to my namesake, **Viktor Snowburrow**, though my fur sticks out here and there like I just woke from a dream. Sometimes I wonder if the restless twitch of my ears comes from some ancient rhythm buried deep in my blood, a whisper from bunny ancestors who knew more about the forests than I ever will. Today, I was chasing small favors through the marketplace ,not quite a fixed job, but enough to cover a nibble or two in **Flufflopia**'s daily trade, where every small bit of **ETH** counts and the hum of the **MegaETH** network stitches the city’s heartbeat into a steady pulse. The world shifts quickly here, but the soft ache of not belonging fully, just drifting between moments and roles, feels as much a part of me as the patch of dirt under my paws or the gleam in my uncertain eyes."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3080
+    }
+  ]
+}

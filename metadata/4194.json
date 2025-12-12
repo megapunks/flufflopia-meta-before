@@ -1,0 +1,52 @@
+{
+  "name": "Aria Stardust",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4194.png",
+  "edition": 4194,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Aria Stardust"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fur lightly tousled from the morning breeze, I watched the soft glow of dusk settle over the small patch of wildflowers outside my tiny burrow. Sometimes, I wonder about the long shadows my ancestors cast in lands far bigger than this quiet corner of **Flufflopia**, though my life here feels just right ,a gentle mix of errands, daydreams, and random chats with neighbors who trust me more than any ledger could prove. Not having a tribe or a fixed job means the days twist in unexpected ways but also leaves room for me to explore all the little things I love, like the shimmer in my green eyes when sunlight catches just so, or how a few drops of **ETH** trickle through the community to keep our tiny market buzzing. It’s funny: others might call me **Aria Stardust**, but to myself, I’m more the wanderer who knows her own pace and value tied not to the numbers on the **MegaETH** network, but in moments where the world feels stitched together by soft connections, not signals."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4194
+    }
+  ]
+}

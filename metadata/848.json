@@ -1,0 +1,52 @@
+{
+  "name": "Ali Sandpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/848.png",
+  "edition": 848,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ali Sandpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of leaves always feels like a whisper from the past, even though none of the old tribe traditions stick with me anymore. Sitting in the late afternoon sun, my slightly messy fur catching the golden light, I think about how different it all is here in **Flufflopia**, where no one asks who you come from or where you're supposed to be. There's a quiet freedom in having no fixed role, no tribe to answer to ,a strange kind of peace that lets me drift between small jobs and the gentle rhythm of the city. Sometimes I watch the flicker of transactions humming through the **MegaETH** network around us and wonder if the ancestors would have found this magic useful or just confusing. My name is **Ali Sandpaw**, and in a world that never stops moving, I find comfort in the little pauses, the subtle moments where the wind brushes through the fur on my ears or the grass smells like yesterday’s rain."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 848
+    }
+  ]
+}

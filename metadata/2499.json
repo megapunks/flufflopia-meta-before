@@ -1,0 +1,52 @@
+{
+  "name": "Karo Winterfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2499.png",
+  "edition": 2499,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Pale Fairy-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Faint Marks"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Karo Winterfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The chill of early evening always sneaks up on me, even with the soft fluff of my winter coat keeping most of the cold at bay. Sometimes I catch my reflection in the polished windows of a sleepy shop in **Flufflopia** and notice the faintly wild glint in my eyes, the kind inherited from a distant ancestor who loved the wild meadows more than any cozy burrow. I’m **Karo Winterfur** ,not tied down to any tribe or job, just a wanderer with no fixed plans but a knack for slipping quietly through tight spots and quiet rooms. My fur is a bit unkempt from the day’s wandering, and the whiskers sometimes twitch when I’m lost in thought, thinking about the small favors swapped on the **MegaETH** network, the invisible thread that keeps the city's rhythm flowing without fuss. It’s strange though, balancing this wandering spirit with the pull I sometimes feel from the past, like the echoes of a long-lost trail whispering through the thicket of my own life."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2499
+    }
+  ]
+}

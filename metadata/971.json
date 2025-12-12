@@ -1,0 +1,52 @@
+{
+  "name": "Nahla Palmshade",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/971.png",
+  "edition": 971,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sailor Fuko girl- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nahla Palmshade"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Warm sunlight slipped between the leaves as the faint rustle matched the quick thump of my paws against soft earth. The way my silvery ears catch the light always makes me think of old tales whispered by the elders of **Flufflopia**, about rabbits who danced between shadow and sun long before the first token was ever traded on the **MegaETH** network. Sometimes, I catch myself wondering if I’m just chasing fleeting shadows or if this restless spirit inside me is something they called the **Palmshade wanderer**. Loose tufts of fur-colored like driftwood brush my cheeks as I pause to nibble a sprig, knowing I don’t have a fixed place or tribe to call home, only a scattered collection of paths and fleeting hopes that flutter like the wind through the soft thicket. It’s funny how a sprinkle of $MEGA from a stranger’s kindness once unfolded into a new moment, a chance not tied down by promises or plans. Maybe that’s just me, a quiet traveler crafting my own kind of lore right here in this tangled, living patchwork of Flufflopia’s heart."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 971
+    }
+  ]
+}

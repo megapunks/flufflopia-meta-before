@@ -1,0 +1,52 @@
+{
+  "name": "Lumi Foxridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1458.png",
+  "edition": 1458,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Vintage Beauty"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lumi Foxridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight slips through the patches in my favorite worn jacket, catching on the long whiskers around my nose as I trace the fading lines of a map scrawled on the back of a napkin. That’s how days go for **Lumi Foxridge**, drifting a little between the old memories my ancestors whispered and the soft pulse of now. I’m not tied to a tribe, but something about the way the light flickers keeps me rooted here in the quiet moments, imagining a world that feels both vast and intimate. My eyes, mismatched yet steady, catch the shimmer of the **MegaETH** network updates rolling in ,reminders that even in a place without fixed roles, things change fast. Still, I find the most magic in not knowing exactly where I’ll land, just feeling the small hum of life beneath my paws in **Flufflopia**."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1458
+    }
+  ]
+}

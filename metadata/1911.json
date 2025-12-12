@@ -1,0 +1,52 @@
+{
+  "name": "Mathis Duval",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1911.png",
+  "edition": 1911,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Marinie Quinn- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Joker"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mathis Duval"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That moment when the sun drips lazy golden light through your slightly messy fur, and you find yourself wondering if all those small errands really needed doing today. Feet twitching with a mix of restless energy and the soft weight of old memories, I trace the faded pattern on my worn jacket like it carries a secret message from some forgotten past. The city buzzes quietly in the background, its every small transaction humming through the **MegaETH** network  , a flow of promises and tiny deals no one talks about but everyone feels. Sometimes I catch myself dreaming about belonging somewhere, maybe a tribe or a long line of wisdom, but for now, I’m just **Mathis Duval**, the soft-faced wanderer with no fixed path, figuring out how to turn a bit of ETH into a little more than just day-to-day survival. It’s funny how a pair of amber eyes can hold both the weight of untold stories and the lightness of hopeful leaps into something new."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1911
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Robin Evergreen",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3757.png",
+  "edition": 3757,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Evergreen"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft weight of thistles caught in my slightly tousled fur reminds me that any quiet moment outside the bustle of **Flufflopia** is rare and precious. Those bright hazel eyes of mine have always loved wandering ,maybe it’s the loose threads of my past, a distant echo from a line that once belonged to a proud tribe now just stories in the wind. Being someone without a fixed job means mornings drift into afternoons with no tight plan, just the hum of the city blending with the rustling grass. There’s a freedom in that, even if it sometimes pulls at me, a subtle ache beneath my calm exterior. I know I’m Robin Evergreen, a face in the crowd yet feeling a little like a leaf on the breeze, caught between here and some unspoken long-term belonging. Sometimes I catch glimmers of my ancestors in old tales, but the world I hop through today ,with whispers of **ETH** powering parts of our lives ,feels fresh and wide open, just like my hope for what comes next."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3757
+    }
+  ]
+}

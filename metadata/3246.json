@@ -1,0 +1,52 @@
+{
+  "name": "Dima Whitehill",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3246.png",
+  "edition": 3246,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Starborn-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Aqua Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Dima Whitehill"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft shuffle of my paws on damp grass wakes me before dawn, shadows stretching out longer than usual in **Flufflopia’s** quiet corners. Sometimes I wonder if my slightly messy fur, always catching stray bits of clover or leaf, makes me look less tidy than the others, but honestly, it fits the way I drift through days without a fixed job. Just last week, a few fractions of **ETH** from a small favor traded through the **MegaETH** network reminded me life’s currents flow in strange, digital ways now. There’s a comfort in knowing that, even if my roots aren’t tied to any tribe, I still carry the gentle patience of ancestors who listened to the woods and whispered secrets to the wind. \n\nNo grand plans often leave me wondering if I’ll ever find a place that feels like more than a passing breeze, but quiet moments like these make me think maybe that’s just how **Dima Whitehill** rolls. Not a warrior or a trader, just a soft soul who spends mornings watching the light sift through the branches, hoping someday those ancient instincts might carve out a new kind of belonging."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3246
+    }
+  ]
+}

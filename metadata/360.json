@@ -1,0 +1,52 @@
+{
+  "name": "Leela Ghatwalker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/360.png",
+  "edition": 360,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Chili-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Leela Ghatwalker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Even with my soft, slightly messy fur catching early light, the world felt too vast and a little too quiet today. Somewhere deep inside, a part of me longs for more than the aimless wandering I’ve drifted into. As **Leela Ghatwalker**, no fixed job or grand role pins me down, but the stories from my ancestors sometimes whisper in the breeze, reminding me of the earth they once tended and the paths they once mapped. The slow hum of quiet digital trades on the **MegaETH** network bubbles beneath the surface of this endless hike, a pulse of connection to strangers willing to share the weight of this wide world through tokens of support. I often wonder if my restless feet will ever find a place to settle or if the trails will always be the only home I know."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 360
+    }
+  ]
+}

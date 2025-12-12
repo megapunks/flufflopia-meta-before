@@ -1,0 +1,52 @@
+{
+    "name": "Quinn Tunnelwhisk",
+    "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+    "image": "REPLACE_ME/10.png",
+    "edition": 10,
+    "attributes": [
+      {
+        "trait_type": "Background",
+        "value": "New Hop City"
+      },
+      {
+        "trait_type": "Tribe",
+        "value": "Kira Kira- Musician"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Classic Bob"
+      },
+      {
+        "trait_type": "Skin",
+        "value": "MoonStone"
+      },
+      {
+        "trait_type": "Eyeball",
+        "value": "Blue Eye"
+      },
+      {
+        "trait_type": "Eyeliner",
+        "value": "Deep Eye"
+      },
+      {
+        "trait_type": "Eyebrow",
+        "value": "No Brows"
+      },
+      {
+        "trait_type": "Accessory",
+        "value": "Pearl"
+      },
+      {
+        "trait_type": "Name",
+        "value": "Quinn Tunnelwhisk"
+      },
+      {
+        "trait_type": "Story",
+        "value": "Sometimes I catch my reflection in a puddle after rain and wonder if the slightly crooked whiskers and those soft, tangled tufts of fur around my ears show the journey better than I do. Out here in **Flufflopia**, where the pace never quite settles and every day melts into something new, being **Sasha Bergpfote** feels like balancing between moments of quiet and bursts of unexpected adventure. I don’t have a fixed job, which suits me just fine, though it makes me think about what kind of life my ancestors might’ve had—a bit more steady, maybe, but a lot less free. I keep a loose grip on my little wanderings through the city, sometimes amused when tech heads nod knowingly about those **$MEGA tokens** or the **MegaETH network** while I just try to find the best hidden spots to rest without the buzz. Every day folds into the next with a soft heartbeat only I seem tuned into, and somehow, that’s enough."
+      },
+    {
+      "trait_type": "Token ID",
+      "value": 10
+    }
+  ]
+}

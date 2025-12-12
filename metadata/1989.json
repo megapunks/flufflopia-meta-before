@@ -1,0 +1,52 @@
+{
+  "name": "Éloise Duval",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1989.png",
+  "edition": 1989,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Gothic Girl - Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Arch"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Éloise Duval"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of leaves underfoot makes thinking easier, like the world slows down just for a moment. I catch a glimpse of my reflection in a puddle ,those hazel eyes framed by a few strands of fur that never quite behave. Being **Éloise Duval** means carrying a quiet kind of curiosity, the kind that makes me wander through the back roads of Flufflopia searching for stories not written down. I’ve never had a fixed job, which suits me better; it’s less about chasing coins and more about collecting moments, even if some elders whisper about the boldness of **MegaPunks** shaping our world. That mix of risk and taste for the unknown feels like a distant heartbeat in my own paws. Sometimes I wonder if my restless spirit is the legacy of those long-gone days or just something I’m making up as I go."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1989
+    }
+  ]
+}

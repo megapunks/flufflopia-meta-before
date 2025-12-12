@@ -1,0 +1,52 @@
+{
+  "name": "Hugo Fluffeau",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1827.png",
+  "edition": 1827,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Cappuccino-Playboy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Blocky Short"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Hugo Fluffeau"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun feels warm through my slightly messy fur as I lean against the faded wall, watching shadows stretch lazily across the cracked pavement. It’s funny how being a rabbit without a tribe makes the world feel a little more open but a lot less certain. My name’s **Hugo Fluffeau**, and I’m usually drifting between odd jobs, never quite fitting into one role or another. People from the furthest edges of Flufflopia still pass around quiet nods when they hear I manage to get by just fine without a set direction, though sometimes I wonder if those ancestral stories of careful burrow builders ever had a place for someone like me, a wanderer with soft curiosity and twitching whiskers. I keep a little worn jacket to remind me where I’m from and sometimes settle favors with a few fractions of $MEGA, tapping into the **MegaETH** network like a silent handshake that keeps things honest even in the foggiest moments. The city hums around me, but I’m finding that the quiet moments, the soft pauses between hustle, are where I really feel at home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1827
+    }
+  ]
+}

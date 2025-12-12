@@ -1,0 +1,52 @@
+{
+  "name": "Freya Stormburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1578.png",
+  "edition": 1578,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Freya Stormburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Peeling off my well-worn jacket with its faded brown fur patches, I see the small tear near the pocket where I keep a crumpled note about the next food share time. Being **Freya Stormburrow** means evenings spent wandering with soft paws over the cool grass, a bit awkward in my slightly messy fur but never lacking curiosity. I’m not tied to any tribe here, just drifting in **Flufflopia**, where nothing is fixed and every day offers a new story. Sometimes I wonder if my ancestors, the old burrow builders, would have understood this restless, unplanned life or called it foolish. Still, I like knowing all the tiny deals and favors pass through something called the **MegaETH** network now, a quiet, invisible thread weaving us together. It’s funny how a few fractions of $MEGA can feel like little digital handshakes ,nodding to one another from hidden corners, even when we’re miles apart."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1578
+    }
+  ]
+}

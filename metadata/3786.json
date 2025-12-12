@@ -1,0 +1,52 @@
+{
+  "name": "An Skylinebun",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3786.png",
+  "edition": 3786,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "An Skylinebun"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Crunching on a patch of clover that was just shy of perfect, the edge of my slightly messy fur prickled in the warm afternoon breeze. Sometimes I wonder if my lack of a fixed tribe or job makes me a bit of an oddball in **Flufflopia**, but then again, the freedom suits the curious twitch of my whiskers just fine. Loose and easy, like the flow of quiet $MEGA transactions I overhear in the buzzing market stalls, my days drift between small trades, fleeting friendships, and the occasional nostalgic sigh for what my ancestors once chased beneath the old forest canopies. Being **An Skylinebun** means carrying that soft, undefined space inside, where the past hums just beneath the surface but the world spins forward, inviting me to find new paths and pockets of sunlight to call my own."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3786
+    }
+  ]
+}

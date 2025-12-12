@@ -1,0 +1,52 @@
+{
+  "name": "Nanuq Glacierstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/508.png",
+  "edition": 508,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nanuq Glacierstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds hung low over the snow-crusted hills, making the world feel like it was holding its breath. Sometimes being **Nanuq Glacierstep**, a wanderer with nothing much tying me down, felt like trying to catch the wind with bare paws. My fur gets a little tangled after a long trek, the pale cream and silver strands catching whatever light manages to sneak through the gray sky. I like to think the glimmer of my eyes reflects the old stories whispered by my ancestors, tales of fierce survival and quiet resilience that pulse through my veins even without a tribe to call home. From the frozen edges to bustling markets where the latest whispers of **ETH** trickle through chatter like secret codes, I weave myself into this ever-shifting fabric, always a little untamed but stubbornly here. Every day is a step further into finding what sticks, or maybe what I let go."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 508
+    }
+  ]
+}

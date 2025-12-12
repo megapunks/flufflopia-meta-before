@@ -1,0 +1,52 @@
+{
+  "name": "Sami Creekfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4379.png",
+  "edition": 4379,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sami Creekfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filtered gently through the tall grasses as I nibbled on the last sweet clover patch near the creek. Being **Sami Creekfur**, without much care for a fixed job or tribe, means my days come shaped by the simple rhythms of Flufflopia’s wild corners. My fur might be a little tousled from wandering and the odd scrape with a thorn, but those clear, sharp eyes keep me alert enough ,you never know when a sudden dash might be needed. Sometimes I catch myself wondering about my ancestors, those brave rabbits who stitched stories of survival and cleverness into the land. I’m not quite chasing that legacy, though ,more often just savoring the moments between. Lately, a few sparks of curiosity flicker when I hear about **MegaETH** or those newfangled **MegaPunks** some of the Flufflopia folk are buzzing about. Maybe I’ll learn to hop that digital path someday, but for now, the fresh air and creek's gentle whisper are all the inspiration I need."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4379
+    }
+  ]
+}

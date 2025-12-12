@@ -1,0 +1,52 @@
+{
+  "name": "Aya Sandpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/660.png",
+  "edition": 660,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Phantom-Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Aya Sandpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun warms the slightly tousled, tawny fur around my ears while I shuffle through the tangled roots near the creek, fingers brushing the damp moss. Moments like these remind me why they call me **Aya “Riverwhisk” Sandpaw** ,a nod to those ancient ancestors who once traced waterways, not networks. I rarely stay put long enough to claim a title or tribe, but drifting through Flufflopia’s nooks with no fixed job suits me fine. The quiet hum of **MegaETH** in the background feels like a secret pulse beneath the leaves, a soft reminder that my little trades and favors connect me, patch by patch, to the wider world. My hazel eyes catch glimmers on the water’s surface, a flicker of daydreams and missed chances, but somehow, **Aya Sandpaw** always finds her way back to the tangle of roots and soft earth where she belongs."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 660
+    }
+  ]
+}

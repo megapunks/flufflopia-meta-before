@@ -1,0 +1,52 @@
+{
+  "name": "Zen Starboard",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4124.png",
+  "edition": 4124,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Tiger's Eye- Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Punk Angle"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Zen Starboard"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight hits the soft tuft of fur by my ear just right, reminding me how strangely ordinary I look for **Zen Starboard**, the kind of rabbit who wanders without a fixed job or any ties to a tribe. Sometimes, when the city feels too loud, I retreat into the quiet rhythm of hopping through alleys where old Flufflopia whispers stories in the breeze. My eyes catch reflections bouncing off a cracked window, and it’s funny how they never quite match the restless energy inside me. Somewhere deep down, there’s a footnote of ancestry that nudges me ,ancestors who might have chased bigger dreams in wilder fields, but today I’m just chasing moments. When I’m lucky, I catch a whiff of fresh leaves or the faint hum of the **MegaETH** network in the distance, a reminder that even wanderers can connect in strange, unexpected ways."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4124
+    }
+  ]
+}

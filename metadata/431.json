@@ -1,0 +1,52 @@
+{
+  "name": "Inga Moonflake",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/431.png",
+  "edition": 431,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "ROUGE Lady- Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Warm Sharp Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Inga Moonflake"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch my reflection in the puddles after rain and wonder if my slightly messy fur and those honest, round eyes hint at a life less tangled than the others here in **Flufflopia**. It’s not about the roots or the whispers of old clans, though I do feel a faint echo when the breeze carries stories of past adventures. Today, I hopped from one shadowed nook to another, feeling like a wanderer without a map but rich in small, unclaimed moments. As **Inga Moonflake**, I’m kind of used to floating between roles with no fixed job, not tied down but never lost either. I guess it gives me the freedom to chase whatever bright thing catches my eye ,whether it’s the sparkle of **ETH** in a friendly trade or a chance to join a gathering of **MegaPunks** fans down by the old oak. Life’s a little fuzzy around the edges but soft and simple in the heart."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 431
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Kaisa Stormburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/506.png",
+  "edition": 506,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kaisa Stormburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft scruff around my ears always gets tangled by the slightest breeze, which is fitting since my thoughts never seem to settle either. Living without a tribe means I follow whims more than tradition, drifting through days with no fixed job but plenty of small, joyful distractions. Sometimes I catch myself staring out at the glowing city lights wondering what my ancestors would say if they saw me now ,fur a little messy, eyes quieter than ancient stories, yet still searching. Tapping a few fractions of **ETH** to cover my share of rent through the quiet flow of **MegaETH** feels oddly satisfying, like a small promise kept. The world moves fast, but here in the cozy corners of my life, there’s a softness that keeps me grounded. **Kaisa Stormburrow** is just trying to navigate her own story, one small hop at a time, without losing sight of that slow, steady pulse beneath it all."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 506
+    }
+  ]
+}

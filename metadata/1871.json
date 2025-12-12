@@ -1,0 +1,52 @@
+{
+  "name": "Manon Marceau",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1871.png",
+  "edition": 1871,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "ROUGE Lady- Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Warm Sharp Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Manon Marceau"
+    },
+    {
+      "trait_type": "Story",
+      "value": "There’s something quietly thrilling about the smell of dew on clover in the morning, especially when your fur still clings a little damp from the night’s chill. **Manon Marceau** sometimes wonders if that simple pleasure connects her to the soft echoes of ancestors who once roamed untouched meadows before the buzz of cities filled the air. Today, clutching the worn strap of her satchel, she walks through the edges of a market, her amber eyes catching the shimmer of digital tokens flickering subtly on passerby screens  , a reminder of her fascination with the **MegaETH** network, even if she’s still figuring out how to make those coins work for her. Without a fixed place or title, Manon drifts between moments, a gentle shadow in the lively confusion of **Flufflopia**, her ears flicking at the bustling rhythms around her, wondering which path might finally settle the restless hum inside."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1871
+    }
+  ]
+}

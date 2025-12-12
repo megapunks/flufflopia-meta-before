@@ -1,0 +1,52 @@
+{
+  "name": "Hanna Kleegrund",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3175.png",
+  "edition": 3175,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "ROUGE Lady- Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Warm Sharp Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Hanna Kleegrund"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the early light catches the fuzz on my ears always reminds me why they call me **Hanna “Fluffwhirl” Kleegrund** ,a nickname I earned chasing a dizzying spin through tall clover fields when nobody believed a softfooted rabbit like me could outrun a hawk’s shadow. Most days, I drift without a fixed job, trading silly favors or small art pieces for a bit of **ETH** from kind strangers, all while my striped scarf flutters like a whisper of my unspoken history. They say the **MegaETH** network never forgets, and on some nights, I wish it could remember the long trails my ancestors ran under a wide, wild sky. But for now, the quiet crunch of leaves beneath my worn boots and the glow in my amber eyes are enough ,tangled moments between what was, what might be, and this soft, uncertain now."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3175
+    }
+  ]
+}

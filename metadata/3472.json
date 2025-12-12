@@ -1,0 +1,52 @@
+{
+  "name": "Mei Bridgewhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3472.png",
+  "edition": 3472,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mei Bridgewhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fingers twitching nervously around the worn edge of my faded scarf, I watch the faint glow of the **MegaETH** network light up skyline channels as evening seeps in. My ears, a little messy from chasing the afternoon breeze through narrow alleys, catch the soft hum of distant deals and small trades threading through the city’s pulse. There’s no fixed job holding me down, just this restless itch to wander and gather stories from corners forgotten by the usual crowds. Somewhere deep inside, under the surface of every quiet step I take, lies the gentle tug of a long-lost tradition my ancestors might have known, though now all I carry is my own honest pace and the soft warmth that comes from simply being **Mei Bridgewhisker**. Even when the city feels too wide or tangled, I remind myself that there’s freedom in the unknown and a little magic in the ordinary, stitched like an invisible thread through every slight twitch of my whiskers."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3472
+    }
+  ]
+}

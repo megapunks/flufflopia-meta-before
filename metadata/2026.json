@@ -1,0 +1,52 @@
+{
+  "name": "Freya Foxridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2026.png",
+  "edition": 2026,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Freya Foxridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sunlight sifts through the grass just right, warming my fur in a way that always makes me pause. Sometimes I catch myself wondering what my ancestors would think of a day like this, lounging in the open without a care, especially since none of us belong to any tribe anymore. Being **Freya Foxridge**, a wanderer without a fixed role, means my life is a patchwork of little moments like this ,quiet, simple, and somehow full. I tug absently at the frayed cuff of my shirt, a hand-me-down that’s seen better days but matches my slightly untidy fur and those tired but curious eyes. The world around me hums softly with whispers of the **MegaETH** network, where tiny, unseen agreements keep strangers connected and futures spinning on the web of community.\n\nSometimes the line between past and present blurs, pulling at the edges of who I am. There’s no grand legacy to carry, and yet I feel both rootless and tied to the earth beneath my paws. I’ve learned to trust in the moment itself more than any tradition or title ,though the echoes of what might have been still crowd my thoughts now and then. Being untethered is freedom and loneliness rolled into one, and I suppose that’s just part of what makes **Flufflopia** home for someone like me who’s always unsure where tomorrow’s path will lead."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2026
+    }
+  ]
+}

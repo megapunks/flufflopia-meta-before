@@ -1,0 +1,52 @@
+{
+  "name": "Ying Teaear",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3508.png",
+  "edition": 3508,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Cappuccino-Playboy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Blocky Short"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ying Teaear"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filtered through the leaves as I twirled a strand of my slightly messy fur, wondering if the day would ever slow down enough for me to catch my breath. In **Flufflopia**, there really is no such thing as standing still, especially when you're someone like me, **Ying Teaear**, who drifts through life with no fixed job but a heart full of curious plans. People say my tumbling ears and a streak of sandy white in my fur mark me as “cloud-whispers,” a playful nod to how my thoughts float just a bit higher than most. Some days I imagine my ancestors, those ancient soft fur warriors who moved with fierce precision, would chuckle at my scattered days, but maybe they'd also appreciate the magic woven through moments where I simply pause and enjoy the breeze. It’s funny, the network chatter buzzes about bold players and the old tales of **MegaPunks**, reminding me that even the wildest flutters of luck can shift an entire story. For now, all I really want is to find that quiet spot under the sugarbush where I can watch the world sparkle, one tiny hop at a time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3508
+    }
+  ]
+}

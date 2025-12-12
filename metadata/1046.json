@@ -1,0 +1,52 @@
+{
+  "name": "Robin Chaletwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1046.png",
+  "edition": 1046,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Tiger's Eye- Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Punk Angle"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Chaletwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft twitch of my nose helps me decide if this patch of clover is worth a nibble or just a tease on a chilly morning. It’s funny how being a wanderer in **Flufflopia** means picking up habits from every nook and cranny, but sometimes I catch myself longing for something steadier than the looseness of no fixed job. My fur, a bit tousled from rolling down the hill, doesn’t bother me as much as the question that sometimes buzzes behind my ears ,what exactly am I running toward? Wearing my old, slightly faded scarf gives me a little comfort, a patchwork token from a time when my ancestors might have settled nearby instead of chasing the wind like me. The quiet hum of the **MegaETH** network in the background feels like a pulse connecting all of us, and I wonder if the brave **MegaPunks** who shaped this place understood the same restless stir inside. Maybe one day I’ll stitch together a new patchwork of my own, more than just a passing shadow in this expansive fluff-filled world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1046
+    }
+  ]
+}

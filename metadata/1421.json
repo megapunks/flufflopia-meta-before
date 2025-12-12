@@ -1,0 +1,52 @@
+{
+  "name": "Nate Streetstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1421.png",
+  "edition": 1421,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "The Dude-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "High Arch Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nate Streetstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Cold whiskers twitch against the early spring breeze while my slightly messy fur catches the morning light just right ,the kind Flufflopians call “silver-thread whispers,” a sign of new beginnings even if my pockets stay light. Out here, between the towering stalks of clover, I’m just **Nate Streetstep**, a rabbit without a fixed job but with a knack for finding the soft spots in every day. Sometimes I wonder if my ancestors would roll their eyes at my freewheeling way, running errands here, befriending a stray or two, or slyly trading a bit of **ETH** when the city's rhythm calls for it. The old tales speak of the **MegaPunks**, those daring souls who shaped the hidden markets with a kind of reckless charm. I’m no legend, but there’s a little of their spark in me ,always chasing chances in this patchwork world we nibble through."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1421
+    }
+  ]
+}

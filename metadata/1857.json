@@ -1,0 +1,52 @@
+{
+  "name": "Coralie Fontaine",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1857.png",
+  "edition": 1857,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sailor Fuko girl- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Manga Girl"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Coralie Fontaine"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes my soft, speckled ears twitch so much I forget if I’m listening to the wind or my own thoughts. The faded blue scarf wrapped around my neck ,what old timers in **Flufflopia** call the \"whisper-thread\" ,feels like a warm hug from a past I never quite belonged to. I’m **Coralie Fontaine**, a wanderer without a fixed tribe, dipping my paws into whatever the day offers. Each step through the meadows reminds me of distant ancestors whose names might be lost to the rustling grass, but whose quiet courage still hums beneath my fur. It’s strange how this patchwork life of no certain job or place can feel both freeing and like chasing the wind. Sometimes people ask if I trust the future I’m building here, and I smile knowing even the smallest transaction on the **MegaETH** network carries a trace of my story, logged quietly while I’m off chasing tomorrow’s carrot."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1857
+    }
+  ]
+}

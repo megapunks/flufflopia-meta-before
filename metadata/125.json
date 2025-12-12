@@ -1,0 +1,52 @@
+{
+  "name": "Mara Seegras",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/125.png",
+  "edition": 125,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mara Seegras"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight hits the soft curve of my whiskers, and I catch myself twisting the worn strap of my little satchel, fingers tracing the edges like a quiet ritual. Somewhere between the tangled roots of the last great tree and the shimmering glow of the distant neon signs, there's this strange feeling that I don't fully belong to any one place. The loose strands of fur around my ears stick out like small memories of old days when my ancestors might have been sprinting wild and free without a single worry about the next meal. Now, in **Flufflopia**, I try to balance that restless history with the uncertainty of my day-to-day path. I have no real job, just this natural wanderlust and a collection of little odd jobs that bring enough **ETH** to keep my patchwork jacket patched and my mind preoccupied. Sometimes I squint toward the digital marketplaces, mumbling about rare **MegaPunks** I can’t quite afford, wondering if my future is bound to this digital tide or still tied to the earthy smell of the forest floor beneath my feet."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 125
+    }
+  ]
+}

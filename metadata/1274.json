@@ -1,0 +1,52 @@
+{
+  "name": "Harper Billboardtail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1274.png",
+  "edition": 1274,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Harper Billboardtail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight hits just right through the dusty window, catching in the tangled strands of my fur like a lazy spotlight. I find it funny how my whiskers never quite behave, curling out at odd angles, as if they know I’m never in one place too long. Being **Harper Billboardtail**, a wanderer without a fixed job, means I’m never tied down by neat routines or tidy collars, just a pair of worn boots and a craving for the unexpected. Sometimes I think about the whispered tales of my ancestors who settled deep in the roots of old forest canopies, but here in the buzzing hum of the city, those days feel soft and distant, like a flickering old radio station.\n\nThe scent of fresh grass mixed with the faint buzz of **MegaETH** transactions floats through the air, reminding me that even this restless heart has learned to plug into some kind of network ,a fragile thread connecting me to others chasing their own wild trails. I don’t carry a tribe on my back, not anymore, but there’s an odd comfort in knowing the city’s pulse flows through me, just as much as it runs through those stories I sometimes catch in the quiet moments before sleep. It’s messy. It’s unpredictable. But it’s mine."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1274
+    }
+  ]
+}

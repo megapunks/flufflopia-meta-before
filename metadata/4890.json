@@ -1,0 +1,52 @@
+{
+  "name": "Kaori Towerlight",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4890.png",
+  "edition": 4890,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Manga Girl"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kaori Towerlight"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sunlight caught the edge of my favorite scarf just right, casting a glow that made me feel less like a lost wanderer and more like a part of Flufflopia’s pulse. I twitched my nose as a breeze lifted some stray, cream-colored fur from my cheek ,locals call it the “whisper of the dawn,” a sign that the day might surprise you. Sometimes I wonder if my restless feet and soft, shifting roles mean I’m chasing something I’ll never quite catch. Maybe it’s my way of honoring those long-gone ancestors who believed every path held magic, not certainty. People in **Flufflopia** often ask if I have a real job, but I prefer to think of myself as a curator of small stories and unnoticed moments, patching together meaning without ever locking it down. It’s funny how even without roots, you grow, and maybe that’s enough. The sparkle in my green eyes reminds me to keep moving forward, even when the world talks in tech buzzwords like **MegaETH** or flirts with the promise of $MEGA coins, which feel both distant and oddly connected to this soft, constantly shifting life I lead."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4890
+    }
+  ]
+}

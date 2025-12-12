@@ -1,0 +1,52 @@
+{
+  "name": "Kaia Foxridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2716.png",
+  "edition": 2716,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "ROUGE Lady- Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Warm Sharp Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kaia Foxridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filtered through the soft, tangled fur at my ears, warming the tint that older clans once said marked the touch of moonlight on a fox’s tail, though I prefer calling it my \"whispered dawn.\" Somehow, running barefoot through the dew-damp grasses of **Flufflopia**, weaving between the wisps of mist, I feel closer to those untold stories buried beneath the hills. My name is **Kaia Foxridge**, and it’s curious navigating a world without a fixed home, where days float by but memories root me like silk threads to my past. I don’t carry a tribe’s banner, but I barter small joys and a few fractions of $MEGA for the kindness of others, trusting quietly that the **MegaETH** network keeps a ledger of all the kindness shared when eyes are turned away. Sometimes I imagine how my ancestors might have danced in circles around crackling fires here, now replaced by the gentle hum of digital fields, but for me, finding warmth means sharing a smile or a calming word ,that’s the map I trust."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2716
+    }
+  ]
+}

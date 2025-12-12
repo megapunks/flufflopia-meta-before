@@ -1,0 +1,52 @@
+{
+  "name": "Sila Driftleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2215.png",
+  "edition": 2215,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sila Driftleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The slow sway of the willow leaves reminds me of home, even if I am miles away from the forests where the stories of the **Driftleaf lineage** still linger in whispers. Nobody here in **Flufflopia** quite understands why I carry this frayed ribbon around my neck, a soft token woven with threads of old magic and older memories. Sometimes I catch my reflection in puddles or cracked mirrors, my light brown fur tangled like a wandering storyteller’s map, those eyes holding both wild curiosity and the quiet weight of a searcher who never found a fixed answer. It’s odd, being neither tied to a tribe nor a single job, yet somehow this floating life makes the tiny spark inside me burn brighter. The other day I even stumbled into someone talking about the **$MEGA** token, which made me laugh because this runaway rabbit barely understands coin, but maybe one day, in this buzzing network of **MegaETH**, I’ll find a place to plant my roots without losing the wind in my fur."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2215
+    }
+  ]
+}

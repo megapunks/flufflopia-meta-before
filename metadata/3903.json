@@ -1,0 +1,52 @@
+{
+  "name": "An Jadeleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3903.png",
+  "edition": 3903,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Marinie Quinn- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Joker"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "An Jadeleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The breeze rustles through my slightly tousled fur, carrying the faint scent of wild clover and the low hum of distant **MegaETH** flows ,quiet reminders that the pulse of Flufflopia never really stops. It's funny how my amber eyes, often called \"copper moons\" here, seem to catch more than just light; they catch moments I’m unsure how to hold onto. Balancing days with no fixed job, I wander between the buzzing market squares and the quiet glades where whispers of old tribes slip through the leaves. Sometimes I wonder if those shadowy ancestors who stitched their stories into this land would recognize the ways I trade tiny favors for bits of ETH or the fleeting joy in a shared laugh. There’s a softness in that uncertainty, a gentle tension tucked beneath my skin that feels like both home and a question waiting to be answered ,a restless heart in a city of soft edges, where even my name, **An Jadeleaf**, feels like a leaf caught between old roots and new winds."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3903
+    }
+  ]
+}

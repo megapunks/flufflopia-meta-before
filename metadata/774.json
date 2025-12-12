@@ -1,0 +1,52 @@
+{
+  "name": "Ren Coldstream",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/774.png",
+  "edition": 774,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ren Coldstream"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The faint chill in the air suits the way my thoughts wander today. Wearing a soft, faded blue jacket that’s seen better days, I trace the veins of the cold pattern on my fur, feeling the quiet pull between who I was and who I’m trying to be. Living without a fixed role in **Flufflopia**, I drift through the day with a mixture of freedom and restlessness. The old stories from my ancestors echo in my mind, reminding me there was once a clear path, a tribe to rely on, but now I shape my own trail with every step. People sometimes mention the **MegaETH** network, and I wonder if my luck might turn with a little $MEGA tucked away somewhere, but I’m more intrigued by the small, unpredictable moments that come when I least expect them. It’s comforting, really, to be a bit untethered, even if it means sometimes feeling like the odd rabbit out in this bustling, ever-shifting world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 774
+    }
+  ]
+}

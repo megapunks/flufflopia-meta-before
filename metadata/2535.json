@@ -1,0 +1,52 @@
+{
+  "name": "Sami Frostmeadow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2535.png",
+  "edition": 2535,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sami Frostmeadow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft flutter of my slightly messy silver fur catches the morning light just right, the way my grandmother used to call a “silver ripple dance,” a small reminder of the **Frostmeadow** line’s quiet grace. Today, wandering through the dew-kissed meadows with only my worn satchel for company, I felt the usual tug between the free drift of my days and the whisper of something more anchored ,like the rooted trees that watched over our ancestors. With no fixed job to bind me, I drift from one task to another, chasing small joys or a fleeting chance to connect, yet part of me wonders if I’ll ever feel at home in a deeper way. There's a certain charm in the flutter of a **Flufflopia** morning breeze, one that even the digital clinks of the **MegaETH** network can’t replicate. I suppose this restless heart is my own little tale spun between old roots and the hum of new horizons."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2535
+    }
+  ]
+}

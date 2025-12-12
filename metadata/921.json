@@ -1,0 +1,52 @@
+{
+  "name": "Kaisa Foxridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/921.png",
+  "edition": 921,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kaisa Foxridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "You can often find me staring out at the wild meadows just beyond the skyline, fur a little tousled from a morning breeze that feels like a soft reminder of my ancestors who once roamed these lands with endless freedom. Sometimes I wonder if being a wanderer without a fixed path makes me less grounded, but then I catch the glint of green in my eyes, a detail my friend once said made me look like I held a forest’s secrets. Navigating life in **Flufflopia** with no tribe to lean on means I patch together my days the way I patch holes in my worn jacket ,carefully, with a bit of luck, and a lot of stubborn hope. The gentle chatter of digital coins moving quietly on the **MegaETH** network sometimes reaches me on my old radio, reminding me that even without a clear role, I’m part of a larger rhythm humming softly beneath the surface. The world might expect a steady story, but I’m figuring out how to write mine one hesitant hop at a time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 921
+    }
+  ]
+}

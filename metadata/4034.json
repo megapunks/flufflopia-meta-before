@@ -1,0 +1,52 @@
+{
+  "name": "Echo Stardust",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4034.png",
+  "edition": 4034,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "The Dude-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "No Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "High Arch Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Echo Stardust"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sunlight catches the faint silver flecks in my fur just right today, making me wonder how much of that light comes from the stories passed down through my ancestors. It’s funny being **Echo Stardust** with no tribe to call home, yet carrying this quiet echo of a long-lost legacy in every twitch of my whiskers. As I wander the edges of sprawling fields, trying not to think too hard about my next move without a fixed job, there’s a certain calm in knowing the world still hums with chances ,maybe even a little luck like the legends of the **MegaPunks** moments. The soft wind reminds me I’m not tied down, and maybe that’s enough to keep hopping forward."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4034
+    }
+  ]
+}

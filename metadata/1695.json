@@ -1,0 +1,52 @@
+{
+  "name": "Miles Highrise",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1695.png",
+  "edition": 1695,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Miles Highrise"
+    },
+    {
+      "trait_type": "Story",
+      "value": "There’s a quiet thrill in the way my ears catch the soft hum of the city’s **MegaETH** network pulsing beneath the cobblestones, like an unseen current that keeps everything buzzing just right. My slightly messy fur doesn’t get much attention, but I’ve earned a nickname among the café regulars ,**Loft Hopper** ,from those mornings hopping between rooftops chasing morning light. Sometimes I wonder if my ancestors, those legendary garden burrowers, ever dreamed their restless kin would trade soil for sky. The glow from my amber eyes reflects a world that feels wide open but somehow still holds me close in its gentle fold. No fixed job anchors me here, just a string of odd jobs and small kindnesses paid in fractions of $MEGA, each step a soft rebellion against settling too soon. Life’s messy but honest, and like a well-worn jacket I carry the warmth of countless stories stitched beneath these floppy ears and tender paws."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1695
+    }
+  ]
+}

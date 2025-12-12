@@ -1,0 +1,52 @@
+{
+  "name": "Sacha Lerose",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2050.png",
+  "edition": 2050,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "No Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sacha Lerose"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft weight of my worn jacket curls around me as I hop through the quiet glades, thinking about how **Sacha Lerose** never quite settled into a single place or title. The faint glimmer in my amber eyes reflects the dappling sunlight and hints at a restless heart that’s more curious than grounded. Without a tribe to shape my steps, I’ve learned to listen to small moments ,the way the earth smells after rain or the distant hum of a transaction on the **MegaETH** network that keeps people connected even when they don’t speak. Sometimes I wonder if my ancestors, those whispered names carried on the breeze, ever felt this same kind of untethered freedom or if they wished for something more certain. For now, the path ahead is soft beneath my paws, and I’m content to wander, carrying that quiet hope nestled inside my unclaimed soul."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2050
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Kiran Rickshawtail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/515.png",
+  "edition": 515,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "No Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kiran Rickshawtail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fingers twitching with a restless energy that never quite settles, I watch the light play off the faded stripes of my jacket, proof of too many adventures and clumsy tumbles. Sometimes I wonder if the early days in **Flufflopia** shaped me more than I realize, especially with my soft fur always seeming to catch the breeze just right, like I’m carrying a breeze of my ancestors’ courage and curiosity. I don’t have a fancy title or a steady job, but wandering through town with my slightly messy ears perked up feels like calling in a kind of quiet, untamed spirit. Balancing the stories spinning in my head and the familiar hum of the **MegaETH** network isn’t always easy, but it keeps me gently tethered to this patchwork city, a place where I might not belong to a tribe or cling to a role, yet somehow still belong."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 515
+    }
+  ]
+}

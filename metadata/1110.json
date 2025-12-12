@@ -1,0 +1,52 @@
+{
+  "name": "Tariq Goldenfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1110.png",
+  "edition": 1110,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Tariq Goldenfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft whisper of grass underfoot always brings me back to what matters, even when the world feels like a blur of fleeting shadows. Carrying a little worn satchel over one shoulder, my golden fur catching the sun just right, people in **Flufflopia** often say I look like a “sunbeam wanderer,\" a compliment from the old tales passed down from the pioneers of our lands. I don’t have a fixed job, but the freedom lets me explore every nook of this place where luck stirs like the breeze, a trick learned from watching the brilliant risks of the **MegaPunks**. Sometimes I wonder about the soft tug of a different path, a whisper from my ancestors who were said to have maps to stars we’ve forgotten. But today, I watch violet clouds drift, thinking maybe the brightest trails are the ones I carve myself with each step and every hopeful glance."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1110
+    }
+  ]
+}

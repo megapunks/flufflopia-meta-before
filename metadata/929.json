@@ -1,0 +1,52 @@
+{
+  "name": "Nabil Crescenttail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/929.png",
+  "edition": 929,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nabil Crescenttail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of leaves beneath my paws makes it easy to get lost in thought, especially when the sun filters through the trees just right and catches the silvery tip of my tail. Out here, far from any tribe, I sometimes wonder if there’s a place in **Flufflopia** where a rabbit like me with no fixed job truly belongs. Being **Nabil Crescenttail**, I’ve never been one for the usual paths, yet there’s a quiet restlessness that keeps me hopping from one curiosity to the next ,like chasing the faint hum of the **MegaETH** network while trying to figure out what value a token like $MEGA could really hold for someone with nothing but time and a knack for wandering. My fur may be a little messy from the morning’s breeze, but there’s a comfort in that imperfect freedom, a legacy of sorts passed down from ancestors who knew the weight of roots without the chains."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 929
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Sami Chaletwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3110.png",
+  "edition": 3110,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sami Chaletwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The whisper of my slightly messy fur brushing against the soft petals on the roadside always grounds me, even if I sometimes feel like an accidental outsider without a tribe for my name. Wandering through the wild meadows beyond **Flufflopia**, I embrace the freedom that comes with not having a fixed role. My amber eyes catch every flutter and shadow ,there's a legend here that one’s gaze can carry the memory of ancestors, like a warm ember passed quietly through generations. Some days that feels like a blessing, others a gentle weight. I’m Sami Chaletwhisker, known among a few as the “meadow drift,” a nod to how my loose, leaf-brown fur flutters when the wind plays tricks on me. Recently, the buzz about the **MegaETH** network and the $MEGA token stirred even our quietest glades, tempting my curiosity more than my usual daydreams. Maybe someday my wandering paws will trace not only earth and leaf but digital trails too, but for now, I chase soft moments in the sun and the stories only a rabbit like me can tell."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3110
+    }
+  ]
+}

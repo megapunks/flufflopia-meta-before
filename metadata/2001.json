@@ -1,0 +1,52 @@
+{
+  "name": "Dominique Rivière",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2001.png",
+  "edition": 2001,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "No Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Dominique Rivière"
+    },
+    {
+      "trait_type": "Story",
+      "value": "There’s something about the way the sunlight hits my slightly tousled ears that makes me feel more awake, even if my mind is still halfway in yesterday’s dreams. I’m Dominique Rivière, calling **Flufflopia** my somewhat chaotic home, and though I don’t have a fixed job, I like to think that makes me a collector of moments instead of coins. My green eyes catch every flutter and shadow around; it’s like my own little world spun just for me. I’ve been told my laid-back look, with my soft fur often messy from a long nap or a hurried stroll, places me somewhere between someone waiting for an adventure and someone who’s had a few too many cups of dandelion tea. Sometimes the old stories of my ancestors’ organized lives pop into my head, making me wonder if this drifting life is what they’d call freedom or just forgetting the roots. Maybe tomorrow I’ll log into the **MegaETH** network and see if the latest **MegaPunks** drop stirs up some inspiration ,or at least spark a new story to chase after."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2001
+    }
+  ]
+}

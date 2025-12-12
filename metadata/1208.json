@@ -1,0 +1,52 @@
+{
+  "name": "Taylor Tunnelwhisk",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1208.png",
+  "edition": 1208,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Taylor Tunnelwhisk"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun flickers just right through the tangled leaves, warming my soft, slightly messy fur more than I expected this morning. I could lose myself in thoughts longer than a carrot is crunchy, but the whisper of the **MegaETH** network buzzing through the breeze reminds me that nothing’s really still here ,not even the quiet moments. Out here, I’m known as **Taylor Tunnelwhisk**, though some like to call me **Shadowfoot** because of the way I slip through the underbrush barely making a sound. No fixed job ties me down, and that’s just fine. The roots of my ancestors may have been burrowers and watchers, but today I’m more of a wanderer who watches the sky and counts coins in **ETH** when the day’s deals come through. Sometimes it feels strange not having a clan or tribe, but maybe that’s the point ,carving out a path without a map, one soft pawstep at a time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1208
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Zara Tunnelwhisk",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1699.png",
+  "edition": 1699,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Phantom-Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Zara Tunnelwhisk"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight spilled across my fur just enough to highlight the slight curl that made my whiskers look like a soft spring breeze captured in fluff. The streets of **Flufflopia** held their usual buzz, subtle vibrations from the **MegaETH** network humming beneath my paws as familiar faces nodded and exchanged tiny deals for bits of ETH. Sometimes I think about the warren I never had, the lineage whispered about in old tales from the **Tunnelwhisk** ancestors, but here I float between odd jobs and quiet moments, no tribe to anchor me but a curious heart eager for a nudge toward something steady. My fingers tangle absentmindedly in the faded ribbon around my neck, something locals call the “daylight thread,” said to catch lucky rays and keep bad omens at bay, and for once I hope it’s true. There’s a soft wildness in me yet, a hope flitting beneath this patchwork life ,waiting for the right turn in this knitted, bustling world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1699
+    }
+  ]
+}

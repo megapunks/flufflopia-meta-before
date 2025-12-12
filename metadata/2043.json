@@ -1,0 +1,52 @@
+{
+  "name": "Nyx Starboard",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2043.png",
+  "edition": 2043,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nyx Starboard"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Filling the worn pockets of my faded jacket with wildflowers felt like stitching little pieces of joy into an otherwise messy day. My fur's a bit tousled from chasing sunlight and avoiding morning dew, but that's just the way I like it ,untamed, like the quiet bits of life here in **Flufflopia**. Sometimes I think about the stories my ancestors whispered about moonlit gardens and ancient burrows, yet here I am, scrabbling through a world where the rhythm of the **MegaETH** network hums softly beneath the clatter of city paws. I’m **Nyx Starboard**, no fixed job to cling to, just a hustler of small kindnesses and a seeker of moments that don’t wait for anyone’s permission to sparkle. Each step feels like a tiny rebellion, a way to claim the day when the world wants you to settle for less than the bright pulse beating under your coat."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2043
+    }
+  ]
+}

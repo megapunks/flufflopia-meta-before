@@ -1,0 +1,52 @@
+{
+  "name": "Quinn Billboardtail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1607.png",
+  "edition": 1607,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Rich Kid-PlayBoy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Long Curve"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Quinn Billboardtail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch my reflection and wonder if my slightly crooked whiskers give away too much about the nights spent chasing thoughts instead of carrots. The easy fluff of my fur rarely matches the jumble of ideas spinning through my head. Out here on these worn paths, calling no place home, I’m **Quinn Billboardtail**, a restless soul with no fixed job but plenty of stories stitched between each hop. The shadows of old burrows left by my ancestors whisper of a time when everything had purpose and place, but I find my rhythm in moving, in the unexpected turns this world offers. The **MegaETH** network is a quiet backdrop to my hustle ,sometimes I dream about what the **$MEGA** token could let me build if I ever settled down long enough to plan it.\n\nThat sun-dappled patch where the grass meets the forest is my favorite thinking spot. I tuck a loose strand of fur behind a twitchy ear and watch the light flicker, pretending for a moment that the legends of the **MegaPunks** aren’t just tales from hushed burrow conversations but a call to something bigger. There’s comfort in that kind of uncertainty, a tug pulling me toward whatever’s next, even when my heart weighs the pull between roots and wings. Some days it feels like the small city of dreams I’m sketching inside my head might just grow into flesh and fur, connecting the scattered pieces of who I am with the wild, wide world of Flufflopia."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1607
+    }
+  ]
+}

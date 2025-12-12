@@ -1,0 +1,52 @@
+{
+  "name": "Robin Kleegrund",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/81.png",
+  "edition": 81,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Kleegrund"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds drift lazily above, and I can feel the soft rustle of my slightly messy fur as a breeze sneaks past. It’s one of those rare moments when the usual shuffle of days without fixed plans feels inviting rather than unsettling. I’ve always been a bit adrift, no sense of tribe or home anchoring me, just the gentle rhythm of being **Robin Kleegrund**, wandering through the quiet patches of Flufflopia. Some days, I try to remind myself my ancestors must have hopped from burrow to burrow, feeling the earth beneath their paws without long-term promises, yet here I am, juggling moments and small trades through the hum of the **MegaETH** network, a whisper beneath everything, like a secret current connecting us all. My eyes catch a flash of soft grey and white in a puddle, colors that match my fur exactly, and I chuckle, thinking how the simplest reflections sometimes hold the most."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 81
+    }
+  ]
+}

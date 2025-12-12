@@ -1,0 +1,52 @@
+{
+  "name": "Lina Nilewatcher",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/914.png",
+  "edition": 914,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lina Nilewatcher"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Waking up with the sunlight tickling my whiskers, I stretched my long ears while wondering if today was the day I'd finally sort through the clutter of old dreams and new ideas piled up in my mind. Living with a soft tangle of fur that never quite stays in place, I often feel like a blur between who I was and who I'm becoming. The world buzzes softly; even the gentle hum of the **MegaETH** network slipping through town feels like a steady heartbeat beneath it all. Somehow, juggling the unknown status of not belonging to any **tribe** gives me room to wander freely, but it also leaves an odd hole where certainty might have been. Still, the quiet city streets and the ever-changing sky remind me that this feeling – this restless dance between past roots and future steps – might just be the real story of **Lina Nilewatcher**."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 914
+    }
+  ]
+}

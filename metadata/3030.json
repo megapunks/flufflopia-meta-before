@@ -1,0 +1,52 @@
+{
+  "name": "Katya Pineburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3030.png",
+  "edition": 3030,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Gothic Girl - Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Arch"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Katya Pineburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun was stretching longer shadows across the wildflower patch where **Katya Pineburrow** liked to lose herself. Her fur, not perfectly groomed but soft in the right way, carried a few streaks of dirt from hopping through the underbrush chasing that elusive flutterbug she'd been meaning to catch all morning. It wasn’t about having a fixed job or a neat routine in **Flufflopia**; the surprise of each day was what kept her going. Sometimes she wondered what her ancestors, who once thrived in more structured warrens, would think of her drifting life ,no tribe to call her own, just the open green and a steady hum of the **MegaETH** network somewhere beneath the roots of the forest. A flicker of excitement ran through her when she saw a shiny coin glimmer among the petals, reminding her that even this quiet life had its chances to tip into something big. Yet here, in the simplicity of grass and sky, **Katya** felt most alive ,not hunted, not hoarding ,but just herself, hopping toward whatever might come next."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3030
+    }
+  ]
+}

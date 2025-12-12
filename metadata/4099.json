@@ -1,0 +1,52 @@
+{
+  "name": "Cyra Voidwalker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4099.png",
+  "edition": 4099,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Cyra Voidwalker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch myself staring at my reflection, wondering if these wild lashes and the careless mess of fur around my ears really suit the life I’ve somehow drifted into. In **Flufflopia**, where everyone boasts neat, tidy fur and polished paws, I’m the odd rabbit wandering through the alleys without a fixed job, weaving dreams from thin air and fleeting chances. The quiet hum of the **MegaETH** network rarely reaches my little corner, but when it does, it feels like a reminder that even outcasts like me can find a thread in the fabric of this buzzing world. I don’t have a tribe or a label, just stories whispered between shadows and the gentle tug of memories from ancestors who might have been more grounded. It’s odd feeling unmoored, but maybe that’s where I belong ,on the edge, on the move, with nothing but curiosity and quiet hope leading the way."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4099
+    }
+  ]
+}

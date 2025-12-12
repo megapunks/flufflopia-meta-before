@@ -1,0 +1,52 @@
+{
+  "name": "Arjun Moonpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/280.png",
+  "edition": 280,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Rich Kid-PlayBoy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Long Curve"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Arjun Moonpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sunlight filters through the leaves just right, catching the pale spark in my fur that some of the older Flufflopians call the “Moonlit Thread,” a quiet nod to the shaky tales of my **ancestral Moonpaw line**. I twitch my nose, trying to shake off the morning fog while my mind drifts toward the uncertain bustle ahead. Without a fixed job, every day is a fresh mosaic of half-foraged treats and hopeful moments under the ever-changing sky of **Flufflopia**. People say those of us with a stray silver patch are lucky, carriers of soft magic, but I've always felt more like a wanderer caught between paths, never quite anchored to the earthy roots others swear by. Flicking my ears toward the distant hum of the **MegaETH** network buzzing through the fields, I wonder if trading a few $MEGA tokens could ever tether me to something real, or if my restless spirit is meant to trace the twilight instead."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 280
+    }
+  ]
+}

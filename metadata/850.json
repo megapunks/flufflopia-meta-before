@@ -1,0 +1,52 @@
+{
+  "name": "Kari Winterfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/850.png",
+  "edition": 850,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Street Ballad-Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kari Winterfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The afternoon sun filters through the soft tufts of my fur, highlighting the pale, slightly messy strands I’ve always joked make me the **Ghost of Flufflopia** among my few close friends. Sometimes I wonder if my patches of white trace back to some forgotten wanderer in my lineage, something from the wild seeds of the past that still tugs gently at my heart. My days are often unplanned, wandering without job or label, but I move through life like I’m a quiet thread in the tapestry of **Flufflopia**, always a step away from belonging to any one place or role. A flash of bright teal in my eyes sometimes catches others off guard ,it’s my own secret signal, the color of lost rivers that once ran through this land. I’ve been known to trade small favors or sketches for a bit of $MEGA now and then, the currency here as fluid as the whispered promises settling calmly through the **MegaETH** network. People call me **Ghost**, not for being invisible but for the soft way I slip in and out of lives, always watching, always waiting to find where I truly belong."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 850
+    }
+  ]
+}

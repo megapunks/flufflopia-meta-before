@@ -1,0 +1,52 @@
+{
+  "name": "Jamal Palmshade",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/810.png",
+  "edition": 810,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Street Ballad-Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jamal Palmshade"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Shifting the worn edges of my jacket up past my wrists, I watch the sunlight filter through the tall grass where I like to hide when the day feels too loud. It’s funny how ears so soft and wide can catch every small disturbance, yet some sounds still slip through ,echoes of a past I never claimed but that sometimes feels like a quiet weight on my shoulders. The patch of sky above, a calm blue, matches the steady green of my eyes, which I guess comes from wandering through open fields more than anything deliberate. I don’t really belong anywhere, no tribe or grand title to lean on, but that’s the rhythm I prefer ,like a leaf drifting without being caught. Even when the world around me hums with the subtle pulse of the **MegaETH** network, tracking footsteps and deals made in a blink, it never quite inscribes who I am beneath the soft twitch of my nose or the slow steady beat of a day living softly. **Jamal Palmshade** moves through these moments without fixed roots, sending small waves of quiet energy into the fabric of our shared existence."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 810
+    }
+  ]
+}

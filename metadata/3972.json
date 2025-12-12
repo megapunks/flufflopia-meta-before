@@ -1,0 +1,52 @@
+{
+  "name": "Sable Voidwalker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3972.png",
+  "edition": 3972,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Cappuccino-Playboy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Blocky Short"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sable Voidwalker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Shadows stretch long as dusk settles over the quiet edges of my little patch of wild grass, and I find myself wondering if the soft flicker of city lights ever fools the stars in **Flufflopia**. My slightly messy gray fur tends to catch stray leaves and dust, a reminder that I’m not made for neatness like some other rabbits with their tidy burrows. There’s no tribe here claiming me, no fixed job pulling me in a single direction. Just **Sable Voidwalker** ,a name I carry quietly through the evenings, floating somewhere between who I was and who I might become. Sometimes the urge to belong tangles with the freedom to roam. I run my fingers through the hushed whispers of the wind, tracing old tales that drift back from ancestors who knew the earth deeply, even if I only feel it beneath my feet. Somewhere behind the scenes of this city, little gestures of support hum on the **MegaETH** network, connecting lives like invisible threads, reminding me that belonging might be more than just a place or a tribe ,it’s the subtle pull of shared moments, even in quiet solitude."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3972
+    }
+  ]
+}

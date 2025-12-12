@@ -1,0 +1,52 @@
+{
+  "name": "Yuki Riverbridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4979.png",
+  "edition": 4979,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Voidrunner-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Yuki Riverbridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft tap-tap of rain on the cobblestones blends with the quiet hum of forgotten footsteps; sometimes it feels like the puddles remember trails my ancestors might have hopped. With my slightly messy grey fur and those wide, soulful eyes people in **Flufflopia** call \"moonlit pools,\" I wander without a fixed place to rest, chasing little moments of warmth amid the drizzle. Occasionally, a flicker in the distance catches my eye ,a blinking sign of **MegaETH** payments buzzing through the air, a subtle reminder that even in unrooted days a bit of ETH can help a weary rabbit find shelter or a bowl of sweet clover tea. The old tales about fleeting shadows and restless hearts whisper softly inside me, but today's clouds seem less weighty, as if the soft folds of the past are just stories I carry lightly, not chains. I might not belong to any tribe, but out here, under the rain, the world feels like it belongs to each quiet soul brave enough to keep wandering forward."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4979
+    }
+  ]
+}

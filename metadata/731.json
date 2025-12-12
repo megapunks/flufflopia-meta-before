@@ -1,0 +1,52 @@
+{
+  "name": "Drift Hullrunner",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/731.png",
+  "edition": 731,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Drift Hullrunner"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Some days, the sun hits my fur just right and I swear you can see the faintest silver streaks left by my ancestors, like whispers woven into my coat. People around here say my patchy, slightly tousled fur is what they call Flufflopia’s “wild breeze look” ,supposedly a sign of free spirits and minds that wander. Carrying no tribe or tether, drifting through days without a fixed job feels like sketching my own map in the clouds. It’s weird because thriving in this magic-spattered world often means picking a side, but I’m more of a constant current, unfixed by tradition or expectation. When I sneak a quick glance at the flicker of a **$MEGA** token balance or glimpse a random **MegaPunk** in the marketplace, I remember how some part of this world hums with coded tales I’m still trying to catch. Around here, the freedom to roam is sacred, but sometimes I wonder if that same freedom could ever become the chain nobody else gets to see but me. Drift Hullrunner always, never tied down."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 731
+    }
+  ]
+}

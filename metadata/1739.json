@@ -1,0 +1,52 @@
+{
+  "name": "Leo Riverview",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1739.png",
+  "edition": 1739,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Leo Riverview"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft weight of a worn leather satchel bumps against my side as I hop through puddles, daydreaming about what the **MegaETH** network might mean for a restless soul like me. My ears have that slightly scruffy, unbrushed look my younger siblings tease me about, but it feels honest ,like how I carry my scattered thoughts more than any tidy city rabbit with a strict plan. I’m **Leo Riverview**, no tribe to call home, just a patchwork of small gigs and moments. Some days I wonder if my ancestors, who once thrived in connected clans, would chuckle at how I drift without roots yet find my place in the loose fabric of these streets. Tonight, stories of **MegaPunks** flicker through the chatter among friends, reminding me that luck and community have always been a part of the long haul, even for a soft-footed wanderer like me."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1739
+    }
+  ]
+}

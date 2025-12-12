@@ -1,0 +1,52 @@
+{
+  "name": "Nyx Comettail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4223.png",
+  "edition": 4223,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Gothic Girl - Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Arch"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nyx Comettail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft, barely-there sheen on my fur catches the afternoon light as I dodge between the overgrown roots and wildflowers near the old willow tree, chasing thoughts more than anything else. Being **Nyx Comettail** means balancing the strange mix of past and present, the kind of tension that settles deep in my chest when I remember the stories of ancestors so tied to the land and rhythms of **Flufflopia**. Yet here I am, moving with no fixed plan, a drifter feeling the pull of the digital pulse from a world far from the quiet thickets where I'd rather be. Sometimes, when I pause, I can almost hear the hum of **MegaETH** beneath my feet, that subtle promise of something new weaving through the underbrush of tradition and wild imagination. My coat is a little tousled from the breeze, like me ,wild but still holding on, trying to find where the edges blend."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4223
+    }
+  ]
+}

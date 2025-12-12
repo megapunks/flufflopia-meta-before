@@ -1,0 +1,52 @@
+{
+  "name": "Nina Pineburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3044.png",
+  "edition": 3044,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nina Pineburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun was already dipping when I realized how tangled my fur had gotten from darting through the brambles today. I brushed a stray strand behind my ear and chuckled at how often I forget to keep up appearances, even though I’m known around here as **Nina Pineburrow**, the somewhat aimless wanderer of the meadow. It’s funny because people expect a certain sparkle in my pale eyes, maybe a hint of ambition from the stories our ancestors might have passed down, but most days feel like just chasing the breeze. Not that I mind ,there’s a quiet kind of freedom in drifting between odd jobs and small adventures across the fields of **Flufflopia**, where every sunset paints the sky like a reward for the day's meandering. Sure, I’m still figuring out who I want to be, but something about the gentle hum of the **MegaETH** network somewhere beyond the hills makes me hopeful that even a rabbit like me can find a path worth hopping down."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3044
+    }
+  ]
+}

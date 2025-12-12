@@ -1,0 +1,52 @@
+{
+  "name": "Maelle Beaumont",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2051.png",
+  "edition": 2051,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Marinie Quinn- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Joker"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Maelle Beaumont"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That stray tuft of fur always sticks out like a curious flag, earning me the nickname “Flare Flicker” among the folks in **Flufflopia**. It’s a soft reminder of my scatterbrained days, even though I try to keep my russet eyes sharp enough to catch every flutter and whisper that drift through our world. Some say it’s a sign of old magic ,lingering threads from ancestors who once darted through shadowy glades and moonlit trails ,but these days, I’m just Maelle Beaumont, wandering with no fixed job, chasing sparks of wonder wherever they land. Between failing at one thing and tripping into another, I’ve learned to trust the flow, much like following the silent hum of the **MegaETH** network, which, rumor has it, some of the ancient clans once tried to decipher through intricate carvings in the bark. Every morning, as light spills over the soft hills, I tuck my ears into a faded scarf that smells faintly of dawn ,my way of carrying a little bit of home even when the world feels vast and unknown."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2051
+    }
+  ]
+}

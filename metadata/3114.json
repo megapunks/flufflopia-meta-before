@@ -1,0 +1,52 @@
+{
+  "name": "Maksim Frostwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3114.png",
+  "edition": 3114,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Maksim Frostwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Cold wind tugged at my slightly messy fur as I crouched behind a clump of frost-speckled grass, eyes sharp and restless. There’s something about being on the edge of the wild that makes you feel like part of a long story, even when you’ve got no tribe to claim or no fixed job to count on. Still, being **Maksim Frostwhisker** here in **Flufflopia** means you learn to trust the quiet moments and the curves of the landscape more than anyone else. My amber eyes catch the shimmer of the **MegaETH** network humming beneath the surface ,a strange pulse running through this place that connects past and future in ways the old legends never dreamed of. Sometimes I wonder if my ancestors would’ve traded their homes for this digital magic, but for now, I keep one paw in the earth and one eye on the horizon, waiting to see where the next breeze might carry me."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3114
+    }
+  ]
+}

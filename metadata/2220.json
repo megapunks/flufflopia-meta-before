@@ -1,0 +1,52 @@
+{
+  "name": "Dominique Lepin",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2220.png",
+  "edition": 2220,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Dominique Lepin"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch my reflection in a puddle and wonder how much my slightly messy fur and those ever-watchful eyes reveal about me. **Dominique Lepin** isn’t exactly a name that screams stability, and maybe that’s why I drift a little ,no fixed job, no tribe, just the rhythms of our soft city breathing around me. I like to think my footsteps tap to a tune from ancestors who hopped through fields far from here, though my world now spins in and out of quiet conversations and light-hearted deals. On the **MegaETH** network, a few fractions of $MEGA slide through exchanges like whispers, fueling little gestures and new chances. It feels strange sometimes, wanting to belong without a label, but then again, isn’t that part of what makes me, me?"
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2220
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Orion Starboard",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3247.png",
+  "edition": 3247,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Orion Starboard"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filtering through the leaves caught on the faint silver flecks in my fur, a reminder of the nights spent dreaming of stars rather than spreadsheets. Cracking a smile, I tugged the sleeves of my slightly worn jacket up past my wrists, the cotton stained here and there from earlier errands. **Orion Starboard**, they call me around these parts, though I’ve got no tribe or title to pin down ,just the moments I brew between the city’s soft clatter and silences. Sometimes I wonder if those ancient whispers from my ancestors still dance faintly in my veins, nudging me toward stories I haven't learned yet. The tiny transactions hover in the backdrop of everyday life; a coffee here, a little support there, all quietly resolved through the **MegaETH** network’s unseen web. It’s an odd comfort, feeling so untethered but still connected in the hum of this town, no fixed job but plenty of reasons to keep moving forward."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3247
+    }
+  ]
+}

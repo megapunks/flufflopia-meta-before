@@ -1,0 +1,52 @@
+{
+  "name": "Klee Tidehopper",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2431.png",
+  "edition": 2431,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "The Dude-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "High Arch Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Klee Tidehopper"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the sunlight falls through my slightly messy fur, dappling the floor, reminds me that some days are for wandering without purpose. Clutching my worn satchel close, I think about how being **Klee Tidehopper** means drifting between gigs and odd finds, never quite tied to one thing. My bright eyes catch the flicker of a **MegaETH** transaction buzzing quietly on my worn wrist strap, the hum of the network threading through Flufflopia’s busy undercurrent far more than anyone admits. There’s freedom in not belonging to a single tribe or title, but sometimes the pull to root myself feels like waves tugging at an anchor I don’t have. For now, I’m content weaving my own story in the loose stitches of this soft, unpredictable life."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2431
+    }
+  ]
+}

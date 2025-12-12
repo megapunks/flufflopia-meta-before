@@ -1,0 +1,52 @@
+{
+  "name": "Reem Desertwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1003.png",
+  "edition": 1003,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Cappuccino-Playboy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Blocky Short"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Reem Desertwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That soft itch behind my ears always reminds me I’m more than just another wanderer in these fields, even if I don’t have a tribe to call my own. I tug at the loose strands of my fur with quiet amusement ,no fancy markings or sharp eyes to boast about, just a calm gaze that’s learned to read the shifting winds better than most. Out here, where the sun paints golden patterns on the tall grasses, the small deals I make for a bit of **ETH** on the **MegaETH** network drift through my mind like scattered leaves. It’s not much but enough to keep moving, to keep dreaming. Some nights I catch myself wondering if the distant stories of the **MegaPunks** founders were whispered to make us braver in this vast, tangled world. The gentle rustle of the grass reminds me I belong to this moment, even without a named path to walk."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1003
+    }
+  ]
+}

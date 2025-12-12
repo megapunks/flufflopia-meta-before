@@ -1,0 +1,52 @@
+{
+  "name": "Liam Crosswalk",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1377.png",
+  "edition": 1377,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Liam Crosswalk"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the weight of a day feels heavier than my slightly messy fur makes it look, but there’s a certain comfort in knowing **Liam Crosswalk** carries his own rhythm. I’m not tied down by any tribe or fixed job; drifting through this world feels like fine art when you’re learning to balance freedom with the soft urge to belong. The crooked silver earring on my left ear catches the light just right, reminding me of those long-ago ancestors who might have hunted or hopped with sharper purpose. Now, I watch the city pulse in imperfections, the low hum of **Flufflopia** fading into the background as I play with the idea of trying out some new gig that might just pay in **ETH** rather than carrots. It’s a strange blend of the old and the buzz of this new crypto world, but it suits me ,an untethered rabbit with a modern itch."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1377
+    }
+  ]
+}

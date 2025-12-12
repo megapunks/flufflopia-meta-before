@@ -1,0 +1,52 @@
+{
+  "name": "Beta Starboard",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4164.png",
+  "edition": 4164,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Beta Starboard"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Raindrops tap softly against the window while I sit curled in the corner of my little nook, my fur a bit messy from the breeze that snuck in earlier. Being **Beta Starboard** means wandering without a fixed path, but this morning, the quiet hum of the **MegaETH** network running unnoticed beneath city life reminded me that even in uncertainty, connections hold steady. Sometimes I wonder if my ancestors ever dreamed of this kind of digital trust weaving through our days ,no endless burrows to hide in, just invisible threads between one soft footstep and the next.\n\nI pull my shabby old scarf tighter, its threads frayed but familiar like an old friend. It’s funny how the everyday feels both so fragile and so full of promise, like waiting for a message to ping on a forgotten device or spotting a rare shiny $MEGA coin rolling through a street market. No tribe ties me down; no job sets the pace. Just me, a curious little rabbit drifting lightly but decidedly through the pulse of this sprawling world, carrying a quiet hope that is both stubborn and soft."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4164
+    }
+  ]
+}

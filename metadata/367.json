@@ -1,0 +1,52 @@
+{
+  "name": "Amit Dustroad",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/367.png",
+  "edition": 367,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Amit Dustroad"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun warmed my soft fur just right as I hopped through the thick grass, keeping an eye on the worn strap of my old satchel. It held a few scraps of paper, some roots I’d gathered, and a tiny sketch of the mysterious **Flufflopian** forests I sometimes dream about. I’ve never settled with a fixed job, so my days bounce between little odd jobs and wandering with no real direction, which feels both freeing and a bit lonely. My amber eyes reflect the dusty trails I call home, and maybe that’s why I sometimes wonder if my ancestors ever looked at these same stretches, wondering if their footsteps would fade or lead somewhere big.\n\nI caught myself thinking about the strange new world spinning on the horizon ,the **MegaETH** network whispers through the grove, promising something grand, yet I’m hesitant. Can a rabbit like me, with no tribe or anchor, really jump into something so vast? The balance between who I am now and who I come from that tugs gently, like the faint earth scent after rain. Some days, I feel like a soft note in a complicated song, somewhere between the past roots and future pulses of **Flufflopia**. Maybe that’s enough for now."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 367
+    }
+  ]
+}

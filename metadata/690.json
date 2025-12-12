@@ -1,0 +1,52 @@
+{
+  "name": "Layla Desertwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/690.png",
+  "edition": 690,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Layla Desertwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way sunlight catches the fuzz on my ears makes me think of the hot winds that once swept across the desert where my ancestors lived, though my feet rarely feel sand now. In **Flufflopia**, I wander with my loose, tousled fur and those wide, curious eyes that catch the colors of this bustling world around me. I’m **Layla Desertwind**, just a rabbit with no fixed job, forever chasing the small joys that come from hopping into a new adventure or a quiet moment under a sky stretched wide. Some days I wonder if my restless heart comes from the desert’s memory or from something deeper inside, a pull to keep moving, keep exploring without tying myself down. Between the glow of the city lights and the soft chatter about the new **$MEGA** tokens floating through conversations, I feel part of something modern yet timeless, caught between who I was told I should be and who I want to become."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 690
+    }
+  ]
+}

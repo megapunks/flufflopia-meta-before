@@ -1,0 +1,52 @@
+{
+  "name": "Riley Signalfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1666.png",
+  "edition": 1666,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "TheGuy-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Slate Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Riley Signalfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Curling up in the corner of my favorite grassy nook, I watch the unwinding threads of a lazy afternoon. My ears twitch at the distant hum of trickling streams and the occasional chatter of other Flufflopians trading stories or little favors through the **MegaETH** network. Sometimes it feels strange to have no tribe at all, just a wanderer with slightly tousled fur and a patch of dirt-smudged paws. But being **Riley Signalfur** means freedom ,no ties, no fixed job, just the soft rhythm of day-to-day moments. I am still learning to balance the restlessness that bubbles inside me, a quiet pull between wanting to belong somewhere and craving the wide-open spaces that let me dream far beyond any den or hollow. Maybe one day a flicker of my ancestors’ trail will light the path, but for now, this gentle nomad is content to nibble on whatever stories the wind carries her way."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1666
+    }
+  ]
+}

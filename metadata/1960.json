@@ -1,0 +1,52 @@
+{
+  "name": "Inès Bonnet",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1960.png",
+  "edition": 1960,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Lipstick Rose-Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Sad Curve"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Inès Bonnet"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the soft brown fur around my ears feels more like a signature than a random trait, a quiet nod to the patchwork of times that shaped **Inès Bonnet**. The sunlight catches just right on my whiskers as I trace the edges of my worn scarf, a simple piece tangled with memories, even though I don’t have a fixed job tying me down in **Flufflopia**. It’s funny how I float between moments here and whispers from my ancestors, who once roamed quieter fields. Today, while wandering through the market stalls, my yellow eyes caught a glimpse of a strange digital badge someone flashed ,something about $MEGA and the **MegaETH** network. It felt cool and foreign, a little like discovering a new rhythm beneath the steady pulse of the old world. I don’t rush to understand it all but walking this line between now, then, and maybe what’s next feels, well, kind of right."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1960
+    }
+  ]
+}

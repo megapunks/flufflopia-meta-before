@@ -1,0 +1,52 @@
+{
+  "name": "Kiran Saffronleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/321.png",
+  "edition": 321,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Gothic Girl - Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Arch"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kiran Saffronleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The worn edges of my scarf catch the breeze as I crouch by the berry patch, fingers quick and sure even though the morning sun makes my eyes squint like I'm chasing fireflies at dusk. Living without a tribe means the world feels both wide and lonely, but in these soft moments, I’m **Kiran Saffronleaf** enough to be whole. People around Flufflopia joke that my slightly tufted ears give me the \"whispering woods charm,\" but I suspect it’s just the way I carry myself ,not wanting to be pinned down anywhere like an old story fixed in one book. Sometimes, when I think about what my ancestors might have hunted or which paths they followed, I wonder if their sharpness runs silently beneath the calm I wear today.\n\nThe **MegaETH** network hums quietly in the background of my mind ,not as a chain but as a promise that someone, somewhere, records these small adventures even if no one else remembers each detail. Today, I traded a handful of fresh herbs for a rare sketch of the skyline, a delicate piece drawn by someone who understands wandering. There’s no fixed job for me in Flufflopia, and that’s just how I like it. Each step weaves me closer to the pulse of the city and farther from the neat roots I never quite claimed but still feel in my bones. The quiet tug between belonging and freedom is like the soft rustle of leaves that never quite settle, and for now, it’s enough."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 321
+    }
+  ]
+}

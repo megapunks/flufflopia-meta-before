@@ -1,0 +1,52 @@
+{
+  "name": "Mico Sunshore",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2574.png",
+  "edition": 2574,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mico Sunshore"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds brushed past the spires of **Sunshore**, blurring like soft cotton candy against the bright, restless sky. The slight tousle of my cream-colored fur always reminds me I’m not one for rigid plans; wandering fits me better. There’s a peculiar comfort in not knowing where my feet will take me, especially in a city that hums with energy and leaves whispering stories in every alley. Sometimes, when the wind picks up just right, I can almost hear the echoes of the ancestors, those long-ago wanderers who shaped this place with quiet determination. They weren’t bound by tribes or fixed roles, much like me now ,I drift between odd jobs and curious invitations, never rooted but always searching. The faint glint of my pale teal eyes catches the shimmer of the **MegaETH** network’s digital pulse somewhere nearby, a subtle reminder that even in this soft chaos, the world’s spinning fast under my paws. Being **Mico Sunshore** means embracing that gentle tension between the old and the new, the steady breeze and the unpredictable storm."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2574
+    }
+  ]
+}

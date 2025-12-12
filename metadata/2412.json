@@ -1,0 +1,52 @@
+{
+  "name": "Tala Gullstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2412.png",
+  "edition": 2412,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Tala Gullstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Those worn sneakers have seen better days, but they’re just right for hopping through the quiet fields beyond **Flufflopia** where nobody asks why I wander without a fixed plan. I can almost feel the soft tickle of my slightly tousled gray fur brushing against the morning breeze, a reminder that I’m not quite the same as those who cling to the old tales of our ancestors ,though something about those stories still hums quietly in my bones. Sometimes I sit by the bubbling stream, watching reflections ripple with the light of **MegaETH**, thinking about whether I should hustle for a real job or just keep blending with the grass and sky. It’s odd, this feeling of floating between here and somewhere else, but I guess **Tala Gullstep** just moves in her own rhythm, even if it means finding peace in uncertainty rather than certainty."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2412
+    }
+  ]
+}

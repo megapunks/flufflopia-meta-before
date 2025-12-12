@@ -1,0 +1,52 @@
+{
+  "name": "Irina Steepehopper",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3293.png",
+  "edition": 3293,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "ROUGE Lady- Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Warm Sharp Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Irina Steepehopper"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That restless flick of my ears never truly goes away, even as the sun warms the little tuft of fur caught in the light by my shoulder. Sometimes I catch myself staring out across the soft hills, wondering if the quiet life suits me or if somewhere inside, the spark from my **Steepehopper** days is still itching to leap farther. In this world where nothing pins me down, I drift between odd jobs and moments of stillness, the sleek lines of a faded denim jacket and my tired, half-turned amber eyes speaking more about the roads I've walked than any words could. The whispers of my ancestors lounge behind me like old stories, telling of journeys across wild lands, but someone once told me to make my own path in the chaos of today’s **Flufflopia**, where the pulse of **ETH** flows quietly beneath the surface in places I never expected to find it. Maybe someday my restless hop will carry me to a fixed role, but for now, I’m just chasing the softness of a new day."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3293
+    }
+  ]
+}

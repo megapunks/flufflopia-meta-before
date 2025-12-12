@@ -1,0 +1,52 @@
+{
+  "name": "Kenta Metropaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4446.png",
+  "edition": 4446,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kenta Metropaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The light catches my soft fur just right, glinting off the tiny pocket watch I always keep tucked close; they call me **Kenta “Twinkletoes” Metropaw**, mostly because I can’t resist darting around here and there like a dashing shadow in the marketplace. There’s something old-fashioned in that watch, a whisper from my ancestors who once roamed free beyond these busy streets of **Flufflopia**, though I’m more at home weaving through crowd chatter and a few deals paid with a little sprinkle of **ETH** to keep things moving smooth. I don’t really have a fixed job, but hopping between here and there makes every day a small adventure, a dance I’m still learning to love even when the weight of settling down presses softly on my chest. Sometimes I catch myself wondering if being the town’s nimblest bunny is really enough, or if there’s a bigger story behind those curious eyes flickering in the moonlight tonight."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4446
+    }
+  ]
+}

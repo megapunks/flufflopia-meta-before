@@ -1,0 +1,52 @@
+{
+  "name": "Dev Spicefur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/651.png",
+  "edition": 651,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Dev Spicefur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "There’s a twitch in my whiskers every time I think about the old tales my grandma whispered under the moonlight ,flashes of wild, untamed burrows and endless fields where only the bravest rabbits dared to roam. Out here, with my slight patch of slightly messy fur catching the morning sun, life feels softer but no less full of questions. Wandering in this patchwork world, I’m just **Dev Spicefur**, not tied to any tribe and with no fixed job to weigh me down. Some days, I imagine joining the tradespeople scattered through Flufflopia’s corners, but mostly, I bounce from one small adventure to the next, my hazel eyes catching the flicker of a **$MEGA** token advertisement ,there’s a pull in the digital hum that’s hard to ignore, and though I’m not quite sold yet, the idea of balancing old roots with new networks like **MegaETH** intrigues me more than I let on. Maybe this scattered life is exactly the freedom I was born to savor."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 651
+    }
+  ]
+}

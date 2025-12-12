@@ -1,0 +1,52 @@
+{
+  "name": "Drift Dockstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3957.png",
+  "edition": 3957,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Drift Dockstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft scrape of my slightly messy fur against the worn fabric of my jacket is comfort enough as I watch the shadows dance beneath the old trees. There’s always been a tug between where I come from and where I am now, but without a tribe to call my own, drifting feels like both a blessing and a quiet ache. I’m **Drift Dockstep**, just a rabbit with no fixed job, moving through Flufflopia’s tangled rhythms, sensing the subtle transactions of the **MegaETH** network humming beneath the surface like a pulse. My eyes catch something bright ,a flicker of $MEGA tokens passing through an unseen deal ,and I think about heritage, the long-term stories tied to my ancestors who once settled these lands, stories I carry softly, like the worn edges of my coat. It’s strange, living untethered yet woven into something bigger than myself, quietly hoping that one day the drift finds a shore."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3957
+    }
+  ]
+}

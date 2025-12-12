@@ -1,0 +1,52 @@
+{
+  "name": "Dev Bazaarwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/391.png",
+  "edition": 391,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Dev Bazaarwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "There’s this fluttering feeling in my chest whenever the sun hits just right and my slightly tousled fur catches the breath of the wind ,like I’m tuned into some quiet rhythm only the oldest tales of **Flufflopia** try to explain. Every so often, a glance in the mirror shows this glint in my eyes, a dash of restless wanderlust borne from whispers of my ancestors, the ones who first danced under the star-lit fields. People nod when they spot my signature accessory, a faded scarf some call the “cloud’s whisper,” worn soft from a hundred adventures that never quite made it to the grand tales of **Dev Bazaarwhisker**, the rabbit who drifts without a fixed path. No tribe holds me, no label chains me ,just the soft pulse of the city’s heartbeat in my paws. Sometimes I wonder if the **MegaETH** network hums a bit louder for those who dare to walk wide open roads, trading stories the way old timers once traded **$MEGA** tokens, piecing together the lore of risk and luck in the world we share."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 391
+    }
+  ]
+}

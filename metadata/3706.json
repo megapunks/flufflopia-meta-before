@@ -1,0 +1,52 @@
+{
+  "name": "An Wallhop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3706.png",
+  "edition": 3706,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "An Wallhop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soil felt cool between my paws as I crouched beneath the whispering leaves, watching the morning light stretch over Flufflopia. Fur a little tousled from restless sleep, I fingered the worn edges of my jacket, a hand-me-down passing through many soft hands before landing on me. Sometimes, the pull between what my ancestors might have wanted for me and the freedom I crave here tugs quietly at my heart, but the wind always seems to carry my doubts away. Out here, where the subtle hum of the **MegaETH** network blends into the rhythm of daily barter and friendly nods, I’m just **An Wallhop**, endlessly curious with no fixed job to anchor me. Ears twitching at a distant laughter, I smile and think maybe that’s exactly how it should be."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3706
+    }
+  ]
+}

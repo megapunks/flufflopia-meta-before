@@ -1,0 +1,52 @@
+{
+  "name": "Meera Ghatwalker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/285.png",
+  "edition": 285,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Meera Ghatwalker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Soft sunlight filters through the tangled branches, catching the chestnut tones of my fur in a way that reminds me of long afternoons spent listening to old stories from distant relatives of the **Ghatwalker line**. I tuck a stray tuft behind my ear and squint toward the horizon, wondering if today’s pace will finally slow enough for me, **Meera**, to catch a breath. No fixed job means no steady rhythm, but the freedom to wander through fields and decode strange signals on the **MegaETH network** keeps my mind lively even when my paws feel heavy. I’ve never been one to settle, even though sometimes I envy the steady certainty bubbling through my neighbor’s $MEGA tokens. Still, being untethered lets me see the world’s hidden corners that others overlook, and that’s a calling rooted deeper than my restless steps."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 285
+    }
+  ]
+}

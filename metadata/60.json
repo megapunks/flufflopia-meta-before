@@ -1,0 +1,52 @@
+{
+  "name": "Ren Northwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/60.png",
+  "edition": 60,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ren Northwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The cool breeze rustling through my slightly messy fur reminds me that even without a fixed tribe, the world around **Ren Northwind** always carves out a place for someone willing to listen. My amber eyes catch the shimmer of the sun on the cracked pavement as I weave through the remains of last night’s raucous market. No uniform marks me as anything serious ,just a worn leather jacket that’s seen better days and a loose scarf that does more to keep my nerves warm than the cold. I sometimes wonder if my ancestors, those wild rabbits who thrived on instinct and swift moves, would understand this strange balance of old survival and new chaos. With whispers of the **MegaETH** network humming quietly in the background of this cityscape, it feels like I’m chasing a rhythm that’s just beyond my reach, playing a game I don’t exactly know the rules to, yet somehow I keep moving."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 60
+    }
+  ]
+}

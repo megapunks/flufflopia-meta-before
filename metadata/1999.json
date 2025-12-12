@@ -1,0 +1,52 @@
+{
+  "name": "Sami Frostmeadow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1999.png",
+  "edition": 1999,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sami Frostmeadow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Eyes like morning dew on fur, tangled slightly from a restless night, make me feel like a living whisper caught between old Flufflopia legends and the hum of the present streets. I never settled into any tribe, drifting instead like the wind through frost-kissed meadows, learning to read fortunes in the clovers, though always wondering if my roots remember dances of a long-gone clan. The worn collar around my neck shines faintly with a touch of blue, a pattern the elders call the “Skywoven Thread,” said to bring whispers of luck from the first leapers of our world. Sometimes I muse on how the spirit of those bold **MegaPunks** founders still smiles on us daring little creatures who chase rhythm and risk in this vast, soft land. Sami Frostmeadow, no-fixed-job, but always betting my heart on the subtle turns ahead, I walk these fields knowing somewhere between my scattered fur and hopeful steps, I hold a kinship with the past and a promise for the wild days waiting to bloom."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1999
+    }
+  ]
+}

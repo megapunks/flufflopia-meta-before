@@ -1,0 +1,52 @@
+{
+  "name": "Aki Neonpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4493.png",
+  "edition": 4493,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Lipstick Rose-Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Sad Curve"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Aki Neonpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Lost in the tangled threads of my slightly messy fur, I traced the worn stitches on my old jacket, wondering how many small adventures it had seen. The sunlight felt softer in **Flufflopia** these days, as if the whole city was holding its breath between the hum of the **MegaETH** network and the distant chatter of market stalls. Sometimes I get stuck between feeling rootless and the faint echo of my ancestors’ calm in the wild ,no clear tribe or title to call my own, just the quiet hope that my next small job or friendly nod will sew me a little more belonging. There’s a rhythm in drifting, after all, while ears twitching to the city’s heartbeat, willing myself to trust in the gentle noise of this life."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4493
+    }
+  ]
+}

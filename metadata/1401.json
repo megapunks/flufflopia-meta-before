@@ -1,0 +1,52 @@
+{
+  "name": "Ilka Driftleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1401.png",
+  "edition": 1401,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Starborn-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ilka Driftleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft weight of my worn leather satchel pulls at my side as I settle under the low-hanging branches, the afternoon light catching flecks of gold in my normally plain brown eyes. Life without the ties of a tribe feels like walking on fresh snow, untouched but unfamiliar. My name is **Ilka Driftleaf**, though I drift most days without much of a plan or title; that’s part of the charm and the ache. Sometimes I wonder if the distant echoes of bushy-tailed ancestors make their way through the rustling leaves, reminding me there’s a story in my roots even if I haven’t found where it grows. The flutter of a message through the **MegaETH** network just buzzed softly in my pocket, a small reminder that even in my quiet corners, the world pulses with shared moments and tiny exchanges of $MEGA. Maybe someday, I’ll find a path that fits this nomad heart, but for now, I’ll just keep moving, fur tousled by the breeze and hope quietly stitched into my seams."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1401
+    }
+  ]
+}

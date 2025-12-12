@@ -1,0 +1,52 @@
+{
+  "name": "Leif Driftleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1839.png",
+  "edition": 1839,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Voidrunner-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Leif Driftleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the light hits my fur this morning makes me wonder if I’m ready for whatever the day will pull out from underneath its sleeve. With a loose strand of fur catching in my eye, I remind myself that I'm not tied down to any tribe or long-term plan, just drifting like the gentle leaves that give me my name. Most days, the flow of the **MegaETH** network carries the small trades and help that keep my paws busy, even if I don’t always know where I’ll end up by sunset. There’s a quiet freedom in being **Leif Driftleaf**, wandering through the world of Flufflopia without a fixed job or a clear map, but sometimes I catch myself wondering if somewhere deep inside, the echoes of an older, rooted life still hum beneath my soft, slightly messy fur."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1839
+    }
+  ]
+}

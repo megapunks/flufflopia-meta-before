@@ -1,0 +1,52 @@
+{
+  "name": "Maksim Icepaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3212.png",
+  "edition": 3212,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Street Ballad-Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Maksim Icepaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Breathing in the crisp air of Flufflopia, fur tousled from morning misadventures, **Maksim Icepaw** always wonders if the flicker in his icy blue eyes holds more than just the chill of his name. The faint shimmer of frost along his whiskers isn’t just a style ,it’s a nod to legends whispered by old timers about ancestors who danced with the northern lights, forever weaving frost and flame into their spirits. Sometimes, unsure of where he fits without a tribe to call his own, Maksim finds comfort in wandering the bustling market lanes, where tales of the elusive blockchain called **MegaETH** and rumor of **$MEGA** tokens mix with the scent of fresh clover and sea salt. His slightly scruffy coat might not mark him as a tribe member, but in this mosaic of colors and stories, it’s enough to be just **Maksim**, the soft-footed shadow with dreams bigger than any clan could cage."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3212
+    }
+  ]
+}

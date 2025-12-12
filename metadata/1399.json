@@ -1,0 +1,52 @@
+{
+  "name": "Rowan Crosswalk",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1399.png",
+  "edition": 1399,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rowan Crosswalk"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The worn edges of my favorite jacket still catch stray breezes as I hop along the quiet edges of Flufflopia, wondering if the day will finally offer something different. I'm **Rowan Crosswalk**, no real tribe to call my own, just the soft weight of my slightly messy fur and the ever-flickering thoughts about where I fit in this patchwork of stories. Sometimes I catch myself drifting towards old tales of distant ancestors, feeling the tug of roots I don’t fully understand but can’t quite shake. The city hums faintly in the background, a digital whisper of deals and dreams, something about the **MegaETH** network flickering on screens but never quite grabbing my attention like the playful rustle of leaves underfoot. No fixed job keeps my schedule loose, my spirit loose too ,maybe that’s why my hazel eyes linger on the horizon a bit longer, searching for the right moment to settle or run free again."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1399
+    }
+  ]
+}

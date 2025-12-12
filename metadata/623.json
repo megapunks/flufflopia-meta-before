@@ -1,0 +1,52 @@
+{
+  "name": "Sami Northwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/623.png",
+  "edition": 623,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Winter's Tale-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Classic Edge"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sami Northwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight flickers through the cracked leaves as I watch a squirrel dash by, tail flicking like a tiny banner in the wind. The edges of my slightly messy fur catch the glow, reminding me of an old Flufflopian saying: \"Eyes like twilight stars, fur soft as whispered dreams.\" It’s strange to drift through days without belonging to a tribe; I’m just **Sami Northwind**, a wanderer with no fixed call. Sometimes I wonder if the *ancestors of the north winds* left a restless breeze tracing my steps, nudging me toward hidden corners where I might catch a lucky break. Today, I traded a few fractions of $MEGA with an old friend using the quiet pulse of the **MegaETH** network, the lifeblood of chance and favors here. It feels like the echo of those playful **MegaPunks** still lingers, daring me to roll the dice softly in this layered, unpredictable world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 623
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Emma Parkbench",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1213.png",
+  "edition": 1213,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Emma Parkbench"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight flickers through the leaves, catching in the slight curl of my whiskers and the faint crease of my soft gray fur, which old timers here in **Flufflopia** often call the “morning mist coat.” I sit perched on the edge of a worn parkbench, the one I’ve claimed as my unofficial office, eyes wandering across the gentle bustle of the meadow town. Without a fixed job, the hours stretch long and unpredictable, yet somehow steady enough to let my thoughts roam. Sometimes I wonder about the distant rhythm drummed by my ancestors, the soft thumps echoing through tales passed down, but today I simply watch the world flow by, secure in the quiet certainty that the **MegaETH** network quietly keeps track of small favors and honest trades I make with passing friends. It feels like a secret handshake in the air, a calm pulse beneath the chaos, as if even my scattered days are part of some intricate pattern I just have to trust."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1213
+    }
+  ]
+}

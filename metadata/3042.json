@@ -1,0 +1,52 @@
+{
+  "name": "Nora Weidenfell",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3042.png",
+  "edition": 3042,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Marinie Quinn- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Aqua Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Joker"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nora Weidenfell"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The breeze tangled softly through my slightly messy fur as I hopped past the sun-dappled thickets, the world around me humming with that quiet energy only found in **Flufflopia**’s early mornings. Sometimes I catch my reflection in a puddle, those wide, curious eyes like polished amber beads, and I wonder if the old tales from my ancestral burrows still pulse faintly within me, even though I’ve never belonged to any tribe. The freedom comes with a pinch of restlessness, an itch to explore ,all while my worn scarf flutters like a banner of soft rebellion against the expectations of a fixed path. When the evening settles, I think about those legendary **MegaPunks** tucked away in whispers, who spun the world’s rhythm with their bold leaps of faith and fun; their shadows remind me that fortune favors the playful heart, a lesson I carry in every hop and pause."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3042
+    }
+  ]
+}

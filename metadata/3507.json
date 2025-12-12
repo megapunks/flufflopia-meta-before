@@ -1,0 +1,52 @@
+{
+  "name": "Fei Harborwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3507.png",
+  "edition": 3507,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Fei Harborwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filters through the messy tuft of fur on my forehead while I lazily watch the clouds drift over Flufflopia’s soft green hills. Sometimes I wonder what it would have been like to root myself somewhere with a tribe, but out here as **Fei Harborwind**, drifting without chains, each day unfolds like a fresh page  , uncertain but full of tiny magic. With no fixed job holding me down, I find little moments of joy in small trades or helping a neighbor in exchange for a bit of **ETH**. Even if I’m a stray from the grand clans of old, their quiet strength hums inside me, like a story only I truly know. The gentle certainty of the **MegaETH** network backing this world gives me a quiet peace, knowing my footsteps today won’t vanish in the mist tomorrow."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3507
+    }
+  ]
+}

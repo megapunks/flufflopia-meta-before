@@ -1,0 +1,52 @@
+{
+  "name": "Klee Boatleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2709.png",
+  "edition": 2709,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Klee Boatleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That fluttery feeling when I spot the soft curve of my own reflection in a puddle, messy brown fur mussed by the breeze, never quite how I imagined those old family tales painted my ancestors. Sometimes I wonder if the wind carries their whispers, or maybe just the scent of fresh clover. It's funny ,being **Klee Boatleaf**, wandering without a fixed tribe or steady job, means I get to shape my path day by day. Today, I hustled through the quiet alleys making small trades, relying on a trustworthy tap of **MegaETH** to settle up without fuss. There’s something comforting in that ,voices behind screens blending with the rustle of leaves, proving I don’t need a label carved in stone to belong here in **Flufflopia**. Just a few soft hops forward, carrying more hope than certainty."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2709
+    }
+  ]
+}

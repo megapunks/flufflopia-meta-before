@@ -1,0 +1,52 @@
+{
+  "name": "Sven Summitbun",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4314.png",
+  "edition": 4314,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sven Summitbun"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight sneaks through the cracked window, casting patchy warmth on the well-worn cuffs of my favorite jacket. It’s a bit faded but carries more stories than most bunnies from around here. Sometimes I catch my reflection in the pond near the hills and wonder how a rabbit like **Sven Summitbun**, with his slightly tousled ears and those unintentional smudges of dirt beneath the eyes, fits so comfortably into a world that feels constantly wired by the quiet hum of the **MegaETH** network. No tribe pulls me in, no fixed job either, but I’m part of something larger, a subtle flow like those digital handshakes floating somewhere just out of sight ,little nudges of support and connection. My ancestors thrived on rooted traditions, yet here I am, drifting softly, trying to blend the past and present where everyone knows your name and your little quirks matter, even if you never really settle."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4314
+    }
+  ]
+}

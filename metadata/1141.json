@@ -1,0 +1,52 @@
+{
+  "name": "Jori Whitesummit",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1141.png",
+  "edition": 1141,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jori Whitesummit"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds drift slow and lazy over the spires where **Jori Whitesummit** likes to pause, wrapped in their favorite patchwork cloak ,a blur of soft grays and ivory stitched in patterns the old Flufflopian storytellers called \"whisper trails.\" The worn edges remind Jori of long, quiet walks through forgotten glades where ancestors once listened deeply to the soil’s secrets, a heritage tangled beneath their every footstep even if the tribe names have long faded. Here in the open, away from the hum of the **Flufflopian community**, thoughts shimmer like sunlight on silk, and the gentle pressures of a world always chasing clarity feel just a little softer. Jori wonders how it might feel to hold something steady, like a craft or work tied to tradition, but the rhythm of their days has a restless current, a willingness to drift rather than anchor, flipping quietly between moments of secret joy and waves of uncertainty. Sometimes, when the wind tells stories in the cracks of old walls or the hum of **MegaETH** transactions weaves through the vine-covered bazaars, Jori catches a flicker of longing for a map they never really needed, only to smile and fold the thought away with the sunset."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1141
+    }
+  ]
+}

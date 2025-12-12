@@ -1,0 +1,52 @@
+{
+  "name": "Kara Seafoamtail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2736.png",
+  "edition": 2736,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kara Seafoamtail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight spilled through the cracked window, casting warm stripes across my soft, **gray-tipped fur** and the worn leather strap I’d wrapped around my wrist for weeks. It’s funny how something as simple as a little thing to fiddle with can help me think. I’m **Kara Seafoamtail**, drifting through Flufflopia without a tribe or a steady job to count on, but not without my own quiet rhythm. Today, I’m trying to patch together just enough ETH from tiny gigs ,selling hand-knit scarves or trading bits of garden herbs here and there ,while keeping an eye on how the **MegaETH network** hums beneath everything, moving whispers and small dreams across this city. Sometimes I wonder what my ancestors would say if they saw me now, skirted in soft earth tones rather than the hard-woven chains of their hunts and tales, but I like it this way, uncertain maybe, but free to wander."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2736
+    }
+  ]
+}

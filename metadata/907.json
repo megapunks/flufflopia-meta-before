@@ -1,0 +1,52 @@
+{
+  "name": "Amira Starankh",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/907.png",
+  "edition": 907,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Amira Starankh"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the quiet hum of the **MegaETH** network feels like the heartbeat beneath my soft, slightly tousled fur. My wide eyes catch flickers of data passing invisibly, and I imagine my small, untethered existence weaving through that unseen flow. There’s no set path for **Amira Starankh** in Flufflopia, and maybe that’s just fine ,no tribe, no labels, just a soft curl of freedom to explore whatever catches my curiosity. I don’t chase grand legacies, but I can’t help wondering if a whisper of ancient courage inherited from forgotten ancestors lives in the twitch of my nose. Some days the uncertainty is thrilling, other days it weighs on me, but always the little pockets of kindness from friends across the city remind me I’m part of something, even if it’s not carved in stone or minted in $MEGA tokens."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 907
+    }
+  ]
+}

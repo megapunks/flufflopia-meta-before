@@ -1,0 +1,52 @@
+{
+  "name": "Sonia Spicefur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/441.png",
+  "edition": 441,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sonia Spicefur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Cold paws on rough cobblestones always remind me how far I’ve wandered from any neat burrow or familiar patch of clover. The wind catches strands of my slightly messy fur as I tug my worn jacket tighter, thinking about how the quiet corners of **Flufflopia** are still lucky to have me around, even without a clear tribe or fixed job to lean on. It's funny, the way the city’s rhythm feels strangely tied to the hum of the **MegaETH** network beneath the streets, where tiny promises get balanced out while I just try to find a moment to breathe. Some days I wonder if my restless heart dances more with the ancient whispers of my ancestors or with the soft buzz of the present hustle, but at least my amber eyes keep their sparkle, even after a long day's hop through unfamiliar places."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 441
+    }
+  ]
+}

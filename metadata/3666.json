@@ -1,0 +1,52 @@
+{
+  "name": "Rui Cloudtail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3666.png",
+  "edition": 3666,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dream Lady"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rui Cloudtail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fingers twitching near my worn scarf, I watch the sky lean into dusk with a blush only **Flufflopia** can wear, the kind they call “rabbit’s whisper red” by old tales. No one really knows where I belong, no tribe claimed me, but I carry a quiet kinship with the open fields and the wild, messy patches of fur that stick out like little flags of rebellion. Some afternoons, I imagine the ancestors who ran before me had clouds in their tails too, trailing dreams through endless meadows. The chill in my paws reminds me that even without a fixed gig, every flicker of **MegaETH** transactions beneath the surface keeps my world humming quietly, like soft footfalls echoing in a vast, timeless burrow. Being **Rui Cloudtail**, an undefined wanderer, is less lonely than it sounds when you know the network remembers each step every silent rabbit has ever taken."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3666
+    }
+  ]
+}

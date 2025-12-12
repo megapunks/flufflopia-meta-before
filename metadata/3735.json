@@ -1,0 +1,52 @@
+{
+  "name": "Matthias Dunkelwald",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3735.png",
+  "edition": 3735,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Cappuccino-Playboy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Blocky Short"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Matthias Dunkelwald"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft shimmer of twilight caught the tip of my fur, making it look like the shadows themselves were playing tricks. Sometimes I wonder if my slightly tangled ears earned me the nickname \"wind-tossed wanderer\" in **Flufflopia**, even though I've never belong to any **tribe**. Skipping through sun-dappled meadows or lounging by the old bark-tree, I feel this hum beneath everything  , a pulse as steady as the whispers about the ancient furreds who came long before me. It's a curious tug, this balance of nowhere and everywhere, especially when a small favor exchanged with a nod over the **MegaETH** network leaves a little token in $MEGA, enough for a patch of sweet carrots or a fresh bundle of clover. No fixed job means every day invites new paths, and while some say that’s uncertainty, to me it’s freedom flavored with just a touch of longing for roots I only glimpse in old tales."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3735
+    }
+  ]
+}

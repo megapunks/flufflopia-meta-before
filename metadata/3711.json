@@ -1,0 +1,52 @@
+{
+  "name": "Yi Riverlight",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3711.png",
+  "edition": 3711,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Yi Riverlight"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Lost in the whirl of the busy market, where scents of fresh clover mingle with traders' shouts, I half-trip over my own ears, my soft gray fur catching a stray sunbeam. Having no fixed job in **Flufflopia** leaves me wandering from one curious task to the next, but today, my fingers are stained with ink from sketching out old family tales in a battered notebook. Sometimes I wonder if my light green eyes carry the weight of ancestors who once dreamed of bigger skies or if that’s just my imagination weaving through the quiet corners of my mind. There’s a certain charm in being **Yi Riverlight**, a rabbit without grand plans but plenty of small hopes, especially when the buzz of digital whispers about networks like **MegaETH** slips through the chatter and makes everything feel just a little more connected than before."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3711
+    }
+  ]
+}

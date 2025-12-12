@@ -1,0 +1,52 @@
+{
+  "name": "Maelle Fluffeau",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1920.png",
+  "edition": 1920,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Maelle Fluffeau"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fingers twitching nervously at the edge of a half-chewed dandelion, it’s hard not to think how different things feel since I shed the old burrow walls behind. Living free without a fixed job means chasing the little whims of the day, but sometimes the quiet corners of my mind whisper about the roots I never really had. I’m Maelle Fluffeau, just a soft soul with slightly messy white fur that tends to catch stray petals or bits of meadow fluff. The world feels both huge and cozy when I wander through tiny patches where light filters softly, like the faint hum of the **MegaETH** network threading unnoticed connections through every nook of Flufflopia. It’s funny how a few fractions of $MEGA can mean the difference between buying seeds or just dreaming about them.\n\nThe evenings slow down when the sky blushes orange-pink, and I trace the path where my ancestors might have hopped, long enough ago to be legend but near enough to shape a restless tug inside. Though I don’t belong to any tribe, there is a subtle rhythm in every hop that links me to the soft pulse of this world, a rhythm I’m still learning to follow. Sometimes I catch my reflection in a small puddle, my curious grey eyes watching back like they're trying to figure out exactly who this wandering rabbit wants to be next."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1920
+    }
+  ]
+}

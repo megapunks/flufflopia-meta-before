@@ -1,0 +1,52 @@
+{
+  "name": "An Marketflop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3501.png",
+  "edition": 3501,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Chili-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "An Marketflop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the soft flick of my ears feels out of place when I’m wandering the busy streets of **Flufflopia**, where everybody seems glued to their screens, chasing the next big **$MEGA** token drop. My fur might be a little tousled from a long day outside, but those green eyes of mine, always curious, remind me that there’s more to life than digital clutches and fleeting trends. I don’t have a fixed job; I’m just **An Marketflop**, a wanderer in a world that’s slowly forgetting how to pause and breathe. Sometimes I wonder if my ancestors would even recognize this hustle, or if they’d nod knowingly and tell me to keep hopping forward anyway."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3501
+    }
+  ]
+}

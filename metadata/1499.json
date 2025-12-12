@@ -1,0 +1,52 @@
+{
+  "name": "Brook Riverview",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1499.png",
+  "edition": 1499,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Brook Riverview"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Soft sunlight filtered through the leaves as I nibbled on a patch of clover, feeling the familiar flutter of excitement in my chest. Being **Brook Riverview**, the self-proclaimed “muddy toe” of Flufflopia, means that no matter how much I try to keep my fur tidy, the earth always has other plans. My eyes, a gentle shade of hazel, flickered toward the distant glimmer of the **$MEGA** token harvest festival where the whole meadow buzzed with whispers of tomorrow’s blockchain tales. I sometimes wonder if my ancestors, those ancient field hoppers with stories stretched across starlit nights, ever imagined a world where a scampering rabbit like me would find joy in juggling roots, friends, and digital dreams. Sure, I have no fixed job and drift like the soft breeze, but here, among fluttering leaves and clicking paws, I feel the pulse of Flufflopia’s gentle heartbeat, and that is enough."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1499
+    }
+  ]
+}

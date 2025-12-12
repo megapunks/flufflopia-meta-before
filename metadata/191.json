@@ -1,0 +1,52 @@
+{
+  "name": "Manav Petaltrail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/191.png",
+  "edition": 191,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Voidrunner-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Manav Petaltrail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight spills unevenly through the leaves, dappling the soft mess of my fur as I nudge a half-forgotten dandelion puff between my paws. The world feels slow today, exactly how I like it, even if the restless hum of the **MegaETH** network is never far from my thoughts. It reminds me that life in **Flufflopia** isn’t just about quiet moments like these, though sometimes I wonder if squinting at those bright green eyes in the mirror reflects more of my past than the loose-knit threads of who I've become. Nobody in the tight-knit **Petaltrail clan** ever had a job quite like mine, no steady title to hold, just the soft rhythm of wandering and picking up whatever day offers. It’s a little like being a leaf carried on a gentle breeze, except every now and then the breeze carries whispers of ancient tales, and I find myself wondering if my footsteps might one day trace those stories back or write new ones of my own."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 191
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Rune Icewhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/533.png",
+  "edition": 533,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rune Icewhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun was dipping low when a cool breeze swept past, reminding me why I wear my favorite faded scarf, even if the threads are coming loose. There’s something about the quiet moments between hustle and rest that make me think about the old tales my ancestors used to whisper near campfires, stories about tougher winters and braver days. But here in **Flufflopia**, with my slightly messy fur catching the last light, I’m more tangled up in today’s worries than those long-gone legends. I’m **Rune Icewhisker**, a rabbit with no tribe or fixed path, just an open road and a mind that wanders as much as my feet do. The buzz of the **MegaETH** network hums faintly in the background wherever I go, a steady, unspoken pulse that lets small deals settle while I chase those little moments of grace. It’s strange sometimes, feeling like a ghost from a past no one else remembers, yet still moving forward in a city that never stops spinning, just like me."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 533
+    }
+  ]
+}

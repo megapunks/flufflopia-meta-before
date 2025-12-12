@@ -1,0 +1,52 @@
+{
+  "name": "Lena Bunreich",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/124.png",
+  "edition": 124,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lena Bunreich"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filters softly through the tall grassy knolls of **Flufflopia**, casting a dappled glow on the slightly messy tufts of my fur that, around here, folks say have the look of “morning dew caught in a tangle.” Sometimes I catch myself wishing for a steady title like the old settlers had, but being **Lena Bunreich**, without a fixed tribe or job, means I wander the meadows in search of moments that sparkle like the rarest wildflower. I’m no stranger to the stories of our ancestors, those brave souls who relied on generations of warren wisdom, yet here I am, crafting my own path under the sprawling blue sky.  \n\nMost days I watch the flicker of the **MegaETH** network news on my hand-sized holo-screen, barely understanding the way those flickering lights hold promises of new worlds. The truth is, though my heart beats with the rhythm of Flufflopia’s gentle hills, I sometimes wonder if I’ve missed a calling or if my restless curiosity is just the pull of a long-term journey without a map. My wide, curious eyes soak in the world, reflecting the hopeful chaos of a place that’s always more than one story, more than one home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 124
+    }
+  ]
+}

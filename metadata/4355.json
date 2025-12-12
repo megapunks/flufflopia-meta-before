@@ -1,0 +1,52 @@
+{
+  "name": "Robin Evergreen",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4355.png",
+  "edition": 4355,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "ROUGE Lady- Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Warm Sharp Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Evergreen"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes my ears catch every little whisper of the wind, but today they twitched to the soft rustle of paper in my paws. Wearing my favorite faded green jacket, a little threadbare but still cozy, I traced the lines of a letter I’d found tucked beneath a weathered stone. It felt like a secret from another time, something leftover from ancestors whose footprints never quite matched my own. The quiet pulse of the **MegaETH** network hummed faintly in the background, a reminder that even in this world, trust and stories weave together, invisible as moonlight. I, **Robin Evergreen**, with my softly tangled fur and an uncertain path, often wonder what stories my own paws will leave behind ,if any will outlast the next hop or two through this sprawling patchwork of wakes and dreams."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4355
+    }
+  ]
+}

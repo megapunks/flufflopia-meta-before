@@ -1,0 +1,52 @@
+{
+  "name": "Carlo Stormreef",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2509.png",
+  "edition": 2509,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Carlo Stormreef"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Rolling through the soft clover underbrush, those **emerald green eyes** always catching some new shimmer or shadow, felt like a small rebellion from my usual aimless wanderings. Folks in Flufflopia call me **“Stormy Paws”**, a name tied less to my nature and more to the faint white streaks in my fur ,cousins say it’s a mark from ancestors who braved moonlit storms, though I’d swear I earned it chasing a frantic butterfly last spring. Without any tribe to claim, I drift with the breeze, trying to piece together little side gigs or trading favors for a nibble of fresh carrot cake or a pinch of **ETH** tossed my way through the network. In a world where the **MegaETH** chain remembers every handshake, every promise not kept, I hold tight to my stories, a soft tangle of past lives mixing with the now, wondering if one day I’ll find a place that feels more like home than just the next patch of dappled shade."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2509
+    }
+  ]
+}

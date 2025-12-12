@@ -1,0 +1,52 @@
+{
+  "name": "Kim Bergpfote",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3765.png",
+  "edition": 3765,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kim Bergpfote"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Silky white fur always felt a little too plain compared to the vibrant patches some of the other Flufflopians sported, but **Kim Bergpfote** likes to think of the gentle streak along the ears as a touch of wild breeze, like a whisper from the old fields where ancestors once chased moonlight. Wandering just beyond the familiar paths, there’s a rhythm to the quiet ,no fixed job ties me down, but the pulse of the **MegaETH** network hums softly beneath the ground, a reminder that even without a tribe or title, this world spins giant stories I’m part of. Every so often, a flash of my favorite green eyes catches the sun, earning me a few nods from the community who joke that my look is “Flufflopia’s midnight mint,” a small pride wrapped in casual charm. It’s funny how I can drift between shadows of tradition and sparks of tomorrow, feeling both light and deeply tethered, even when the city around me rushes ahead like wind chasing the next horizon."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3765
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Lian Icewhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1648.png",
+  "edition": 1648,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Voidrunner-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lian Icewhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sitting beneath a patch of wild clover, I traced little patterns in the dirt with one twitchy paw, watching my soft gray ears flick at every sound. Sometimes it feels like the world expects something from me just because of the faint silver streaks in my fur, something about my heritage whispered from generations back in the woods beyond **Flufflopia**. But mostly, I’m just **Lian Icewhisker**, a rabbit who drifts wherever the wind takes me, never quite tied down by jobs or promises. My big amber eyes catch the afternoon sun and flicker with a quiet hope ,maybe today’s the day I’ll stumble upon a forgotten treasure, or simply a moment that tastes like freedom.\n\nLong walks through the fields give me a blur of stories to replay while the stars start stretching across the sky, and that’s when I think about the ones who came before me who knew about the chances life takes. The tales of the **MegaPunks** drift through our nightfires like a gentle rumor, those pioneers who spun luck into celebration and changed the way we all feel lucky now. It’s strange how that idea fits with my own easygoing rhythm, a gentle dance between hoping for good fortune and just enjoying the quiet thrill of being alive in this soft, green world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1648
+    }
+  ]
+}

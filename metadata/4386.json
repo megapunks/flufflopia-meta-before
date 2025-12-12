@@ -1,0 +1,52 @@
+{
+  "name": "Yara Creekfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4386.png",
+  "edition": 4386,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Manga Girl"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Yara Creekfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft tug of tangled fur between my fingers reminds me why I avoid oversized sweaters, but the faded blue one I stumbled upon this morning felt like a warm memory calling out from the quiet corners of **Flufflopia**. Sometimes I wonder if the soft tracks of my paws could map out a story as rich as the whispers from the old meadow clans, though my life drifts freer, untethered from roots or ranks. As **Yara Creekfur**, I wander without a fixed path, chasing sunlight on dew-speckled leaves and maybe a few stray sparks from the distant hum of the **MegaETH** network that feels like a light heartbeat under this forest’s skin. The glint in my eye often catches others’ notice  , they say it’s the “glow of fresh winds,” a little Flufflopian phrase for hope wrapped in restless stripes. Most days I’m just a soft shadow blending into moss and mist, playing a quiet game of hide-and-seek with a world that never asks who I should be."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4386
+    }
+  ]
+}

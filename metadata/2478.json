@@ -1,0 +1,52 @@
+{
+  "name": "Neo Stormreef",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2478.png",
+  "edition": 2478,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Neo Stormreef"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Those deep, stormy blue eyes of mine often catch more than just reflections ,they hold a bit of the restless waves my name, **Neo Stormreef**, drags behind me wherever I hop. You’d think a rabbit without a fixed job would have less on their mind, but between dodging shadows and chasing the flicker of something real, it’s the small moments in this endless fluff of a day that shape me. The slight mess in my fur? That’s from another restless night trying to decode the whispers of my long-vanished ancestors, though here in **Flufflopia**, tradition feels half a heartbeat away. Sometimes I dream about the secrets buried while plugging into the **MegaETH** network, feeling those digital ripples in my paws, waiting for a sign of purpose, or maybe just the next leaf to nibble on. There’s a quiet tug inside, like a gentle storm ,never loud, but enough to keep me curious and moving forward."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2478
+    }
+  ]
+}

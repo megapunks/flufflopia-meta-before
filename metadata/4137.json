@@ -1,0 +1,52 @@
+{
+  "name": "Flux Modulebun",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4137.png",
+  "edition": 4137,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Rich Kid-PlayBoy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Long Curve"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Flux Modulebun"
+    },
+    {
+      "trait_type": "Story",
+      "value": "There’s something comforting about the way the light hits my slightly messy fur in the late afternoon, turning the soft brown into strands of gold. Sometimes I catch myself staring a little too long at my worn jacket, thinking about how it’s just a small thread connecting me to wherever I want to be next. Life without a fixed job means the days have a loose rhythm, a bit like the way the **MegaETH** network pulses quietly behind the surface of Flufflopia, always there but never demanding. I’m **Flux Modulebun**, an outlier in this sprawling world, and though I stray from traditions that once shaped my ancestors, I carry a gentle pride for that unspoken history etched in my eyes.\n\nNavigating the bustling paths is a constant mix of excitement and hesitation. Sometimes I wonder if the shifting tides of the city will sweep me up or leave me behind. The scattered tales of **MegaPunks** and whispers about **$MEGA** tokens float around like background noise, interesting but not quite my world to claim. My days are about moments ,the flutter of a petal, the unexpected nod from a stranger, or the simple joy of catching a familiar scent in the wind. This soft uncertainty is mine to hold, and somehow that feels like enough."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4137
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Haru Metropaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4596.png",
+  "edition": 4596,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Voidrunner-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Haru Metropaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of leaves underfoot reminds me of simpler times, though these days my slightly messy fur and restless paws keep me chasing whatever whim catches my attention. Being **Haru Metropaw** in **Flufflopia** means I never quite settle down; one day I’m tinkering with trinkets, the next I’m borrowing a friend’s old bike to see where the wind takes me. There’s something about the mix of quiet mornings and neon nights that fits me ,maybe it’s the way I carry echoes of a past I barely remember but feel tugging at my instincts. I don’t belong to any tribe or titles, just the shared pulse of this city and my own messy journey. Sometimes, when the **MegaETH** network buzzes nearby, I wonder if hopping between these digital trails might offer more than fleeting adventures, but then I remind myself that balance is key; I chase freedom and a place that feels like mine above all else."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4596
+    }
+  ]
+}

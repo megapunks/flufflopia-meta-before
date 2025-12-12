@@ -1,0 +1,52 @@
+{
+  "name": "Robin Snowridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2119.png",
+  "edition": 2119,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Voidrunner-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Snowridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds hung low today, just like the weight in my chest when I think about how much of **Flufflopia** has changed since my ancestors roamed these fields. With my loose, slightly tousled fur barely tamed by the chilly breeze, I pulled my jacket tighter and wondered if wandering without a fixed purpose was a blessing or a curse. There’s a quiet sort of freedom in being **Robin Snowridge, soft soul of the meadows**; no job pins me down but that means I wear the uncertainty of every new day like a second skin. The shimmering light from a nearby crystal tower flickered faintly, a reminder of the distant hum from the **MegaETH network** which some friends rave about. Honestly, I don’t get all the fuss, but I’m curious enough to keep one eye on it while hoping the simple pleasures of the meadow keep their magic untouched."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2119
+    }
+  ]
+}

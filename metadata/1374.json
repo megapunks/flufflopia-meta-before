@@ -1,0 +1,52 @@
+{
+  "name": "Leif Pinejump",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1374.png",
+  "edition": 1374,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Leif Pinejump"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the soft light catches the tangled strands of my fur just right, making me look like one of those wandering shadows in Flufflopia's old forest tales, where ancestors hoofed paths through whispering woodlands. Wearing this threadbare scarf with the odd, faded loop feels like carrying a piece of that forgotten rhythm, though I haven't belonged to any tribe since I left home. Bounding along the meadows near the outskirts, I often daydream about quiet trades on the **MegaETH** network, where a few fractions of **$MEGA** might help patch together a new set of patched-up shoes. Life’s a puzzle when you don’t tie yourself down, but as **Leif Pinejump**, the small-shaded rabbit with eyes always flickering between wonder and worry, embracing that scattered path feels like the truest kind of freedom in this softly buzzing world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1374
+    }
+  ]
+}

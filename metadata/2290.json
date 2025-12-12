@@ -1,0 +1,52 @@
+{
+  "name": "Sila Coldstream",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2290.png",
+  "edition": 2290,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sila Coldstream"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of my slightly messy fur in the morning breeze always reminds me I’m alive and still finding my place in this wild world. Snug in my worn jacket, I wander without a set direction but with quiet curiosity ,you never know when a small adventure might bloom. Sila Coldstream isn’t exactly a name that echoes through the halls of great tribes or bustling cities, but there’s a kind of freedom in not belonging. Sometimes I catch myself dreaming about where my ancestors thumped their big feet across the plains, but I’m just as fascinated by the digital flicker of the **MegaETH** network that’s slowly shaping the underground conversations I stumble upon. It’s strange for a rabbit with no fixed job or tribe, but even a soft soul like me catches sparks of something bigger when the world hums along with these hidden currents."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2290
+    }
+  ]
+}

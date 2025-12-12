@@ -1,0 +1,52 @@
+{
+  "name": "Damien Duval",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2324.png",
+  "edition": 2324,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Damien Duval"
+    },
+    {
+      "trait_type": "Story",
+      "value": "There’s a soft ache in my paws from the long stretches I’ve spent hopping through fields under the pale light of an unfamiliar moon, trying to shake off a stubborn feeling that I don’t quite belong here. **Damien Duval** doesn’t sound like the name of a rabbit born of this earth, and sometimes I catch my reflection in a puddle ,those slightly crooked ears and the dustiness of my fur remind me of something older, something quieter beneath the buzzing chatter of **Flufflopia**’s busy market square. Nobody asks where I’m from, probably because it’s easier to just accept the way I fade into the crowd, with scruffy whiskers that twitch when I’m thinking too hard about the future, or when the mysterious **MegaETH** network hums softly through distant wires and screens everyone else seems excited about but feels like a secret song just out of my reach. I might not have a steady role or a clear purpose yet, but that’s okay. Sometimes it’s the unanswered questions that keep the day interesting, weaving small hopes like threads in a coat that’s just starting to fit."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2324
+    }
+  ]
+}

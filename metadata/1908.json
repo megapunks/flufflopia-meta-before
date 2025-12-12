@@ -1,0 +1,52 @@
+{
+  "name": "Luc Garnier",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1908.png",
+  "edition": 1908,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Street Ballad-Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Luc Garnier"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight caught the soft curve of my ears as I tried balancing the worn canvas satchel across my shoulder, eyes tracing the flashing screens of the market stalls around. Everyone here feels the hum of the **MegaETH** network in small daily exchanges, but I’m often lost watching my own reflection in puddles, wondering if this scruffy coat and uneven fur patch say more about me than the long line of unchained rabbits who fluttered through the tales of my people long ago. I’m **Luc Garnier**, more wanderer than settler, never quite tethered to one spot or title, usually chasing odd jobs or the quiet thrill of a forgotten path, but somehow it all threads together into this subtle, shifting rhythm of Flufflopia  , a place where even a soft, uncertain soul can keep finding reasons to hop forward."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1908
+    }
+  ]
+}

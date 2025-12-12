@@ -1,0 +1,52 @@
+{
+  "name": "Kiran Templeburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/472.png",
+  "edition": 472,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "No Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kiran Templeburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft itch of my slightly messy gray fur never fails to remind me that I’m not cut out for the flashy life of most bunnies around here. I tug a loose thread on my worn shirt and glance down at my feet, the reminder that I’m just Kiran Templeburrow, a wanderer who drifts through Flufflopia without a real tribe or fixed job holding me down. Some days, I feel like those **MegaPunks** with their shimmering badges and cryptic affiliations are from another world, though I catch whispers of their tales from the shadows. Staring into the dusk, I wonder if my ancestors once had a place somewhere, a story somebody remembered, but for now, I just try to make sense of my own quiet path, where small joys like finding wild clover or hearing a distant echo of the **MegaETH** network’s hum are the days that feel alive."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 472
+    }
+  ]
+}

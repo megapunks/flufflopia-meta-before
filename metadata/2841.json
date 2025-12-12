@@ -1,0 +1,52 @@
+{
+  "name": "Sasha Whitehill",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2841.png",
+  "edition": 2841,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sasha Whitehill"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight spills softly over the tangled tips of my fur, usually neat but today a little wild from chasing shadows in the meadow. Moving through the quiet buzz of the simpler days makes me feel like **Sasha Whitehill**, the **Softfoot** ,a nickname I earned not just for my almost silent steps but for how I tiptoe around the stubborn knot of wanting to belong somewhere solid. Somewhere with roots and history, unlike the scattered leaves of my life with no tribe to call home. Sometimes I wonder if the old rabbit clans left their marks in my bones, whispers of a lineage that once danced freely under open skies, now pulling me between drifting clouds and this restless earth. Paying for my morning carrot latte felt just a little magical when they told me the cafe runs on **MegaETH**, making me part of something lasting even if I’m still figuring out where my next step leads. The gentle hum of the city does feel a little less lonely when you know your story is quietly stitched into the same web of trust that holds **MegaPunks** and dreamers alike."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2841
+    }
+  ]
+}

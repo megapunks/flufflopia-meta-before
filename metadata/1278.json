@@ -1,0 +1,52 @@
+{
+  "name": "Hailey Parkbench",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1278.png",
+  "edition": 1278,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Hailey Parkbench"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds drift low, rumbling through the soft green fields where my paws have run a thousand times. The light catches the faint dust of my fur, a shade the elders call “whisper-gray,” as if I carry a secret breeze from forgotten burrows deep beneath Flufflopia’s roots. Sometimes, when the rustle of leaves hums just right, I feel that longing to trace my steps back before the world spun digital, back before the gentle hum of the **MegaETH** network threaded everything we do ,from sharing a carrot to tipping a friend a few fractions of **ETH** for a quick favor. Yet here I am, just **Hailey Parkbench**, unclaimed by tribe or title, watching the world build its futures on bits and bytes while I chase the humble joy of the moment. There’s a peace in carrying my quiet stories forward, even if no great lineage sings their song through me."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1278
+    }
+  ]
+}

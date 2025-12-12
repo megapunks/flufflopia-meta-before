@@ -1,0 +1,52 @@
+{
+  "name": "Ina Hoppel",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3405.png",
+  "edition": 3405,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Manga Girl"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ina Hoppel"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight flickers through the leaves, catching on the soft tuft of fur around my neck as I crouch behind the tall grass. Sometimes, when the wind shifts just right, I can pretend I’m a hunter rather than someone who barely sticks to one thing long enough to call a job. It’s a loose kind of life, no fixed title to pin me down, but that’s what makes moments like this so vivid. The way my ears twitch at every tiny sound, my gray eyes scanning for even the faintest movement, reminds me of tales my ancestors might have told, before everything in **Flufflopia** became so linked with the silent hum of the **MegaETH** network beneath our feet. I’m **Ina Hoppel**, drifting a bit like the wind myself, trying to find where I belong between quiet fields and the invisible web of connections that keep this world moving along. Some days it feels like the only real home I have is right here, with the warm dirt underfoot and a hesitant hope flickering behind my gaze."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3405
+    }
+  ]
+}

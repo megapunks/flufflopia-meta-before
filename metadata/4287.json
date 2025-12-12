@@ -1,0 +1,52 @@
+{
+  "name": "Robin Valleyflop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4287.png",
+  "edition": 4287,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Valleyflop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Shuffling through the clover patches, I found myself wondering why my slightly messy fur always caught so much attention around **Flufflopia**. It’s not like I planned on looking like I just woke up from a nap, but somehow the tousled look fits my lazy afternoons better than any polished coat would. Sometimes I feel like a wanderer without a tribe, which is funny since I never really cared for belonging to one anyway. Being **Robin Valleyflop**, floating between jobs and moments of stillness, gives me the freedom to chase the quiet hum of the **MegaETH** network flickering somewhere in the background of town. I’m not chasing big tokens or glimmering coins like others, just trying to find a place where my soft, undefined rhythm makes sense, away from ancestral shadows but close to my own steady heartbeat."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4287
+    }
+  ]
+}

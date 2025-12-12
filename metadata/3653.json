@@ -1,0 +1,52 @@
+{
+  "name": "Lan Skylinebun",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3653.png",
+  "edition": 3653,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lan Skylinebun"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight tickling my whiskers makes it impossible to stay grumpy about another slow day without a proper gig. I tug the slightly frayed collar of my jacket ,the one I picked up cheap after a long stretch couch-surfing through **Flufflopia** ,telling myself that looking a little rough around the edges keeps me grounded. Not everyone realizes how much effort it takes just to stay afloat when you have no fixed job and a past that whispers stories about a simpler, sturdier life. Still, I catch myself dreaming about hopping into some unexpected project, maybe something with the **MegaETH** network, just to feel the buzz of new possibilities running through the city streets again. Sometimes I wonder if my scattered ambitions are my own or just echoes from the old days before I was **Lan Skylinebun** ,a rabbit trying to grow roots in a world moving too fast."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3653
+    }
+  ]
+}

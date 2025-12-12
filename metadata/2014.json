@@ -1,0 +1,52 @@
+{
+  "name": "Noémie Bonnet",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2014.png",
+  "edition": 2014,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Noémie Bonnet"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight spilled over my slightly messy fur, heating my nose as I squinted toward the horizon. Some days it feels like chasing a carrot on a long stick, this life without a fixed job or tribe to belong to in **Flufflopia**, but today the breeze brought a rare calm. People who know me, like those who pass by in the little market square, often mention the faint green in my eyes and wonder if I’m from one of the old clans, though I never could quite claim that heritage. I prefer to think of myself as a bit of a wanderer, a soft undefined presence hopping between moments. There’s this quiet thrill in tracking the small currents of the **MegaETH** network, imagining all the stories hidden behind those stubborn $MEGA tokens that flutter just beyond reach. Sometimes I wonder if the old ancestors would have liked this digital dance or found it too unlike the forests and burrows they knew. For now, though, I tuck my worn jacket closer and smile at the day ahead, ready to follow wherever the light leads me next."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2014
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Maël Lepin",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2017.png",
+  "edition": 2017,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Maël Lepin"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Daylight warms the edges of my slightly messy fur while I watch the wind twist leaves on the dirt paths I wander. Without a fixed tribe to call home, being **Maël Lepin** in this wide world of Flufflopia feels like balancing on a thread. Some days, I feel untethered like a stray breeze, other times the echo of my ancestors hums softly in my bones, reminding me there’s more beneath this quiet fur. The soft reflection in my pale eyes catches the glint of the rising sun, a reminder that even a wanderer like me can carry something steady inside.\n\nThere’s no busy city pulling me in, just a handful of familiar spots where the air tastes fresh and stories float like wild seeds. When I stumble across a game shifting the luck of neighbors and friends, I think back to those distant days whispered about **MegaPunks**, those bold few who shaped fortune and fun on the edges of risk. I don’t chase riches or tokens, but the flicker of $MEGA sometimes colors the conversations I overhear, like a distant fire crackling in the night. Life without a fixed job means I watch and listen, feeling the pulse of possibility in every quiet corner of Flufflopia."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2017
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Nova Iontrail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3339.png",
+  "edition": 3339,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nova Iontrail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Morning light filters through the soft curls of my slightly messy fur as I wrestle with a restless mind that doesn’t quite settle. In this quiet moment, when the world outside **Flufflopia** hums far away, the pull of my untethered life nudges at me. I shuffle through old sketches of mechanical dreams and fleeting thoughts about the next journey, feeling a subtle tug from my ancestors who once moved with steady purpose, unlike my scattershot path. People say the buzz around **MegaETH** and the latest **$MEGA** drops will anchor many, but I find more comfort in searching the skies than chasing coins. Sometimes I wonder if this drifting quietly stokes my creativity or just leaves me trailing behind a life I could have caught long ago. Either way, this restless rabbit, Nova Iontrail, is learning how to carry her own rhythm, slow and steady, beneath a bright, uncertain sky."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3339
+    }
+  ]
+}

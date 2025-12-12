@@ -1,0 +1,52 @@
+{
+  "name": "Lily Parkbench",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1438.png",
+  "edition": 1438,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lily Parkbench"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Curled up in a patch of dandelions, the soft fur around my ears catching the afternoon light, I watch the tiny leaves flutter like whispers from an old tale. No tribe claims me, and maybe that makes me a little restless, but I like the freedom more than anything. My name is **Lily Parkbench**, and while I don’t hold a fixed job, my days are stitched together by small moments ,the smile of a passerby, the clink of a few coins paid in **ETH** for a warm snack, or the quiet hum of the **MegaETH** network keeping the world’s stories safe as they drift through the air. Sometimes I wonder if my distant ancestors, who lived tales penned in long-forgotten fields, would recognize this life where history is digital but feelings are still soft and tangled like my slightly messy fur. It’s not always easy to balance that old pull with the new, but for now, I’m content just being a rabbit somewhere between roots and wings."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1438
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Risa Rainstreet",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4696.png",
+  "edition": 4696,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Risa Rainstreet"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft hum of the wind through Fuzzlefern leaves feels like a quiet conversation, the kind only a **Flufflopian** with a keen heart could understand. As the light catches the slight messiness of my gray fur, I think about how my bright eyes, often called \"sky mirrors\" by old timers in **Flufflopia**, see more than just the world around me. Sometimes they reflect a yearning for something just out of reach, a tug toward ancestors who once danced under starlit glades with moonflowers around their paws. I move with no fixed job to bind me, but the patchwork of days spent trading rare herbs or helping neighbors feels as rich as any worn coin. Today, a whispered tip about an uptick in **ETH** trades from the outskirts of town lingers in my mind, promising a twist to this otherwise simple rhythm. Being **Risa Rainstreet** means holding those threads of past and present close, weaving a life that’s both uncertain and entirely my own."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4696
+    }
+  ]
+}

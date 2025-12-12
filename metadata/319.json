@@ -1,0 +1,52 @@
+{
+  "name": "Kavi Chaiwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/319.png",
+  "edition": 319,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kavi Chaiwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That worn patch on my left ear catches the sunlight just right today. Being **Kavi Chaiwhisker** means the soft moments of quiet reflection often come between errands and odd jobs that don’t pay much but keep me afloat. I don’t really belong to any tribe, and sometimes that feels like a strange kind of freedom ,like I’m neither tethered to old roots nor expected to conform. My whiskers twitch when I think about how the old ways hint at a long-lost rhythm in my veins, but these days, I’m just trying to make sense of hopping through strange alleys and digital whispers. The buzz of **MegaETH** transactions hums quietly around the city, like a background song only a few of us notice, while I balance the feel of dirt underfoot and a bit of ETH tucked away to pay for tomorrow’s carrot coffee. Being soft and undefined by any title can be odd, but it suits me now."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 319
+    }
+  ]
+}

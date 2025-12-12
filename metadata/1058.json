@@ -1,0 +1,52 @@
+{
+  "name": "Amir Goldenfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1058.png",
+  "edition": 1058,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Amir Goldenfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The worn cuffs of my jacket catch the fading light as I sit near the creek, paws twitching with quiet restlessness. It’s funny how a patch of tangled fur near my ear always reminds me of those old tales whispered by my grandparents, even though I belong to no tribe and drift like the breeze in **Flufflopia**. Some days, the weight of not fitting in feels heavier than the thicket’s thorns, but then a small pulse from the **MegaETH** network nudges me ,someone somewhere trusted me with a few fractions of $MEGA just for running errands between woodland friends. It isn’t much, but it’s enough to keep wandering with a soft purpose, to keep these amber eyes open for whatever might come next, even if I’m not a hero of legends, just **Amir Goldenfur** with a slightly scruffy tail and a quiet hope."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1058
+    }
+  ]
+}

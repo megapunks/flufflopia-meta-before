@@ -1,0 +1,52 @@
+{
+  "name": "An Wallhop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3699.png",
+  "edition": 3699,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Street Ballad-Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "An Wallhop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun felt warmer on my fur than usual today, the kind of warmth that makes a soft patch of grass seem like the best office anyone could ask for. I was tugging at the edge of my slightly messy coat, worn from too many days hopping between one small gig and the next, without ever really settling down. Living in **Flufflopia** means you learn to be light on your feet, and with my one-of-a-kind amber eyes catching every flutter of movement around me, I guess I’m pretty good at that. Still, sometimes I catch myself wondering if the rumblings of my ancestors ever imagined rabbits like me, just drifting without a fixed path, or if they had a steadier place to call home. Between chasing short-term dreams and sneaking sideways glances at the mysterious ups and downs of the **MegaETH** network, I feel like I’m always balancing on a thin blade of hope and uncertainty. But as long as my paws keep moving, I guess I’ll keep shaping my own story in this soft, wild world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3699
+    }
+  ]
+}

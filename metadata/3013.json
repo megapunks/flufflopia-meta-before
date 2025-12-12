@@ -1,0 +1,52 @@
+{
+  "name": "Artem Howlingwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3013.png",
+  "edition": 3013,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "The Dude-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "High Arch Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Artem Howlingwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That twitch in my left ear happens when I’m pondering whether to chase another curious scent or simply nestle back into the soft earth beneath this overgrown patch. Fur a little ruffled from a nap that never fully stuck, eyes the dull shade of old paper, I’m just another wanderer in Flufflopia, not big on labels, but carrying the quiet unrest of being **Artem Howlingwind** without a tribe to call my own. The stories and rhythms of my ancestors hum faintly in my bones while the flow of the **MegaETH** network in the background makes the day-to-day easier ,payments and promises zip past me without fuss. It’s odd, being a rabbit who drifts through the tall grass and empty spaces with no fixed role, yet feeling the pull of belonging somewhere more than just the quiet spots I find between the shadows. As the breeze catches the soft edges of my fur and the scent of spring lingers, I wonder if maybe the hunt for home is less about digging holes and more about knowing where your spirit feels most at ease."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3013
+    }
+  ]
+}

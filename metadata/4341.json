@@ -1,0 +1,52 @@
+{
+  "name": "Rina Lakeview",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4341.png",
+  "edition": 4341,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Street Ballad-Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rina Lakeview"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight dapples through the petals of the wildflowers I picked this morning, their colors fading a bit after a day in my simple patch of earth. The soft twitch of my whiskers reminds me how easy it is to get tangled in thought when you're someone like **Rina Lakeview**, forever floating between the legacies not quite inherited and the quiet freedom of no fixed tribe or label. My lightly tousled fur sometimes catches the breeze just right, earning me a cheeky nod from the village kids who call it the \"drift of Flufflopian clouds,\" a compliment I wear like a badge, even if I never quite settled into being local or wanderer.\n\nSome nights, when the **$MEGA** tokens flicker across the screen of an old device passed down from cousins who chase change in the MegaETH network, I wonder how much of this world’s pulse I’ve truly felt. Not all who roam are lost, they say. Sitting here, half-rooted in earth and half adrift in whispered futures, I realize that maybe belonging isn't about the tribe, but about the stories you decide to carry in your heart while hopping boldly into each new dawn."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4341
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Haru Riverbridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4965.png",
+  "edition": 4965,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Tiger's Eye- Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Punk Angle"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Haru Riverbridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the sunlight drapes over my slightly messy fur makes me wonder how many rabbits before me from the **Riverbridge line** ever felt this restless, this eager for something more than the quiet nibbling of clover all day. There’s a hint of a breeze shaking loose memories of distant ancestors, and I catch myself tracing their stories between the cracks of my small world. No fixed job pins me down here, but the dance of life feels just right ,an untamed rhythm that matches the uncertain twinkle in my soft hazel eyes. Crossing the wooden planks of my home, I think of how the **loosely woven tales of the MegaPunks** echo in quiet corners, turning luck into shared moments, much like the ones I chase every sunrise. In Flufflopia’s gentle hum, I feel like there’s always a new path waiting for a soft-footed rabbit who’s not afraid of getting a little muddy."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4965
+    }
+  ]
+}

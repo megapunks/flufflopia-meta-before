@@ -1,0 +1,52 @@
+{
+  "name": "Alexei Caveflop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2895.png",
+  "edition": 2895,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "The Dude-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "High Arch Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Alexei Caveflop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way my slightly messy fur catches the light makes me feel like one of those twilight shadows the old whispers talk about in **Flufflopia** ,they call it \"moon-haze fluff,\" something between secret and soft. Sometimes I catch myself watching the swirling clouds above, thinking if I were born a long time ago, maybe I’d have been a sage rabbit, the kind who knows every nook of the vast burrows under silver trees. But here I am, **Alexei Caveflop**, with no set tribe and no fixed job, drifting through days like a leaf on a gentle stream, curious about everything but carrying a quiet question about where I truly belong. The few coins I earn trading tiny favors sometimes jingle just like tokens on the **MegaETH** network, threading my little adventures into a bigger story, one I’m still trying to unravel."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2895
+    }
+  ]
+}

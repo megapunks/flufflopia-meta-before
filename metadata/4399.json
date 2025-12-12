@@ -1,0 +1,52 @@
+{
+  "name": "Kiko Riverbridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4399.png",
+  "edition": 4399,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Lipstick Rose-Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Manga Girl"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Sad Curve"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kiko Riverbridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft weight of my worn scarf curls up around my neck like an old friend, a little threadbare from countless days wandering through the knotted underbrush of Flufflopia’s endless meadows. Sometimes I catch the way sunlight catches my eyes, that quiet shimmer some say is a signature sparkle of those born under a wandering moon. When I’m alone with the breeze, thoughts drift toward the tales tucked in my bones, stories from times when rabbits carried messages between secret groves, whispered on the wind beneath ancient boughs. I’m **Kiko Riverbridge**, no title but a collector of small wonders and subtle moments, and though I have no tribe to claim me, there’s a freedom in moving like the quiet river, flowing where I will. I trade small favors and the occasional odd job in exchange for a taste of fresh berries or news carried like a soft glow through the distant rhythms of the **MegaETH** network ,it hums in the background of city life, as subtle as the pulse beneath my paws. Sometimes I wonder if I’ll ever be more than just a wandering rabbit in **Flufflopia**, but for now, I’m content tracing the threads of tomorrow in the soil beneath my feet."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4399
+    }
+  ]
+}

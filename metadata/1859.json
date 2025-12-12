@@ -1,0 +1,52 @@
+{
+  "name": "Sacha Morel",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1859.png",
+  "edition": 1859,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sacha Morel"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Eyes the color of spring leaves catch every flicker of light, making it hard to pretend I’m not both curious and a little guarded. When the sun hits just right, the strands of slightly messy fur around my ears glint like worn copper, a reminder from my past in the quiet fields beyond **Flufflopia’s** bustle. Today’s outfit feels loose and easy, much like my scattered ambitions without a fixed job to tie me down. Sometimes I wonder if my restless spirit is just a faint echo of an ancestor’s bold chase after horizons, a rhythm I can’t quite shake even here. Through quiet cafes and digital whispers buzzing on the **MegaETH** network, the world nods and hums its soft transactions, while I keep tiptoeing between whispered dreams and the comfort of simple days. **Sacha Morel** might not have a title, but I own the stories stitched in every worn thread of my sleeves."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1859
+    }
+  ]
+}

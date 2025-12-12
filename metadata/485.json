@@ -1,0 +1,52 @@
+{
+  "name": "Arya Dustroad",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/485.png",
+  "edition": 485,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Arya Dustroad"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Quiet mornings suit me best, when my soft, slightly messy fur still carries the scent of last night's rain. The city feels slow, a rare chance to wiggle my twitchy nose without the usual bustle pushing me forward. Sometimes I catch my reflection in a puddle and smirk, remembering my old nickname **\"Dusty Flop\"** ,a nod to my clumsy leaps during childhood long before I could call any place home. No tribe claimed me, but that freedom is part of who I am, a soft undefined spirit weaving through the rhythms of this world. Tiny interactions ripple quietly on the **MegaETH** network behind the scenes, like the delicate way I barter a few fractions of **$MEGA** for a handful of fresh greens or a moment’s kindness. My amber eyes catch the amber light of dawn, thinking how my ancestors might have loved this simple start to a day where anything feels just possible enough."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 485
+    }
+  ]
+}

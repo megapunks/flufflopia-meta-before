@@ -1,0 +1,52 @@
+{
+  "name": "Rex Dockstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4024.png",
+  "edition": 4024,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Gothic Girl - Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Arch"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rex Dockstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight bounced off my slightly crooked whiskers while I fidgeted with the faded fabric of my jacket, something the old traders in Flufflopia called a \"Whisper Vest\" because it seemed to carry the echoes of every bargain struck. The truth is, I never really settled into one path or one pack ,just like leaves adrift without a forest. Sometimes I wish I had a tribe myself, though, because even the loneliest wanderers need a place to call home. My name is **Rex Dockstep**, and my days unfold somewhere between the soft rustle of possibility and the quiet hum of the **MegaETH** network keeping the city’s tiny deals tethered and true. The pawprints left by my ancestors remind me that even when the trail fades, there’s always a path worth finding, and maybe, just maybe, I’ll find mine too."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4024
+    }
+  ]
+}

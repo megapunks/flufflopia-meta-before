@@ -1,0 +1,52 @@
+{
+  "name": "Axel Hullrunner",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4091.png",
+  "edition": 4091,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Gothic Girl - Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Arch"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Axel Hullrunner"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the sun hits the tips of my slightly messy ears makes me wonder if my ancestors ever paused to admire the sky this golden. I’m not someone tied down to a tribe or city, and that’s something I like, even if it makes me a little restless sometimes. The faded edges of my jacket remind me of nights spent scurrying after small gigs, hopping through alleys near the edge of the **MegaETH** network, trying to earn a few **$MEGA** coins so I don’t have to rely on luck alone. Being **Axel Hullrunner** here without a fixed job is a weird kind of freedom  , sometimes exhilarating and other times a bit lonely  , but it fits my pace. Maybe one day I’ll find a place that feels less like a transit point, but for now, I’m just running, exploring, and seeing where the day takes me."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4091
+    }
+  ]
+}

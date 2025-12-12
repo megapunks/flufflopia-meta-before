@@ -1,0 +1,52 @@
+{
+  "name": "Maelle Duval",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1942.png",
+  "edition": 1942,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Maelle Duval"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft brush of the morning breeze plays with the loose strands of my fur, just barely tamed beneath a worn-out scarf I picked up somewhere between odd jobs and quiet afternoons. Sometimes I wonder if my slightly messy ears give away my restless heart better than words ever could. In this world stitched together by the quiet pulses of the **MegaETH** network, I drift between fleeting gigs, never quite tethered, always seeking the next spark that could light a fire in my chest. I’m **Maelle Duval**, neither bound by tribe nor title, but marked by my own kind of freedom ,a patchwork of small chances and hopeful bruises. My amber eyes catch the sun’s warmth and my mind spins tales spun from an unspoken past and an uncertain tomorrow. The silence between moments feels louder here, but that’s where stories slip in, soft and secret, waiting for someone who stops to listen."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1942
+    }
+  ]
+}

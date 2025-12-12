@@ -1,0 +1,52 @@
+{
+  "name": "Nora Steinhopp",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/123.png",
+  "edition": 123,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nora Steinhopp"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun warmed my fur through the loose knit of my favorite sweater, a little frayed but comfortable enough for a day spent wandering fields. Sometimes I catch my reflection in a puddle and notice the slightly messy fur around my ears, a reminder that I’m more about effort than appearance. Out here in the quiet, far from the bustling city center, I can almost forget the tight buzz of living with no fixed job, just hopping between odd tasks and long-term dreams. Being **Nora Steinhopp** in **Flufflopia** means balancing that restless itch to explore while holding something steadier in my heart, even if it’s just the memory of an old clan of burrowers deep underground ,ancestors who believed in hard earth and quiet roots, not the whimsical freedom I chase now. The whisper of crypto chatter sometimes drifts by, and I keep a few **$MEGA** tokens handy for the occasional trade, though I never let those numbers define me. It’s the small things, like the soft spring breeze tangled in my fur, that remind me life here feels like it’s only just beginning."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 123
+    }
+  ]
+}

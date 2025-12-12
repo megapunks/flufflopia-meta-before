@@ -1,0 +1,52 @@
+{
+  "name": "Hana Oasisstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/768.png",
+  "edition": 768,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Street Ballad-Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Hana Oasisstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Soft paws brushing through the tall grass, I’m thinking about how much my slightly scruffy fur makes me blend into the wild corners of **Flufflopia** better than any fancy outfit could. The sun is warm, but there’s something about the cool shade filtering through that feels like a quiet promise, a small space where I can just be. Sometimes I wonder if my ancestors, who lived hopping through ancient meadows, would recognize the gentle rhythm of my rambling days now. I don’t have a tribe to claim me or a fixed job that ties me down, but there’s a freedom in that too ,an ever-shifting path that lets me follow whimsy and the faint buzz of the **MegaETH network** humming quietly beneath the world’s edges.\n\nIt’s strange to be both so untethered and yet so rooted in this soft life. When my eyes catch the glint of something new, a little sparkle like the rare $MEGA coin that crosses paths, it stirs a hopeful twitch inside me. I’m **Hana Oasisstep**, drifting but deliberate, carrying a quiet kind of strength beneath the easy smile and the way the sunset seems to settle in my fur at day's end. The world doesn’t ask for much more than to live and listen, and that’s enough for me today."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 768
+    }
+  ]
+}

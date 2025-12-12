@@ -1,0 +1,52 @@
+{
+  "name": "Alex Bunreich",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4168.png",
+  "edition": 4168,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Alex Bunreich"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Listening to the soft rustle of leaves outside, I tug the sleeves of my worn jacket a little tighter around my thin arms. The pale gray of my fur never quite hides how tired I feel sometimes, but it’s part of who I am ,**Alex Bunreich**, figuring out this messy world one slow step at a time. I don’t have a fixed job or a tribe to lean on, just a handful of loose ends and a stubborn streak that keeps me poking around the shadows. Sometimes I wonder if my ancestors would recognize the city we’ve built, where fortunes flow in and out like the gentle hum of the **MegaETH** network below. They’d probably laugh at how the **MegaPunks** shook things up, setting the rules that let anyone stand a chance. Me? I’m just chasing scraps of meaning, hoping that my quiet days add up to something bigger than the restless heart pounding beneath my soft, slightly messy fur."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4168
+    }
+  ]
+}

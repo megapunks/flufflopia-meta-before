@@ -1,0 +1,52 @@
+{
+  "name": "Kaisa Frosttail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1868.png",
+  "edition": 1868,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kaisa Frosttail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft chill of the morning clings to my fur, reminding me that even in **Flufflopia**, the cold has its own rhythm. With a blink of my pale eyes, I pull my faded wool scarf a little tighter, wondering if today's small hustle will finally bring me closer to a proper nook of warmth. Not tied to any particular tribe or trade, I drift between odd jobs like a leaf caught on a gentle breeze, sometimes wishing for a place to root myself. Late nights often bring whispers of my ancestors’ bold trails across snowy plains, but the city’s glow pushes those old tales under layers of bustling streets and quiet café corners, where **Kaisa Frosttail** prefers to hide behind a worn coat and a half-smile. Payments arrive in quiet bits of **ETH**, shuffled through the unseen veins of the **MegaETH** network, a background hum as natural now as the soft rustle of my own paws. Occasionally, I catch stories about **MegaPunks**, and how their fearless gambles changed everything; it makes me wonder if boldness is just a matter of finding the right direction in this ever-shifting world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1868
+    }
+  ]
+}

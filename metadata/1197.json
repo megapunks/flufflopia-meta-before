@@ -1,0 +1,52 @@
+{
+  "name": "Brook Parkbench",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1197.png",
+  "edition": 1197,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "TheGuy-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Slate Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Brook Parkbench"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes when the wind stirs the clover just right, I catch myself thinking about how different life might have been weaving through the forests of old Flufflopia. My slightly tousled fur often gets me teased for looking like a \"windswept whisp,\" a nickname around here that somehow makes me feel both awkward and oddly proud. Carrying no fixed role, I drift through days as **Brook Parkbench**, a soft sort of wanderer with more questions than answers. The curious glint in my eyes might hint at restless roots, a whisper of ancestral paws that once thrived under vast green canopies. There’s a strange comfort in knowing I don’t truly belong to just one place, though sometimes that makes the city feel a little too loud or suffocating. I’ve even toyed with dabbling in the **MegaETH** network, just to see if the buzz in the background could sync with my own jittery rhythms. It’s funny how a rabbit without a tribe finds a little tribe in the wild pulse of a city, where every crack in the pavement holds a secret and every turn might be a new story."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1197
+    }
+  ]
+}

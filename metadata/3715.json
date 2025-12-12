@@ -1,0 +1,52 @@
+{
+  "name": "Jie Cloudtail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3715.png",
+  "edition": 3715,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "No Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jie Cloudtail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight sneaks through the leaves in these parts of **Flufflopia**, painting patches of gold on the worn leather of my jacket. I always think my slightly crooked ear and the faint scar just above my left paw give me the look of an old traveler, though I’ve never belonged to any tribe or settled down in one place for long. They call that style the “wanderer’s whisper” around here, as if the breeze itself tucks secret tales beneath my fur. Most days, I drift between small jobs and quiet moments, my bright, curious eyes keeping an eye out for the next surprise this patchwork world tosses my way. Sometimes, when the light hits just right, I catch myself wondering if my ancestors, who once danced beneath broader skies, ever dreamed of something like the buzzing hum of the **MegaETH** network that now threads through our towns like an unseen river of stories and coins. It’s strange for someone without a fixed job to feel so connected to the pulse of progress, but here I am, weaving in and out of this electric tapestry, soft paws and all."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3715
+    }
+  ]
+}

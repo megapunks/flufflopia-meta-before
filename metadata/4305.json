@@ -1,0 +1,52 @@
+{
+  "name": "Robin Creekfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4305.png",
+  "edition": 4305,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Creekfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The slight messiness of my fur in the morning breeze always reminds me I’m more a wanderer than anyone settled down. Sometimes I spend hours just watching the delicate dance of leaves, feeling the pull of an undefined place inside me, that quiet stretch between where I’ve come from and wherever I’m going next. If you asked around, you’d know **Robin Creekfur** isn’t tied to any tribe yet, but maybe that’s the point ,I like being a soft mystery in the sprawl of Flufflopia, where every corner hums with hushed trades and tiny whispers carried through the **MegaETH** network. It’s funny how the world hums so loud beneath my paws, yet I’m just chasing simple moments, like that one glimpse of the sun through tangled branches or the faintest scent of fresh clover after rain. I guess there’s something about being unanchored that keeps me watching, waiting for a place or a name to stick but never quite does."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4305
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Kim Hoppel",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/26.png",
+  "edition": 26,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "No Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kim Hoppel"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds drifted lazily above while I nibbled on the last patch of clover that peeked through the soft moss. Being **Kim Hoppel**, sometimes called **Fluffstick** by those who noticed my thin, twitchy tail, I’d always felt a twinge between craving quiet moments and the spark to wander farther than the familiar ,though no tribe ever claimed me, the wild past of my ancestors whispered in every rustling leaf. My faded jacket, a little too big to hide the scrapes on pink-furred paws, was a practical kind of armor for an undefined life. Funny how even the smallest favors get recorded now, like when a friend sent me a fraction of **$MEGA** for a quick favor; those little digital handshakes on the **MegaETH** network always make me smile, reminding me that connection isn’t tied to roots but moments lived and shared."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 26
+    }
+  ]
+}

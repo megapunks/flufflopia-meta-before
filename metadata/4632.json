@@ -1,0 +1,52 @@
+{
+  "name": "Nao Moonlantern",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4632.png",
+  "edition": 4632,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nao Moonlantern"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft crunch of leaves beneath worn paws never fails to bring a certain calm no matter how tangled my thoughts get. Today, the sun filtering through the canopy painted golden patches on my faded jacket, a piece I’ve had since no fixed job made me treasure every worn stitch. Sometimes I wonder where the quick feet of my ancestors trekked, those old paths that now feel like distant echoes compared to my quiet wandering. Being **Nao Moonlantern**, a rabbit who moves through Flufflopia without a tribe or a map, means every day folds into a story I shape with whatever moments I find. Just yesterday, I used a little bit of **ETH** to tip a street artist whose colors brightened the rainy alleys ,that small gesture recorded quietly on MegaETH feels like a secret handshake with the city itself. There’s a kind of freedom in being untethered but sometimes that breeze carries a whisper of longing for roots I never quite grasped. Still, this patchy fur and the soft glance of my eyes make the stories I collect all mine, stitched through with gentle hope and a touch of wonder."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4632
+    }
+  ]
+}

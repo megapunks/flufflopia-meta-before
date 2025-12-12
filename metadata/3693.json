@@ -1,0 +1,52 @@
+{
+  "name": "De Pagodaburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3693.png",
+  "edition": 3693,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "De Pagodaburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch myself tracing the worn edges of my favorite scarf while watching the world bustle around me. It's nothing flashy, just a soft knit in faded greens, but it reminds me of simpler times, even if my fluffy fur has a little gray at the tips now. Living without a strict role in **Flufflopia** means my days twist and turn like a wild vine ,I drift from patch to patch, sniffing out odd jobs or just enjoying the quiet spots untouched by the city's clamor. People often ask about where I come from or what tribe I belong to, but honestly, **De Pagodaburrow** has no labels or loyalties that tie me down. There’s a gentle joy in that unknown, a little freedom bit that keeps my amber eyes shining with curious light.\n\nEven as the hum of **MegaETH** transactions ripples through the cafes and market squares, I prefer to spend my time away from digital chaos, savoring a moment with soft earth beneath my paws. Some say my wandering spirit is a nod to ancestral paths, that restless pull to explore without a fixed home, but I think it’s just who I am ,content being a softly undefined part of this lively world, hopping from one story to the next, with no need to settle before the tale is told."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3693
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Arya Templeburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/593.png",
+  "edition": 593,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Street Ballad-Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Arya Templeburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch myself tracing the faint, endless loops of the old tunnels beneath Flufflopia, thinking about what it means to be **Arya Templeburrow** without a tribe ,just a lone rabbit with slightly messy fur and wide, curious eyes. The city moves fast around me, and even though I don’t have a steady job, there’s something about the way the **MegaETH** network hums quietly in the background that feels like a heartbeat I’m learning to keep pace with. There’s no blueprint to follow, only the gentle pull of belonging somewhere beyond the empty hollows of my past, where my ancestors once might have burrowed deeply. Each day, as I pop into cafés and chat with neighbors trading small bits of $MEGA or swapping stories, I’m stitching together a patchwork kind of family that’s just as real to me as any bloodline."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 593
+    }
+  ]
+}

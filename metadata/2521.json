@@ -1,0 +1,52 @@
+{
+  "name": "Ren Stargaze",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2521.png",
+  "edition": 2521,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ren Stargaze"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds slid lazily across the sky as I tucked a loose strand of fur behind my ear, feeling the old, soft weight of my woven sash ,the kind the **Flufflopian nomads** say echoes the rhythm of the wild roots beneath our feet. Wandering without a fixed home has its charms, but I can’t shake the quiet pull of belonging somewhere solid, like the shimmer of **Ren Stargaze’s** own eyes when the sun hits just right. I’ve heard from elders that our ancestors once tracked the stars for long winters, and sometimes when the cool wind catches my whiskers, I wonder if I’m tracing those same constellations in my restless heart. Deals and favors buzzed around me quietly today, processed through the veins of the **MegaETH** network, a silent thread tying distant paws and hopes alike. Yet, in this ever-shifting dance of connections, I wonder if a wanderer like me will ever find a place to stop and simply rest."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2521
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Neon Starboard",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4561.png",
+  "edition": 4561,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Neon Starboard"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes, my thoughts feel as scattered as the patches on my soft, slightly messy fur ,the kind that old Flufflopians call \"dawn whispers,\" like the first flicker of sunlight sneaking through the trees. Quiet moments like these bring out the restlessness I carry, a feeling that maybe I don’t quite belong to any tribe or fixed path, even if chasing them has been a long-term family tale rooted in ancient burrows beneath Flufflopia’s rolling hills. It’s funny how the world spins differently when you wear a faded scarf with a splash of gentle green and glimmers of subtle orange ,colors that once told stories of belonging, now more like chapters waiting to be written on their own. Playing through the gentle buzz of the **MegaETH** network, I imagine a small trade, maybe a few fractions of $MEGA, just enough to keep the rhythm going, like a heartbeat syncopated between the past and the blur of what’s next. Being **Neon Starboard** means embracing the unknown, a soft undefined place where every twitch of the nose might lead to someplace new, or maybe just back to the same quiet forest clearing, comforting and familiar in a wildly unpredictable world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4561
+    }
+  ]
+}

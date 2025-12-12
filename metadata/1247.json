@@ -1,0 +1,52 @@
+{
+  "name": "Robin Lakeview",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1247.png",
+  "edition": 1247,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Lakeview"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Late afternoons in **Flufflopia** always feel a little softer, like time slows enough for me to really notice the light dusting of grey fur around my ears and how my pale eyes catch the fading sun. There’s no fixed job humming in my bones, which suits me fine because I’ve never been one to stick close to the usual paths. Running my paws through tall grass reminds me sometimes of the distant stories my ancestors whispered about ancient forests, though I’m better at tending to little moments than long-term plans. Today, I found myself chatting with a trader from **Flufflopia’s** eastern edge, who mentioned flipping a few **$MEGA** tokens recently. The world zips past fast, especially with the **MegaETH** network buzzing quietly under it all, but I like keeping my feet close to the earth, soft and light like my thoughts when they wander."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1247
+    }
+  ]
+}

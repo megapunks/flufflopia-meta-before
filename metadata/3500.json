@@ -1,0 +1,52 @@
+{
+  "name": "Yi Jadeleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3500.png",
+  "edition": 3500,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Tiger's Eye- Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Punk Angle"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Yi Jadeleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft weight of dew on my whiskers never fails to remind me how fragile mornings in **Flufflopia** can be. I tug at the slightly messy fur above my ear, a habit that never quite settles, much like the loose thoughts drifting through my head. Days slip through my paws without a fixed rhythm, bouncing between small jobs and quiet moments where I watch the sun paint the sky in shades that feel almost too bright. Sometimes, when the hum of the **MegaETH** network pulses faintly in the distance, I wonder if that digital buzz somehow ties me to a past I only catch glimpses of ,ancestors who thrived in wild meadows, no screens or tokens in sight. Yet here I am, **Yi Jadeleaf**, neither bound by tribe nor anchored by a steady role, weaving through this web of light and shadow, hoping to find a path that feels like home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3500
+    }
+  ]
+}

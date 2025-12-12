@@ -1,0 +1,52 @@
+{
+  "name": "Flux Stardust",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/355.png",
+  "edition": 355,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Flux Stardust"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I find myself staring down the winding trails of Flufflopia, wondering if this restless heart belongs anywhere at all. The soft ruffle of my slightly messy fur, which earned me the nickname **\"Twisttail,\"** is usually my comfort, but today it feels like a whisper of past wanderers who never stayed long enough to leave a mark. No tribe holds me close; I drift without fixed purpose, gathering bits of stories and moments like shiny fragments from the bustling market where $MEGA trades flicker quietly on screens. My thoughts bounce around, much like the fleeting shadows of MegaPunks legends, daring to shape their own kind of wild and free in a city that rewards the brave with no roots but plenty of dreams. Being **Flux Stardust** means embracing the soft chaos inside, and maybe one day, stitching it all into something steady enough to call home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 355
+    }
+  ]
+}

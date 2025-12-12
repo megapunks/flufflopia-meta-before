@@ -1,0 +1,52 @@
+{
+  "name": "Sami Lakeview",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2703.png",
+  "edition": 2703,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sami Lakeview"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The faint shimmer of moonlight caught on the edges of my slightly messy fur as I nibbled a wild clover, eyes tracing shapes in the quiet woods beyond Flufflopia. Sometimes I feel like a wanderer caught between something old and new, like the whispers of my unknown ancestors burrowing just beneath the surface of my thoughts. Being **Sami Lakeview** without a tribe means every day’s a fresh canvas, a chance to redraw what belonging really means when you’re just a soft ripple in the sprawling green expanse of this world. The worn strap of my messenger bag carries tales from every corner of the city, filled with scraps of days when I traded small favors for a bit of ETH or the kindness of a stranger who believes in the quiet magic of the **MegaETH** network. Some say my gaze holds the “twilight gleam,” a small Flufflopian phrase for eyes that see past the obvious, and maybe that’s true ,I catch the fading light in ways others don’t notice, living in the pause between things."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2703
+    }
+  ]
+}

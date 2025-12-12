@@ -1,0 +1,52 @@
+{
+  "name": "Sable ZeroG-flop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/487.png",
+  "edition": 487,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sable ZeroG-flop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Shuffling through the rough edges of my worn jacket, I catch my reflection in a cracked puddle: ears slightly askew, a faint sleepy gleam in my eyes, nothing too polished but real enough for a morning in **Flufflopia**. The day's light feels soft yet impatient, and although I drift without a set job, little bits of **$MEGA** trickle in from odd favors and small tasks. The quiet hum of the **MegaETH** network pulses somewhere behind the scenes, like an invisible thread holding these fragments together. Sometimes I wonder if my ancestors would recognize this rabbit with no tribe, no title, just a patchy past and a way of making sense of the restless now. Still, this shuffle is mine, and each blurred hop feels like carving out a space that’s just soft enough to call home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 487
+    }
+  ]
+}

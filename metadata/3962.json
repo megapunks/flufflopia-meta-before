@@ -1,0 +1,52 @@
+{
+  "name": "Dirk Bergpfote",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3962.png",
+  "edition": 3962,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Voidrunner-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Dirk Bergpfote"
+    },
+    {
+      "trait_type": "Story",
+      "value": "When the sun filters through the tangled branches of Flufflopia’s quiet groves, it catches just right on the slightly messy fur of **Dirk Bergpfote**, making him look like one of those old legends they whisper about in the market stalls ,a soft shadow that slips through the day unnoticed but sharp-eyed all the same. The familiar weight of his worn satchel, a jumbled collection of odd jobs and small favors earned for a bit of **ETH**, reminds him how unsettled his path remains. Not belonging to any tribe or fixed role, he drifts easily between scenes, a gentle presence amid the hum of the city’s pulse, where the steady clicks of **MegaETH** transactions form the invisible heartbeat beneath every whispered deal. Sometimes, he wonders if his restless spirit is just the echo of ancestors who once roamed with purpose, but now he finds comfort in the unpredictable flow ,the dance of a rabbit who’s freer than history ever meant to allow."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3962
+    }
+  ]
+}

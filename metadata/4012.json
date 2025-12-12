@@ -1,0 +1,52 @@
+{
+  "name": "Rho Comettail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4012.png",
+  "edition": 4012,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rho Comettail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes it feels like my slightly messy fur is the only thing that keeps me grounded in all this change swirling around **Flufflopia**. Watching the sunset paint my whiskers gold, I wonder if my ancestors ever imagined a world with glowing screens where a rabbit like me, known as **Rho Comettail**, drifts between odd jobs without a tribe to call home. The pulse of the city hums through my veins, especially as I dive into the latest projects linked to the **MegaETH** network, though I’m never quite sure if I’m chasing luck or crafting my own fate. My eyes, a mix of curiosity and quiet caution, scan every alley and market stall, always searching for the little spark that could lead to something genuine ,something worth more than just fleeting coins or the legendary tales of the bold **MegaPunks** who shaped this world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4012
+    }
+  ]
+}

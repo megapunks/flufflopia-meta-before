@@ -1,0 +1,52 @@
+{
+  "name": "Quill ZeroG-flop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4100.png",
+  "edition": 4100,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Quill ZeroG-flop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way my soft fur catches the sunlight reminds me of mornings roaming the wild edges of **Flufflopia**, where the old rabbit tales whisper through the wind. Sometimes, I catch myself daydreaming about those ancestral fields while my big eyes scan the bustling crowds in the neon glow of **Flufflopia**’s city core. I don’t really have a fixed job, but that suits me fine ,drifting between street art and trading a few shiny tokens I picked up from the **MegaETH** network keeps life interesting. The other day, I traded a rare $MEGA for a vintage cap that’s now part of my everyday look, even if I feel a little out of place whenever I think about what my ancestors would say about this flashy new world.\n\nBeing **Quill ZeroG-flop** means embracing the messy, unpredictable drift of urban life without losing the soft thread that ties me to the past. Sure, I’m a bit of an enigma ,no tribe, no clear role ,but that’s just part of who I am. There’s freedom in not fitting a mold yet always searching for a corner of the city where my story feels as real as the fur on my paws. Tonight, I’ll probably sit under the buzzing neon and sketch a MegaPunk-inspired mural somewhere off the beaten path, because even if I’m not from a tribe, I’m building a tribe of moments here, in the heart of **Flufflopia**."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4100
+    }
+  ]
+}

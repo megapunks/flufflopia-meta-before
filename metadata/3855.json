@@ -1,0 +1,52 @@
+{
+  "name": "Mei Silktrail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3855.png",
+  "edition": 3855,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mei Silktrail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the quiet hum of the forest reminds me how different life feels compared to the old tales whispered in my family. My fur, lightly dusted with clover-green hints from roaming too long near the moss, blends right in with the underbrush, much like I try to blend in with the world around me. But being **Mei Silktrail**, a wanderer without a fixed place or tribe in **Flufflopia**, means the wild freedom I crave often clashes with the subtle pull of roots I barely remember. I carry a worn satchel with me, one that used to hold little treasures passed down through generations, though now it’s mostly filled with odd trinkets and the occasional sketch of the places I stumble upon.\n\nPeople often ask why I don’t settle down or join a community, but the truth is I find solace in the unpredictability. The gentle flick of my sharp ears picks up faint signals from the bustling glimmers of the **MegaETH** network nearby, though I’m more interested in the stories each whisper tells than the shiny $MEGA tokens floating through digital streams. Even with soft eyes that catch every flicker of light and shadow, I’m still trying to figure out where this long-term path might lead me, despite the carefree footsteps I leave behind."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3855
+    }
+  ]
+}

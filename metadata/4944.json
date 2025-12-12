@@ -1,0 +1,52 @@
+{
+  "name": "Kenta Crossinghop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4944.png",
+  "edition": 4944,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kenta Crossinghop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The slight rumple in my soft gray fur always reminds me I’m not quite the neatest hare around, but it suits the easy pace of my life here in **Flufflopia**. There’s something about the way the sunlight filters through the treetops that makes me feel like I’m wrapped in a warm secret, even when I’ve just wandered out without a plan. Sometimes I catch myself thinking about those long-ago ancestors who raced under moonlit skies, their whiskers twitching with purpose. I don’t have a fixed job, just the occasional odd job hopping between the quiet glades, which lets me savor small moments like a sneak peek at the latest **MegaPunks** trading in the market or the buzz around the **MegaETH** network among the younger crowd. My golden eyes rarely rest; they scout for stories hidden in the rustling leaves, in the laughter of friends, or the soft crunch of a carrot earned after a thoughtful day. Living without a strict label feels freeing, yet sometimes it makes me wonder where I truly stand in the bustling hum of this fuzzy world."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4944
+    }
+  ]
+}

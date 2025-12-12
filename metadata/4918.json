@@ -1,0 +1,52 @@
+{
+  "name": "Nami Moonlantern",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4918.png",
+  "edition": 4918,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dream Lady"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nami Moonlantern"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of leaves underfoot matches the restless beat in my chest as I wander through the quiet fields outside **Flufflopia**. Sometimes I catch my reflection in a calm pond and wonder if my slightly messy fur and the faint silver tinge along the edges tell more about who I am than the stories I choose to share. It’s strange carrying the weight of past generations without a clear tribe or home, just the gentle pulse of the world around me for guidance. **Nami Moonlantern** doesn’t chase a fixed path or a typical job, but there’s comfort in that freedom, even if it means questioning where I truly belong beneath this sky. On rare nights, I think of the old timers who talk about the playful pioneers of **MegaPunks** and how their bold risks lit up the **MegaETH** network; those stories remind me it’s okay to find light my own way, one quiet step at a time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4918
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Sami Cloudridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/673.png",
+  "edition": 673,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Rich Kid-PlayBoy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Long Curve"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sami Cloudridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rumble of the **MegaETH** network humming through the background never fails to settle my twitchy nerves, even if my worn leather satchel feels a little too heavy for a rabbit with no fixed job. Sometimes I catch my reflection in a puddle and laugh ,these long ears and my slightly crooked whiskers hardly scream \"adventure,\" yet here I am, Sami Cloudridge, chasing small sparkles of opportunity in every corner of the city. The old tales from my ancestors, who once roamed open fields free of walls and wires, whisper through the city breeze, reminding me that while I’m not part of any **tribe**, my heart still hops with something wild and untamed. The faint glow from a distant **MegaPunks** mural stirs a kind of hope; maybe this soft, unruly life is exactly what was meant for me today."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 673
+    }
+  ]
+}

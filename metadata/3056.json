@@ -1,0 +1,52 @@
+{
+  "name": "Alina Steepehopper",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3056.png",
+  "edition": 3056,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Starborn-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Alina Steepehopper"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Crunching on a sprig of clover, I watch the sunset tinge the distant fields golden while my paws twiddle nervously with the faded strap of my tote bag. Being **Alina Steepehopper** is never about sticking to a steady path, especially without a home or tribe to lean on ,it’s more a daily gamble, feeling the soft earth beneath and navigating life one hop at a time. My fur’s a little tousled from the wind, nothing fancy like those city folk with their neat clothes and shiny gadgets, but it fits just right. Sometimes I wonder what my ancestors would think, those steady hoppers who traded guards for gardens, seeing me send a few fractions of **ETH** through the **MegaETH** network to support a small project that keeps this little corner of Flufflopia alive and hopping. It’s not much, but it’s mine, and somehow that makes all the uncertain moments feel like they might bruise a little less."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3056
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Nova Orbitwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4141.png",
+  "edition": 4141,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Gothic Girl - Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Arch"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nova Orbitwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the soft rustle of my slightly messy fur reminds me of the whispered winds through the ancient meadows my ancestors once roamed, though I rarely think of lineage in this bustling part of **Flufflopia**. Wearing my signature teal scarf, known among locals as a \"whisper-thread,\" feels like carrying a secret charm that connects me to the present while honoring a past I'm still getting to know. Wandering through the luminescent glow of the night's digital flutter, I often muse about my spot on the **MegaETH** network where a few rare **MegaPunks** flicker in the marketplace; it's strange how something so intangible can make me feel oddly grounded. As **Nova Orbitwhisker**, fitting into a world without a fixed job means embracing uncertainty with a soft grin, accepting that sometimes the wisest path is one paved by curiosity rather than certainty."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4141
+    }
+  ]
+}

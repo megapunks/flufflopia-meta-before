@@ -1,0 +1,52 @@
+{
+  "name": "Alina Whitehill",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2884.png",
+  "edition": 2884,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Alina Whitehill"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Warm sunlight filters softly through the leaves, catching the slight twitch of my nose as I crunch on clover near the edge of a quiet clearing. Sometimes I wonder if being a wanderer in **Flufflopia** means I’m chasing a past I don’t fully understand or just enjoying the unpredictability of the now. My fur is a bit messy from the morning's adventure but those warm amber eyes keep watchful, curious about who might be passing by. I don’t have a tribe or a fixed job, which is both freeing and a little lonely, yet it gives me the space to dream. I heard about the legends of **MegaPunks** once, how they tossed chance like dice through the **MegaETH** network, shaping stories and fortunes; it makes me smile thinking that even in a world as wild and soft as this one, some things have a long-term spark that never quite fades. **Alina Whitehill** is my name, and if the wind carries a bit of adventure today, I’m ready to follow it wherever it might lead."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2884
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Rei Shrineleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4525.png",
+  "edition": 4525,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rei Shrineleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Cold morning light filters through the leaves, brushing against the soft tips of my ears and the faint freckles on my paws. Every day, it feels a little strange being **Rei Shrineleaf**, a rabbit with no fixed job and no tribe to tie me down, especially when the world around buzzes quietly with promises clipped on the wings of the **MegaETH** network. I wander through patches of sunlit grass, wondering if ancestors who once bound themselves to the land would understand this loose tether we now have to digital whispers and $MEGA coins. My fur’s a bit unkempt from last night's wanderings, but I kind of like it that way ,it reminds me that freedom smells like morning dew and the faint hum of possibility rather than the weight of expectation. Sometimes the tug of belonging pulls at me, but then I remember: there’s something quietly fierce about being untethered in a world so full of connections."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4525
+    }
+  ]
+}

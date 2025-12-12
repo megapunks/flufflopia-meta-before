@@ -1,0 +1,52 @@
+{
+  "name": "Sami Lakeview",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2211.png",
+  "edition": 2211,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sami Lakeview"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fingers twitching in the dappled sunlight, I fiddle with the faded leaf pendant swinging near my chest ,the kind old Flufflopians call a “whispering sprout,” said to carry echoes of the wild woods my ancestors once roamed. Every time the world feels too vast or too fast, that little charm pulls me back, reminding me who I am beneath the city’s flashing signs. The soft fluff of my fur never quite lies right, giving me that “morning after the rain” look my friends say is my signature. Wandering through quiet corners and soft moss patches in the heart of Flufflopia, I sometimes wonder if I’m chasing luck or just following a trail left behind by the legendary **MegaPunks** who shaped this strange, spinning world. Not tied down by title or trampling crowds, **Sami Lakeview** just rolls with it, balancing the echoing past and the ever-racing present with a half-smile and a steady hop forward."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2211
+    }
+  ]
+}

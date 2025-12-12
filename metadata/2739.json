@@ -1,0 +1,52 @@
+{
+  "name": "Sami Hilltop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2739.png",
+  "edition": 2739,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sami Hilltop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the sun hits the soft fur on my ears makes me think of old tales my ancestors once whispered about moonlit meadows and endless hops under starlit skies. People around here call me **Sami Hilltop**, but close friends know me as **FluffSprint**, a nod to the slightly ragged fur patch above my left eye that always manages to look like I just won a wild race. I drift through the day without a fixed job, chasing small moments of joy in this world where even a few fractions of **$MEGA** can brighten someone’s morning. The quiet hum of the **MegaETH** network threads through everyday chatter, a gentle reminder of how connections weave us all together  , even for a soft-footed wanderer like me. There’s a strange comfort in knowing I’m part of something bigger, even if I don’t wear a tribe’s colors or carry their stories, the spark of belonging flickers faintly in my heart."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2739
+    }
+  ]
+}

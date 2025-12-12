@@ -1,0 +1,52 @@
+{
+  "name": "Aki Hilltemple",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4905.png",
+  "edition": 4905,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Aki Hilltemple"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight settled warm and soft through the wagon’s cracked window, dust motes dancing like tiny sparks around the edges of the worn wooden frame. The flicker from my slightly messy fur, which is usually as much a part of me as my cautious heart, caught the light in a way that reminded me I’m part of something bigger ,though I don’t really belong to any tribe or tribe’s stories. The city never quite felt like home, but wandering between rooftops and shadowy alleys has a strange kind of comfort. I’m **Aki Hilltemple**, untethered from the usual paths, sticking mostly to odd, small jobs that leave my paws free to explore and my mind tangled with quiet worries about where the future might lead, especially in this wild time when everyone talks about the **MegaETH** network and its shiny new $MEGA tokens that promise escape or promise trouble. Some days that’s enough magic for me, even if my ancestors would’ve chased stars in other ways. The soft weight of a cracked leather satchel and tired eyes remind me I’m alive, searching for my place somewhere between forgotten pasts and whatever long-term dreams I might dare to chase."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4905
+    }
+  ]
+}

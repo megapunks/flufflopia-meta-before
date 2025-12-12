@@ -1,0 +1,52 @@
+{
+  "name": "Coralie Marceau",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2113.png",
+  "edition": 2113,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Coralie Marceau"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds scattered like fluffed cotton over the fields where I chase afternoon light, the soft edges of my fur catching bits of sun. There’s a calm in knowing no one expects much from **Coralie Marceau**, the wandering soul without a fixed job in this endless meadow. My eyes, a shade of twilight blue, wander past digital whispers of **MegaETH** networks humming faintly in the distance ,something far from my ancestors’ world but strangely woven into ours now. Sometimes I wonder if the restless hop inside me wants to build a home or simply explore this curious place called life without roots to hold me back. The gentle breeze carries stories of who I might have been and who I’m still becoming, but for now, I’m just a soft blur moving between past and future, perfectly undefined."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2113
+    }
+  ]
+}

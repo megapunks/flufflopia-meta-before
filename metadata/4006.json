@@ -1,0 +1,52 @@
+{
+  "name": "Orbit Stardust",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4006.png",
+  "edition": 4006,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Orbit Stardust"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Eyes flickering like a midnight sky, I dart between the low branches where the peppermint leaves grow wild. The dusty fluff around my ears never stays neat, but I like it that way ,it reminds me I’m not trying too hard to be anyone but **Orbit Stardust**. Some days the shimmer of my soft gray fur catches the sunlight just enough to make me think of the distant stories Mom told from our old family burrow in the woods beyond Flufflopia. I’ve drifted far from those roots, crafting a life with no fixed job, just small shifting moments ,grabbing a tip of carrot here, a stray shiny coin on the **MegaETH** network there, hoping to turn it into something steady someday, or just enough for the evening breeze to carry me off without worry. The whisper of futures feels light in my paws but deep in my chest, where the pull of belonging and the urge to roam meet and tangle like wild vines. Even if the city never quite feels like home, this restless heart fits in plenty well with the clatter and hum."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4006
+    }
+  ]
+}

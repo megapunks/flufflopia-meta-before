@@ -1,0 +1,52 @@
+{
+  "name": "Arya Festivalear",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/414.png",
+  "edition": 414,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Rich Kid-PlayBoy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Long Curve"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Arya Festivalear"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun was dipping low, casting a soft glow over the wildflowers where I sat, tangled paws barely noticing the gentle hum of evening in **Flufflopia**. My fur, a little tousled from a day spent chasing sunbeams rather than concrete deadlines, felt lighter somehow, as if the restless urge that runs in my veins might freeze just for a moment. Sometimes I think about those old stories from my ancestors, how they moved with purpose across wide fields, while I wander through changing shadows, no fixed tribe to ground me though plenty of curiosity to keep me company. The flicker in my eye isn’t just from the fading light ,the spark of wild dreams mixed with the playful chaos that led a few brave **MegaPunks** to turn fortune on its head, whispering about luck and long-term leaps that still ripple through our days. I don’t carry a title or a role, just a heartbeat syncing with the quiet pulse of places like this, and that’s enough for now."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 414
+    }
+  ]
+}

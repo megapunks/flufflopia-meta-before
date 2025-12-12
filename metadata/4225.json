@@ -1,0 +1,52 @@
+{
+  "name": "Echo Nebulapaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4225.png",
+  "edition": 4225,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Echo Nebulapaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Every morning, the faint shimmer in my eyes feels like a secret signal only I can see, a leftover spark from the wild skies my ancestors once chased long ago. Wandering the soft mossy knolls outside the bustle of Flufflopia, the weight of no fixed role presses lightly but curiously against my fluffy shoulders. Sometimes I catch myself tracing invisible patterns in the dirt, patterns that might be forgotten lore or just the imprint of a restless mind. The worn leather satchel slung carelessly over one arm is my only anchor, a quiet nod to the pigeonholes I never quite fit ,whether exploring old tales or trading small comforts for a handful of $MEGA from a kind stranger. Echo Nebulapaw isn’t just a name, it’s a whisper of endless paths I’m free to roam, with that signature stray tuft of fur that the town calls a “star’s breath.” Maybe one day I’ll find where all those trails lead, but for now, each hop into the unknown writes a little story nobody else knows."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4225
+    }
+  ]
+}

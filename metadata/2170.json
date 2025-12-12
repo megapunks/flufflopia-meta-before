@@ -1,0 +1,52 @@
+{
+  "name": "René Marceau",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2170.png",
+  "edition": 2170,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "TheGuy-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Slate Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "René Marceau"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the sunlight hits the tips of my slightly messy fur always reminds me how small moments can outshine everything else, even in a day that feels stuck in one place. Working odd hours or chasing whatever gig comes by, being **René Marceau** means trading predictability for this kind of freedom that sometimes feels like both a gift and a curse. My eyes, a quiet shade of amber, catch reflections of the old world tucked beneath my paws and the new one spinning fast on the **MegaETH** network. I can almost hear distant echoes from my ancestors nudging me toward something steady, but right now, I’m focused on learning how to live in this whirlwind, hoping my hands will carve out a place that feels like home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2170
+    }
+  ]
+}

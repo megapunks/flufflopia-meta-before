@@ -1,0 +1,52 @@
+{
+  "name": "Kenji Riverbridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4610.png",
+  "edition": 4610,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kenji Riverbridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of the breeze through my slightly messy fur makes me feel like I’m carrying traces of a wild past, even if I stick mostly to the quiet corners of **Flufflopia** these days. When I catch my reflection, those warm brown eyes look a bit too thoughtful for a rabbit with no fixed job, but that’s just me ,**Kenji Riverbridge**, always a little tangled between what was and what could be. Sneakers scuffed on the edges from working small gigs around town keep my feet restless, like the hidden pulse of the **MegaETH** network that hums quietly beneath everything here. It’s funny how something so digital manages to feel almost like a second heartbeat, sending tiny bits of **$MEGA** through the city like whispered promises of new chances, even for someone like me, who’s still figuring out where to land."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4610
+    }
+  ]
+}

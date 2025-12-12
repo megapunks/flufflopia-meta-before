@@ -1,0 +1,52 @@
+{
+  "name": "Mico Tidehopper",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2691.png",
+  "edition": 2691,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Cappuccino-Playboy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Blocky Short"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mico Tidehopper"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fur a little tousled from the restless night, I squint against the soft morning light slipping through the leaves of the meadow. Sometimes, I wonder if the patch of grass I call home in **Flufflopia** remembers the paws and paths of my ancestors, though I can’t quite feel their stories in the breeze. The rhythm of today pulls me gently like the waves I once dreamed about, and here I am again, just **Mico Tidehopper**, without fancy titles or fixed roles, trying to catch a stray thought just like I chase scattered dandelion seeds. My eyes ,one a shade lighter from some past sunbeam ,watch the fluttering coins in the distance, whispers of that $MEGA token still new to my world but promising a curiosity I hold close, unsure whether to chase it or let it drift away with the wind."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2691
+    }
+  ]
+}

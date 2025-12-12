@@ -1,0 +1,52 @@
+{
+  "name": "Devi Dustroad",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/432.png",
+  "edition": 432,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Devi Dustroad"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds were gathering just as I wrapped the last thread on the worn scarf that Mama once called my “whisper of the winds,” a nickname the old bards in **Flufflopia** loved for its soft, swirling patterns. There’s something about this scarf that always tugs at my thoughts, reminding me how much I’ve drifted from anything fixed ,being **Devi Dustroad** means embracing the unknown more than holding tight to one place or purpose. My eyes, a curious shade of mossy green with flecks of amber, scan the horizon, searching for a sign in these shadows. Some nights, I dream about the distant echoes of those who hopped before me, their paws stirring ancient underfoot paths now forgotten by the bustling chatter of the **MegaETH** network. But tonight, I’m just a traveler with nowhere urgent to be, and every uncertain step forward has its own quiet charm."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 432
+    }
+  ]
+}

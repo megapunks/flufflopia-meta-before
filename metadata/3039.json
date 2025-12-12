@@ -1,0 +1,52 @@
+{
+  "name": "Yana Snowburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3039.png",
+  "edition": 3039,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Center Parted Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Yana Snowburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight slipped through the branches, casting warm patches on my coat, the softest white with just a hint of dust from today’s wanderings. I tugged at the loose knit of my old sweater, the one with faded stripes that always felt like carrying a little piece of home, though **Flufflopia** doesn’t really have a home for someone like me. Sometimes I wonder what my ancestors made of all this ,how they navigated forests that no longer exist or hunted beneath skies that held no traffic lights or buzzing neon signs. Now the biggest hunt is for a quiet nook or a job that doesn’t demand too much. I’m just **Yana Snowburrow**, drifting through each day without a fixed job, figuring out this odd balance between instinct and invention. Sometimes a spark from that **MegaETH** network lights up possibilities, though weaving that into my life feels like trying to catch moonlight in my paws. But, for now, these quiet moments remind me that being soft and undefined isn’t just okay ,it’s my own kind of strength."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3039
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Sila Snowpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1304.png",
+  "edition": 1304,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Pale Fairy-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Aqua Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Faint Marks"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sila Snowpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Cold paws tucking beneath faded blue threads, I duck under the low branches where the softest light puddles like spilled honey. The streak of silver in my fur catches whispers of the old tales, those from the ancestors whose shadows warm the quiet corners of **Flufflopia**. It’s funny how this side of me  , the wanderer without a tribe  , makes the eyes I meet linger a moment longer, as if they’re trying to read some secret stitch in my coat. A friend once called this mix of worn fur and lively spark a “giant’s breeze,” a playful nod to my untamed edges and restless heart. The truth is, not belonging anywhere means I get to weave new paths for myself, uncharted and spark-filled, much like the tangled networks on the **MegaETH** chain, where value flickers and dances in invisible lines. Still, some nights I wonder about the quiet strength of roots I don’t carry, though for now, I am **Sila Snowpaw**, roaming soft and steady, chasing tomorrow’s light with wide, hopeful eyes."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1304
+    }
+  ]
+}

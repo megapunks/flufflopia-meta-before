@@ -1,0 +1,52 @@
+{
+  "name": "Rae Gullstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2435.png",
+  "edition": 2435,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rae Gullstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes it feels like the clean white of my fur and the occasional stray leaf tangled in my messy hair could tell all the stories I haven’t quite found words for yet. Out here in the quiet stretches of Flufflopia, I’m just **Rae Gullstep**, wandering without the weight of a tribe or a label, chasing the small moments where the world feels less tangled. Running errands paid in a few fractions of $MEGA, I keep my ears open for the gentle hum of the **MegaETH** network buzzing beneath everyday life ,a reminder that even in uncertainty, someone’s got your back. It’s strange how my ancestors once had have a place and a purpose carved out for them, but me? I’m still figuring out how to make peace with the soft freedom of having no fixed name or calling at all."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2435
+    }
+  ]
+}

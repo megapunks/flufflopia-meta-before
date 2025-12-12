@@ -1,0 +1,52 @@
+{
+  "name": "Jax Iontrail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/765.png",
+  "edition": 765,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jax Iontrail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight slips through the cracked window, catching on my slightly messy fur, making the best of my days as **Jax Iontrail**, a rabbit with no real tribe but a heart full of quiet curiosity. I've wandered through Flufflopia's twisting paths more times than I can count, never quite settling in one place, which suits me fine. My green eyes have seen whispers of the old legends tucked deep in the wind, but now they're focused on the hum of the city around me, where every day is a chance to hustle for a little ETH or snag a bit of $MEGA while the world swirls with dreams of **MegaPunks** and late-night hope. Sometimes I catch myself wondering if my ancestors thought this restless life was madness or freedom, but honestly, it feels like the best way to be ,in motion, a little rough around the edges, but always ready to leap."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 765
+    }
+  ]
+}

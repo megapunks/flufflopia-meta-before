@@ -1,0 +1,52 @@
+{
+  "name": "Soren Snowpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1643.png",
+  "edition": 1643,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Soren Snowpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun warmed my whiskers just enough to make me forget about the chill in my paws. I absentmindedly tugged at the frayed edge of my worn jacket, a little piece of comfort when life in **Flufflopia** didn’t quite feel settled. Being **Soren Snowpaw**, with no single tribe to call home, means I wander through streets where the buzz of the **MegaETH** network hums softly beneath everyday chatter. Sometimes I catch myself wondering if my ancestors, who lived firmly rooted in the meadows, ever imagined a world where favors and small debts flow invisibly through glowing screens instead of whispered promises. The soft silver-gray fur around my ears flicked in the late afternoon breeze, matching the uncertainty in my heart. There’s something freeing about not being tied down but also a tug of loneliness that sneaks in when the city lights start flickering on, one by one. Still, it’s in these quiet moments that I remind myself: finding value isn’t always about a fixed job or place. It’s about the small connections I stitch together, thread by thread, as I make this uncertain world my own."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1643
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Leo Parkbench",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1262.png",
+  "edition": 1262,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Leo Parkbench"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Cold air nipped at the tips of my ears as I sat quietly on a crooked park bench, pulling my worn jacket a little tighter. My **slightly messy fur** barely protected me from the chill, but the rhythm of everyday life in **Leo Parkbench’s** world always felt warmer than the breeze. I’m used to this in-between place ,never quite tied down to one tribe or job, just drifting where the wind takes me, with no fixed plans, just little moments of calm. The early morning light caught the faint glint of my tired eyes, reminding me of stories long gone, tales my ancestors would have whispered near the fire, even while I keep my paws firmly planted in the quiet, steady hum of the **MegaETH** network beneath my feet. Small exchanges happen all around, subtle shifts in how trust and memory weave through the city, and just like those old stories, it keeps me steady in the swirl of what comes next."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1262
+    }
+  ]
+}

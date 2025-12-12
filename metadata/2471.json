@@ -1,0 +1,52 @@
+{
+  "name": "Aya Stormreef",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2471.png",
+  "edition": 2471,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Aya Stormreef"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The early light caught on the silvery flecks in my fur, a quiet reminder from my old kin who called this the “moon-weave shimmer,” something I wear like a secret badge in **Flufflopia**’s softer corners. It’s funny how the soft chaos of a day without a fixed job suits me just fine ,no anchors, no big plans, just wandering by the river where the faint hum of **MegaETH** transactions blends into the rustle of leaves. Some days I wonder if my curious eyes, always blinking slow as if storing memories, carry the past of a restless tribe I never knew, or if that nostalgia is just a tale I tell myself to feel a bit more rooted. When a few $MEGA tokens slip my way from a grateful stranger, it’s like a little nod from the city, a warm hug without words, reminding me that even in this soft undefined drift, I belong somehow."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2471
+    }
+  ]
+}

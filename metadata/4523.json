@@ -1,0 +1,52 @@
+{
+  "name": "Shin Riverbridge",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4523.png",
+  "edition": 4523,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Shin Riverbridge"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft tangle of fur around my ears still catches the afternoon light just right, even if it’s a bit messy from a day of hopping between patches of clover. Sometimes I wonder if the scattered bits of dirt on my whiskers tell more about me than I want. Being **Shin Riverbridge** means drifting more than settling, which suits someone like me without a fixed job, just the pulse of the day to follow. It feels strange to carry the weight of no long lineage or tribe in **Flufflopia**, yet there’s freedom in that emptiness ,no expectations pinned on my fluffy shoulders. Lately, I’ve been tinkering with that whole **MegaETH** network thing, watching the ebb and flow of **ETH** and hoping a handful of **$MEGA** tokens might one day buy a cozy burrow or at least a sturdier pair of boots. Maybe my ancestors never faced this kind of world, but sometimes I wonder if their quiet, patient strength whispers through my twitching nose when no one's watching."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4523
+    }
+  ]
+}

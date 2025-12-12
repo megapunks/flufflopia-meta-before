@@ -1,0 +1,52 @@
+{
+  "name": "Mika Auroraflop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1163.png",
+  "edition": 1163,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mika Auroraflop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the sunlight catches the soft sheen of my slightly tousled white fur makes me feel like the **Moonlit Hopper**, my little nickname from back when I tried to sneak out at night to watch the glowing stars. Today’s quiet drift through the dappled meadows of **Flufflopia** has a familiar warmth, even if I’m still figuring out where I fit without a tribe or fixed job to anchor me. Sometimes I catch a faint whisper of my ancestors in the way my big eyes scan the horizon, hoping for a sign or a small sign of belonging. There’s a gentle hum from the nearby network, the **MegaETH** chain humming softly beneath the surface of everything here, weaving small moments of trade and trust into our daily rhythms like an invisible thread. It’s odd, feeling untethered yet part of something so vast, but maybe that’s the way the soft sparks in my heart always wanted it."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1163
+    }
+  ]
+}

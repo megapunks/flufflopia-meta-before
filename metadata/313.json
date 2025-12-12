@@ -1,0 +1,52 @@
+{
+  "name": "Ravi Bazaarwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/313.png",
+  "edition": 313,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Pale Fairy-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Faint Marks"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ravi Bazaarwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Wondering if anyone noticed my slightly crooked ear after last night’s tumble through the bramble patch, I tugged the worn edges of my jacket just a bit tighter. Time slips by faster than I like, especially with the way the **MegaETH** network quietly keeps track of my little trades and favors around town. I’m **Ravi Bazaarwhisker**, and though I don’t belong to any tribe or have a fixed job, there’s some comfort in just being known as the one with the soft, messy fur and a nose that twitches unpredictably. Sometimes I catch myself dreaming of my ancestors ,how they might’ve darted through thorny forests far from here ,while I sip on lukewarm carrot tea, wondering what small adventure will come next. It’s funny, even with no clear path laid out, I feel like every tiny step I take writes its story somewhere in the quiet ledger of **Flufflopia**."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 313
+    }
+  ]
+}

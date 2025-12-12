@@ -1,0 +1,52 @@
+{
+  "name": "Lily Signalfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1333.png",
+  "edition": 1333,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lily Signalfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight slipping through the tiny cracks in my slightly messy fur reminds me that even the calmest mornings in **Flufflopia** carry a spark of adventure. I tug at the loose thread on my worn scarf, that one piece I never take off, thinking how different life feels without a fixed role, no tribe or job to anchor me. Some days I wonder if my ancestors ever imagined their kin wandering through days woven with quiet uncertainties instead of clear paths. Yet here I am, **Lily Signalfur**, chasing small moments stolen between sips of mint tea and the buzz of the **MegaETH** network humming softly in the background. That strange mix of old-world roots and digital hums keeps pulling me forward, a soft tug in my heart that feels like home, even if I haven’t quite settled where I belong."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1333
+    }
+  ]
+}

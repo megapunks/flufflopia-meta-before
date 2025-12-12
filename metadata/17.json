@@ -1,0 +1,52 @@
+{
+  "name": "Nila Stargaze",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/17.png",
+  "edition": 17,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Starborn-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nila Stargaze"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight catches just right on the soft fur around my ears, making me feel like a little spark of something ancient yet new as I hop along the quiet trail. Sometimes I imagine the stars my ancestors once navigated by, their whispers tucked in the gently worn edges of my favorite jacket. Life here in **Flufflopia** drifts unpredictably, with no fixed job to pin down who I am, but it leaves space for me to be both a wanderer and a dreamer. That bright dash of hazel in my eyes lets me see beyond the day's simple rhythms, reminding me that even when the ground feels stable beneath my paws, there’s always a sky full of possibilities waiting to be chased. I tinker with bits of code and swap stories about the elusive **$MEGA** tokens on the network, but mostly, I’m just trying to find my own rhythm in a world that never stops humming."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 17
+    }
+  ]
+}

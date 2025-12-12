@@ -1,0 +1,52 @@
+{
+  "name": "Heba Nilewatcher",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/825.png",
+  "edition": 825,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Heba Nilewatcher"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The wind tugged playfully at my soft, slightly tousled fur as I watched the horizon from the edge of the glen, feeling like any minute now the sky might just spill its secrets to me. Around my neck, the small silver charm shaped like a leaf  , a \"Whisper of Old Fluff,\" as we say in **Flufflopia**  , always reminds me of those distant days when my ancestors ran wild beneath endless starry skies. It’s funny how, though I belong to no tribe and have no fixed job, I still carry a quiet weight inside me, like the stories of a thousand rabbits woven into my being. They say I’m a watcher, and maybe that’s true; I watch not just the land but the flows of **ETH** stories passing through the bustling burrows of the network around us. Sometimes I wonder if I’m just a soft echo of the past, or if I’ll finally find a place where my own paws leave a mark."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 825
+    }
+  ]
+}

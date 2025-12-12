@@ -1,0 +1,52 @@
+{
+  "name": "Akira Rainstreet",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4698.png",
+  "edition": 4698,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Phantom-Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Akira Rainstreet"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The morning sun caught the glint of my one slightly crooked ear as I nibbled on clover near the edge of the wildflower patch. Somehow, with my soft grey fur always looking a bit tousled, residents of **Flufflopia** started calling me \"**Stormwhisker**,\" a nickname I wear with a little grin. No tribe ties or steady job keep me grounded, but I’ve learned to move through days chasing small joys, like the ripple of a whispering breeze or the subtle blockchain whispers of the **MegaETH** network humming beneath our feet. Sometimes, I wonder if my distant ancestors would find it strange that I trade in $MEGA tokens just as easily as I scamper through hidden trails, bridging old instincts and new rhythms with every step. It’s this gentle dance between past and present that feels like home to me, even if it’s a little unpredictable."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4698
+    }
+  ]
+}

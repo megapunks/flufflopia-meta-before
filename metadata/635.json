@@ -1,0 +1,52 @@
+{
+  "name": "Ravi Saffronleaf",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/635.png",
+  "edition": 635,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ravi Saffronleaf"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way sunlight hits the golden tips of my fur always reminds me of long afternoons back in the wild meadows where my ancestors once roamed, though now the city's hum has become home. I tug my slightly messy ears down, trying not to look too out of place amid the bustle, even if I don’t have a solid title or job to introduce myself by. Being **Ravi Saffronleaf** in this sprawling urban jungle means blending in without losing the soft traces of my roots, a balance I keep playing with every day. Sometimes I catch myself imagining what it’d be like to trade in the endless concrete for fresh clover patches but then the buzzing networks like **MegaETH** and the whispers about the $MEGA tokens pull me back into the rhythm here, a world buzzing just as wild but in a different way. It’s funny how a rabbit without a tribe can still feel the pull of belonging, even if it’s to something more invisible and shifting like digital threads rather than open fields."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 635
+    }
+  ]
+}

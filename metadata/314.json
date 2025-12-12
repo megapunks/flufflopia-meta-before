@@ -1,0 +1,52 @@
+{
+  "name": "Meera Riverjump",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/314.png",
+  "edition": 314,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Winter's Tale-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Classic Edge"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Meera Riverjump"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft weight of the morning dew clings to my slightly messy fur as I trot along the riverbank, the cool breeze ruffling my thin jacket just enough to remind me I’m alive. Memories of my ancestors' quiet resilience flicker through my mind, though I’ve never really belonged to any tribe here in **Flufflopia**. Sometimes I wonder if drifting without a name or place is freedom or just another kind of hollow. The small, playful glint in my eyes is at odds with the way I hesitate when thinking about what the future holds. Taking a leap into the day without a fixed plan feels like jumping headfirst into the unknown, but that’s how **Meera Riverjump** rolls ,never tethered, always curious and soft at heart. Occasionally I whisper about the new horizons fueled by the **MegaETH** network, imagining how far I could bounce if I just had the right kind of wings."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 314
+    }
+  ]
+}

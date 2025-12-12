@@ -1,0 +1,52 @@
+{
+  "name": "Erik Kleegrund",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/76.png",
+  "edition": 76,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Erik Kleegrund"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the sunlight hits my soft, slightly ruffled fur makes me think about those old tales from **Flufflopia's** whispering forests, where ancestors used to say the moonlight kissed our kind with secrets. Today, balancing between cobbled stones and the subtle hum of the **MegaETH** network humming in the background, I feel a quiet tension stirring inside me ,between chasing that long-lost freedom in my heart and the pull of whatever small jobs I stumble into. Strapped with my faded little sling bag, the one known among locals as the “pocket burrow,” I hop through the maze of daily chores, each step a soft reminder that even without a tribe, I carve out my own rhythm. Sometimes, I wonder if my eyes, shaded a faint misty gray, carry the weight of stories untold, those whispered through generations but reimagined by a rabbit who never quite fit in anywhere."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 76
+    }
+  ]
+}

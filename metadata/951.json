@@ -1,0 +1,52 @@
+{
+  "name": "Noor Lotuswhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/951.png",
+  "edition": 951,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Noor Lotuswhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Soft sunlight filtered through the leaves, catching the edge of my slightly messy fur as I sat by the brook, nibbling absentmindedly on a dandelion. The quiet ease of today in **Flufflopia** felt like a gentle reprieve from the ever-shifting shuffle of jobs and favors I chase, none quite fixed, none fully mine yet. Sometimes I wonder if my ancestors, who lived by the riverbanks long ago, dreamed of this same simple peace or if they were too tangled in their own quests. My name is **Noor Lotuswhisker**, and even when my paws grow tired from daily walks through the buzzing market where small trades in **ETH** slip through fingers like elusive whispers, I still find warmth in those little moments. The buzz of the **MegaETH** network hums softly in the background like a lullaby, one that ties all of us together, including those daring **MegaPunks** whose stories remind me that even in quiet life, bold new tales can sprout."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 951
+    }
+  ]
+}

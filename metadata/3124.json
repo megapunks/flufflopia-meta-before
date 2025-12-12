@@ -1,0 +1,52 @@
+{
+  "name": "Robin Trailhopper",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3124.png",
+  "edition": 3124,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Trailhopper"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The breeze tangled in the slightly messy fur around my ears, and I squinted against the fleeting sun, thinking about how being **Robin Trailhopper** feels like dancing on the edge between comfort and the unknown. Without a fixed tribe or path, every day in Flufflopia stretches wide with possibility, but sometimes the emptiness echoes louder than the fields I hop through. My amber eyes catch the shimmer of the **MegaETH** network in the distance, subtle and steady, like a heartbeat connecting hopes in tiny flecks of ETH  , a reminder that even rootless souls have threads linking them to something bigger. Wearing my weathered scarf, a heritage whisper from ancestors who once were guardians of the wild grasses, sometimes I wonder if belonging is built in blood or in every step I take across these soft dewy meadows. The world feels both vast and coaxing in those quiet moments."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3124
+    }
+  ]
+}

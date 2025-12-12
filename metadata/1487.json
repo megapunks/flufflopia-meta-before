@@ -1,0 +1,52 @@
+{
+  "name": "Eli Alleyburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1487.png",
+  "edition": 1487,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Eli Alleyburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Some days, the soft ache behind my eyes refuses to fade, no matter how many dandelion petals I spin through my fingers. The sun hits just right on my faded blue jacket, the one I’ve had since forever, the sleeves frayed at the edges like my patience after another round of waiting tables in this jumble of alleys and cafes. Being **Eli Alleyburrow** doesn’t come with a solid plan, and I’m okay with that most days, but sometimes it stings a little ,like chasing a carrot that always wriggles just out of reach. The quiet streets of **Flufflopia** hum with secrets, shadows of the long-known paths my ancestors never dared stray from, yet here I am, trying to write my own story without a set tribe or badge. Sometimes, when I’m tethered to my thoughts, I catch myself dreaming about the digital buzz of the **MegaETH** network, imagining how my small, hairy world could connect with something so vast, so alive, without leaving behind the soft comfort of my own roots."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1487
+    }
+  ]
+}

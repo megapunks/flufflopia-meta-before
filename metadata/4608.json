@@ -1,0 +1,52 @@
+{
+  "name": "Aki Alleyecho",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4608.png",
+  "edition": 4608,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Aki Alleyecho"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight dribbled through the leaves as I longed for a quiet moment away from the hum of busy Flufflopia. My soft, cinnamon-colored fur often drew curious glances, but I wear it like a badge, part of my quiet rebellion against the idea that everyone should fit a mold. In the fold of my cotton-white tail lies a little secret ,the flicker of an ancestor’s spirit, whispered in tales told around the fire long before I found my own path. Roaming without a defined role isn’t always easy, yet it fuels my endless curiosity, a spark that drags me through the endless fields and shadowy woods. Sometimes, I sketch the strange silhouettes of **MegaPunks** in the dirt, wondering if somewhere, deep in the **MegaETH** network, my spirit might find a home as odd and free as I feel now.  \n\nWhat some don’t get is how much it means to be okay with not having a tribe or fixed place, especially in a world like this where identities often chain themselves tighter than the forest vines. Being **Aki Alleyecho**, a wanderer noted for my ink-black eyes catching the light just right, lets me spin my own story with each new dawn. Flufflopians have a saying about eyes like mine: “They’re the mirror-twinkle of night’s first star,” a little phrase I tuck beneath my fur when I need courage. The long-term pull between past and present hums softly inside me, but right now, the thrill of uncertainty tastes sweeter than any carrot cake in the village square."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4608
+    }
+  ]
+}

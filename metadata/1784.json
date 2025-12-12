@@ -1,0 +1,52 @@
+{
+  "name": "Nova Starboard",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1784.png",
+  "edition": 1784,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nova Starboard"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight slipped through the tangled leaves as I sat, fiddling with the frayed edges of my favorite scarf ,the one rumored to be woven from threads blessed by the old forest spirits in **Flufflopia**. It wasn’t much, but to me it was a shield against the uncertainty of wandering without a fixed path. Sometimes my soft brown eyes catch their own reflection in puddles and wonder if the tales handed down from my ancestors about star-bound journeys ever really meant more than stories. Tonight I’ll leave a tiny offering on the doorstep, a kind of silent handshake on the **MegaETH** network, hoping the universe sends a whisper back. My name is **Nova Starboard**, and although I don’t carry a tribe’s banner, there’s a quiet magic in drifting ,finding my place one gentle hop at a time, between old roots and new trails."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1784
+    }
+  ]
+}

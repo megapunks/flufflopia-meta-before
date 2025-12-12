@@ -1,0 +1,52 @@
+{
+  "name": "Yana Glacierwhisk",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2999.png",
+  "edition": 2999,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaede-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Yana Glacierwhisk"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The feeling of cool morning air brushing through my soft, gray fur always reminds me why rushing isn’t my style. Sometimes it feels like I’m caught between the quiet traditions of my ancestors and the fast pulse of now, especially since I wander without a proper tribe, drawn instead to the gentle flow of daily moments. My name, **Yana Glacierwhisk**, fits the calm I try to keep when the city’s lights blink and hum behind me. There’s no fixed job for me, just the simple purpose of living small joys, like how the **MegaETH** network quietly carries tiny acts of kindness from one neighbor to another, threading us closer even when we don’t speak.\n\nThe slightly messy fur around my ears tends to get attention whenever I stop for a sip at the café  , probably because I look like I’ve been dabbling in daydreams more than spinning up plans. I sometimes wonder what the life would have been if I stuck to old ways, but right now, I’m happy just being the soft thread in this busy tapestry. Yes, my place is a little undefined, but that’s what makes every sunrise in Flufflopia feel like it belongs just to me."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2999
+    }
+  ]
+}

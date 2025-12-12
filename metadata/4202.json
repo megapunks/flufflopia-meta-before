@@ -1,0 +1,52 @@
+{
+  "name": "Sable Dockstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4202.png",
+  "edition": 4202,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Cappuccino-Playboy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Blocky Short"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sable Dockstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds brushed softly across the sky as I traced lazy patterns in the dirt, my paws stirring crumbs from last night’s berry pie. It’s funny how the folks in **Flufflopia** call this sloppy fur the \"shadow whispers,\" like it’s part of some secret language only old-time rabbits might understand. I’ve never really had a fixed role, wandering through the woods more than any burrow, but being **Sable Dockstep** means feeling the pull of ancient trails and the lure of new paths, all tangled beneath these slightly crooked ears. The shimmer in my eyes, the kind some say links back to those cryptic tribes, glints not from bloodlines but from endless curiosity  , maybe that’s why I still dream of finding an honest way to pay off a few coins in **ETH** without losing the soft ground beneath my feet. The world spins fast, but there’s a kind of steady rhythm out here, if you listen close enough between the rustling leaves and the call of the unseen."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4202
+    }
+  ]
+}

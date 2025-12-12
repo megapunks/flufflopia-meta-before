@@ -1,0 +1,52 @@
+{
+  "name": "Eli Parkbench",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1330.png",
+  "edition": 1330,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Tiger's Eye- Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Punk Angle"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Eli Parkbench"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Winter’s chill crept through the cracks of the tiny shelter, but the worn scarf around my neck and the slightly messy fur on my ears kept me warm enough to think. There’s a quiet kind of freedom in being **Eli Parkbench**, a rabbit without a fixed job or tribe in this ever-bustling world. Sometimes the weight of having no clear direction presses at my chest, but mostly I love the small adventures of the day, like figuring out who might trade a bit of **ETH** for some hand-knitted gloves or a story about the old days when our ancestors burrowed deeper. The city might hum with digital whispers, the faint hum of **MegaETH** network transactions passing unnoticed, but I prefer the slower rhythms and the soft light bouncing off my brown eyes as I count the coins saved for something not quite dreamed up yet."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1330
+    }
+  ]
+}

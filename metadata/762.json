@@ -1,0 +1,52 @@
+{
+  "name": "Noor Starankh",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/762.png",
+  "edition": 762,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Noor Starankh"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Waking up with a slight tangle in my fur and the faded glow of the old **MegaETH** network humming in the distance, I wondered if today would bring something new or just another slow spin through my usual rhythm. Living without a clear tribe or fixed job can be as freeing as it is unsettling. Somehow, **Noor Starankh** fits that uncertainty like worn denim ,soft, a little loose in places, but comfortable. My bright eyes often catch reflections of the past, faint traces of ancestors whose stories whispered about bold leaps and chances taken, like the legendary **MegaPunks** who shaped this world’s strange love for risk and reward.\n\nSometimes I imagine myself striding through busy streets with a purpose, but instead I linger where I feel it most ,between one thought and the next, between dreams and the quiet hum of dusk. My slightly messy fur and casual way of moving remind me I’m no hero rushing to save the day. Instead, I’m stitched into the city’s fabric in my own way, watching the glow from handheld screens and the flicker of token prices rise and fall, wondering if my own next move will be bold or just another soft step forward."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 762
+    }
+  ]
+}

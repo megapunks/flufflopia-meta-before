@@ -1,0 +1,52 @@
+{
+  "name": "Alex Rivière",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1912.png",
+  "edition": 1912,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Alex Rivière"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch my reflection in a puddle and wonder how these soft, slightly messy ears and that scruffy patch of fur ended up carrying so many restless thoughts. It’s funny how **Alex Rivière** can drift through the day without a fixed job, yet still feel tied to something bigger ,the distant hum of stories from distant kin, the subtle pull of ancestral whispers just beyond reach. I like to think those layers shape me even as I wander in no particular direction, chasing small moments like a fragile bloom in the breeze. The worn jacket I wear feels a little like armor or maybe just a quiet nod to my everyday journeys, blending in with the gentle chatter of the **MegaETH** network humming nearby, where people trade tiny bits of $MEGA like secret handshakes. At times, the weight of not having a tribe nags at me, but it also means I’m crafting my own rhythm in Flufflopia ,soft, undefined, but undeniably mine."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1912
+    }
+  ]
+}

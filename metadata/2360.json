@@ -1,0 +1,52 @@
+{
+  "name": "Echo Comettail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2360.png",
+  "edition": 2360,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Echo Comettail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That first sip of mint tea always catches me off guard, pulling me out of whatever daydream I got tangled in. The sunlight hits just right through the window of my little nook in **Flufflopia**, and the faint worn stripes in my fur seem to glow a bit warmer. Echo Comettail’s the name, but some days it feels like just a whisper when I’m still figuring out where I land ,no tribe to claim, no fixed job to clock into besides chasing little bits of joy and odd jobs here and there. I’ve always had this curious itch about the past, wondering if the stories from those long-ago fur ancestors still pulse through me like a secret rhythm beneath the fluff. Just yesterday a pal mentioned a new drop on the **MegaETH** network and their **$MEGA** tokens; something about digital art and wild new possibilities that tickles that restless side of mine. Still, I like to keep my feet firmly on the soft leaves of the earth here before diving into any digital waves."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2360
+    }
+  ]
+}

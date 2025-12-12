@@ -1,0 +1,52 @@
+{
+  "name": "Aline Trailhopper",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4330.png",
+  "edition": 4330,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "TheGuy-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Slate Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Aline Trailhopper"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight sifted through the leaves, catching the subtle gleam of my slightly messy fur that elders say carries the “whisper of old trails.” Sometimes I wonder if the spirits of those ancient wanderers still push my feet forward through the tangled woods of **Flufflopia**. With no fixed role but a restless heart, I’m just **Aline Trailhopper**, the rabbit who chases horizons rather than roots. There’s a curious freedom in drifting, but a soft ache too ,wondering if belonging to a tribe might fill that quiet hole inside. My eyes tend to dart at shadows and shapes, ever watchful, like the stories say my ancestors’ gaze was when they guarded the paths between worlds. Even with the new buzz about the **MegaETH** network and tales of **MegaPunks** lighting up the digital glades, I still find the earth beneath me the most honest map I own."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4330
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Pooja Ghatwalker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/576.png",
+  "edition": 576,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Chili-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Pooja Ghatwalker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft touch of the morning breeze tangled through my slightly messy fur as I scanned the quiet edges of the garden, wondering if today would bring something new or just the usual slow drift of time. Living without a fixed job in **Flufflopia**, I've learned to savor the little moments, like the way sunlight flickers through leaves or how tiny exchanges on the **MegaETH** network ripple gently beneath the surface of everyday life. I’m not tied to any tribe, but sometimes it feels like my restless paws carry whispers from ancestors who once roamed far fields, charting their own wild paths. My name’s **Pooja Ghatwalker**, and sometimes I imagine what it would be like to hop after those memories instead of just chasing fleeting shadows in the grass."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 576
+    }
+  ]
+}

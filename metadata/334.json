@@ -1,0 +1,52 @@
+{
+  "name": "Neel Lanternhop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/334.png",
+  "edition": 334,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nightshade- Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Low Focus"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Neel Lanternhop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Caught in the half-light of dusk, my fur feels softer than usual, almost like it’s holding onto whispers from a long-forgotten burrow beneath the mossy roots of old Flufflopia trees. Being **Neel Lanternhop** means no fixed path, just wandering where the breeze nudges me ,today it led me close to the glimmering edge of the **MegaETH** network, where digital flickers mix with the forest’s pulse. My eyes, a gentle hazel with flecks of tired gold, catch the subtle dance of light and shadow, reminding me that somewhere between my loose slippers and that quiet digital hum, there’s a story I’ve yet to untangle. The world outside pulls and pushes, but I always find calm in knowing my steps, however uncertain, are quietly mine."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 334
+    }
+  ]
+}

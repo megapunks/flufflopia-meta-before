@@ -1,0 +1,52 @@
+{
+  "name": "Nina Riverice",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3010.png",
+  "edition": 3010,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Gothic Girl - Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Arch"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nina Riverice"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That flicker in my hazel eyes always catches me off guard when I look in the mirror, especially with my fur still a little tousled from sleeping in. I never thought much about having a fixed role or title, but sometimes that lack feels heavier than a full day’s carrot harvest. Living as **Nina Riverice** without a tribe or city to call home means my roots feel like shadows ,ghosts chasing me softly, but never quite touching. A few days ago, I dove into a digital art stream on the **MegaETH** network, just curious about this tech world making waves. It was strange to think that while I never settled into one role, my stories could somehow live forever in the $MEGA tokens others collect. For now, I keep wandering, my whiskers twitching and my heart open to wherever the wind ,and a little digital magic ,might take me."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3010
+    }
+  ]
+}

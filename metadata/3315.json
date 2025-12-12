@@ -1,0 +1,52 @@
+{
+  "name": "Kirill Stormfield",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3315.png",
+  "edition": 3315,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kirill Stormfield"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of my slightly messy fur always feels like a quiet rebellion against the neat rows of carrots in **Flufflopia’s** market. Some days I wonder if the loose strands of hair around my ears carry whispers of an old lineage, even if I belong to no formal tribe. People recognize me more for the way my hazel eyes catch the light than any badge or title, which suits my unsettled rhythm just fine. While most rabbits chase steady jobs or fixed burrows, I drift between small favors and odd tasks, accepting a bit of **ETH** here and there through the **MegaETH** network to keep me going. It’s a scattered life, but it suits me ,like the faded spots on my well-worn jacket, reminders that even the softest creatures bear the marks of their journeys."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3315
+    }
+  ]
+}

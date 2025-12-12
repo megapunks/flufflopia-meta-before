@@ -1,0 +1,52 @@
+{
+  "name": "Priya Lotusflop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/222.png",
+  "edition": 222,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Winter's Tale-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dream Lady"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Classic Edge"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Priya Lotusflop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight caught the slight curl of my fur as it settled just wrong during a restless morning. All my old habits from a quieter, forested place tugged at me while I tried to fit in without a tribe or name to lean on. Sometimes I think about the wide meadows my ancestors roamed, free and unmarked by any city or system, but here in this buzzing world, I’m just **Priya Lotusflop**, a wanderer with no fixed job, always chasing the next small moment of comfort. The soft hum of **MegaETH** transactions passing unseen feels like a quiet heartbeat beneath the chatter, a reminder that someone, somewhere, keeps track even if I don’t want to be counted. In my loose, well-worn jacket and those slightly crooked glasses, I blend a little better, yet I still wonder if belonging means more than just being somewhere or anyone else’s record."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 222
+    }
+  ]
+}

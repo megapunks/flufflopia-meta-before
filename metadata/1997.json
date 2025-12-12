@@ -1,0 +1,52 @@
+{
+  "name": "Mira Moonflake",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1997.png",
+  "edition": 1997,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mira Moonflake"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Cloudy days always make me feel a bit like **Mira Moonflake**, the little storm in a soft coat. My fur, usually a curious mix of grey and white that some call 'misty breeze,' gets a little ruffled, much like my thoughts wandering between old legends whispered by ancestors and the buzzing neon lights of the **Flufflopia** market square. I don’t settle into one role for long, though I’ve earned the nickname **Blinktail** among a few friends, a nod to the way my silver eyes flicker rapidly, always scanning for the next curious thing or tasty nibble that might slip past anyone not paying attention. Sometimes I wonder if this restlessness is my heritage trying to make sense of the sprawling world where dusty paths meet bright smart screens, and yes, even the occasional shimmer of a MegaPunk flash on someone's holo-display.\n\nI keep one paw in the digital vibe, trading a handful of **$MEGA** tokens when the mood hits, dipping toes in the treasure of the new crypto streams without letting it drown my roots. Being a soft wanderer with no fixed job lets me breathe, soak in the scent of fresh clover mingling with the synthetic tang of glowing storefronts. It’s a delicate balance, but I think that’s what makes **Flufflopia** hum beneath my paws ,a city that never quite lets you forget where you came from, even if you chase after something bright and a little wild."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1997
+    }
+  ]
+}

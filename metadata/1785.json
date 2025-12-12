@@ -1,0 +1,52 @@
+{
+  "name": "Clara Garnier",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1785.png",
+  "edition": 1785,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Manga Girl"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Clara Garnier"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft itch behind my ears always reminds me there’s more to life than hopping through clover fields or nibbling on carrots. My worn-out scarf, wrapped just so, is a little rebellion ,clumsy but mine. Some days, I wish the quiet of **Flufflopia** would stretch further, giving space for thoughts that don’t just skitter like startled mice. Trading little stories and small favors around the market, I clock the gentle hum of **MegaETH** weaving through the chatter, linking promises made in hushed corners to coins and dreams yet to bloom. I’m no one special, just **Clara Garnier**, with soft brown eyes that keep secrets I haven’t quite sorted out. Maybe that’s what I am ,a cloud of questions, softness in a world that sometimes feels sharper than my own paws."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1785
+    }
+  ]
+}

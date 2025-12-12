@@ -1,0 +1,52 @@
+{
+  "name": "Mona Hoppel",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4949.png",
+  "edition": 4949,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Tiger's Eye- Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Punk Angle"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mona Hoppel"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filters through the fluttering leaves as I tuck a loose strand of fur behind my ear, the faint dust of my last stroll through **Flufflopia** still clinging to my coat. Sometimes I wonder how much of my life is really my own, and how much is just inherited from those wild, long-ago fields where my ancestors dared to dream beyond burrows and brambles. I’m **Mona Hoppel**, floating between moments of nowhere and everywhere, often caught without a fixed job or even a solid plan. The world buzzes with whispers about the **MegaETH** network, and though I barely understand tokens like **$MEGA**, I hear they might tip a few carrots in my direction if I ever bother to look into it. But for now, I’m content to chase wildflowers and secrets, preferring the softness of uncertainty over the sharp edges of expectations."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4949
+    }
+  ]
+}

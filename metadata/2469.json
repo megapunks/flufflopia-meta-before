@@ -1,0 +1,52 @@
+{
+  "name": "Tala Coconutfur",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2469.png",
+  "edition": 2469,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Tala Coconutfur"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight catches the soft pink tint in my fur just right, making me wonder if I’ll ever outgrow this patch of awkwardness. Being **Tala Coconutfur**, wandering without a tribe, means every day is a bit of a puzzle. I’m not tied down by any long-term gig, which leaves me free to chase moments of joy ,whether it’s savoring the crunch of fresh clover beneath my paws or trading stories with other wanderers about the legendary **MegaPunks** who changed the luck game for all of us. Sometimes the idea of belonging to a tribe feels like a distant echo from my ancestors’ tales, but I’m still figuring it out, one hop at a time, in this wide-open world where my slightly messy fur and quiet heart are just enough."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2469
+    }
+  ]
+}

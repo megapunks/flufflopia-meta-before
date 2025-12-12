@@ -1,0 +1,52 @@
+{
+  "name": "Lan Harborwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3905.png",
+  "edition": 3905,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lan Harborwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft flutter of cherry petals brushing against my whiskers reminds me why I’m called **Lan Harborwind**, though around here they like to call me **“Gusty Ears”** for the way my fur fluffs up in any breeze. I’m not tagged to any tribe, but that’s the charm ,wandering through Flufflopia’s tangled meadow paths wearing my favorite faded scarf and those round glasses that slip down my nose. I chase small gigs where I can, helping friends send tiny favors or settle trades with a few fractions of **$MEGA**. Nothing locks me down, not like the old stories say our ancestors once did under the moonlight. Sometimes I wonder if the rustling network of **MegaETH** is as alive as the winds that carve the hills, moving value as quietly as a rabbit’s breath in the night. Maybe one day I’ll find a place to anchor, but for now, the sky and those soft clouds that wrap me up feel just right."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3905
+    }
+  ]
+}

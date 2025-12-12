@@ -1,0 +1,52 @@
+{
+  "name": "An Towerpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3754.png",
+  "edition": 3754,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Street Ballad-Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Layered Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "An Towerpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Flecks of sunlight caught in the soft mess of my fur, making it shine like the old tales of the **Flufflopian sunbeams**, said to bless wanderers with luck. Being **An Towerpaw**, I sometimes wonder if not having a fixed path or tribe is a quiet kind of rebellion, or just my way of honoring the restless spirit of my ancestors. Most days I drift between the cozy nooks and bustling corners of Flufflopia, my mismatched eyes catching every little flicker of life around me. Today felt different, though ,the air buzzed with whispers about the latest deal settled through the **MegaETH** network, something everyone expects to see but barely talks about. It makes me feel oddly connected, as if this shifting digital pulse is the heartbeat of my city, just beneath the surface where I wander without a leash or a map."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3754
+    }
+  ]
+}

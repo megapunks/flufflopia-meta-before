@@ -1,0 +1,52 @@
+{
+  "name": "Robin Frostmeadow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3772.png",
+  "edition": 3772,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Pale Fairy-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Dark Circles"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Faint Marks"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Frostmeadow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Thoughts swirled as the soft breeze ruffled the slightly messy fur around my face, the fuzzy edges glowing faintly blue in the fading light. Sometimes I feel caught between the whispering legends of Flufflopia’s old meadow clans and the restless pulse of my own unsettled path. Being **Robin Frostmeadow**, a wanderer with no fixed job or tribe, means I wear my quirks like a badge of honor ,even if my mismatched ear tufts sometimes earn me sideways glances from the more tradition-bound bunnies. Today, I tried trading a few fractions of **ETH** for fresh nibble-bundles at the market, feeling the subtle hum of the **MegaETH** network knit the town’s promises quietly beneath the chatter and hoofbeats. There’s a strange comfort in knowing that even if I drift, unseen threads tether me to this wild, thrumming patch of earth ,my simple, beautiful home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3772
+    }
+  ]
+}

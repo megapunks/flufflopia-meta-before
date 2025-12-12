@@ -1,0 +1,52 @@
+{
+  "name": "Eira Pinejump",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1624.png",
+  "edition": 1624,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Winter's Tale-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Classic Edge"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring Bright"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Eira Pinejump"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight spilled unevenly through the leaves, dappled patterns falling on my slightly messy fur as I crouched by the wild carrot patch. There’s something twitchy in my chest today, maybe the echo of a longing from my ancestors who roamed freer lands before the **MegaETH** network quietly stitched this world tighter. Without a fixed job, life drifts like the breeze here in **Flufflopia**, where I’m just **Eira Pinejump**, the kind of rabbit who bets more on curiosity than plans. I flick my ears, half-distracted by the promise of a fresh carrot and the buzz of tiny transactions around me, small fractions of $MEGA exchanged without fanfare as neighbors trade stories and seeds. It’s a soft place to be restless, but the weight of no real foothold sometimes makes me wonder how much freedom I’m really holding onto."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1624
+    }
+  ]
+}

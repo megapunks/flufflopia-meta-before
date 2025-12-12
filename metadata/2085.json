@@ -1,0 +1,52 @@
+{
+  "name": "Anja Frosttail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2085.png",
+  "edition": 2085,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Anja Frosttail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way sunlight catches the faint silver streaks in my fur always reminds me I’m a bit different from the other rabbits you see hopping around. Somehow, those little flashes make me feel like I carry a sliver of the past right on my back, even if I’m just scrambling through the underbrush looking for the best berries. Life drifts easy here in **Flufflopia**, but every now and then I catch myself dreaming about what’s beyond ,what stories my ancestors might have chased before me, even if I don’t really belong to any tribe or fancy a fixed job. Being **Anja Frosttail** means keeping things simple most days, but I like to think that quiet edge, the one people notice in my curious eyes and untidy whiskers, hints at something more. I’ve been dabbling in the world of cryptos lately, tracking the way **$MEGA** tokens flutter through the market like the wings of shy birds, and for once, the digital buzz feels like a new kind of adventure worth chasing."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2085
+    }
+  ]
+}

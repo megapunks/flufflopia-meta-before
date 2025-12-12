@@ -1,0 +1,52 @@
+{
+  "name": "Dana Sandpaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/707.png",
+  "edition": 707,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Lipstick Rose-Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Sad Curve"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Dana Sandpaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filters through the patchy leaves, casting dappled shadows on my slightly tousled fur ,the kind of mess that Flufflopians call \"whisper-winds,\" like the soft trails ancestors left behind in the fields. The quiet hum of the **MegaETH** network softly echoes in the distance as I maneuver past bustling stalls, clutching my faded satchel tighter. Sometimes I wonder what it means not to belong to any tribe in a world where every hop traces an old lineage. Yet here I am, Dana Sandpaw, carving my place with no fixed job but plenty of dreams, the flicker in my eyes brighter than any coin ,even the elusive $MEGA tokens the traders chatter about. This city might not hold my past, but it’s where my feet learn rhythm and my heart finds new stories."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 707
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Karo Stargaze",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1955.png",
+  "edition": 1955,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Pale Fairy-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Faint Marks"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Karo Stargaze"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds drifted lazily over the gentle curve of the hill where I often sit, tracing patterns in the sky like an old friend reading my thoughts aloud. The soft fluff of my fur catches the breeze just right, a little tousled from the day, matching my scattered feelings about the way things change here in **Flufflopia**. I sometimes wonder if my ancestors fidgeted through these same peaceful moments, their worries tangled in wild roots beneath the ground while I chase something lighter, something less certain. Wearing my favorite worn scarf and the quiet sparkle in my eyes, I’m reminded that even without a tribe or a fixed path, **Karo Stargaze** keeps her own pace ,slow enough to catch the shifting shadows but bold enough to dream with a steady pulse beneath the fluff. The world hums with whispers of the **MegaETH** network now, some unseen thread pulling us toward futures lined with the promise of $MEGA tokens, but today I’m just a soft form against the grass, waiting for the next bright twitch of possibility."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1955
+    }
+  ]
+}

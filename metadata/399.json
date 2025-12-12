@@ -1,0 +1,52 @@
+{
+  "name": "Dev Lanternhop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/399.png",
+  "edition": 399,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Street Ballad-Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Dev Lanternhop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch myself staring at the worn edges of my jacket sleeves, wondering if the faint stains from the morning dew are reminders or just marks of an ordinary day in **Flufflopia**. The light dusting of dirt on my fur feels like a quiet nod to a wanderer’s life, always chasing small moments instead of a steady job. **Dev Lanternhop** isn’t about big plans or grand titles; it’s about showing up with a sloppy grin and a few crumbs of stories to share, especially when a tiny payment of $MEGA slides through the **MegaETH** network in exchange for a helping paw or listening ear. Ancestry whispers through the twitch of my whiskers now and then, but the freedom in my soft, tousled fur reminds me where I really belong ,in the ebb and flow of everyday fluffs and hops."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 399
+    }
+  ]
+}

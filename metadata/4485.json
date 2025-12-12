@@ -1,0 +1,52 @@
+{
+  "name": "Robin Hilltop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4485.png",
+  "edition": 4485,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Street Ballad-Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dessert Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Hilltop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fur slightly tousled from the morning breeze, I watch the sun dip behind the meadows, wondering if today’s hustle was worth it. Somewhere in the mix of my restless steps and the faint hum of **Flufflopia**, I feel like Robin Hilltop, the rabbit who never quite fits a mold. I don’t belong to any tribe or steady gig, but there’s a strange freedom in that ,just me, my worn-out boots, and a scrappy kind of hope. Some days the pull of my ancestors’ quiet earthiness sneaks in through my paws, reminding me of roots I don’t often tend. Yet, I carry a flicker of modern life in my gaze, maybe from dabbling in things like the **MegaETH network**, just to keep a toe in the future. It’s odd, balancing the weight of where I come from with where I want to be, but if there’s one thing I know, it’s that my story is nowhere near finished."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4485
+    }
+  ]
+}

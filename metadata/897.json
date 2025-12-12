@@ -1,0 +1,52 @@
+{
+  "name": "Nabil Desertwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/897.png",
+  "edition": 897,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nabil Desertwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That faint breeze catching the edge of my slightly messy fur always reminds me why I don’t rush through mornings anymore. Sitting here with my worn-out shoes folded beneath me, I watch the sunlight play on the dusty paths as another quiet day unfolds in **Flufflopia**. Sometimes I think about the stories my ancestors passed down, living with constant movement and fresh horizons, but now I wander without a fixed job or tribe to anchor me. It’s freeing and unsettling all at once. My amber eyes catch a flicker from someone checking their **MegaETH** wallet, and I smile; even here, the web of tokens and cryptos nudges us into a future that feels both promising and strangely fragile. I may not carry grand titles or belong to a tribe, but in this softly waking world, **Nabil Desertwind** is learning that freedom can be as grounding as tradition."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 897
+    }
+  ]
+}

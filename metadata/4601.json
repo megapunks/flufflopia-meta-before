@@ -1,0 +1,52 @@
+{
+  "name": "Haru Hilltemple",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4601.png",
+  "edition": 4601,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "No Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Haru Hilltemple"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The slight curl of my whiskers catches the breeze as I hop carefully through the wildflower meadow, wondering how many times my ancestors must have marveled at this same endless sky. My soft brown fur is a bit tangled from the morning's restless dreams, but the faded blue scarf wrapped around my neck feels like a promise ,a memory stitched from sleepless nights spent watching the shimmering glow of the **$MEGA** tokens flicker across my cracked tablet screen. Nobody ever called me a hero, just **Haru Hilltemple**, a wanderer trying to hold onto something real in Flufflopia’s fast-moving shadows. Sometimes the weight of not belonging anywhere settles on me, yet I keep moving forward, chasing the fragile balance between the old stories and the new paths no one has carved yet."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4601
+    }
+  ]
+}

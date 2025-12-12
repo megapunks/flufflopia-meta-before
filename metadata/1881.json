@@ -1,0 +1,52 @@
+{
+  "name": "Sacha Marceau",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1881.png",
+  "edition": 1881,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Phantom-Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sacha Marceau"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The softness of my fur never quite lives up to how rough the world can feel sometimes. Fluffy enough to blend into shadows, yet my eyes ,dark and alert ,betray a constant flicker of doubt or hope, depending on the day. There’s this quiet pull inside me, not exactly a longing but more like a question I keep turning over. Out here in **Flufflopia**, with no clear tribe or fixed job anchoring me, every step feels like a choice between settling or roaming. Small favors and tiny trades often flow through the **MegaETH** network around us, just enough bits of **ETH** to keep a soft kind of trust alive between strangers. I watch others build their lives on solid ground, yet I’m wired for something looser ,almost like my ancestors whispered tales of endless forests and open fields, where the only law was wind and quick feet. Sometimes I wonder if I’ll ever find a place that fits the messy mix of calm and curiosity stitched into me."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1881
+    }
+  ]
+}

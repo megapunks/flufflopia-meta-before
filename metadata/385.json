@@ -1,0 +1,52 @@
+{
+  "name": "Arya Rickshawtail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/385.png",
+  "edition": 385,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Gothic Girl - Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Burgundy Curls"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Soft Arch"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Arya Rickshawtail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight caught the frayed tip of my worn-down ear as I hopped along the grassy knoll, feeling the familiar itch of dirt beneath my paws. Sometimes I wonder whether being **Arya Rickshawtail**, without any tribe to call home, is more freedom or just plain lonely. There’s comfort in knowing I can drift through this world without strings pulling me back, yet the soft weight of that untethered life presses quietly at my chest. The faint shimmer of the **MegaETH** network hums through the air, unseen but always there, just like the stories whispered by rabbits of long ago who thrived within tight-knit warren walls. My fur’s a little tousled, like the unsettled thoughts I carry, but it’s part of the package ,out here, a perfect polish isn’t exactly necessary. Sometimes I imagine what it’d be like to settle, to find a group with shared rhythms, but for now, the open sky and the rustle of leaves beneath my feet remind me that the road belongs to me alone."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 385
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Neon Iontrail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4033.png",
+  "edition": 4033,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "The Dude-Yob"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "No Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "High Arch Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Neon Iontrail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun was just dipping below the treetops when **Neon Iontrail** realized that the worn patch on their favorite jacket had grown a little bigger. That ripped edge felt oddly like a story, one stitched into the fabric alongside the faintest hint of last week's city dust. The reflective gleam in Neon’s eyes never quite settled the same way after spending a few hours hopping through the **MegaETH**-linked marketplaces, where quiet cryptographic ledgers tracked favors and small trades better than most memories. Without any tribe to call home, every day blurred between moments of freedom and that slight tug of wanting a place to belong. Somehow, the soft rustle of their nearly messy fur beneath a streetlamp made everything feel a little less untethered, even when the past whispered from the shadows and the future danced just out of reach."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4033
+    }
+  ]
+}

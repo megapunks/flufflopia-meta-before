@@ -1,0 +1,52 @@
+{
+  "name": "Elise Fontaine",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1813.png",
+  "edition": 1813,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dream Lady"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Elise Fontaine"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Chewing on a stray dandelion while watching the sun slip behind the whispering pines, **Elise Fontaine** thinks about how odd it is to feel so caught between worlds. She’s never belonged to any tribe, never felt the pull of tradition that threads through whispers of Flufflopian ancestors who once thrived in underground burrows. Instead, she wanders the open meadows freely, her soft gray fur a little tousled from the breeze and her eyes a quiet green that catch the shimmer of early twilight. Most days, she drifts through the patchwork of fields and wildflowers with no fixed job, happy enough to chase the fleeting things that catch her attention. Though sometimes, when she scrolls through her pocket holotech, she wonders if the hype around **MegaETH** and those flashy **MegaPunks** should matter more to her world, or if it’s just another bright shiny thing she’s not quite ready to hold onto. For now, the sky and the grass are enough company."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1813
+    }
+  ]
+}

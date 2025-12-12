@@ -1,0 +1,52 @@
+{
+  "name": "Emi Moonlantern",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4499.png",
+  "edition": 4499,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Emi Moonlantern"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch my reflection in a creek near the old willow trees and wonder if the faint silver shimmer in my eyes is from the moon or just leftover from a long night wandering beneath it. It’s a little like carrying a whisper of ancient legends around the edges of my fur, the kind only a **Flufflopia** drifter like me, **Emi Moonlantern**, might feel. No tribe chose me, and no job sticks, but I wear my loose scarf ,a patchwork of colors stitched by friends from the marketplace ,with a kind of quiet pride. They say it’s a “mistwoven talisman,” which is a quaint way of saying it always flutters even if there’s no breeze. That silly charm makes me laugh when I’m alone, especially after pondering things like whether chasing sunsets is braver than facing down the corporate glow of the **MegaETH** network’s endless hum. Maybe I’m just a soft soul trying to find a rhythm in the flickering pulse of this city’s night, where shadows and light twist in the same dance that my ancestors might have joined long ago."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4499
+    }
+  ]
+}

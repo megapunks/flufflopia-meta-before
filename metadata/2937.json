@@ -1,0 +1,52 @@
+{
+  "name": "Flux Hullrunner",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2937.png",
+  "edition": 2937,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Aqua Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Flux Hullrunner"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes when the sun hits just right, the tips of my ears glow almost golden, like an old photo from a time long before **Flux Hullrunner** ever found their way in this world. I never really settled into a tribe or town; drifting feels more honest to me. My fur leans on the softer side these days, not perfect but comfortable enough as I race through quiet meadows or stare across those vast rolling hills where ancestors whispered stories. Strangely, some part of me still wonders how all these little moments tie into that lingering feeling of belonging. I don’t chase a fixed job or title because I’m part wanderer, part dreamer. Sitting on the edge of the big city’s neon flicker, I occasionally scan the horizon for a sign or a spark from the **MegaETH** network  , a reminder that even in this sprawling, buzzing place, an old instinct for connection still hums gently beneath it all."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2937
+    }
+  ]
+}

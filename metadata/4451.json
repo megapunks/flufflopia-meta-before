@@ -1,0 +1,52 @@
+{
+  "name": "Ren Hilltemple",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4451.png",
+  "edition": 4451,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Starborn-Pilot"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Elegance"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ren Hilltemple"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That faded scarf tied loosely around my neck has seen more sunsets than I can count, but it’s the dull gleam of my wide brown eyes reflecting the late afternoon light that tells the real stories. Not much sticks in my pockets since drifting through **Flufflopia** without a fixed job, though I keep a few fractions of **ETH** tucked away, reminders of small trades on the **MegaETH** network that keep the days from feeling empty. I can’t say where my ancestors actually came from, though sometimes, when the wind rustles through soft grass, I imagine my great-great-grandbunny hopping through wild fields that hardly exist anymore. Quiet moments like these make me wonder if I’m just a soft whisper in a world that’s always been louder, but then I pull my coat tighter and smile ,it’s all part of being **Ren Hilltemple**, rabbit with no tribe, just a little courage to try getting by."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4451
+    }
+  ]
+}

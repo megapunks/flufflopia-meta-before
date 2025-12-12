@@ -1,0 +1,52 @@
+{
+  "name": "Anand Festivalear",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/357.png",
+  "edition": 357,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Anand Festivalear"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Some days, the softness of my fur catches the morning light just right and I feel like I might actually blend into the wildflowers around me. There’s a comfort in that kind of quiet, a rare pause in the flux of wandering without a fixed job or plan. **Anand Festivalear** doesn’t always know what tomorrow holds, but that’s the charm of this life outside any tribe or label. Trading small favors and stories often involves a tiny splash of **ETH**, settled quietly through the **MegaETH** network like a whispered promise. My worn leather satchel swings at my side, a bit scuffed but faithful, carrying sketches and dreams as much as whatever odd trinkets I find along the day’s path. Sometimes that wandering feels like a nod to rhythms traced far back in family tales, even if the past doesn’t define the present ,it just colors the edges of my solitude with a comforting hint of belonging."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 357
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Robin Evergreen",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/94.png",
+  "edition": 94,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Olive-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Evergreen"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight caught the edges of the faded green jacket I picked up at a flea market, the same one that’s become too familiar after long walks through the humid fields outside **Flufflopia**. My paws still twitch whenever I hear distant rustling, echoes from some past life where my ancestors might have been wary guardians of the woodland’s secrets. Not having a tribe makes things unpredictable, but I like that freedom ,it’s what lets me wander, a soft patch of fur amid the buzzing hum of this tech-wired world. Sometimes I chat with old friends over a few fractions of **$MEGA**, just small exchanges recorded quietly on the **MegaETH** network that’s stitched into every corner of the city. Those blue eyes of mine, often caught in reflection, hold the curiosity and quiet stubbornness I carry wherever I graze next."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 94
+    }
+  ]
+}

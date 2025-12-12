@@ -1,0 +1,52 @@
+{
+  "name": "Neri Reefwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2401.png",
+  "edition": 2401,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Pale Fairy-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Manga Girl"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Faint Marks"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Neri Reefwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The warmth of the afternoon sun filtered through my slightly messy fur as I crouched beneath the wild clover patch, comforted by the familiar scent of earth and grass. Sometimes the quiet moments pull me back to the feeling of being somewhere between worlds. My eyes, a soft murky green, trace the distant dance of fluttering leaves, reminding me that even without a fixed job or tribe, I belong to the rhythm of **Flufflopia**, and somehow the past of my ancestors who once carried long stories in their whispers lingers in the still air. Wandering the busy market today, I overheard chatter about the bold moves on the **MegaETH** network ,a little spark of chaos that feels like a playful nod from those legendary **MegaPunks**, proving that even a soft soul like me can admire a little daring in the mix. It’s strange but I like the idea that my own path, unpredictable and free, might be a story worth telling someday."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2401
+    }
+  ]
+}

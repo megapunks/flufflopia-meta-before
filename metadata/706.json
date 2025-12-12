@@ -1,0 +1,52 @@
+{
+  "name": "Ali Nilewatcher",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/706.png",
+  "edition": 706,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "No Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ali Nilewatcher"
+    },
+    {
+      "trait_type": "Story",
+      "value": "That quiet moment when my big amber eyes catch the shimmer of dawn slipping between the soft moss on my fur reminds me why they call me **Ali Nilewatcher**, or just **The Glimmer** in the burrows. The nickname sticks, mostly because of how my gaze seems to catch light other rabbits miss ,like when the old stories about the **MegaPunks** float through our late-night chats, those legends weaving luck and cleverness into the air we breathe. I don’t have a fixed job, which suits me fine; hopping from one small task to the next keeps life interesting, even if it leaves me tangled in a bit of wanderlust that whispers of ancestors whose paws might have touched lands far beyond our quiet fields. The rustling leaves and the hum of the distant **MegaETH** network remind me that even here, in the wild threads of Flufflopia, everything is connected in its own daring way."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 706
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Felix Lakeview",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4261.png",
+  "edition": 4261,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Pale Fairy-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Faint Marks"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Felix Lakeview"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft weight of dew on the grass feels like a quiet reminder that some things don’t change, even if my fur looks a little rumpled and my eyes carry more city dust than forest leaves these days. Wandering through **Flufflopia** without a clear path has its perks, and for a soft soul like me, Felix Lakeview, chasing this no-fixed-job lifestyle means mornings spent hunting small adventures and evenings filled with stories half-remembered from an ancestral past that still hums faintly beneath my paws. Sometimes I imagine what it’d be like to settle into a tribe, but the pull of that wild whisper fades when I look at the flickering neon from a corner shop where someone just traded $MEGA for a hot carrot drink. Life doesn’t ask for roots here ,it asks for heart, and I’m learning to give it mine without losing track of where I come from."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4261
+    }
+  ]
+}

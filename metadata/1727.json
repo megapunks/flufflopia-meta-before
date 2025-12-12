@@ -1,0 +1,52 @@
+{
+  "name": "Robin Evergreen",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1727.png",
+  "edition": 1727,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Evergreen"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch myself staring at the tangled curls of my fur in the cracked reflection of a puddle, wondering if the softness hides the same restless spirit my ancestors carried long before the idea of a tribe ever crossed their twitchy noses. The day’s cool breeze flips a loose strand across my freckled face, reminding me that being **Robin Evergreen** here in **Flufflopia** means adapting without a map or fixed plan. I wander, my clothes a bit rumpled but comfortable enough for whoever might cross my path. Most afternoons I sit at the edge of the market, tapping away on a small device that hums quietly with the peace of the **MegaETH** network, watching small deals in **ETH** flicker in and out of the air like leaves on the wind. It feels strange sometimes, this balancing act between something old and unknown inside me and a world wired for quick trades and tiny, trusted tokens. But the way the sun looks through the narrow city streets, casting long shadows over the whisper of every step, tells me it’s alright to just be a wanderer today with no fixed address  , just stories waiting to be shared."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1727
+    }
+  ]
+}

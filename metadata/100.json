@@ -1,0 +1,52 @@
+{
+  "name": "Karl Fuchsler",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/100.png",
+  "edition": 100,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Karl Fuchsler"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Cold breezes ruffled the soft, slightly messy fur around my ears as I hopped lazily through the dappled shadows of **Flufflopia’s** edge. Sometimes I felt caught between the restless spirit of my ancestors, who prided themselves on swift, bold dashes through open fields, and my own slower rhythm. There was no tribe waiting to claim me, no fixed job to follow like the others, just the drifting scent of clover and fresh earth to mark my passage as **Karl Fuchsler**, a rabbit who preferred to wander with no map but his own quiet heart. My amber eyes caught a flicker of movement by the old oak, where a few fractions of **ETH** changed paws quietly, weaving support through the community like a hidden pulse. Life here didn’t demand much, just the courage to keep twitching my nose and listening for the small sounds that told stories far bigger than I ever needed to say."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 100
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Orion Stardust",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4517.png",
+  "edition": 4517,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Professor-Scientist"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Frown Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Orion Stardust"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight caught the faint specks of charcoal in my otherwise soft brown fur while I sat quietly near the edge of the wild clover patch. Somehow, being just a rabbit with no tribe or grand title felt like the best kind of freedom, even if it meant toting worn sneakers instead of fancy boots. **Orion Stardust** isn't the name you hear shouted in busy markets or from the hollows of ancient burrows, but the gentle glow in my eyes, tinted a shy blue like early dawn, speaks to a quieter kind of story. People whisper how the **MegaETH** network weaves our little world together, casting digital ripples that always feel just a bit magical, like the claws of a legendary **MegaPunk** brushing past in a crowded room. I bounce through the day without a fixed role, carrying a soft hope tangled between the roots of old ancestry and whatever the next hop might bring."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4517
+    }
+  ]
+}

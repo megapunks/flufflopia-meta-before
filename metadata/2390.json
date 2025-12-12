@@ -1,0 +1,52 @@
+{
+  "name": "Noor Stormburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2390.png",
+  "edition": 2390,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Noor Stormburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft weight of dusk settles over my worn jacket as I sit beneath the sprawling bramble bush, fingers absentmindedly tracing the faint scars on my paw where the brambles once caught me. Out here, tucked away from the endless hum of **Flufflopia**, there’s space to think about what my days become ,drifting between small jobs with no name but plenty of chances to watch the world shift like light on fur. Sometimes I wonder if those restless bits inside me echo something deeper, a whisper from ancestors who knew what it meant to move without a fixed home. I catch myself smiling at the thought, remembering how a few friends joke that if the original **MegaPunks** saw this wandering life, they’d nod with respect ,bold players, each in their own right. My eyes, one a stormy grey and the other a soft amber, catch the last flickers of sunset and I feel this strange mix of not-quite belonging and perfect freedom pulsing quietly in my chest."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2390
+    }
+  ]
+}

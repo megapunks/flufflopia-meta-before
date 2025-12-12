@@ -1,0 +1,52 @@
+{
+  "name": "Sami Evergreen",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1104.png",
+  "edition": 1104,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Tiger's Eye- Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Punk Angle"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sami Evergreen"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft hum of the city’s morning felt different today, like a secret whisper only **Sami Evergreen** could catch between the rustling leaves and clinking café cups. My whiskers twitched as I traced the faint shimmer off my worn scarf, something my forebears might've called \"the moonlit trail,\" a nod to ancient nights under starlit skies we no longer live but still carry inside. That little ripple in fabric always fuels my hope, especially when chances float like scattered petals ,few and far between, like those shy glimmers of **ETH** I sometimes earn here and there through odd jobs shared quietly on the **MegaETH** network. It’s neither grand nor stable, this life without a fixed path, but in the gentle chaos, I find pieces of myself weaving through the city's heartbeats, a soft silhouette blending old roots with new rhythms."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1104
+    }
+  ]
+}

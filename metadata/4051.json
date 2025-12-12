@@ -1,0 +1,52 @@
+{
+  "name": "Vega Astropad",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4051.png",
+  "edition": 4051,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Well Behaved"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Vega Astropad"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way sunlight pools through the thicket makes everything look softer, like a lens smeared with honey. I've always thought my slightly messy fur, the kind that refuses to lie flat no matter how hard I try, gives me a bit of character, even if it makes me look like I just rolled out of a burrow. Wandering without a fixed plan feels right for me, a small rebellion against the expectations others seem to carry. In this quiet moment, I’m just **Vega Astropad**, a stray thinker with no tribe to tether me, drifting between the quiet hums of nature and the subtle pulse of the **MegaETH** network somewhere in the distant hum of Flufflopia’s tech side. Some days, I wonder if my ancestors would have understood this dance between the old roots and the new digital breeze, but today it’s enough to know I’m here, walking my own path."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4051
+    }
+  ]
+}

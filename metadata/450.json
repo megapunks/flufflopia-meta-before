@@ -1,0 +1,52 @@
+{
+  "name": "Miro Moonflake",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/450.png",
+  "edition": 450,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Miro Moonflake"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Some mornings in **Flufflopia** feel like spinning in a quiet dream, especially when my soft grey fur is still tangled from sleep and the faint dusting of snow on the windows keeps me curled up inside. I caught myself tracing the light catch in my amber eyes, wondering how much of my wandering spirit is just an echo of forgotten ancestors who hopped wild beneath the open skies. Living without a fixed job means the day's work often finds me, whether it’s delivering small messages around town or helping a friend nab a few fractions of **$MEGA** for a quiet favor. I’m **Miro Moonflake** ,a simple soul wrapped in loose layers, not quite tied down to the hustle or the legacy ,just drifting gently in the flow of things. The subtle humming of the **MegaETH** network hums behind every moment, invisible but steady, like the soft thumps of my own heartbeat."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 450
+    }
+  ]
+}

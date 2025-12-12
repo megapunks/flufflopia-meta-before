@@ -1,0 +1,52 @@
+{
+  "name": "Lina Starankh",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/696.png",
+  "edition": 696,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "ROUGE Lady- Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Warm Sharp Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lina Starankh"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Warm sunlight spilled through the cracked window, scattering dust motes over the patch of soft fur that clung to my ears. Sometimes I catch myself tracing the gentle curve of my whiskers in the morning light and wonder how a semi-wanderer like me ended up here, far from the tangled roots where my ancestors once thrived. The city can feel overwhelming at times, but I’ve learned to move with its rhythm, dressed comfortably enough to slip past crowds unnoticed yet distinct in my own quiet way. No fixed title, no tribe to claim me, just Lina Starankh on the sly, chasing small adventures and the occasional lucky break. Last week, some whisper about the **MegaETH** network pulled me into a new kind of hustle, more digital than dirt-under-my-paws familiar, but it’s tempting to think that maybe this odd mix of old instincts and new tech is part of why I belong here after all."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 696
+    }
+  ]
+}

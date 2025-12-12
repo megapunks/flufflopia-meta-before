@@ -1,0 +1,52 @@
+{
+  "name": "Ravi Lotusflop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/300.png",
+  "edition": 300,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Sleeked Back"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Mystery"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ravi Lotusflop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight filters softly through the dappled leaves as I twitch my overly long ears, feeling the slight chill of early morning on my fur ,a haze of cream and dove gray that makes the elders joke I’m wrapped in \"cloud whispers,\" a compliment only a **Flufflopian** could conjure with such grace. There’s something oddly comforting about the way my mismatched eyes catch light differently, one the color of richest earth, the other pale as dew. It reminds me of those ancient tales spun from my vague, half-forgotten roots ,where ancestors danced beneath layered moons before **MegaETH** wove our cities into a quiet hush of connection. Every day, without a fixed job to tie me down, I wander the soft mossy paths and marketplaces, listening close to the hum of whispered $MEGA exchanges, wondering if the long-term rhythm of belonging might one day feel less like drifting in fog and more like settling under a steady star."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 300
+    }
+  ]
+}

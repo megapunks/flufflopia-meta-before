@@ -1,0 +1,52 @@
+{
+  "name": "Shin Moonlantern",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4939.png",
+  "edition": 4939,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Shin Moonlantern"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Soft patches of sunlight warm my fur where it sticks out a bit too fluffy, especially around my ears; it reminds me that not every day calls for neatness. I wandered through the quiet hollows near the brook, my mind swirling with little puzzles that never seem to settle down. Sometimes I wonder if drifting through days without a fixed plan makes me part of the wind, or just a restless shadow. Being **Shin Moonlantern**, I’ve learned to enjoy moments like these, patchy and unpredictable, even if it means dodging small worries about where the next bit of **$MEGA** will come from. The stories whispered about long-ago burrows and old clan stones don’t weigh me down; they’re like faint echoes while I shuffle through my softly muddied paws toward whatever might find me next. The quiet trust wrapped up in the **MegaETH** network helps keep things moving even when I’m not hustling hard for some new venture. It feels strange, almost cozy, to live untethered yet part of something larger, like a leaf slowly spinning in a wide, gentle breeze."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4939
+    }
+  ]
+}

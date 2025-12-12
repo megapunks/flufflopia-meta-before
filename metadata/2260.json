@@ -1,0 +1,52 @@
+{
+  "name": "Robin Trailhopper",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2260.png",
+  "edition": 2260,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Fluffzerland"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Cappuccino-Playboy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Courage"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Blocky Short"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Robin Trailhopper"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustling of leaves beneath my paws always feels like a whispered greeting from the forest spirits that once danced here, back when my ancestors roamed free and wild. Today, with my slightly squinty eyes catching the afternoon sun, I couldn't help but wonder if my curious soul had traded the old trails for new adventures in this bustling digital pulse of **Flufflopia**. It’s funny how a worn snap of my favorite scarf, called the “whisker’s caress” by locals, has become my quiet rebellion against getting lost in the pixelated frenzy of the **MegaETH** network. Sometimes I dream about finding a place where I belong entirely, not just floating as a wanderer without a name or tribe, but for now, being **Robin Trailhopper** means moving softly between stories, gathering small slivers of connection like delicate clover petals. The weight of belonging or being rootless is still my constant companion, yet something about the hum of lightly exchanged $MEGA in the marketplace promises that even a rabbit without a home has a path worth hopping."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2260
+    }
+  ]
+}

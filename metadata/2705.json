@@ -1,0 +1,52 @@
+{
+  "name": "Sky Seafoamtail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2705.png",
+  "edition": 2705,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "No Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Sky Seafoamtail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Eyes half-lidded and whiskers twitching from the soft breeze, **Sky Seafoamtail** wanted nothing more than to disappear into a patch of wild clover and forget the confusion of today’s small jobs. Without a tribe to lean on, she often felt like a leaf caught between currents, her worn paws tracing the rough edges of her day like it was just another tale on the **MegaETH** network ,always moving, mostly unnoticed. Her coat, a bit dusted from wandering the edges of the meadow rather than any careful grooming, matched her mood, blending into the underbrush as if her very presence was meant to be forgotten. There was an ancient rhythm somewhere inside her, whispering about ancestors who thrived in tight-knit warrens, but here in the open, the lack of roots sometimes made her feel untethered. Despite the uncertainty, she chattered quietly to herself, knowing the next little gig might pay a bit of **ETH** and maybe, just maybe, stitch together the fragments of a future she could call hers."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2705
+    }
+  ]
+}

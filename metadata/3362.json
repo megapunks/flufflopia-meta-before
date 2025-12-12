@@ -1,0 +1,52 @@
+{
+  "name": "Lena Frostwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3362.png",
+  "edition": 3362,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sailor Fuko girl- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lena Frostwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft crunch of frost beneath my paws always reminds me why I’m called **Lena Frostwhisker**, even if my fur’s more tousled than the pristine tales of old Flufflopians. It’s not just the cold that tickles my nose but the stories whispered on the wind, like the ones my ancestors passed down under starry burrows. Some say my ears have the \"whisper-touch\" of our long-ago kin, able to catch secrets that others miss, but I’ve been chasing quiet moments and small adventures with no fixed job in sight. The glow of the market, humming with tiny exchanges backed by the **MegaETH** network, strings the night to a rhythm I can follow ,even if it’s just to barter a few carrots for a warm blanket or to share a laugh with a passerby. Sometimes, when I catch my reflection, those wide eyes seem more puzzled than settled, like a soft soul balancing on the edge of what’s known and what’s waiting to unfold in Flufflopia."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3362
+    }
+  ]
+}

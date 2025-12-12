@@ -1,0 +1,52 @@
+{
+  "name": "Aya Reefwhisker",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2379.png",
+  "edition": 2379,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sailor Fuko girl- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Aya Reefwhisker"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft twitch of my whiskers catches the faint scent of clover blooming nearby, while sunlight filters through the leaves, warming the copper fur that never quite behaves the way I want it to. Sometimes, I catch myself wondering if this unruly mop on my head is a tiny rebellion against the quiet life I drift through as **Aya Reefwhisker**, a wanderer without a fixed role in this sprawling world. No tribe claimed me, nor do I crave that kind of belonging, though the shadows of my ancestors flicker behind my thoughts, whispering stories of long-gone burrows and simpler days. I like the freedom, even if it means chasing odd jobs or borrowing smiles here and there in this ever-changing rhythm.\n\nToday, I found an old journal near the market stalls in the heart of **Flufflopia**, its worn edges a reminder that others have wandered before me, tracing luck and chance much like the bold **MegaPunks** of old who once danced on the edges of the **MegaETH** network. Their stories glimmer faintly as inspiration, but I’m here, stumbling through my own imperfect trail, tail flicking in hopeful anticipation of whatever comes next. Life without a fixed title, with only the clothes on my back and the twitch of my twitchy nose, carries a curious magic I’m learning to trust."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2379
+    }
+  ]
+}

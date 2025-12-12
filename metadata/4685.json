@@ -1,0 +1,52 @@
+{
+  "name": "Jannik Bunreich",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4685.png",
+  "edition": 4685,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Summer Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Drama"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jannik Bunreich"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The weight of the worn leather satchel seemed heavier today, even though it carried only a few scattered notes scribbled in a shaky hand. Sometimes, sitting by the quiet brook just outside **Flufflopia**, it was tempting to wish for a steady role, something that didn’t let a rabbit like me drift so much. My fur, slightly tousled from the morning chill, caught the sunlight filtering through the trees as I mulled over the small trades and favors that keep me afloat. Nobody in the **Jannik Bunreich** circle had much, but there was something freeing about the lack of rigid ties, even if the uncertainty gnawed at the edges of my thoughts. When the network hum quietly buzzed underfoot ,connecting distant hamlets and hopeful hearts across the fields ,I’d sometimes imagine ancestors who settled the lands, their fur no less messy, but their paws steadier on this ground. Without the soft pulse of the **MegaETH** network keeping those tiny exchanges running smooth and simple, who knows if the woods would feel so alive? For a rabbit without a fixed job or a neat path, those moments, humble and slow, were as close to home as anything else."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4685
+    }
+  ]
+}

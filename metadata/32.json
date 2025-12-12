@@ -1,0 +1,52 @@
+{
+  "name": "Rico Bergpfote",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/32.png",
+  "edition": 32,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rico Bergpfote"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft blur of my slightly messy fur catches the late afternoon light as I pause near the edge of the meadow, paws resting on a smooth stone. There’s always this strange tug inside me, the kind that makes me twitch my nose just a little more than usual ,between the ease of now and the faint echoes of who my ancestors must have been, long before paths were paved or newsletters sent through the **MegaETH** network. Nobody in my circle really asks where I come from or what tribe I belong to. I guess that’s why being **Rico Bergpfote**, without a fixed role or rigid expectations, always feels like slipping through days one soft step at a time. Sometimes I wonder if this fuzziness, this undefined balance, is a little like the gentle hum of those digital connections beneath our feet, holding together what’s real and what’s just within reach."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 32
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Nina Caveflop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2924.png",
+  "edition": 2924,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Winterburrow"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Bianco-Sage"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Medium Length"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Cat Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Heavy Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Nina Caveflop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the light catches my fur, those soft dust-colored flakes that never quite settle, reminds me of quiet mornings spent nibbling clover in forgotten clearings. It’s odd how the small things stick, especially when my mind wanders to what it means to drift without the safety net of a tribe. I sometimes wonder if being a wanderer in **Flufflopia** is just a long game of hide and seek, especially as **Nina Caveflop**, the loose-jointed, free-spirited rabbit who’s never quite decided on one path. People ask about my past, like I carry some ancestral map stitched in my genes, but really it’s the randomness of the day that pulls me forward ,the rustle under leaves, the fresh breeze that whispers secrets too fleeting to catch. I’ve learned to trust the rhythms of the city, even if it hums with tech shadows like the faint echo of **MegaETH** buzz on the edge of my mind, reminding me this world is bigger than the fields I grew up dreaming about."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2924
+    }
+  ]
+}

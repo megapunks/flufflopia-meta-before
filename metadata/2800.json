@@ -1,0 +1,52 @@
+{
+  "name": "Aya Harborbun",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/2800.png",
+  "edition": 2800,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlippines"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Pixie Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cybrog Ear"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Aya Harborbun"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Soft sunlight filtered through the swaying branches as I traced the faint scars along my paw, memories of chasing through fields in **Flufflopia** mixing with the quiet rhythm of the present. My fur had never been perfect ,just a little messy, like I’d just rolled out of a long nap instead of primping for a crowd ,but I liked it that way. No fixed job kept me tethered to any one spot, yet I always found small moments to trade a few fractions of **$MEGA** or help a neighbor, bits of kindness anchored quietly on the **MegaETH** network. Sometimes I wondered what my ancestors felt, their lives etched deep in the soil beneath my feet, while I bounced lightly between chances and choices, holding onto a gentle hope that my story could be written softly, one hop at a time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2800
+    }
+  ]
+}

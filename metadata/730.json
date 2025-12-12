@@ -1,0 +1,52 @@
+{
+  "name": "Dana Dateburrow",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/730.png",
+  "edition": 730,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Rock Star"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Sky Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Dana Dateburrow"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch myself staring at the slightly messy fur on my wrists, as if it holds the answer to why I drift through life without a fixed place or name to call my own. Being **Dana Dateburrow** means folding into the quiet rhythm of Flufflopia’s mornings, watching shadows stretch between the roots where others might belong to a tribe or a bustling city. I’m not tied down by those things, no banners or crests to hold me close, and maybe that’s why the tiny twinkling transactions on the **MegaETH** network feel like soft whispers of connection. It’s reassuring somehow, that even without a fixed job or a set story, there’s a faint hum of promise floating in the background, like the playful echoes of the old **MegaPunks** who risked everything to light up this world. Some ancestors I never knew might have hopped far from grand warrens; still, my feet tuck themselves neatly into the quiet life, one tentative step at a time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 730
+    }
+  ]
+}

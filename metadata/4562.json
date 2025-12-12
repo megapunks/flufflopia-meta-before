@@ -1,0 +1,52 @@
+{
+  "name": "Ren Metropaw",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4562.png",
+  "edition": 4562,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Cappuccino-Playboy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Blocky Short"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Ren Metropaw"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The bus jolted me awake just as I was drifting into one of those daydreams where the edge of my soft gray fur blends with the silver light of dawn. In the crowd, I’m just **Ren Metropaw**, a rabbit with no fixed job and messy whiskers that betray how little sleep I actually get. No tribe claims me, no lineage holds tight, though sometimes I catch myself wondering if my ancestors would shake their heads at how tangled my life feels. They had their clear paths carved in the dirt of Flufflopia’s older groves, but I navigate streets wired with neon signs and the hum of the **MegaETH** network keeping tiny deals alive in the background. It’s not about the $MEGA I rarely earn; it’s the pulse of connection, small and steady, that keeps me tied to a city that feels both foreign and home. My eyes flicker to a cracked mirror reflection in a café window where I often pause, trading thoughts with my soft, undefined self. The uncertainty is a kind of freedom, even if it prickles as sharply as a bramble scratch on a sunny morning."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4562
+    }
+  ]
+}

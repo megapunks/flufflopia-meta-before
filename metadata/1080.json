@@ -1,0 +1,52 @@
+{
+  "name": "Khaled Oasisstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1080.png",
+  "edition": 1080,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunegyptia"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Kaze-Samurai"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Protagonist"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Flame Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Smoky Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Khaled Oasisstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the soft shine of my slightly messy fur catches the light just right when I’m wandering through the quiet edges of **Flufflopia**, making me feel like I belong somewhere even if I don’t quite have a fixed place in this world. I’m **Khaled Oasisstep**, and drifting without a tribe or a routine means I get to decide which corners of the city feel like home each day. There’s a certain freedom in not being tied down, even if it can get lonely thinking about the long line of ancestors who never strayed far from tradition. My eyes wander toward the flicker of neon signs, where rumors about **$MEGA** tokens trade behind closed doors, but what really ties me down is the slow rhythm of the streets and the soft comfort of just being here, now ,not too fast, not too slow."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1080
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Rakesh Riverjump",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/639.png",
+  "edition": 639,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Street Ballad-Musician"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Rakesh Riverjump"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Trying to leap just right onto that riverbank stone feels like a dance I’ve practiced all my life, but my slightly messy fur betrays how many tries it actually takes. Here in the heart of **Flufflopia**, being **Rakesh Riverjump** isn’t about a fixed job or role, more about feeling connected to the flow beneath my paws and the stories whispered by the water’s edge. Sometimes I wonder if the wild instincts of my ancestors pulse quietly beneath my soft thoughts, nudging me when I hesitate. It’s funny how the slow buzz of the **MegaETH** network hums in the background as if even the river knows about the silent rhythm keeping our world moving ,and I’m just glad I’m part of it, even if my days drift without a clear path or title. The glint of my bright eyes and the snug fit of the old scarf I wear remind me I’m ready for whatever small adventure the next jump brings."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 639
+    }
+  ]
+}

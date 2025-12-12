@@ -1,0 +1,52 @@
+{
+  "name": "Devi Riverjump",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/288.png",
+  "edition": 288,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "No Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Devi Riverjump"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds drifted lazily overhead while I tugged the worn collar of my jacket a little higher, the faint smell of pine still clinging to my fur from an afternoon spent near the tall trees outside **Flufflopia**. There’s something about these quiet moments that pulls at a part of me older than the city itself, a whispered call from ancestors who’d once trusted only the rhythm of the wild. Despite not belonging to any tribe, I carry their spirit in my careful, cautious steps and in my deep-set eyes that flicker like the dappled sunlight through leaves. The layers of this place, from its bustling market squares to the soft hum of data streams running through the **MegaETH** network, feel like a loose thread I’m still figuring out how to weave properly into my story. Balancing the endless restlessness with the longing to just settle, I sometimes wonder if finding a fixed place ,or job ,would clamp down too tight on the part of me that still dreams of leaping beyond the city limits."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 288
+    }
+  ]
+}

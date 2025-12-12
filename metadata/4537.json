@@ -1,0 +1,52 @@
+{
+  "name": "Haru Shinytail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4537.png",
+  "edition": 4537,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "ROUGE Lady- Femme Fatale"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Classic Bob"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Warm Sharp Brow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Haru Shinytail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The way the morning sun hits my fur makes me think maybe I’m made for chasing light, even if my day is mostly spent wandering the edges of town looking for a little peace and fresh clover. You’d guess from my faintly messy, silvery tail that I’m one of the more low-key residents around here, and that’s exactly the vibe I like. Life in **Flufflopia** isn’t about rushing, even though everyone’s subtly hooked on the glow of the **MegaETH** network and the latest from the **$MEGA** traders. I’m called **Haru Shinytail**, but I don’t hold tight to any one label. Some old stories about distant ancestors getting lost in endless forests wisp through my thoughts sometimes, but mostly I’m content just being a rabbit without a fixed job, a soft wanderer in a bright little world. It’s odd to say, but maybe that’s the most real kind of freedom ,keeping your feet lightly on the ground while your mind floats a little."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4537
+    }
+  ]
+}

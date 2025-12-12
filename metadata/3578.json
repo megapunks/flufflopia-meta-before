@@ -1,0 +1,52 @@
+{
+  "name": "Lan Wallhop",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3578.png",
+  "edition": 3578,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Pale Fairy-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Mable"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Pastel Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Upper Eyeline"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Faint Marks"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Lan Wallhop"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes the soft shuffle of my slightly messy fur against the morning breeze reminds me I’ve been on the move too long without a real plan. With no tribe to lean on, being **Lan Wallhop** in the wild stretch of **Flufflopia** means relying on my own two paws and whatever odd jobs float by. I don’t wear badges or titles, but I’ve learned to read the quiet hum of the **MegaETH** network beneath the chatter ,small payouts in **ETH** for favors or errands, enough to keep the belly full and the warren warm. There’s a flicker inside me that wonders if my ancestors, those hidden shadows of a long-forgotten pasture, would recognize the restless, wandering rabbit I’ve become or if they’d shake their heads at how soft I am without a tribe to call my own. Still, those deep brown eyes and this scruffy coat carry a story of their own, one stitched together by moments of kindness and the thrill of chasing down the next small adventure."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3578
+    }
+  ]
+}

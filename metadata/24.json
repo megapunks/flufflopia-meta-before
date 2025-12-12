@@ -1,0 +1,52 @@
+{
+  "name": "Karl Silberohr",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/24.png",
+  "edition": 24,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Bunlin"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Rich Kid-PlayBoy"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Spiky Hair"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Devil Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Long Curve"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Karl Silberohr"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun was dipping just low enough to catch the soft shimmer of my slightly tousled silver fur, making me look like a walking gleam among the tall grass near **Flufflopia’s** edge. Sometimes I wonder if my lack of tribe leaves me untethered, like one of those scattered dandelion seeds drifting aimlessly. Still, there’s a quiet charm to being **Karl Silberohr**, no fixed job, no label to pin me down. The world feels wide open, and though my amber eyes often catch glimpses of my ancestors’ discipline and order, I prefer the slow rhythm of whichever whiff of fresh air the day brings. Some days, that rhythm even hints at the distant hum of the **MegaETH** network below Flufflopia’s surface, mysterious but inviting like a secret handshake only a few know. It reminds me that maybe, without a defined path, there’s still a hidden trail just waiting for me to follow."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 24
+    }
+  ]
+}

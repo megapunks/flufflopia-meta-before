@@ -1,0 +1,52 @@
+{
+  "name": "Shin Hilltemple",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4884.png",
+  "edition": 4884,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Tokiyo"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Sand Serpent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Buzz Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Grey Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Shin Hilltemple"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Fog curls around the edges of my favorite patch of clover, soft as the worn cuffs of my jacket and a little like the way my ears flop unevenly after a long day. The name **Shin Hilltemple** might ring the quietest bell in all of **Flufflopia**, but that suits me fine. I get to watch the world moving faster than the slow flutter of my twitching nose. Some days feel rooted in the past, like the tales of distant clans my ancestors once belonged to, but most days I’m just a wanderer without a clear path or tribe. It’s strange, feeling part of a place without really belonging, yet the gentle hum of the **MegaETH** network keeps a soft promise somewhere nearby, like a faint heartbeat behind the rustling leaves. Sometimes I wonder if belonging means more than just a name or a place, maybe it’s just finding a piece of earth where the light catches you just right."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4884
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Zed Comettail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4180.png",
+  "edition": 4180,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Neighbor's Sister"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Bronzite"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Princess"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring Thick"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Zed Comettail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The sun warmed my fur in that perfect way Flufflopian light does, making my soft, slightly messy coat feel like a living cloud. Being **Zed Comettail**, with no fixed job to pin me down, gives a kind of freedom that’s hard to describe but easy to notice when you lean back and watch the world flow by. My eyes, the kind locals call \"dawn-twinkle,\" catch every shimmer of life, every quiet moment that folks usually miss. Sometimes I wonder if my ancestors, those shadowy figures from old Flufflopia folklore who whispered about long journeys and forgotten tribes, would recognize the playfulness I find in a wandering day. Even without a tribe or a map, there’s a rhythm to my steps, a soft music in the way I move through this ever-buzzing world. The **MegaETH** network hums subtly beneath everything here, like a pulse in the city’s veins, reminding me that kindness and small gestures connect us all, even when I’m just a lone rabbit trying to find where I fit in the big, sprawling tapestry."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4180
+    }
+  ]
+}

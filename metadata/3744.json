@@ -1,0 +1,52 @@
+{
+  "name": "Mei Harborwind",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3744.png",
+  "edition": 3744,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "World weary"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Mei Harborwind"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Cold mornings in **Flufflopia** always catch me off guard, especially when my fur still holds the tangled whispers of sleep. I tug my oversized scarf tighter, its flecks of blue and green reminding me of long hikes beyond the city, where my ancestors once roamed ,though those days feel miles away now. Navigating the bustling markets as **Mei Harborwind**, the rabbit with no fixed job, can be a dance between charm and patience. Today, I’m chasing small gigs laced with the rhythm of the **MegaETH** network, trying to keep my pockets jingling with a bit of **ETH**, but mostly keeping my spirit light. My steeds may be quick paws and sharper wits, but sometimes all I really want is a patch of quiet earth to breathe in the wildness that lingers just beyond the pavement."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3744
+    }
+  ]
+}

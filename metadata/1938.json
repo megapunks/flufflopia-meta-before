@@ -1,0 +1,52 @@
+{
+  "name": "Clara Duval",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1938.png",
+  "edition": 1938,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Parisse"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Stormrider - Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Olive Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Clara Duval"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of my fur as I pulled my worn jacket tighter reminded me how unpredictable mornings in **Flufflopia** could be. Sometimes I wonder about the quiet part of me that slips through the cracks of everyday hustle, that part that grew up chasing shadows in fields far from any bustling core. It’s funny ,my slightly messy hair always gives away how much I care about appearances but also how little time I have for fuss, as if caught somewhere between those old roots and whatever comes next. Working no fixed job means I float through towns and faces, occasionally dipping a paw into the digital market, snagging a few fractions of $MEGA without anyone noticing. The way the **MegaETH** network hums silently beneath the city feels like a secret language, threading together all those pieces of my wandering puzzle. Sometimes I catch myself wondering if I’m more than just a rabbit passing through, if there’s a story buried in these soft, uncertain steps."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1938
+    }
+  ]
+}

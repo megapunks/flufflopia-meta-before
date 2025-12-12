@@ -1,0 +1,52 @@
+{
+  "name": "Kaia Glacierstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/827.png",
+  "edition": 827,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Amethyst Witch"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Little Wizzard"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Brown Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Gentle Curl"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Neutral Line"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Evil Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Kaia Glacierstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Everything in my fur feels a little off today, like the world’s reminding me I’m not just any rabbit wandering through **Flufflopia**. I tug at the long, slightly rumpled strands around my ears and let out a breath, knowing that few realize how much of my past lives in my bones ,whispers from distant kin who pranced through ice-thick forests long before anyone thought to trust the **MegaETH** network for a fair trade. People say I don’t have a fixed role, just drifting along, but sometimes that freedom feels like walking barefoot on jagged stones. Still, when the soft light catches my moss-green eyes just right, I remind myself that even without a tribe or title, I’m carving my own patch of warmth in this world, one quiet hop at a time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 827
+    }
+  ]
+}

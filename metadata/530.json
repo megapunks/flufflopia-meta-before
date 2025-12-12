@@ -1,0 +1,52 @@
+{
+  "name": "Soren Pinejump",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/530.png",
+  "edition": 530,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Flufflaska"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Nomad- Outlaw"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Soren Pinejump"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft rustle of leaves underfoot barely registers when ears twitch at every little sound. Being **Soren Pinejump**, wandering the quieter edges of Flufflopia comes naturally, even if my patchy fur and crooked smile make me stick out from the usual crowd. Most days I drift without a job, but lately I’ve been poking around this new thing locals call the **MegaETH** network. It’s odd ,this digital world feels far from my roots, yet it’s where the pulse of Flufflopia’s future hums softly like an old forest song. Sometimes I catch myself wondering about the long road my ancestors once bounded, their rhythm so steady, while I’m tangled up in the flickers of screens and the unpredictable chase for some elusive $MEGA coin. The contrast is strange but thrilling. Maybe being a wanderer of the old woods and a quiet explorer of the new world isn’t so different after all."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 530
+    }
+  ]
+}

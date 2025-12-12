@@ -1,0 +1,52 @@
+{
+  "name": "Riley Taxi-ear",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1579.png",
+  "edition": 1579,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Marinie Quinn- Mad"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Soft Waves"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Single Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Joker"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Scared Halo"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Riley Taxi-ear"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Clouds hung low, blurring the edges of the day just like the soft shadows on my slightly messy fur. Sometimes I catch my reflection in puddles and wonder if the curious spark in my eye will ever settle into something steady. Being **Riley Taxi-ear**, a wanderer without a fixed job, means moving through the quiet hustle of Flufflopia without a clear map, but I like it this way ,there’s freedom in uncertainty. The faint hum of the **MegaETH** network weaves through conversations at the market, a subtle reminder that even in a place full of drifting souls, small connections keep us tethered. I sometimes imagine my ancestors, shoulder to shoulder in fields far away, their rhythms now just whispers in the breeze, contrasting with my city rhythm of quick hops and thoughtful pauses. It’s comforting, in a way, to be a soft puzzle piece here, unframed but not quite lost."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1579
+    }
+  ]
+}

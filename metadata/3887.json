@@ -1,0 +1,52 @@
+{
+  "name": "Han Cloudtail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/3887.png",
+  "edition": 3887,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Shangkai"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Phantom-Muscular"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Red Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask Silver"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Han Cloudtail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sometimes I catch myself staring at my own reflection, wondering if these slightly messy fur tufts and bright eyes reveal more about who I am than any words ever could. Being **Han Cloudtail** in this chaotic little patch of **Flufflopia** where I drift without a fixed job feels like walking a line drawn long before me, one foot in traditions I don’t quite speak and the other pacing toward a future I’m still figuring out. The city hums quietly beneath my paws, a mix of twitchy nerves and soft hopes  , like the faint digital buzz from whispers of the **MegaETH** network that some say could change everything, though I mostly just dream about hopping from one patch of green to the next, chasing freedom in every fleeting moment. It’s funny how belonging can feel like both an itch and a balm, but I keep thinking maybe it’s okay to be a little untamed and still find a place to call home."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3887
+    }
+  ]
+}

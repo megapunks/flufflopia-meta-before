@@ -1,0 +1,52 @@
+{
+  "name": "Vega Comettail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/4003.png",
+  "edition": 4003,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Station-0"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Godson-Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Manga Girl"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "MoonStone"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Dark Blue Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Deep Eye"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Single Circle Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Vega Comettail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Staring at my slightly messy fur in the cloudy morning light, I can’t help but chuckle at how I fumble through my days with no fixed job but plenty of small adventures. The quiet hum of the **MegaETH** network ticks softly in the background, a reminder that even without a tribe or roots, there’s a web holding me loosely to this place. Vega Comettail, that’s what the city knows me as ,an uncertain rabbit drifting in a world where old stories about ancestors feel distant yet linger like a shadow near the edge of my thoughts. Sometimes I catch my reflection in puddles and wonder if my amber eyes, so common around here, hold a spark of something bigger or just the light from the cracked streetlamps. It’s funny how not belonging anywhere makes you belong to your own restless heart, always chasing something just out of reach."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4003
+    }
+  ]
+}

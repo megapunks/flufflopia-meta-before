@@ -1,0 +1,52 @@
+{
+  "name": "Varun Rickshawtail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/400.png",
+  "edition": 400,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Delhira"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Eagle's Heart- Boss"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dark Prompadour"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Ocean Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Double Eyelids"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Bushy Soft"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Three Row Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Varun Rickshawtail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Sunlight hardly touches my soft, slightly messy fur when I lounge beneath the wild berry bushes, but the glow from **Varun Rickshawtail’s** worn leather satchel never dims. It’s a relic from a failed market day, stuffed with a crumpled sketch of a jumping fox and a few coins in **ETH** I earned trading favours for fresh carrots. Sometimes, the city feels too loud, too demanding for someone like me without a fixed path or tribe to lean on. Still, I find comfort in the forgotten rhythms of old Flufflopia tales my ancestors might have whispered under starlit skies. I’m no traditionalist but carrying a spark of that untamed heart keeps me grounded when the buzz of crypto tokens and the chase for some shiny new **$MEGA** distract me from what really matters ,a quiet moment to dream in green fields, far from screens and deadlines."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 400
+    }
+  ]
+}

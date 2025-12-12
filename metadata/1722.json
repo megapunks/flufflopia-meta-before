@@ -1,0 +1,52 @@
+{
+  "name": "Jordan Blockhopper",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1722.png",
+  "edition": 1722,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Wilderness-Soldier"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Phantom Mask White"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Jordan Blockhopper"
+    },
+    {
+      "trait_type": "Story",
+      "value": "Some days it feels like the weight of unclaimed dreams settles right into my fur, especially around the ears where the strands get a little mussed from restless nights. Today, wandering through the quiet paths of Flufflopia, I caught my reflection in a puddle and saw that same scruffy look ,a sort of soft, untamed reminder that I’m not bound to any particular tribe or story. **Jordan Blockhopper** doesn’t quite fit the usual rabbit mold; no fixed job, no clear place to belong. It can be freeing, yes, but also oddly lonely when everyone else seems wrapped up in their roles or their histories. I keep my favorite faded scarf wrapped tight ,it’s a little nod to whatever legacy my ancestors left behind, though I mostly walk my own tangled way.\n\nThe little things keep me tethered: the quiet hum of the **MegaETH** network buzzing behind the scenes as neighbors swap small favors, or the way a few fractions of **$MEGA** fold into our daily trades, almost like digital whispers of community trust. Nobody in Flufflopia expects me to have it all figured out yet, so I’m learning to take it slow, peeling back each day like a fresh patch of grass for new starts. Maybe being untethered is just my kind of freedom, a blank page meant to be scribbled in shades nobody else dares draw."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1722
+    }
+  ]
+}

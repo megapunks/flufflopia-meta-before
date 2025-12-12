@@ -1,0 +1,52 @@
+{
+  "name": "Grace Streetstep",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1738.png",
+  "edition": 1738,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Winter's Tale-Innocent"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Dream Lady"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Onyx"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Lower Lash"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "Classic Edge"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wing Earring dark"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Grace Streetstep"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The worn threadbare cuffs of my jacket tug at my paws as I hop through the shady corners of **Flufflopia**, eyes flickering with the greenish glint that sometimes makes strangers ask if I’ve stolen the forest’s secrets. It’s funny how ears, twitching like this one’s always listening, can carry the quiet buzz of **MegaETH** humming beneath this world ,like a hidden heartbeat nobody talks about out loud. Sometimes I wonder if my ancestors would recognize me, a softfoot wandering without tribe or trade, trading small favors for a few fractions of $MEGA, holding on to stories that almost feel like a doorway to some other life. They say the bold steps of **Grace Streetstep** belong anywhere and nowhere all at once, but I guess the paths I choose will always write the places I end up, one careful hop at a time."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1738
+    }
+  ]
+}

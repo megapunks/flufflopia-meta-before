@@ -1,0 +1,52 @@
+{
+  "name": "Brook Subwaytail",
+  "description": "Flufflopia is a living, story-driven world of 3D Fluffles, where each one has its own tribe, role, and city backdrop. Every character is a blend of soft, stylized art with crypto-native details and a unique personality. This collection was created in collaboration with Fluffle and MegaPunks and is being released for free to the MegaETH community.",
+  "image": "REPLACE_ME/1300.png",
+  "edition": 1300,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "New Hop City"
+    },
+    {
+      "trait_type": "Tribe",
+      "value": "Mist-Executor"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crew Cut"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Eyeball",
+      "value": "Light Green Eye"
+    },
+    {
+      "trait_type": "Eyeliner",
+      "value": "Foxy"
+    },
+    {
+      "trait_type": "Eyebrow",
+      "value": "No Brows"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Stud Earring"
+    },
+    {
+      "trait_type": "Name",
+      "value": "Brook Subwaytail"
+    },
+    {
+      "trait_type": "Story",
+      "value": "The soft weight of dusk settles around me like the faint scent of clover on worn fur. My whiskers twitch as I watch the last light flicker off distant glass, the hum of the city’s quiet pulse somehow familiar. I’ve always been a wanderer without a fixed job or tribe, floating through moments and spaces, much like the stray breeze brushing through my slightly tangled tail. Sometimes, when I listen close enough, I can still hear the echoes of the old stories my ancestors once whispered beneath moonlit canopies, even if my own days are stitched with the more mundane rhythm of hopping from one casual gig to the next. The web of **MegaETH** touches all this too, payments and favors passing beneath the city’s surface like a silent river ,never seen but always felt. It’s funny, being **Brook Subwaytail**, a rabbit carved more by soft curiosity than by any grand legacy. Yet here, in the hum and hush of this shifting world, I find a kind of freedom that means more to me than any old tale ever could."
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1300
+    }
+  ]
+}
